@@ -1,0 +1,56 @@
+// Registry for the library sections. One entry per section drives its list page, record pages, breadcrumbs and next steps.
+import type { Facet } from "@/components/ContentBrowser";
+import { DISCIPLINE_FACET } from "./disciplines";
+
+type Next = { href: string; label: string; why?: string };
+export type LibrarySection = {
+  table: string; qs?: string; noun: string; title: string; question: string; description: string; facets?: Facet[];
+  metaKeys?: { key: string; label?: string; tone?: "accent" | "neutral" | "caution" }[]; next: Next[]; kind: "profile" | "guidance" | "control" | "regulation" | "case" | "organization" | "capability";
+};
+export const DOC_TYPES: Record<string, string> = { statute: "Statute", regulation: "Regulation", grant_condition: "Grant condition", agency_policy: "Agency policy", voluntary_standard: "Voluntary standard", guidance: "Voluntary guidance" };
+const CATEGORY: Facet = { key: "category", label: "Category" };
+const PROFILE_FACETS = [CATEGORY, DISCIPLINE_FACET];
+
+export const LIBRARY: Record<string, LibrarySection> = {
+  capabilities: { table: "capabilities", noun: "capabilities", kind: "capability", title: "Shared capabilities", question: "What do several disciplines do together?", facets: PROFILE_FACETS,
+    description: "Some work belongs to no single discipline. These pages explain the purpose, the people and the records behind each shared capability.", next: [{ href: "/911", label: "Look closely at 911", why: "The capability most people meet first." }, { href: "/follow-a-request", label: "See mutual aid in action" }] },
+  services: { table: "services", noun: "services", kind: "profile", title: "Service catalog", question: "Which services exist, and who takes part?", facets: PROFILE_FACETS,
+    description: "Each profile describes a service in plain language. A service can belong to more than one discipline and is still listed once.", next: [{ href: "/comparison?a=service:fire-based-ems&b=service:ems-transport-services", label: "Compare two services" }, { href: "/workforce", label: "Meet the roles behind them" }] },
+  workforce: { table: "workforce_roles", noun: "roles", kind: "profile", title: "Workforce roles", question: "Who does the work?", facets: PROFILE_FACETS,
+    description: "Career and volunteer roles, described by purpose, records and working conditions. The pages do not teach field techniques.", next: [{ href: "/workforce-trends", label: "See paid employment over time" }, { href: "/volunteering", label: "Read about volunteers" }] },
+  equipment: { table: "equipment_categories", noun: "equipment categories", kind: "profile", title: "Equipment", question: "Which kinds of equipment support the work?", facets: PROFILE_FACETS,
+    description: "Generic categories, explained by purpose, care and records. No real inventory is listed.", next: [{ href: "/logistics", label: "Follow how supplies are tracked" }, { href: "/technology", label: "See the information systems" }] },
+  archetypes: { table: "archetypes", noun: "archetypes", kind: "profile", title: "Facility and organization archetypes", question: "What does each kind of place do?", facets: PROFILE_FACETS,
+    description: "Generic descriptions of functions. They show no layouts, addresses or real buildings.", next: [{ href: "/facility-safety", label: "How workplaces are kept in order" }, { href: "/911", label: "Inside a communications center" }] },
+  technology: { table: "technologies", noun: "technologies", kind: "profile", title: "Technology", question: "Which systems carry the information?", facets: PROFILE_FACETS,
+    description: "Dispatch, records, radio, mapping and alerting systems at a conceptual level, with the assurance duties that go with them.", next: [{ href: "/cyber-defense", label: "See the controls that protect them" }, { href: "/follow-an-incident", label: "Watch records form" }] },
+  organizations: { table: "organizations", noun: "organizations", kind: "organization", title: "Organizations", question: "Which bodies set rules, fund, study or publish?", facets: [CATEGORY, DISCIPLINE_FACET],
+    description: "National bodies that shape the sector. Local agencies are not listed, rated or ranked.", next: [{ href: "/sources", label: "See what they publish" }, { href: "/regulations", label: "Open the regulatory library" }] },
+  "cyber-defense": { table: "security_controls", noun: "controls", kind: "control", title: "Cyber controls", question: "Which practices protect information and service?", facets: [{ key: "csf_function", label: "CSF function", values: ["Govern", "Identify", "Protect", "Detect", "Respond", "Recover"].map((v) => ({ value: v, label: v })) }],
+    description: "Defensive practices grouped by the six functions of the NIST Cybersecurity Framework 2.0. Each has an owner role, a checklist, evidence and a review interval.", next: [{ href: "/assessment", label: "Score your own practice", why: "Private, with 30, 90 and 365 day plans." }, { href: "/cases", label: "Learn from published reviews" }] },
+  regulations: { table: "regulatory_documents", noun: "documents", kind: "regulation", title: "Regulatory library", question: "Which rules and standards may apply?", facets: [{ key: "doc_type", label: "Type of document", values: Object.entries(DOC_TYPES).map(([value, label]) => ({ value, label })) }, CATEGORY],
+    description: "Statutes, regulations, voluntary standards and grant conditions are different things. Rules differ by state and by type of organization, so no page here says what applies to you.", next: [{ href: "/privacy", label: "Privacy in practice" }, { href: "/cyber-defense", label: "Turn a standard into a control" }] },
+  cases: { table: "case_studies", noun: "cases", kind: "case", title: "After-action cases", question: "What did official reviews find?", facets: [{ key: "kind", label: "Kind", values: [{ value: "historical", label: "Historical" }, { value: "fictional", label: "Fictional" }] }, DISCIPLINE_FACET],
+    description: "Historical cases separate what a review confirmed from what it recommended. Fictional cases let a team practice roles and records.", metaKeys: [{ key: "date" }], next: [{ href: "/tabletop", label: "Practice with a tabletop" }, { href: "/academy/after-action-learning", label: "Take the course on after-action learning" }] },
+  "incident-reporting": { table: "guidance_topics", qs: "?module=incident-reporting", noun: "topics", kind: "guidance", title: "Incident reporting", question: "How does an event become a statistic?", facets: [],
+    description: "A message becomes a report, a report is linked to an incident, and an incident record may reach a national system. Each step changes what is being counted.", next: [{ href: "/follow-an-incident", label: "Replay the fictional incident" }, { href: "/definitions", label: "Check the definitions" }] },
+  funding: { table: "guidance_topics", qs: "?module=funding", noun: "topics", kind: "guidance", title: "Funding", question: "Which grants support the sector, and how do budgets work?", facets: [],
+    description: "Published federal obligations for five programs, with plain guidance on grants, budgets, procurement, fleets and shared services.", next: [{ href: "/public-spending", label: "Compare state and local spending" }, { href: "/atlas?metric=federal-grant-obligations", label: "See grants by state" }] },
+  volunteering: { table: "guidance_topics", qs: "?module=volunteering", noun: "topics", kind: "guidance", title: "Volunteering", question: "What is known, and unknown, about volunteers?", facets: [],
+    description: "Volunteers staff many fire, rescue and EMS organizations. No loaded employment series counts them.", next: [{ href: "/simulation?model=training-participation", label: "Try the training overlap lab" }, { href: "/academy", label: "Follow the volunteer learning path" }] },
+  preparedness: { table: "guidance_topics", qs: "?module=preparedness", noun: "topics", kind: "guidance", title: "Preparedness", question: "How do communities get ready?", facets: [],
+    description: "Planning, exercises and community engagement, with the national count of disaster declarations for context.", next: [{ href: "/tabletop", label: "Run a tabletop" }, { href: "/atlas?metric=disaster-declarations", label: "See declarations by state" }] },
+  recovery: { table: "guidance_topics", qs: "?module=recovery", noun: "topics", kind: "guidance", title: "Recovery", question: "What does recovery look like on paper?", facets: [],
+    description: "Damage records, assistance and reconciliation after a disruption. Good records decide how quickly a community can show what it needs.", next: [{ href: "/simulation?model=recovery-dependencies", label: "See which task controls the finish" }, { href: "/follow-a-request", label: "Reconcile a delivery" }] },
+  privacy: { table: "guidance_topics", qs: "?module=privacy", noun: "topics", kind: "guidance", title: "Privacy", question: "Who may see which record, and why?", facets: [],
+    description: "Emergency records hold sensitive facts about people on hard days. These pages explain roles, requests and careful handling.", next: [{ href: "/regulations", label: "Read about the rules" }, { href: "/academy/privacy-foundations", label: "Take the privacy course" }] },
+  "responder-safety": { table: "guidance_topics", qs: "?module=responder-safety", noun: "topics", kind: "guidance", title: "Responder safety and wellbeing", question: "How is the wellbeing of staff and volunteers supported?", facets: [],
+    description: "Program governance for fatigue, mental health support, injury prevention, equipment and training. The pages give no clinical advice.", next: [{ href: "/academy/responder-wellbeing-basics", label: "Take the wellbeing course" }, { href: "/cases", label: "See what reviews recommended" }] },
+  "facility-safety": { table: "guidance_topics", qs: "?module=facility-safety", noun: "topics", kind: "guidance", title: "Facility safety", question: "How are workplaces kept in good order?", facets: [],
+    description: "Who may enter, how upkeep is planned and how checks are recorded. No layouts or security details are shown.", next: [{ href: "/archetypes", label: "See the kinds of facility" }, { href: "/continuity", label: "Plan for loss of a building" }] },
+  continuity: { table: "guidance_topics", qs: "?module=continuity", noun: "topics", kind: "guidance", title: "Continuity", question: "How does service go on when something fails?", facets: [],
+    description: "Name the essential functions, plan another way to do them, and test it. Learn also from outages that were investigated in public.", next: [{ href: "/simulation?model=service-restoration", label: "Run the restoration lab" }, { href: "/graph?path=outage-to-continuity", label: "Trace an outage to its lessons" }] },
+  logistics: { table: "guidance_topics", qs: "?module=logistics", noun: "topics", kind: "guidance", title: "Logistics", question: "How are supplies requested, received and issued?", facets: [],
+    description: "A request is not a shipment, and a shipment is not a receipt. Good logistics records keep each stage separate.", next: [{ href: "/follow-a-request", label: "Follow 100 kits from request to issue" }, { href: "/equipment", label: "Browse equipment categories" }] },
+};
+export const isLibrary = (section: string) => section in LIBRARY;

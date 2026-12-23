@@ -86,6 +86,6 @@ GUIDED_PATHS = [
 _SECTIONS = ("overview|ecosystem|atlas|comparison|graph|cross-sector|law-enforcement|fire-rescue|emergency-medical-services|emergency-management|public-works|911|capabilities|services|workforce|"
              "organizations|equipment|archetypes|technology|logistics|incident-reporting|statistics|funding|public-spending|workforce-trends|volunteering|preparedness|recovery|methodology|"
              "cyber-defense|privacy|responder-safety|facility-safety|continuity|cases|regulations|follow-an-incident|follow-a-request|simulation|scenario-comparison|tabletop|academy|glossary|research|"
-             "data|sources|definitions|revisions|coverage|downloads")
+             "communications|data|sources|definitions|revisions|coverage|downloads")
 # Only public application routes can be placed in a collection. Private areas are left out by construction.
 PUBLIC_PATH = re.compile(rf"^/({_SECTIONS})(/[A-Za-z0-9\-]+)*(\?[A-Za-z0-9\-_=&%:.,+]*)?$")

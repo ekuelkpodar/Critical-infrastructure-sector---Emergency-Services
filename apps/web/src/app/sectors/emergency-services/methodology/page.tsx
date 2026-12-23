@@ -1,0 +1,27 @@
+import type { Metadata } from "next";
+import { Badge, Callout, Card, CardTitle, humanize } from "@atlas/ui";
+import { NextSteps } from "@/components/Notices";
+import { PageHeader, crumbsFor } from "@/components/PageHeader";
+import { TransitionTable } from "@/components/sections";
+import { api } from "@/lib/api";
+
+export const metadata: Metadata = { title: "Methodology", description: "How figures are loaded, checked, calculated and compared, with worked examples and the disclosure policy." };
+const show = (v: any) => typeof v === "number" ? v.toLocaleString("en-US", { maximumFractionDigits: 2 }) : typeof v === "boolean" ? (v ? "Yes" : "No") : v === null ? "Not defined" : String(v);
+const RULES = [["Same definition", "Two figures are compared only when unit, definition, reporting system and coverage match."], ["Coverage first", "When the number of reporting agencies changes, a change in reports mixes demand with coverage. The Atlas shows the warning and hides the growth rate."], ["Rates need a matching base", "A per-resident figure uses the population of the same area and year. If the base is missing or zero, the rate is not defined."], ["Missing is not zero", "Withheld, missing, unreliable and not applicable each have their own label."], ["Data year and release date", "The year a figure describes and the day it was published are stored apart."], ["No scores", "Figures are never combined into a rank of quality, readiness or risk."]];
+export default async function Page() {
+  const [w, r] = await Promise.all([api<any>("/worked-examples"), api<any>("/data/registry")]);
+  return (
+    <div className="space-y-5">
+      <PageHeader title="Methodology" question="How are the figures calculated and checked?" crumbs={crumbsFor("/methodology")} description="Rules first, then worked examples you can check by hand." />
+      <Card><CardTitle>Six rules</CardTitle><dl className="grid gap-3 sm:grid-cols-2">{RULES.map(([t, b]) => <div key={t} className="rounded-md border border-line p-3"><dt className="font-medium">{t}</dt><dd className="mt-0.5 text-sm text-muted">{b}</dd></div>)}</dl></Card>
+      <Card><CardTitle sub="Each edition passes these stages in order. A failure stops it before publication.">How data gets in</CardTitle><ol className="grid gap-2 sm:grid-cols-3 xl:grid-cols-4">{r.pipeline.map((p: string, i: number) => <li key={p} className="rounded-md border border-line px-3 py-2 text-sm"><span className="num mr-2 text-muted">{i + 1}</span>{p}</li>)}</ol></Card>
+      <section id="worked-examples" className="scroll-mt-20 space-y-3"><h2 className="text-lg font-semibold">Worked examples</h2><p className="text-sm text-muted">{w.note}</p><div className="grid gap-4 xl:grid-cols-2">{w.items.map((x: any) => <Card key={x.key} as="div"><h3 className="font-semibold">{x.title}</h3><p className="mt-1 text-sm text-muted">{x.question}</p><ol className="mt-2 list-decimal space-y-1 pl-5 text-sm">{x.steps.map((s: string) => <li key={s}>{s}</li>)}</ol><p className="mt-2 font-medium">{x.answer}</p>{x.caution && <p className="mt-1 text-sm text-muted">{x.caution}</p>}{x.result && typeof x.result === "object" && <details className="mt-2 text-xs"><summary className="cursor-pointer text-accent">Result from the tested code</summary><dl className="mt-1 grid gap-x-4 sm:grid-cols-2">{Object.entries(x.result).filter(([, v]) => v === null || typeof v !== "object").map(([k, v]) => <div key={k} className="flex justify-between gap-2 border-b border-line py-0.5"><dt>{humanize(k)}</dt><dd className="num text-right">{show(v)}</dd></div>)}</dl></details>}</Card>)}</div></section>
+      <TransitionTable />
+      <section id="disclosure" className="scroll-mt-20"><Card><CardTitle>Disclosure policy</CardTitle><ul className="list-disc space-y-1 pl-5 text-sm"><li>Nothing is published below state level.</li><li>Counts based on fewer than {r.disclosure.min_cell_size} reporting units are withheld.</li><li>Values that a source withholds stay withheld. They are never estimated from totals.</li><li>The Atlas has no station locations, service boundaries, radio settings, live incidents or response performance.</li><li>It holds no records about patients, victims, suspects or named responders.</li></ul></Card></section>
+      <section id="your-data" className="scroll-mt-20"><Card><CardTitle>Your data</CardTitle><ul className="list-disc space-y-1 pl-5 text-sm"><li>You can read everything without an account. There is no advertising and no tracking script.</li><li>Saved pages, guest progress and guest assessment answers stay in your browser.</li><li>An account stores your email, a password hash, course progress and any assessment you save. You can export or delete them.</li><li>Assessment answers are never searched, shared, ranked or given to the assistant.</li></ul></Card></section>
+      <Card><CardTitle sub="A computer check that a value matches the source file is not a human review.">States of a record</CardTitle><p className="flex flex-wrap gap-1.5">{(Array.isArray(r.workflow) ? r.workflow : Object.keys(r.workflow)).map((s: string) => <Badge key={s}>{humanize(s)}</Badge>)}</p></Card>
+      <Callout title="Automated drafting">The text in this preview was drafted with an AI system and has not been reviewed by a human editor. Each page shows its review state.</Callout>
+      <NextSteps items={[{ href: "/comparison?mode=figures", label: "Test a comparison" }, { href: "/data", label: "Inspect the datasets" }, { href: "/definitions", label: "Read the definitions" }]} />
+    </div>
+  );
+}

@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { Command } from "cmdk";
 import { Search } from "lucide-react";
 import { apiGet } from "@/lib/client";
+import { withBase } from "@/lib/routes";
 import { EXTRA_LINKS, NAV } from "@/lib/nav";
 import { Icon } from "./Icon";
 
@@ -35,7 +36,7 @@ export function CommandPalette({ open, onOpenChange }: { open: boolean; onOpenCh
     return () => clearTimeout(id);
   }, [q]);
 
-  const go = (href: string) => { onOpenChange(false); setQ(""); router.push(href); };
+  const go = (href: string) => { onOpenChange(false); setQ(""); router.push(withBase(href)); };
   const item = "flex cursor-pointer items-start gap-2.5 rounded-md px-2.5 py-2 text-sm data-[selected=true]:bg-accent-soft";
   return (
     <Command.Dialog open={open} onOpenChange={onOpenChange} label="Search the Atlas" shouldFilter={false}
@@ -43,7 +44,7 @@ export function CommandPalette({ open, onOpenChange }: { open: boolean; onOpenCh
       overlayClassName="fixed inset-0 z-40 bg-black/50">
       <div className="flex items-center gap-2 border-b border-line px-3">
         <Search size={16} className="text-muted" aria-hidden />
-        <Command.Input value={q} onValueChange={setQ} placeholder="Search chemicals, industries, controls, regulations, courses…" className="h-12 w-full bg-transparent text-sm text-fg outline-none placeholder:text-muted" />
+        <Command.Input value={q} onValueChange={setQ} placeholder="Search services, roles, terms, controls, cases, courses…" className="h-12 w-full bg-transparent text-sm text-fg outline-none placeholder:text-muted" />
         <kbd className="rounded border border-line px-1.5 text-[10px] text-muted">Esc</kbd>
       </div>
       <Command.List className="max-h-[56vh] overflow-y-auto p-2">

@@ -54,7 +54,7 @@ def change_with_coverage(old: float, new: float, old_entities: int | None, new_e
     return {
         "reported_change_percent": None if pct is None else round(pct, 2), "comparable": not warn and not unknown, "coverage_warning": warn or unknown,
         "per_reporting_entity": [old / old_entities if old_entities else None, new / new_entities if new_entities else None],
-        "message": (f"Reporting entities went from {old_entities} to {new_entities}. The change in reports mixes demand with coverage, so it is not evidence that "
+        "message": (f"Reporting entities went from {old_entities:,} to {new_entities:,}. The change in reports mixes demand with coverage, so it is not evidence that "
                     "demand rose. Use a panel of the same reporters." if warn else
                     "The number of reporting entities is not known for both periods, so coverage cannot be ruled out as the cause." if unknown else
                     "The number of reporting entities did not change. Confirm they are the same entities before drawing a conclusion."),

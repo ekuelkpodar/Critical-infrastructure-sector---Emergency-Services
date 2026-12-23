@@ -117,12 +117,14 @@ def compact(o: m.StatisticalObservation) -> dict[str, Any]:
 def distinct_dimensions(session: Session) -> list[dict[str, Any]]:
     """Which metric x entity x region-level x period combinations exist (drives filters and the atlas)."""
     q = (select(m.Metric.slug, m.StatisticalObservation.entity_key, func.max(m.StatisticalObservation.entity_label), m.GeographicRegion.level,
-                m.StatisticalObservation.period, m.StatisticalObservation.period_type, func.count())
+                m.StatisticalObservation.period, m.StatisticalObservation.period_type, m.Dataset.slug, func.count())
+         .join(m.DatasetVersion, m.DatasetVersion.id == m.StatisticalObservation.dataset_version_id)
+         .join(m.Dataset, m.Dataset.id == m.DatasetVersion.dataset_id)
          .join(m.Metric, m.Metric.id == m.StatisticalObservation.metric_id)
          .join(m.GeographicRegion, m.GeographicRegion.code == m.StatisticalObservation.region_code)
          .where(public_filter(m.StatisticalObservation), m.StatisticalObservation.dataset_version_id.in_(latest_version_ids(session)))
-         .group_by(m.Metric.slug, m.StatisticalObservation.entity_key, m.GeographicRegion.level, m.StatisticalObservation.period, m.StatisticalObservation.period_type))
-    return [dict(metric=a, entity_key=b, entity_label=c, level=d, period=e, period_type=f, n=g) for a, b, c, d, e, f, g in session.execute(q)]
+         .group_by(m.Metric.slug, m.StatisticalObservation.entity_key, m.GeographicRegion.level, m.StatisticalObservation.period, m.StatisticalObservation.period_type, m.Dataset.slug))
+    return [dict(metric=a, entity_key=b, entity_label=c, level=d, period=e, period_type=f, dataset=ds, n=g) for a, b, c, d, e, f, ds, g in session.execute(q)]
 
 
 
@@ -166,7 +168,7 @@ def series(session: Session, metric: str, entity_key: str, region: str = "US") -
             if c["coverage_warning"]:
                 warning = c | {"from": p0, "to": p1}
                 g = {"value": None, "blocked": True, "reason": c["message"]}
-    last = rows[-1]
+    last = next((o for o in reversed(rows) if not is_partial(o)), rows[-1])
     return {"metric": metric, "name": last.metric.name, "unit": last.unit, "entity": {"key": entity_key, "label": last.entity_label}, "region": region,
             "points": [{"period": o.period, "value": o.value, "suppression_status": o.suppression_status, "quality_flag": o.quality_flag, "partial": is_partial(o), "note": o.note} for o in rows],
             "break": brk, "growth": g, "coverage_warning": warning, "coverage": last.coverage, "provenance": provenance(last)}

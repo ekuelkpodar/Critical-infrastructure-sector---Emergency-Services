@@ -9,7 +9,7 @@ const compact = (v: number) => {
   return `${+v.toFixed(a < 10 ? 2 : 1)}`;
 };
 export const fmt = (v: number | null | undefined, unit = "") =>
-  v === null || v === undefined ? "missing" : `${unit === "USD" ? "$" : ""}${compact(v)}${unit === "percent" ? "%" : ""}`;
+  v === null || v === undefined ? "missing" : `${unit === "USD" ? (v < 0 ? "−$" : "$") : ""}${compact(unit === "USD" ? Math.abs(v) : v)}${unit === "percent" ? "%" : ""}`;
 
 const axis = (t: ChartTheme) => ({
   axisLine: { lineStyle: { color: t.line } }, axisTick: { show: false }, axisLabel: { color: t.muted, fontSize: 11 },
@@ -24,7 +24,7 @@ export type Series = { name: string; data: [string | number, number | null][]; s
 
 /** Line (or area) chart on a category axis. One y-axis only; gaps stay gaps (missing is never drawn as zero). */
 export function lineOption(t: ChartTheme, o: { series: Series[]; unit?: string; area?: boolean; yName?: string; xName?: string; zeroBased?: boolean; markX?: { x: string | number; label: string }[] }) {
-  const cats = Array.from(new Set(o.series.flatMap((s) => s.data.map((d) => String(d[0])))));
+  const cats = Array.from(new Set([...o.series.flatMap((s) => s.data.map((d) => String(d[0]))), ...(o.markX ?? []).map((m) => String(m.x))]));
   const numeric = cats.every((c) => c !== "" && !Number.isNaN(Number(c)));
   cats.sort((a, b) => (numeric ? Number(a) - Number(b) : a.localeCompare(b)));
   const out: any[] = [];
@@ -47,7 +47,7 @@ export function lineOption(t: ChartTheme, o: { series: Series[]; unit?: string; 
     });
   });
   return {
-    grid: { left: 8, right: 16, top: o.series.length > 1 ? 34 : 14, bottom: o.xName ? 26 : 6, containLabel: true },
+    grid: { left: 8, right: 30, top: o.series.length > 1 ? 34 : o.markX?.length ? 26 : 14, bottom: o.xName ? 26 : 6, containLabel: true },
     legend: { ...legend(t, o.series.length > 1, o.series.length > 5), data: o.series.map((s) => s.name) },
     tooltip: tooltip(t, { trigger: "axis", axisPointer: { type: "line", lineStyle: { color: t.muted } },
       formatter: (ps: any[]) => `<b>${ps[0]?.axisValueLabel ?? ""}</b><br/>` + ps.filter((p) => !String(p.seriesName).endsWith(" range")).map((p) => `${p.marker} ${p.seriesName}: <b>${fmt(p.value, o.unit)}</b>`).join("<br/>") }),
@@ -147,7 +147,7 @@ export function radarOption(t: ChartTheme, o: { indicators: string[]; max: numbe
       splitArea: { areaStyle: { color: ["transparent"] } } },
     series: [{ type: "radar", symbolSize: 6, data: o.series.map((s, i) => {
       const color = t.series[(s.slot ?? i) % t.series.length];
-      return { name: s.name, value: s.values.map((v) => v ?? 0), lineStyle: { width: 2, color }, itemStyle: { color }, areaStyle: { color, opacity: 0.14 } };
+      return { name: s.name, value: s.values.map((v) => v ?? "-"), lineStyle: { width: 2, color }, itemStyle: { color }, areaStyle: { color, opacity: 0.14 } };
     }) }],
   };
 }

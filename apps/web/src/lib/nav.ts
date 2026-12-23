@@ -1,73 +1,90 @@
-// The 36 modules, organised into seven navigation groups. `n` is the module number in the specification.
-export type Module = { n: number; href: string; title: string; purpose: string; icon: string };
+// Navigation registry. Every entry has the question its page answers. All addresses are sector-relative (see routes.ts).
+export type Module = { href: string; title: string; purpose: string; icon: string };
 export type NavGroup = { key: string; title: string; blurb: string; modules: Module[] };
 
 export const NAV: NavGroup[] = [
   { key: "explore", title: "Explore", blurb: "Start here: the sector at a glance, on the map and as a network of ideas.", modules: [
-    { n: 1, href: "/overview", title: "National Overview", purpose: "Executive chemical sector dashboard", icon: "LayoutDashboard" },
-    { n: 2, href: "/ecosystem", title: "Industry Ecosystem", purpose: "Interactive industry structure", icon: "Network" },
-    { n: 12, href: "/atlas", title: "Geographic Atlas", purpose: "Aggregated geographic industry statistics", icon: "Map" },
-    { n: 20, href: "/graph", title: "Knowledge Graph", purpose: "Interactive semantic relationships", icon: "Share2" },
-    { n: 19, href: "/cross-sector", title: "Cross-Sector Dependencies", purpose: "Connections to other infrastructure sectors", icon: "Waypoints" },
+    { href: "/overview", title: "National overview", purpose: "What do published numbers say about the sector?", icon: "LayoutDashboard" },
+    { href: "/ecosystem", title: "Ecosystem", purpose: "Who does what, and how do the pieces fit?", icon: "Network" },
+    { href: "/atlas", title: "State atlas", purpose: "How do published figures differ by state?", icon: "Map" },
+    { href: "/comparison", title: "Comparison", purpose: "How do two disciplines, profiles or figures differ?", icon: "Columns" },
+    { href: "/graph", title: "Knowledge graph", purpose: "How is one idea connected to another?", icon: "Share2" },
+    { href: "/cross-sector", title: "Cross-sector relationships", purpose: "What do emergency services give and receive?", icon: "Waypoints" },
   ]},
-  { key: "industry", title: "Industry", blurb: "What the sector makes, where it happens and who takes part.", modules: [
-    { n: 3, href: "/industries", title: "Chemical Manufacturing", purpose: "Manufacturing industry categories", icon: "Factory" },
-    { n: 4, href: "/chemicals", title: "Chemical Encyclopedia", purpose: "Chemical substances and applications", icon: "FlaskConical" },
-    { n: 5, href: "/fertilizer", title: "Fertilizer Intelligence", purpose: "Agricultural chemical industry", icon: "Sprout" },
-    { n: 6, href: "/segments/petrochemicals", title: "Petrochemical Intelligence", purpose: "Petrochemical value chains", icon: "Fuel" },
-    { n: 7, href: "/segments/industrial-gases", title: "Industrial Gases", purpose: "Industrial gas production and uses", icon: "Wind" },
-    { n: 8, href: "/segments/specialty-chemicals", title: "Specialty Chemicals", purpose: "Specialized products and applications", icon: "Sparkles" },
-    { n: 9, href: "/segments/pharmaceutical-chemicals", title: "Pharmaceutical Chemicals", purpose: "Chemical inputs for healthcare", icon: "Pill" },
-    { n: 10, href: "/segments/polymers-materials", title: "Polymers and Materials", purpose: "Plastics, resins and synthetic materials", icon: "Layers" },
-    { n: 11, href: "/facilities", title: "Industrial Facility Taxonomy", purpose: "Educational profiles of facility types", icon: "Building2" },
-    { n: 13, href: "/organizations", title: "Corporate Ecosystem", purpose: "Public company and organization profiles", icon: "Landmark" },
+  { key: "disciplines", title: "Disciplines", blurb: "The five primary disciplines of the sector.", modules: [
+    { href: "/law-enforcement", title: "Law enforcement", purpose: "What does law enforcement do and record?", icon: "Landmark" },
+    { href: "/fire-rescue", title: "Fire and rescue", purpose: "What do fire departments do beyond fires?", icon: "Flame" },
+    { href: "/emergency-medical-services", title: "Emergency medical services", purpose: "How is EMS organized and counted?", icon: "HeartPulse" },
+    { href: "/emergency-management", title: "Emergency management", purpose: "Who coordinates before, during and after?", icon: "ClipboardList" },
+    { href: "/public-works", title: "Public works", purpose: "Why is public works part of the sector?", icon: "HardHat" },
   ]},
-  { key: "intelligence", title: "Intelligence", blurb: "Statistics, supply chains, trade and the economy - each number with its source.", modules: [
-    { n: 14, href: "/supply-chain", title: "Supply Chain Intelligence", purpose: "Industry-level value chain relationships", icon: "GitBranch" },
-    { n: 15, href: "/raw-materials", title: "Raw Materials", purpose: "Resources and feedstock categories", icon: "Mountain" },
-    { n: 16, href: "/statistics", title: "Production Statistics", purpose: "National production and shipment statistics", icon: "BarChart3" },
-    { n: 17, href: "/trade", title: "Trade Intelligence", purpose: "Imports, exports and trade trends", icon: "Ship" },
-    { n: 18, href: "/economy", title: "Economic Intelligence", purpose: "Revenue, employment and economic indicators", icon: "TrendingUp" },
-    { n: 26, href: "/environment", title: "Environmental Intelligence", purpose: "Releases, waste, emissions and sustainability", icon: "Leaf" },
+  { key: "services", title: "Services", blurb: "What people receive, who provides it and what it takes.", modules: [
+    { href: "/911", title: "911", purpose: "What happens inside a 911 center?", icon: "Phone" },
+    { href: "/communications", title: "Communications", purpose: "How do agencies talk to each other and to the public?", icon: "Radio" },
+    { href: "/capabilities", title: "Shared capabilities", purpose: "What do several disciplines do together?", icon: "Layers" },
+    { href: "/services", title: "Service catalog", purpose: "Which services exist, and who takes part?", icon: "BookOpen" },
+    { href: "/workforce", title: "Workforce roles", purpose: "Who does the work?", icon: "Users" },
+    { href: "/organizations", title: "Organizations", purpose: "Which bodies set rules, fund, study or publish?", icon: "Building2" },
+    { href: "/equipment", title: "Equipment", purpose: "Which kinds of equipment support the work?", icon: "Truck" },
+    { href: "/archetypes", title: "Facility archetypes", purpose: "What does each kind of place do?", icon: "Warehouse" },
+    { href: "/technology", title: "Technology", purpose: "Which systems carry the information?", icon: "Cpu" },
+    { href: "/logistics", title: "Logistics", purpose: "How are supplies requested, received and issued?", icon: "Package" },
   ]},
-  { key: "security", title: "Security and Safety", blurb: "How organisations protect people, the environment and operations.", modules: [
-    { n: 21, href: "/technology", title: "Industrial Technology", purpose: "IT, OT and automation education", icon: "Cpu" },
-    { n: 22, href: "/cyber", title: "Cybersecurity Intelligence", purpose: "Industrial cyber defense education", icon: "ShieldAlert" },
-    { n: 23, href: "/cyber-defense", title: "Cyber Defense Center", purpose: "Defensive controls and implementation guidance", icon: "ShieldCheck" },
-    { n: 24, href: "/physical-security", title: "Physical Security", purpose: "Protective security principles", icon: "Lock" },
-    { n: 25, href: "/process-safety", title: "Process Safety", purpose: "Industrial accident prevention", icon: "HardHat" },
-    { n: 27, href: "/incidents", title: "Incident Intelligence", purpose: "Historical safety and cyber incident lessons", icon: "History" },
-    { n: 28, href: "/regulations", title: "Regulatory Intelligence", purpose: "Laws, standards and guidance", icon: "Scale" },
-    { n: 29, href: "/emergency", title: "Emergency Preparedness", purpose: "Preparedness and recovery education", icon: "Siren" },
-    { n: 30, href: "/resilience", title: "Resilience Intelligence", purpose: "Business and operational resilience", icon: "LifeBuoy" },
+  { key: "intelligence", title: "Intelligence", blurb: "Published statistics, each with its source, coverage and limits.", modules: [
+    { href: "/statistics", title: "Statistics explorer", purpose: "What is the published trend for a measure?", icon: "BarChart3" },
+    { href: "/incident-reporting", title: "Incident reporting", purpose: "How does an event become a statistic?", icon: "FileText" },
+    { href: "/funding", title: "Funding", purpose: "Which grants support the sector?", icon: "HandCoins" },
+    { href: "/public-spending", title: "Public spending", purpose: "What do state and local governments spend?", icon: "Wallet" },
+    { href: "/workforce-trends", title: "Workforce trends", purpose: "How is paid employment changing?", icon: "TrendingUp" },
+    { href: "/volunteering", title: "Volunteering", purpose: "What is known, and unknown, about volunteers?", icon: "HeartHandshake" },
+    { href: "/preparedness", title: "Preparedness", purpose: "How do communities get ready?", icon: "ListChecks" },
+    { href: "/recovery", title: "Recovery", purpose: "What does recovery look like on paper?", icon: "RefreshCw" },
+    { href: "/methodology", title: "Methodology", purpose: "How are the figures calculated and checked?", icon: "Calculator" },
   ]},
-  { key: "research", title: "Research and Simulation", blurb: "Experiment with fictional systems and follow the research.", modules: [
-    { n: 31, href: "/simulation", title: "Simulation Laboratory", purpose: "Synthetic educational simulations", icon: "Activity" },
-    { n: 32, href: "/research", title: "Research Intelligence", purpose: "Papers, reports and scientific developments", icon: "BookOpen" },
-    { n: 33, href: "/emerging-tech", title: "Emerging Technologies", purpose: "AI, automation and future manufacturing", icon: "Rocket" },
+  { key: "protection", title: "Protection", blurb: "How organizations protect people, records and service.", modules: [
+    { href: "/cyber-defense", title: "Cyber controls", purpose: "Which practices protect information and service?", icon: "ShieldCheck" },
+    { href: "/privacy", title: "Privacy", purpose: "Who may see which record, and why?", icon: "Lock" },
+    { href: "/responder-safety", title: "Responder safety", purpose: "How is the wellbeing of staff supported?", icon: "LifeBuoy" },
+    { href: "/facility-safety", title: "Facility safety", purpose: "How are workplaces kept in good order?", icon: "Building" },
+    { href: "/continuity", title: "Continuity", purpose: "How does service go on when something fails?", icon: "Activity" },
+    { href: "/cases", title: "After-action cases", purpose: "What did official reviews find?", icon: "History" },
+    { href: "/regulations", title: "Regulatory library", purpose: "Which rules and standards may apply?", icon: "Scale" },
+    { href: "/assessment", title: "Self-assessment", purpose: "Where could our own practice improve?", icon: "ClipboardCheck" },
   ]},
-  { key: "learn", title: "Learn", blurb: "Courses, quizzes and things to share.", modules: [
-    { n: 34, href: "/academy", title: "Learning Academy", purpose: "Interactive educational courses", icon: "GraduationCap" },
-    { n: 35, href: "/reports", title: "Reports and Sharing", purpose: "Publish and export educational insights", icon: "FileText" },
+  { key: "practice", title: "Practice", blurb: "Fictional scenarios you can replay, change and print.", modules: [
+    { href: "/follow-an-incident", title: "Follow an incident", purpose: "Why can three reports be one incident?", icon: "Route" },
+    { href: "/follow-a-request", title: "Follow a request", purpose: "Where did the 100 kits go?", icon: "PackageCheck" },
+    { href: "/simulation", title: "Simulation lab", purpose: "What happens if one assumption changes?", icon: "FlaskConical" },
+    { href: "/scenario-comparison", title: "Scenario comparison", purpose: "How do a baseline and a change compare?", icon: "GitCompare" },
+    { href: "/tabletop", title: "Tabletop exercise", purpose: "What do you do when records disagree?", icon: "MessagesSquare" },
   ]},
-  { key: "data", title: "Data and Administration", blurb: "Where every number comes from, and how it is reviewed.", modules: [
-    { n: 36, href: "/data", title: "Data and Methodology", purpose: "Dataset sources, definitions and limitations", icon: "Database" },
+  { key: "learn", title: "Learn", blurb: "Courses, terms, research and things to share.", modules: [
+    { href: "/academy", title: "Academy", purpose: "Where should I start learning?", icon: "GraduationCap" },
+    { href: "/glossary", title: "Glossary", purpose: "What does this term mean?", icon: "BookA" },
+    { href: "/research", title: "Research library", purpose: "What has been published?", icon: "Microscope" },
+    { href: "/assistant", title: "Assistant", purpose: "Can the Atlas answer my question?", icon: "Bot" },
+    { href: "/reports", title: "Collections and reports", purpose: "How do I share what I found?", icon: "Files" },
+  ]},
+  { key: "evidence", title: "Evidence", blurb: "Where every number and statement comes from.", modules: [
+    { href: "/data", title: "Dataset catalog", purpose: "Which datasets are loaded, and in which edition?", icon: "Database" },
+    { href: "/sources", title: "Sources", purpose: "Who published the evidence?", icon: "Library" },
+    { href: "/definitions", title: "Definitions", purpose: "What exactly is being counted?", icon: "Ruler" },
+    { href: "/revisions", title: "Revisions", purpose: "What changed, and when?", icon: "GitCommit" },
+    { href: "/coverage", title: "Coverage", purpose: "What is missing?", icon: "Grid" },
+    { href: "/downloads", title: "Download center", purpose: "How do I get the data?", icon: "Download" },
   ]},
 ];
 
-export const EXTRA_LINKS = [
-  { href: "/assistant", title: "Chemical Intelligence Assistant", purpose: "Ask questions answered from Atlas content", icon: "MessagesSquare" },
-  { href: "/assessment", title: "Security Maturity Self-Assessment", purpose: "Private, voluntary organisational self-assessment", icon: "ClipboardCheck" },
+/** Private or restricted pages. They are never listed in search, collections or shared links. */
+export const EXTRA_LINKS: Module[] = [
+  { href: "/account", title: "Account", purpose: "Sign in, progress and private data", icon: "UserRound" },
+  { href: "/admin", title: "Administration", purpose: "Restricted: ingestion, review, publishing and audit", icon: "Settings" },
 ];
-
 export const ALL_MODULES: Module[] = NAV.flatMap((g) => g.modules);
+export const SECTIONS = new Set([...ALL_MODULES, ...EXTRA_LINKS].map((m) => m.href.slice(1)).concat("search", "browse", "collections"));
 
-export function findModule(pathname: string): { group: NavGroup; module: Module } | null {
-  let best: { group: NavGroup; module: Module } | null = null;
-  for (const group of NAV) for (const module of group.modules) {
-    if (pathname === module.href || pathname.startsWith(module.href + "/")) {
-      if (!best || module.href.length > best.module.href.length) best = { group, module };
-    }
-  }
-  return best;
+/** Find the module for a sector-relative path. */
+export function findModule(path: string): { group: NavGroup; module: Module } | null {
+  for (const group of NAV) for (const module of group.modules) if (path === module.href || path.startsWith(`${module.href}/`)) return { group, module };
+  return null;
 }

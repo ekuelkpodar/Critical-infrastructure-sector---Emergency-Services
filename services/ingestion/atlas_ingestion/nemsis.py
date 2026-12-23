@@ -17,24 +17,25 @@ REPORTS = {
     "2026": f"{_UP}/2026/12/NEMSIS-Activity-Report-November-2026.pdf",
 }
 
+HEADLINES = {"total": r"Database \(Total\)\*?", "ytd": r"Year-to-Date Events\*?", "states": r"States/Territories", "agencies": r"Reporting Agencies"}
+
 
 def parse(text: str, year: str) -> dict[str, int | str]:
     """Read the four headline numbers and the reporting month from the first page."""
     flat = " ".join(text.split())
     m = re.search(rf"\b(JANUARY|FEBRUARY|MARCH|APRIL|MAY|JUNE|JULY|AUGUST|SEPTEMBER|OCTOBER|NOVEMBER|DECEMBER) {year}\b", flat, re.I)
     expect(m, f"no reporting month for {year}")
-    nums = [int(n.replace(",", "")) for n in re.findall(r"\b\d{1,3}(?:,\d{3})+\b|\b\d{2}\b(?= +\d{1,2},\d{3}\b)", flat)]
-    total = next((n for n in nums if n > 100_000_000), None)
-    ytd = next((n for n in nums if 10_000_000 < n < 100_000_000), None)
-    states = next((n for n in nums if 30 <= n <= 60), None)
-    agencies = next((n for n in nums if 5_000 < n < 40_000), None)
-    expect(total and ytd and agencies, f"headline numbers not found for {year}: {nums[:8]}")
-    return {"month": m.group(1).title(), "total": total, "ytd": ytd, "states": states or 0, "agencies": agencies}
+    found = {k: re.search(p + r"\s+([\d,]+)", flat, re.I) for k, p in HEADLINES.items()}
+    missing = [k for k, v in found.items() if not v]
+    expect(not missing, f"headline figures not found for {year}: {missing}")
+    n = {k: int(v.group(1).replace(",", "")) for k, v in found.items()}
+    expect(30 <= n["states"] <= 60, f"implausible number of states for {year}: {n['states']}")
+    return {"month": m.group(1).title(), **n}
 
 
 def records(year: str, h: dict[str, int | str]) -> list[Obs]:
     partial = h["month"] != "December"
-    cov = f"{h['agencies']:,} agencies in {h['states'] or 'an unstated number of'} states and territories submitted records. Participation changes from year to year."
+    cov = f"{h['agencies']:,} agencies in {h['states']} states and territories submitted records. Participation changes from year to year."
     common = dict(entity_type="discipline", entity_key="discipline:emergency-medical-services", entity_label="EMS records submitted to NEMSIS", coverage=cov,
                   period=f"{year} (Jan–{str(h['month'])[:3]})" if partial else year, period_type="interval" if partial else "year", quality_flag="partial year" if partial else None)
     return [Obs(metric="ems-activation-records", value=h["ytd"], unit="records", note="Year-to-date events in the December report." if not partial else "Year to date. Do not compare with a full year.", **common),

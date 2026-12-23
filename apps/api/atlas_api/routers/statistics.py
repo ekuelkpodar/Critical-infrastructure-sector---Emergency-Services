@@ -63,17 +63,18 @@ def overview(db: Db) -> dict:
 def metrics(db: Db) -> dict:
     by: dict[str, dict[str, Any]] = {}
     for d in obs.distinct_dimensions(db):
-        e = by.setdefault(d["metric"], {"entities": {}, "levels": set(), "periods": set(), "n": 0})
+        e = by.setdefault(d["metric"], {"entities": {}, "levels": set(), "periods": set(), "datasets": set(), "n": 0})
         e["entities"][d["entity_key"]] = d["entity_label"]
         e["levels"].add(d["level"])
         e["periods"].add(d["period"])
+        e["datasets"].add(d["dataset"])
         e["n"] += d["n"]
     out = []
     for mt in db.scalars(select(m.Metric).order_by(m.Metric.domain, m.Metric.name)):
         e = by.get(mt.slug)
         out.append({"slug": mt.slug, "name": mt.name, "definition": mt.definition, "unit": mt.unit, "domain": mt.domain, "methodology": mt.methodology, "limitations": mt.limitations,
                     "observations": e["n"] if e else 0, "entities": [{"key": k, "label": v} for k, v in sorted(e["entities"].items())] if e else [],
-                    "levels": sorted(e["levels"]) if e else [], "periods": sorted(e["periods"]) if e else [], "per_capita": PER_CAPITA.get(mt.slug), "share": mt.slug in SHARE_METRICS,
+                    "levels": sorted(e["levels"]) if e else [], "periods": sorted(e["periods"]) if e else [], "datasets": sorted(e["datasets"]) if e else [], "per_capita": PER_CAPITA.get(mt.slug), "share": mt.slug in SHARE_METRICS,
                     "break": SERIES_BREAKS.get(mt.slug)})
     return {"metrics": out, "states": obs.MEASURE_STATES}
 
@@ -168,7 +169,8 @@ def atlas_options(db: Db) -> dict:
         layer["periods"] = sorted(layer["periods"])
         layer["entities"] = [{"key": k, "label": v} for k, v in sorted(layer["entities"].items())]
         out.append(layer)
-    return {"layers": sorted(out, key=lambda x: (x["domain"], x["name"])), "geography": "States and the District of Columbia, with territories in the table where a source covers them. The Atlas publishes nothing below state level."}
+    regions = [{"code": r.code, "name": r.name, "level": r.level} for r in db.scalars(select(m.GeographicRegion).where(m.GeographicRegion.level.in_(["state", "territory"])).order_by(m.GeographicRegion.name))]
+    return {"layers": sorted(out, key=lambda x: (x["domain"], x["name"])), "regions": regions, "geography": "States and the District of Columbia, with territories in the table where a source covers them. The Atlas publishes nothing below state level."}
 
 
 @router.get("/atlas/data", tags=["atlas"])

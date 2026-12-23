@@ -1,25 +1,30 @@
 "use client";
 import { useMemo, useState } from "react";
-import Link from "next/link";
+import Link from "./Link";
 import { Search } from "lucide-react";
 import type { ContentListItem } from "@atlas/types";
+import { useUrlState } from "@/lib/urlstate";
+import { disciplineName } from "@/lib/disciplines";
 import { Badge, EmptyState, cx, inputClass } from "@atlas/ui";
 
 export type Facet = { key: string; label: string; values?: { value: string; label: string }[] };
 
 /** Searchable, filterable card grid for a content library. Filtering happens in the browser on published records only. */
-export function ContentBrowser({ items, facets = [{ key: "category", label: "Category" }], initial = {}, metaKeys = [], noun = "records", columns = 3 }: {
-  items: ContentListItem[]; facets?: Facet[]; initial?: Record<string, string>; metaKeys?: { key: string; label?: string; tone?: "accent" | "neutral" | "caution" }[]; noun?: string; columns?: 2 | 3;
+export function ContentBrowser({ items, facets = [{ key: "category", label: "Category" }], initial = {}, metaKeys = [], noun = "records", columns = 3, compare = false }: {
+  items: ContentListItem[]; facets?: Facet[]; initial?: Record<string, string>; metaKeys?: { key: string; label?: string; tone?: "accent" | "neutral" | "caution" }[]; noun?: string; columns?: 2 | 3; compare?: boolean;
 }) {
-  const [q, setQ] = useState("");
-  const [sel, setSel] = useState<Record<string, string>>(initial);
+  // Filters live in the address, so a filtered list can be shared, refreshed and stepped through with Back.
+  const [url, setUrl] = useUrlState({ ...Object.fromEntries(facets.map((f) => [f.key, initial[f.key] ? "" : ""])), q: "" } as Record<string, string>);
+  const [q, setQ] = useState(url.q);
+  const sel = url;
+  const setSel = (fn: (s: Record<string, string>) => Record<string, string>) => setUrl(fn(sel));
   const options = useMemo(() => facets.map((f) => ({ ...f, values: f.values ?? Array.from(new Set(items.flatMap((i) => { const v = (i as any)[f.key]; return Array.isArray(v) ? v : v ? [v] : []; }))).map((v) => ({ value: String(v), label: String(v) })) })), [facets, items]);
   const shown = useMemo(() => {
     const ql = q.trim().toLowerCase();
     return items.filter((i) => {
       for (const f of facets) { const want = sel[f.key]; if (!want) continue; const v = (i as any)[f.key]; if (Array.isArray(v) ? !v.includes(want) : String(v ?? "") !== want) return false; }
       if (!ql) return true;
-      return `${i.name} ${i.summary ?? ""} ${i.category ?? ""} ${(i as any).cas ?? ""} ${(i as any).molecular_formula ?? ""} ${((i as any).synonyms ?? []).join(" ")}`.toLowerCase().includes(ql);
+      return `${i.name} ${i.summary ?? ""} ${i.category ?? ""}`.toLowerCase().includes(ql);
     });
   }, [items, q, sel, facets]);
   return (
@@ -28,7 +33,7 @@ export function ContentBrowser({ items, facets = [{ key: "category", label: "Cat
         <label className="relative block max-w-md">
           <span className="sr-only">Filter {noun}</span>
           <Search size={15} aria-hidden className="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 text-muted" />
-          <input className={cx(inputClass, "pl-8")} type="search" placeholder={`Filter ${items.length} ${noun}…`} value={q} onChange={(e) => setQ(e.target.value)} />
+          <input className={cx(inputClass, "pl-8")} type="search" placeholder={`Filter ${items.length} ${noun}…`} value={q} onChange={(e) => setQ(e.target.value)} onBlur={() => { if (q !== url.q) setUrl({ q }); }} />
         </label>
         {options.map((f) => f.values.length > 1 && (
           <div key={f.key} role="group" aria-label={f.label} className="flex flex-wrap items-center gap-1.5">
@@ -47,7 +52,9 @@ export function ContentBrowser({ items, facets = [{ key: "category", label: "Cat
                 <span className="font-semibold group-hover:text-accent">{i.name}</span>
                 {i.summary && <span className="mt-1 line-clamp-3 text-sm text-muted">{i.summary}</span>}
                 <span className="mt-auto flex flex-wrap gap-1.5 pt-3">
+                  {i.classification === "synthetic" && <Badge tone="synthetic">Fictional</Badge>}
                   {i.category && <Badge>{i.category}</Badge>}
+                  {compare && (i.disciplines?.length ?? 0) > 1 && <Badge title={i.disciplines!.map(disciplineName).join(", ")}>{i.disciplines!.length} disciplines</Badge>}
                   {metaKeys.map((m) => { const v = (i as any)[m.key]; return v ? <Badge key={m.key} tone={m.tone ?? "accent"}>{m.label ? `${m.label} ${v}` : String(v)}</Badge> : null; })}
                 </span>
               </Link>

@@ -23,11 +23,11 @@ const TONES: Record<Tone, string> = {
   danger: "bg-danger-soft text-danger border-transparent", synthetic: "bg-synthetic-soft text-synthetic border-transparent",
 };
 export function Badge({ children, tone = "neutral", className, title }: { children: ReactNode; tone?: Tone; className?: string; title?: string }) {
-  return <span title={title} className={cx("inline-flex items-center gap-1 whitespace-nowrap rounded border px-1.5 py-0.5 text-xs font-medium", TONES[tone], className)}>{children}</span>;
+  return <span title={title} className={cx("inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-xs font-medium", TONES[tone], className)}>{children}</span>;
 }
 
 export function SyntheticBadge({ label = "Synthetic data" }: { label?: string }) {
-  return <Badge tone="synthetic" title="Fictional, illustrative data. Not a statement about any real facility or organisation."><FlaskConical size={12} aria-hidden />{label}</Badge>;
+  return <Badge tone="synthetic" title="Fictional, illustrative data. Not a statement about any real facility or organization."><FlaskConical size={12} aria-hidden />{label}</Badge>;
 }
 
 export function ClassificationBadge({ value }: { value: Classification | string }) {

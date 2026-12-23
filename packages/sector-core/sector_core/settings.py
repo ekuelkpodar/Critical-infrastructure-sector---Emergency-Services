@@ -26,6 +26,9 @@ class Settings(BaseSettings):
     cors_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
     rate_limit_per_minute: int = 240
     auth_rate_limit_per_minute: int = 10
+    # Server-side page rendering, which reaches the API from a trusted proxy without a forwarded address.
+    render_rate_limit_per_minute: int = 6000
+    trusted_proxies: str = "127.0.0.0/8,::1/128"
     # First account registered with this e-mail becomes administrator (bootstrap only).
     bootstrap_admin_email: str = ""
 

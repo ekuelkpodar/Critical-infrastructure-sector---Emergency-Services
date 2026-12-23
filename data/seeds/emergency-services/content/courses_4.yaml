@@ -152,7 +152,7 @@ items:
         key_terms:
           - {term: "Comparable panel", definition: "The set of entities that reported in every period being compared."}
           - {term: "Missing value", definition: "A value that is not available, which is different from a value of zero."}
-        see_also: [/methodology, /data, /compare]
+        see_also: [/methodology, /data, /comparison]
       - slug: reading-rates-and-maps
         title: "Reading rates and maps"
         body:
@@ -161,7 +161,7 @@ items:
           - "Neither counts nor rates show readiness or quality. A high rate of reported events may reflect need, easy access, good reporting or several of these together."
         key_terms:
           - {term: "Per-capita rate", definition: "A count divided by the population, often multiplied by 1,000 or 100,000 for easier reading."}
-        see_also: [/atlas, /definitions, /compare]
+        see_also: [/atlas, /definitions, /comparison]
     quiz:
       - q: "Reports rose from 100 to 130 while reporting entities rose from 10 to 15. What can be claimed?"
         options:
@@ -355,7 +355,7 @@ items:
         key_terms:
           - {term: "Break in series", definition: "A point where a change of method or definition limits comparison over time."}
           - {term: "Crosswalk", definition: "A documented mapping between categories in two systems."}
-        see_also: [/methodology, /compare, /definitions]
+        see_also: [/methodology, /comparison, /definitions]
       - slug: communicating-the-change
         title: "Explaining it to others"
         body:

@@ -3,7 +3,7 @@ import type { NextConfig } from "next";
 const API = process.env.ATLAS_API_URL ?? "http://127.0.0.1:8000";
 const dev = process.env.NODE_ENV !== "production";
 
-// 3Dmol evaluates generated code for some loaders and maplibre uses blob workers; both are allowed narrowly.
+// MapLibre uses a worker served from this origin (see scripts/prepare-assets.mjs).
 const csp = [
   "default-src 'self'",
   `script-src 'self' 'unsafe-inline'${dev ? " 'unsafe-eval'" : ""}`,
@@ -37,9 +37,9 @@ const config: NextConfig = {
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
         ],
       },
-      // Private areas must never be indexed or cached by shared caches.
-      { source: "/(assessment|account|admin)/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }, { key: "Cache-Control", value: "no-store" }] },
-      { source: "/(assessment|account|admin)", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }, { key: "Cache-Control", value: "no-store" }] },
+      // Private areas must never be indexed or stored by a cache.
+      { source: "/sectors/emergency-services/(assessment|account|admin)/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }, { key: "Cache-Control", value: "no-store" }] },
+      { source: "/sectors/emergency-services/(assessment|account|admin)", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }, { key: "Cache-Control", value: "no-store" }] },
     ];
   },
 };

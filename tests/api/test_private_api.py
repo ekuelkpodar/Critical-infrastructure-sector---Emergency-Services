@@ -181,3 +181,20 @@ def test_retracting_an_edition_removes_its_values(admin, client):
     assert client.get(V + "/observations?metric=ems-activation-records").json()["count"] == 0
     with session_scope() as s:                      # put it back for the other tests
         s.get(m.DatasetVersion, v["id"]).status = "published"
+
+
+def test_rate_limit_buckets_cannot_be_chosen_by_the_visitor():
+    """A forwarded address counts only from a trusted proxy, and page rendering never shares a bucket with readers."""
+    from starlette.requests import Request
+
+    from atlas_api.deps import client_ip, request_budget
+
+    def req(peer: str, forwarded: str | None = None) -> Request:
+        headers = [(b"x-forwarded-for", forwarded.encode())] if forwarded else []
+        return Request({"type": "http", "client": (peer, 1), "headers": headers})
+
+    assert client_ip(req("203.0.113.9", "198.51.100.1")) == "203.0.113.9"               # untrusted peer: header ignored
+    assert client_ip(req("127.0.0.1", "spoofed, 198.51.100.7")) == "198.51.100.7"       # right-most untrusted hop wins
+    assert request_budget(req("127.0.0.1"))[0].startswith("render:")
+    assert request_budget(req("127.0.0.1", "198.51.100.7"))[0] == "all:198.51.100.7"
+    assert request_budget(req("203.0.113.9"))[0] == "all:203.0.113.9"

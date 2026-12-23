@@ -109,3 +109,6 @@ li > a.link, dd > a.link { display: inline-block; min-height: 24px; padding-bloc
   .print-break { break-before: page; }
 }
 .maplibregl-ctrl-attrib { font-size: 10px; }
+
+/* Grid children may shrink below their content, so long words and wide tables scroll or wrap instead of widening the page. */
+main .grid > * { min-width: 0; }

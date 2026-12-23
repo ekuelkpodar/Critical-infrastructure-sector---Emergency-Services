@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import Link from "next/link";
+import Link from "./Link";
 import { ChevronRight } from "lucide-react";
 import { NAV, findModule } from "@/lib/nav";
 import { PageActions } from "./PageActions";
@@ -16,8 +16,8 @@ export function crumbsFor(href: string, leaf?: string): Crumb[] {
 }
 export const groupOf = (key: string) => NAV.find((g) => g.key === key);
 
-export function PageHeader({ title, description, crumbs, badges, children, path, actions = true }: {
-  title: string; description?: ReactNode; crumbs: Crumb[]; badges?: ReactNode; children?: ReactNode; path?: string; actions?: boolean;
+export function PageHeader({ title, question, description, crumbs, badges, children, path, actions = true }: {
+  title: string; question?: string; description?: ReactNode; crumbs: Crumb[]; badges?: ReactNode; children?: ReactNode; path?: string; actions?: boolean;
 }) {
   return (
     <div className="mb-5">
@@ -34,6 +34,7 @@ export function PageHeader({ title, description, crumbs, badges, children, path,
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="min-w-0 max-w-4xl">
           <h1 className="text-2xl font-semibold tracking-tight sm:text-[1.7rem]">{title}</h1>
+          {question && <p className="mt-1.5 text-base font-medium text-fg">{question}</p>}
           {description && <p className="mt-1.5 text-[0.95rem] text-muted">{description}</p>}
           {badges && <div className="mt-2 flex flex-wrap items-center gap-1.5">{badges}</div>}
         </div>

@@ -1,11 +1,17 @@
 "use client";
-import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from "react";
+import { createContext, useCallback, useContext, useEffect, useState, useSyncExternalStore, type ReactNode } from "react";
 import { apiGet, apiSend } from "@/lib/client";
 
 export type Me = { authenticated: boolean; role: string; id?: number; email?: string; display_name?: string | null; csrf_token?: string | null };
 type Ctx = { me: Me | null; setMe: (m: Me) => void; refresh: () => Promise<void>; logout: () => Promise<void>; theme: "light" | "dark"; toggleTheme: () => void };
 const AppContext = createContext<Ctx>({ me: null, setMe: () => {}, refresh: async () => {}, logout: async () => {}, theme: "light", toggleTheme: () => {} });
-export const useApp = () => useContext(AppContext);
+const never = () => () => {};
+/** The session can arrive before a streamed part of the page has hydrated. Until then, answer as the server did. */
+export function useApp(): Ctx {
+  const ctx = useContext(AppContext);
+  const hydrated = useSyncExternalStore(never, () => true, () => false);
+  return hydrated ? ctx : { ...ctx, me: null, theme: "light" };
+}
 
 function remember(m: Me) { try { if (m.csrf_token) sessionStorage.setItem("atlas.csrf", m.csrf_token); else sessionStorage.removeItem("atlas.csrf"); } catch {} }
 

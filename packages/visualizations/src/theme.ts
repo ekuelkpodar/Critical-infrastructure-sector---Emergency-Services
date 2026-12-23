@@ -51,6 +51,7 @@ export function downloadBlob(name: string, blob: Blob) {
 }
 
 export function toCsv(columns: string[], rows: (string | number | null | undefined)[][]): string {
-  const esc = (v: string | number | null | undefined) => { const s = v === null || v === undefined ? "" : String(v); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
+  // Text that a spreadsheet would run as a formula is prefixed with an apostrophe. Numbers are left alone.
+  const esc = (v: string | number | null | undefined) => { let s = v === null || v === undefined ? "" : String(v); if (typeof v === "string" && /^[=+\-@\t\r]/.test(s)) s = `'${s}`; return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
   return [columns, ...rows].map((r) => r.map(esc).join(",")).join("\n");
 }

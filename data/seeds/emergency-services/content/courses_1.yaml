@@ -59,7 +59,7 @@ items:
           - "For anyone using data, variation has a practical consequence. Before comparing two places, find out which organizations are counted, what each is responsible for, and whether both use the same definitions."
         key_terms:
           - {term: "Special district", definition: "A local unit of government set up for a limited purpose, such as fire protection, with its own boundaries."}
-        see_also: [/archetypes, /compare, /organizations]
+        see_also: [/archetypes, /comparison, /organizations]
     quiz:
       - q: "What is the Emergency Services Sector?"
         options:

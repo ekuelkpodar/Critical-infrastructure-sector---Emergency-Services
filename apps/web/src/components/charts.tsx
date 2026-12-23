@@ -1,5 +1,6 @@
 "use client";
 import { useRouter } from "next/navigation";
+import { withBase } from "@/lib/routes";
 import { EChart, type ChartTable, type Series, type TreeNode, barOption, lineOption, radarOption, sankeyOption, sunburstOption, treemapOption } from "@atlas/visualizations";
 
 type Common = { title: string; description?: string; source?: string; height?: number };
@@ -20,14 +21,14 @@ export function BarChart({ categories, series, unit, horizontal, stacked, diverg
   const router = useRouter();
   const table: ChartTable = { columns: ["Category", ...series.map((s) => `${s.name}${unit ? ` (${unit})` : ""}`)], rows: categories.map((cat, i) => [cat, ...series.map((s) => s.data[i])]) };
   return <EChart {...c} table={table} deps={[categories, series]} height={c.height ?? (horizontal ? Math.max(180, categories.length * 30 + 40) : 300)}
-    onClick={links ? (p) => { const href = links[p.dataIndex]; if (href) router.push(href); } : undefined}
+    onClick={links ? (p) => { const href = links[p.dataIndex]; if (href) router.push(withBase(href)); } : undefined}
     option={(t) => barOption(t, { categories, series, unit, horizontal, stacked, diverging, labels, yName })} />;
 }
 
 export function TreemapChart({ data, unit, ...c }: Common & { data: (TreeNode & { href?: string })[]; unit?: string }) {
   const router = useRouter();
   return <EChart {...c} table={{ columns: ["Category", unit ?? "Value"], rows: data.map((d) => [d.name, d.value ?? null]) }} deps={[data]}
-    onClick={(p) => { const href = p.data?.href; if (href) router.push(href); }} option={(t) => treemapOption(t, { data, unit })} />;
+    onClick={(p) => { const href = p.data?.href; if (href) router.push(withBase(href)); }} option={(t) => treemapOption(t, { data, unit })} />;
 }
 
 export function SunburstChart({ data, unit, ...c }: Common & { data: TreeNode[]; unit?: string }) {

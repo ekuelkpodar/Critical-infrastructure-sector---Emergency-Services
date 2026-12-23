@@ -17,6 +17,15 @@ export type EChartProps = {
 
 const btn = "rounded border border-line bg-surface px-2 py-1 text-xs font-medium text-muted hover:bg-surface-2 hover:text-fg";
 
+/** A legend that wraps would cover the top of the plot. Count its rows and move the plot down to make room. */
+function clearLegend(o: Record<string, any>, width: number): Record<string, any> {
+  if (!o.legend?.show || o.legend.type === "scroll" || !o.grid || Array.isArray(o.grid)) return o;
+  const names: string[] = o.legend.data ?? o.series.map((s: any) => s.name);
+  let rows = 1, x = 0;
+  for (const n of names) { const w = 28 + n.length * 6.6; if (x > 0 && x + w > width) { rows += 1; x = 0; } x += w; }
+  return rows === 1 ? o : { ...o, grid: { ...o.grid, top: o.grid.top + (rows - 1) * 22 } };
+}
+
 export function EChart({ option, title, description, height = 320, table, source, onClick, deps = [] }: EChartProps) {
   const el = useRef<HTMLDivElement>(null);
   const chart = useRef<any>(null);
@@ -31,13 +40,14 @@ export function EChart({ option, title, description, height = 320, table, source
   useEffect(() => {
     let disposed = false;
     let ro: ResizeObserver | null = null;
+    let width = 0;
     (async () => {
       try {
         const echarts = await import("echarts");
         if (disposed || !el.current) return;
         chart.current = echarts.init(el.current, undefined, { renderer: "svg" });
         chart.current.on("click", (p: any) => clickRef.current?.(p));
-        ro = new ResizeObserver(() => chart.current?.resize());
+        ro = new ResizeObserver(() => { chart.current?.resize(); const w = chart.current?.getWidth(); if (w && w !== width) { width = w; applyRef.current(); } });
         ro.observe(el.current);
         applyRef.current();   // the latest closure: theme may have resolved while the library loaded
       } catch (e: any) { setFailed(e?.message ?? "Chart library failed to load"); }
@@ -54,7 +64,7 @@ export function EChart({ option, title, description, height = 320, table, source
       textStyle: { fontFamily: "ui-sans-serif, system-ui, sans-serif", color: t.fg },
       aria: { enabled: true, label: { description: description ?? title } },
     };
-    chart.current.setOption({ ...base, ...option(t) }, true);
+    chart.current.setOption({ ...base, ...clearLegend(option(t), chart.current.getWidth()) }, true);
   }
   applyRef.current = apply;
   // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -71,7 +81,7 @@ export function EChart({ option, title, description, height = 320, table, source
       `<rect width="100%" height="100%" fill="${theme.surface}"/>` +
       `<text x="12" y="22" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="${theme.fg}">${esc(title)}</text>` +
       `<g transform="translate(0,30)">${inner}</g>` +
-      `<text x="12" y="${h + extra - 8}" font-family="system-ui,sans-serif" font-size="10" fill="${theme.muted}">${esc(source ? `Source: ${source}. ` : "")}Chemical Intelligence Atlas · Applied Insight</text></svg>`;
+      `<text x="12" y="${h + extra - 8}" font-family="system-ui,sans-serif" font-size="10" fill="${theme.muted}">${esc(source ? `Source: ${source}. ` : "")}Emergency Services Intelligence Atlas · Applied Insight</text></svg>`;
   }
   function saveSvg() { downloadBlob(`${fileBase}.svg`, new Blob([svgWithCaption()], { type: "image/svg+xml" })); }
   function savePng() {
@@ -85,7 +95,7 @@ export function EChart({ option, title, description, height = 320, table, source
     };
     img.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
   }
-  function saveCsv() { if (table) downloadBlob(`${fileBase}.csv`, new Blob([toCsv(table.columns, table.rows)], { type: "text/csv" })); }
+  function saveCsv() { if (table) downloadBlob(`${fileBase}.csv`, new Blob([toCsv(table.columns, table.rows) + (source ? `\n\n${toCsv(["Source"], [[source]])}` : "")], { type: "text/csv" })); }
 
   return (
     <figure className="min-w-0" aria-labelledby={`${id}-cap`}>

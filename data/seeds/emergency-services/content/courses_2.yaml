@@ -162,7 +162,7 @@ items:
         key_terms:
           - {term: "Estimate", definition: "A calculated value for a wider group, based on partial or sampled information and stated methods."}
           - {term: "Coverage", definition: "The share or range of a group that is present in a dataset."}
-        see_also: [/methodology, /definitions, /compare]
+        see_also: [/methodology, /definitions, /comparison]
     quiz:
       - q: "Department A completed 90 of 100 records and Department B completed 5 of 10. What is the combined rate?"
         options:
@@ -264,7 +264,7 @@ items:
         key_terms:
           - {term: "Denominator", definition: "The number below the line in a rate, showing the base being compared against."}
           - {term: "Suppression", definition: "Withholding a value, often because it is small enough to identify someone or be unreliable."}
-        see_also: [/privacy, /methodology, /compare]
+        see_also: [/privacy, /methodology, /comparison]
     quiz:
       - q: "2,400 reported events occurred among 120,000 residents. What is the rate per 1,000?"
         options:

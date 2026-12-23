@@ -5,6 +5,10 @@ import { formatCompact, formatPeriod, formatValue, suppressionLabel } from "../.
 import { classBreaks, classIndex } from "../../../../packages/visualizations/src/ChoroplethMap";
 import { inkOn } from "../../../../packages/visualizations/src/options";
 import { toCsv } from "../../../../packages/visualizations/src/theme";
+import { isLibrary } from "../lib/library";
+import { stripBase, withBase } from "../lib/routes";
+import { DISCIPLINES } from "../lib/disciplines";
+import { decodeParams, encodeParams, type Model } from "../components/SimRun";
 import { EXTRA_LINKS, NAV, findModule } from "../lib/nav";
 
 describe("formatValue", () => {
@@ -15,7 +19,8 @@ describe("formatValue", () => {
   });
   it("formats currency, percentages and large counts", () => {
     expect(formatValue(901_000_000_000, "USD")).toBe("$901 billion");
-    expect(formatValue(10.2, "percent")).toBe("+10.2%");
+    expect(formatValue(10.2, "percent")).toBe("10.2%");
+    expect(formatValue(10.2, "percent", { signed: true })).toBe("+10.2%");
     expect(formatValue(-1.7, "percent")).toBe("-1.7%");
     expect(formatValue(14961, "establishments")).toBe("14,961");
     expect(formatCompact(423_600_000)).toBe("423.6 million");
@@ -66,23 +71,41 @@ describe("chart helpers", () => {
 
 describe("navigation", () => {
   const modules = NAV.flatMap((g) => g.modules);
-  it("has seven groups and thirty-six modules with unique routes", () => {
-    expect(NAV).toHaveLength(7);
-    expect(modules).toHaveLength(36);
-    expect(new Set(modules.map((m) => m.href)).size).toBe(36);
+  const app = fileURLToPath(new URL("../app/sectors/emergency-services", import.meta.url));
+  it("has a public group for every area and no duplicate routes", () => {
+    expect(NAV.map((g) => g.title)).toEqual(expect.arrayContaining(["Explore", "Disciplines", "Services", "Intelligence", "Protection", "Practice", "Learn", "Evidence"]));
+    expect(new Set(modules.map((m) => m.href)).size).toBe(modules.length);
   });
-  it("links only to routes that exist (no dead navigation)", () => {
-    const app = fileURLToPath(new URL("../app", import.meta.url));
-    const routed = (href: string) => {
-      if (existsSync(`${app}${href}/page.tsx`)) return true;
-      const parent = href.slice(0, href.lastIndexOf("/"));            // e.g. /segments/petrochemicals -> /segments/[slug]
-      return ["[slug]", "[code]"].some((d) => existsSync(`${app}${parent}/${d}/page.tsx`));
-    };
-    for (const m of [...modules, ...EXTRA_LINKS]) expect(routed(m.href), m.href).toBe(true);
+  it("links only to routes that exist", () => {
+    for (const m of [...modules, ...EXTRA_LINKS]) {
+      const [section, slug] = m.href.slice(1).split("/");
+      const fixed = existsSync(`${app}/${m.href === "/" ? "" : m.href.slice(1) + "/"}page.tsx`);
+      expect(fixed || DISCIPLINES.some((d) => d.slug === section) || (isLibrary(section) && (slug === undefined || slug.length > 0)), m.href).toBe(true);
+    }
   });
   it("resolves detail pages to their module", () => {
-    expect(findModule("/chemicals/ammonia")?.module.href).toBe("/chemicals");
-    expect(findModule("/cyber-defense/network-segmentation")?.module.href).toBe("/cyber-defense");
+    expect(findModule("/public-works")?.module.href).toBe("/public-works");
+    expect(findModule("/services/ems-response-services")?.module.href).toBe("/services");
     expect(findModule("/nope")).toBeNull();
+  });
+});
+
+describe("sector routes", () => {
+  it("adds and removes the canonical prefix without doubling it", () => {
+    expect(withBase("/atlas?metric=x")).toBe("/sectors/emergency-services/atlas?metric=x");
+    expect(withBase("/")).toBe("/sectors/emergency-services");
+    expect(stripBase("/sectors/emergency-services")).toBe("/");
+    expect(stripBase("/sectors/emergency-services/atlas")).toBe("/atlas");
+    expect(stripBase(withBase("/glossary?term=psap"))).toBe("/glossary?term=psap");
+  });
+  it("leaves outside links alone", () => { expect(withBase("https://example.org/x")).toBe("https://example.org/x"); });
+});
+
+describe("simulation parameters in links", () => {
+  it("survive a round trip", () => { 
+    const m = { parameters: [{ name: "reports", default: 3, type: "integer", min: 1, max: 20 }, { name: "share", default: 0.5, type: "number", min: 0, max: 1 }] } as unknown as Model;
+    const text = encodeParams(m, { reports: 7, share: 0.5 });
+    expect(text).toBe("reports:7");
+    expect(decodeParams(m, text)).toEqual({ reports: 7, share: 0.5 });
   });
 });

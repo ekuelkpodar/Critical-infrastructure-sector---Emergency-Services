@@ -5,14 +5,14 @@ import { downloadBlob, useChartTheme } from "./theme";
 
 /** Entity types are grouped into eight families; each family has a fixed colour slot AND a shape, so identity never rests on colour alone. */
 export const GRAPH_FAMILIES: { key: string; label: string; slot: number; shape: string; types: string[] }[] = [
-  { key: "sector", label: "Sectors and industries", slot: 0, shape: "round-rectangle", types: ["CriticalInfrastructureSector", "Industry", "IndustrySubsector"] },
-  { key: "chemistry", label: "Chemicals and materials", slot: 2, shape: "ellipse", types: ["Chemical", "ChemicalFamily", "RawMaterial", "Product"] },
-  { key: "org", label: "Organizations and facility types", slot: 1, shape: "diamond", types: ["Organization", "FacilityType"] },
-  { key: "tech", label: "Technology", slot: 6, shape: "hexagon", types: ["Technology"] },
-  { key: "security", label: "Hazards and security controls", slot: 7, shape: "triangle", types: ["HazardCategory", "SecurityControl"] },
-  { key: "safety", label: "Safety and incidents", slot: 3, shape: "pentagon", types: ["SafetyControl", "Incident"] },
-  { key: "rules", label: "Regulations and standards", slot: 4, shape: "rectangle", types: ["Regulation", "Standard"] },
-  { key: "knowledge", label: "Learning, sources and datasets", slot: 5, shape: "barrel", types: ["LearningModule", "Source", "Dataset", "ResearchPublication"] },
+  { key: "discipline", label: "Sectors and disciplines", slot: 0, shape: "round-rectangle", types: ["Sector", "Discipline"] },
+  { key: "service", label: "Services and capabilities", slot: 2, shape: "ellipse", types: ["Service", "Capability", "ResponseActivity"] },
+  { key: "org", label: "Organizations, roles and places", slot: 1, shape: "diamond", types: ["OrganizationType", "WorkforceRole", "FacilityArchetype", "JurisdictionType"] },
+  { key: "tech", label: "Equipment and technology", slot: 6, shape: "hexagon", types: ["EquipmentCategory", "TechnologyClass", "ResourceCategory"] },
+  { key: "record", label: "Records and measures", slot: 3, shape: "pentagon", types: ["InformationProduct", "EventType", "MetricDefinition", "DatasetEdition"] },
+  { key: "rules", label: "Controls, rules and funding", slot: 7, shape: "triangle", types: ["Control", "Standard", "FundingProgram"] },
+  { key: "learning", label: "Cases, exercises and lessons", slot: 4, shape: "rectangle", types: ["CaseStudy", "Exercise", "Lesson"] },
+  { key: "evidence", label: "Sources", slot: 5, shape: "barrel", types: ["Evidence"] },
 ];
 export function familyOf(type: string) { return GRAPH_FAMILIES.find((f) => f.types.includes(type)) ?? GRAPH_FAMILIES[7]; }
 
@@ -28,6 +28,7 @@ export function GraphView({ nodes, edges, highlight = [], selected, onSelect, la
   const el = useRef<HTMLDivElement>(null);
   const cy = useRef<any>(null);
   const theme = useChartTheme();
+  const themeRef = useRef(theme); themeRef.current = theme;   // the theme can resolve while the library loads
   const [failed, setFailed] = useState<string | null>(null);
   const selectRef = useRef(onSelect); selectRef.current = onSelect;
 
@@ -45,9 +46,9 @@ export function GraphView({ nodes, edges, highlight = [], selected, onSelect, la
           container: el.current, minZoom: 0.15, maxZoom: 3, wheelSensitivity: 0.25,
           elements: [
             ...nodes.map((n) => ({ data: { id: n.key, label: n.label, type: n.type, family: familyOf(n.type).key, deg: degree.get(n.key) ?? 0 } })),
-            ...edges.filter((e) => keys.has(e.source) && keys.has(e.target)).map((e) => ({ data: { id: `e${e.id}`, source: e.source, target: e.target, rel: e.rel, confidence: e.confidence } })),
+            ...edges.filter((e) => keys.has(e.source) && keys.has(e.target)).map((e) => ({ data: { id: `e${e.id}`, source: e.source, target: e.target, rel: e.rel, confidence: e.confidence, kind: e.link_kind } })),
           ],
-          style: styles(theme),
+          style: styles(themeRef.current),
           layout: layoutOptions(layout, nodes.length),
         });
         c.on("tap", "node", (ev: any) => selectRef.current?.(ev.target.id()));
@@ -111,10 +112,12 @@ function styles(t: ReturnType<typeof useChartTheme>): any[] {
       "min-zoomed-font-size": 8, "text-background-color": t.surface, "text-background-opacity": 0.75, "text-background-padding": 1,
     } },
     { selector: "edge", style: { width: 1, "line-color": t.line, "curve-style": "haystack", opacity: 0.8 } },
-    { selector: "edge[confidence = 'low']", style: { "line-style": "dashed" } },
+    { selector: "edge", style: { "target-arrow-shape": "triangle", "target-arrow-color": t.line, "arrow-scale": 0.7, "curve-style": "bezier" } },
+    { selector: "edge[kind = 'inferred']", style: { "line-style": "dashed" } },
+    { selector: "edge[kind = 'synthetic']", style: { "line-style": "dotted", "line-color": t.synthetic, "target-arrow-color": t.synthetic } },
     { selector: ".dim", style: { opacity: 0.12, "text-opacity": 0 } },
     { selector: "node.path", style: { "border-color": t.fg, "border-width": 3, "font-size": 11, "font-weight": 600, "min-zoomed-font-size": 0 } },
-    { selector: "edge.path", style: { "line-color": t.fg, width: 2.5, opacity: 1 } },
+    { selector: "edge.path", style: { "line-color": t.fg, "target-arrow-color": t.fg, width: 2.5, opacity: 1 } },
     { selector: "node.focus", style: { "border-color": t.fg, "border-width": 4, "font-size": 12, "font-weight": 700, "min-zoomed-font-size": 0, "z-index": 10 } },
   ];
   for (const f of GRAPH_FAMILIES) base.splice(1, 0, { selector: `node[family = '${f.key}']`, style: { "background-color": t.series[f.slot], shape: f.shape } });

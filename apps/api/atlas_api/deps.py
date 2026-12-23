@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import hashlib
 import hmac
+import ipaddress
 import secrets
 import time
 from collections import defaultdict, deque
@@ -127,8 +128,34 @@ class SlidingWindow:
 limiter = SlidingWindow()
 
 
+def _trusted(host: str) -> bool:
+    try:
+        ip = ipaddress.ip_address(host)
+        return any(ip in ipaddress.ip_network(n.strip()) for n in get_settings().trusted_proxies.split(",") if n.strip())
+    except ValueError:
+        return False
+
+
 def client_ip(request: Request) -> str:
-    return request.client.host if request.client else "unknown"
+    """The visitor's address. Forwarded addresses count only when the direct peer is a trusted proxy, read from the right,
+    so a visitor cannot choose their own rate-limit bucket by sending the header."""
+    host = request.client.host if request.client else "unknown"
+    if not _trusted(host):
+        return host
+    for hop in reversed([h.strip() for h in request.headers.get("x-forwarded-for", "").split(",") if h.strip()]):
+        if not _trusted(hop):
+            return hop
+    return host
+
+
+def request_budget(request: Request) -> tuple[str, int]:
+    """Rate-limit bucket. Page rendering calls the API from the web server on behalf of every reader and carries no
+    forwarded address, so it has its own larger budget and cannot lock readers out."""
+    settings = get_settings()
+    host = request.client.host if request.client else "unknown"
+    if _trusted(host) and "x-forwarded-for" not in request.headers:
+        return f"render:{host}", settings.render_rate_limit_per_minute
+    return f"all:{client_ip(request)}", settings.rate_limit_per_minute
 
 
 def strict_limit(bucket: str, per_minute: int | None = None):

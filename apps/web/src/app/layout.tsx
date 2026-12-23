@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Suspense, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import "./globals.css";
 import { Providers } from "@/components/Providers";
 import { Shell } from "@/components/Shell";
@@ -11,8 +11,8 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: `${SITE.name} — ${SITE.org}`, template: `%s · ${SITE.name}` },
-  description: `${SITE.tagline}. An educational, research and resilience platform built from public, aggregated data.`,
+  title: { default: `${SITE.name} | ${SITE.org}`, template: `%s | ${SITE.name}` },
+  description: `${SITE.tagline}. An educational atlas built from public, aggregated data. It cannot receive calls for help.`,
   applicationName: SITE.name,
   openGraph: { type: "website", siteName: SITE.name, title: SITE.name, description: SITE.tagline },
   twitter: { card: "summary", title: SITE.name, description: SITE.tagline },
@@ -26,7 +26,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="en" suppressHydrationWarning>
       <head><script dangerouslySetInnerHTML={{ __html: themeInit }} /></head>
       <body>
-        <Providers><Suspense><Shell>{children}</Shell></Suspense></Providers>
+        {/* No Suspense boundary here: the page must resolve before the response starts, so an unknown address returns a real 404. */}
+        <Providers><Shell>{children}</Shell></Providers>
       </body>
     </html>
   );

@@ -1,11 +1,11 @@
 import type { ReactNode } from "react";
-import Link from "next/link";
-import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { ArrowRight, ExternalLink } from "lucide-react";
 import type { ContentDetail, ContentList, RelatedEntity } from "@atlas/types";
-import { Badge, Card, ClassificationBadge, SourceList, humanize } from "@atlas/ui";
+import { Badge, Card, ClassificationBadge, SourceList, cx, humanize } from "@atlas/ui";
 import { api, apiOrNull } from "@/lib/api";
+import Link from "./Link";
+import { NextSteps } from "./Notices";
 import { PageHeader, crumbsFor } from "./PageHeader";
 
 export const getList = (table: string, qs = "") => api<ContentList>(`/content/${table}${qs}`);
@@ -17,24 +17,28 @@ export async function detailMetadata(table: string, slug: string): Promise<Metad
   return { title: d.name, description: d.summary ?? undefined, openGraph: { title: d.name, description: d.summary ?? undefined, type: "article" } };
 }
 
-const REL_LABEL: Record<string, [string, string]> = {
-  MITIGATED_BY: ["Mitigated by", "Helps mitigate"], PROTECTED_BY: ["Protected by", "Protects"], GUIDED_BY: ["Guided by", "Guides"], REGULATED_BY: ["Addressed by", "Addresses"],
-  BELONGS_TO: ["Part of", "Includes"], CLASSIFIED_AS: ["Classified as", "Includes"], USED_IN: ["Used in", "Uses"], SUPPLIES_CATEGORY: ["Supplies", "Supplied by"],
-  DEPENDS_ON_CATEGORY: ["Depends on", "Supports"], RELATED_TO: ["Related", "Related"], REPORTED_BY: ["Reported by", "Reports"], DOCUMENTED_IN: ["Documented in", "Documents"],
+/** Graph edges are directed. Each relationship has a wording for both directions. */
+export const REL_LABEL: Record<string, [string, string]> = {
+  BELONGS_TO: ["part of", "includes"], PROVIDES: ["provides", "provided by"], PARTICIPATES_IN: ["takes part in", "involves"], COORDINATES_WITH: ["coordinates with", "coordinates with"],
+  SUPPORTS: ["supports", "supported by"], DOCUMENTS: ["documents", "documented by"], REQUIRES_CATEGORY: ["requires", "required by"], FUNDED_BY: ["funded by", "funds"], MEASURED_BY: ["measured by", "measures"],
+  GOVERNED_BY: ["guided or governed by", "guides or governs"], MITIGATED_BY: ["risk reduced by", "reduces risk to"], EVIDENCED_BY: ["evidence in", "is evidence for"], RELATED_TO: ["related to", "related to"],
+  TEACHES: ["teaches", "taught in"], EXERCISES: ["practices", "practiced in"], USES: ["uses", "used by"], EXCHANGES_WITH: ["exchanges with", "exchanges with"], EDITION_OF: ["edition of", "has edition"],
 };
-const TYPE_PLURAL: Record<string, string> = {
-  Chemical: "Chemicals", ChemicalFamily: "Chemical families", RawMaterial: "Raw materials", Technology: "Technologies", HazardCategory: "Threat categories", SecurityControl: "Security controls",
-  SafetyControl: "Safety and preparedness topics", FacilityType: "Facility types", Regulation: "Regulations and programs", Standard: "Standards and guidance", Incident: "Incident case studies",
-  Organization: "Organizations", LearningModule: "Courses and simulations", Industry: "Industries", IndustrySubsector: "Industry categories", CriticalInfrastructureSector: "Infrastructure sectors", Dataset: "Datasets",
+export const relText = (rel: string, dir: "in" | "out") => (REL_LABEL[rel] ?? [rel.toLowerCase().replace(/_/g, " "), rel.toLowerCase().replace(/_/g, " ")])[dir === "out" ? 0 : 1];
+// Grouped by record type (the graph key prefix), which is finer than the node type.
+const PREFIX_PLURAL: Record<string, string> = {
+  discipline: "Disciplines", capability: "Shared capabilities", service: "Services", role: "Workforce roles", equipment: "Equipment", technology: "Technology", archetype: "Facility archetypes", org: "Organizations",
+  concept: "Concepts", measure: "Definitions", term: "Glossary", control: "Controls", guidance: "Guidance topics", regulation: "Rules and standards", case: "Cases", course: "Courses", simulation: "Simulations",
+  exercise: "Exercises", dataset: "Datasets", metric: "Published measures", sector: "Other sectors", source: "Sources",
 };
 
 /** Related records come from the knowledge graph, so every link resolves to a published record. */
-export function RelatedPanel({ related, title = "Connected in the knowledge graph", graphKey }: { related: RelatedEntity[]; title?: string; graphKey?: string }) {
+export function RelatedPanel({ related, title = "Related in the Atlas", graphKey }: { related: RelatedEntity[]; title?: string; graphKey?: string }) {
   const seen = new Set<string>();
   const items = related.filter((r) => r.route && !seen.has(r.key) && seen.add(r.key));
   if (!items.length) return null;
   const groups = new Map<string, RelatedEntity[]>();
-  for (const r of items) groups.set(r.type, [...(groups.get(r.type) ?? []), r]);
+  for (const r of items) { const k = r.prefix ?? r.key.split(":")[0]; groups.set(k, [...(groups.get(k) ?? []), r]); };
   return (
     <Card>
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
@@ -44,77 +48,86 @@ export function RelatedPanel({ related, title = "Connected in the knowledge grap
       <div className="grid gap-x-6 gap-y-4 sm:grid-cols-2">
         {[...groups.entries()].map(([type, rs]) => (
           <div key={type}>
-            <h3 className="text-xs font-semibold uppercase tracking-wide text-muted">{TYPE_PLURAL[type] ?? type}</h3>
+            <h3 className="text-xs font-semibold uppercase tracking-wide text-muted">{PREFIX_PLURAL[type] ?? humanize(type)}</h3>
             <ul className="mt-1 text-sm">
               {rs.slice(0, 12).map((r) => (
-                <li key={r.key}><Link href={r.route!} className="link">{r.label}</Link>{r.rel !== "RELATED_TO" && <span className="text-xs text-muted"> · {(REL_LABEL[r.rel] ?? [humanize(r.rel.toLowerCase()), humanize(r.rel.toLowerCase())])[r.direction === "out" ? 0 : 1].toLowerCase()}</span>}</li>
+                <li key={r.key}><Link href={r.route!} className="link">{r.label}</Link>{r.rel !== "RELATED_TO" && <span className="text-xs text-muted"> · {relText(r.rel, r.direction)}</span>}</li>
               ))}
               {rs.length > 12 && <li className="text-xs text-muted">and {rs.length - 12} more</li>}
             </ul>
           </div>
         ))}
       </div>
+      <p className="mt-3 text-xs text-muted">Most links are editorial inferences. Open the knowledge graph to see the evidence and confidence for each one.</p>
     </Card>
   );
 }
 
-const HIDDEN = new Set(["csf_function", "threats_addressed", "layer", "industries", "safety_links", "sections", "further_reading", "disclaimer", "scale", "domains"]);
+const HIDDEN = new Set(["layers", "next_step", "question"]);
 
 export function Prose({ text }: { text: string }) { return <p className="max-w-[75ch] text-[0.95rem] leading-relaxed">{text}</p>; }
 
-/** Render a record's structured `details` as headed sections. Lists stay lists; nothing is invented or reordered. */
-export function DetailSections({ details, skip = [], order = [] }: { details: Record<string, unknown>; skip?: string[]; order?: string[] }) {
-  const keys = [...order.filter((k) => k in details), ...Object.keys(details).filter((k) => !order.includes(k))].filter((k) => !HIDDEN.has(k) && !skip.includes(k));
-  const sections = (details.sections as string[] | undefined) ?? [];
+/** "Term: explanation" reads better with the term in bold. Longer openings are ordinary sentences and stay as they are. */
+export function Labelled({ text }: { text: string }) {
+  const i = text.indexOf(": ");
+  return i > 0 && i <= 48 ? <><span className="font-medium">{text.slice(0, i)}: </span>{text.slice(i + 2)}</> : <>{text}</>;
+}
+export function BulletList({ items, ordered = false }: { items: string[]; ordered?: boolean }) {
+  const T = ordered ? "ol" : "ul";
+  return <T className={cx("max-w-[75ch] space-y-1 pl-5 text-[0.95rem]", ordered ? "list-decimal" : "list-disc")}>{items.map((x, i) => <li key={i}><Labelled text={x} /></li>)}</T>;
+}
+
+const TITLES: Record<string, string> = { counting_terms: "What is being counted", role_map: "Who does what", how_it_works: "How it works", who_takes_part: "Who takes part", does_not_do: "What it does not do", what_it_publishes: "What it publishes",
+  accessibility_and_equity: "Accessibility and fair access", clock_or_basis: "Clock or basis", source_locator: "Where to look in the source", limits: "Limits of this page" };
+/** Render a record's structured `details` as headed sections. Lists stay lists; nothing is reordered within a list. */
+export function DetailSections({ details, only, skip = [], heading = "h2" }: { details: Record<string, any>; only?: string[]; skip?: string[]; heading?: "h2" | "h3" }) {
+  const keys = (only ?? Object.keys(details)).filter((k) => !HIDDEN.has(k) && !skip.includes(k));
+  const H = heading;
   return (
     <div className="space-y-5">
       {keys.map((k) => {
         const v = details[k];
-        if (v === null || v === undefined || v === "" || (Array.isArray(v) && !v.length)) return null;
+        if (v === null || v === undefined || v === "" || (Array.isArray(v) && !v.length) || (typeof v === "object" && !Array.isArray(v))) return null;
         return (
           <section key={k}>
-            <h2 className="mb-1.5 text-base font-semibold">{humanize(k)}</h2>
-            {typeof v === "string" ? <Prose text={v} />
-              : Array.isArray(v) ? <ul className="max-w-[75ch] list-disc space-y-1 pl-5 text-[0.95rem]">{v.map((x, i) => <li key={i}>{typeof x === "string" ? x : JSON.stringify(x)}</li>)}</ul>
-              : <p className="text-sm text-muted">{String(v)}</p>}
+            <H className={cx("mb-1.5 font-semibold", heading === "h2" ? "text-base" : "text-sm")}>{TITLES[k] ?? humanize(k)}</H>
+            {Array.isArray(v) ? <BulletList items={v.map((x) => (typeof x === "string" ? x : JSON.stringify(x)))} ordered={["lifecycle", "chronology", "how_it_works"].includes(k)} /> : <Prose text={String(v)} />}
           </section>
         );
       })}
-      {sections.map((s, i) => { const [h, ...rest] = s.split(" :: "); return <section key={`s${i}`}><h2 className="mb-1.5 text-base font-semibold">{h}</h2><Prose text={rest.join(" :: ")} /></section>; })}
     </div>
   );
 }
 
+const REVIEW: Record<string, [string, "caution" | "positive"]> = { pending_editorial_review: ["Awaiting editorial review", "caution"], human_reviewed: ["Reviewed by an editor", "positive"] };
+export function ReviewBadge({ state }: { state?: string }) { const r = REVIEW[state ?? ""]; return r ? <Badge tone={r[1]}>{r[0]}</Badge> : null; }
 export function RecordMeta({ d }: { d: ContentDetail }) {
-  return <>{d.category && <Badge>{d.category}</Badge>}<ClassificationBadge value={d.classification} />{d.last_verified && <Badge tone="positive">Last verified {d.last_verified}</Badge>}</>;
+  return <>{d.category && <Badge>{d.category}</Badge>}<ClassificationBadge value={d.classification} /><ReviewBadge state={d.review_state} /></>;
 }
 
 export function ExternalLinkRow({ href, children }: { href: string; children: ReactNode }) {
   return <a className="link inline-flex items-center gap-1 text-sm" href={href} target="_blank" rel="noreferrer noopener">{children}<ExternalLink size={12} aria-hidden /></a>;
 }
 
-/** Generic record page used by most library modules. */
-export async function ContentDetailPage({ table, slug, moduleHref, aside, before, after, skip, order, notice }: {
-  table: string; slug: string; moduleHref: string; aside?: (d: any) => ReactNode; before?: (d: any) => ReactNode; after?: (d: any) => ReactNode; skip?: string[]; order?: string[]; notice?: ReactNode;
-}) {
-  const d = await getDetail(table, slug);
-  if (!d) notFound();
+export function SourcesCard({ d }: { d: ContentDetail }) {
+  return <Card><SourceList sources={d.sources} /><p className="mt-3 text-xs text-muted">Educational summary written for the Atlas{d.review_state === "pending_editorial_review" ? ". It has not been reviewed by a human editor yet" : ""}. Check the cited sources for authoritative detail.</p>
+    {d.corrections?.length ? <div className="mt-3 border-t border-line pt-3"><h2 className="text-sm font-semibold">Corrections</h2><ul className="mt-1 space-y-1 text-xs text-muted">{d.corrections.map((c, i) => <li key={i}>{String(c.at).slice(0, 10)}: {c.summary}{c.reason ? ` (${c.reason})` : ""}</li>)}</ul></div> : null}</Card>;
+}
+/** Record page frame shared by every library section. */
+export function RecordPage({ d, moduleHref, badges, aside, children, next }: { d: ContentDetail; moduleHref: string; badges?: ReactNode; aside?: ReactNode; children: ReactNode; next?: { href: string; label: string; why?: string }[] }) {
+  const step = typeof d.details.next_step === "string" ? d.details.next_step : null;
   return (
     <article>
-      <PageHeader title={d.name} description={d.summary} crumbs={crumbsFor(moduleHref, d.name)} badges={<RecordMeta d={d} />} />
-      {notice && <div className="mb-4">{notice}</div>}
+      <PageHeader title={d.name} question={typeof d.details.question === "string" ? d.details.question : undefined} description={d.summary} crumbs={crumbsFor(moduleHref, d.name)} badges={<><RecordMeta d={d} />{badges}</>} />
       <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div className="min-w-0 space-y-5">
-          {before?.(d)}
-          <Card><DetailSections details={d.details} skip={skip} order={order} /></Card>
-          {after?.(d)}
+          {children}
+          {step && <Card><h2 className="mb-1.5 text-base font-semibold">Try this next</h2><Prose text={step} /></Card>}
           <RelatedPanel related={d.related} graphKey={d.key} />
         </div>
-        <aside className="space-y-4">
-          {aside?.(d)}
-          <Card><SourceList sources={d.sources} /><p className="mt-3 text-xs text-muted">Educational summary written for the Atlas. Check the cited sources for authoritative detail.</p></Card>
-        </aside>
+        <aside className="space-y-4">{aside}<SourcesCard d={d} /></aside>
       </div>
+      {next && <NextSteps items={next} />}
     </article>
   );
 }

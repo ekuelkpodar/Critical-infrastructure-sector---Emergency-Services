@@ -28,10 +28,18 @@ export function classBreaks(values: number[], diverging: boolean, classes = 5): 
     const r = (x: number) => (x >= 10 ? Math.round(x) : Math.round(x * 10) / 10);
     return [-r(outer), -r(inner), r(inner), r(outer)];
   }
+  // Small whole-number counts get one class per value, so a count never reads "0 to 1".
+  const distinct = Array.from(new Set(v));
+  if (distinct.length <= classes && distinct.every(Number.isInteger)) return distinct.slice(1);
   const out: number[] = [];
   for (let i = 1; i < classes; i++) {
     const q = v[Math.min(v.length - 1, Math.floor((i / classes) * v.length))];
-    if (!out.length || q > out[out.length - 1]) out.push(q);
+    if (q > (out.length ? out[out.length - 1] : v[0])) out.push(q);
+  }
+  // Many ties (for example, a count that is often zero) leave too few classes: spread the classes over the values that occur.
+  if (out.length < 3 && distinct.length > classes) {
+    const spread = [1, 2, 3, 4].map((i) => distinct[Math.floor((i / classes) * distinct.length)]);
+    return Array.from(new Set(spread)).filter((x) => x > v[0]);
   }
   return out;
 }
@@ -72,7 +80,7 @@ export function ChoroplethMap({ rows, unit, title, diverging = false, selected, 
         const m = new maplibregl.Map({
           container: el.current, attributionControl: false, dragRotate: false, pitchWithRotate: false, touchPitch: false, renderWorldCopies: false,
           style: { version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": "rgba(0,0,0,0)" } }] },
-          bounds: [[-9.9, -6.3], [9.9, 6.3]], fitBoundsOptions: { padding: 12 }, maxBounds: [[-16, -11], [16, 11]], minZoom: 3, maxZoom: 8,
+          bounds: [[-9.9, -6.3], [9.9, 6.3]], fitBoundsOptions: { padding: 12 }, maxBounds: [[-40, -14], [40, 14]], minZoom: 1.5, maxZoom: 8,
         });
         map.current = m;
         m.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
@@ -110,7 +118,7 @@ export function ChoroplethMap({ rows, unit, title, diverging = false, selected, 
     m.setFilter("selected", ["==", ["get", "fips"], selected ?? ""]);
   }, [ready, rows, breaks, palette, theme, selected]);
 
-  const labels = legendLabels(breaks, unit);
+  const labels = legendLabels(breaks, unit, rows);
   if (failed) return <p role="alert" className="rounded-lg border border-line bg-surface-2 p-4 text-sm text-muted">The map could not be drawn in this browser ({failed}). The table below contains the same data.</p>;
   return (
     <div>
@@ -119,7 +127,7 @@ export function ChoroplethMap({ rows, unit, title, diverging = false, selected, 
         {hover && (
           <div className="pointer-events-none absolute z-10 max-w-56 rounded-md border border-line bg-surface px-2.5 py-1.5 text-xs shadow-md" style={{ left: Math.min(hover.x + 12, (el.current?.clientWidth ?? 300) - 190), top: hover.y + 12 }}>
             <p className="font-semibold">{hover.row.name}</p>
-            <p className="num">{hover.row.value === null ? <span className="text-muted">{hover.row.suppression_status === "suppressed_by_platform" ? "Suppressed (small cell)" : hover.row.suppression_status === "suppressed_by_source" ? "Withheld by the source" : "No data"}</span> : `${fmt(hover.row.value, unit)}${unit !== "USD" && unit !== "percent" ? ` ${unit}` : ""}`}</p>
+            <p className="num">{hover.row.value === null ? <span className="text-muted">{MISSING[hover.row.suppression_status] ?? "Not available"}</span> : `${fmt(hover.row.value, unit)}${unit !== "USD" && unit !== "percent" ? ` ${unit}` : ""}`}</p>
           </div>
         )}
       </div>
@@ -131,9 +139,15 @@ export function ChoroplethMap({ rows, unit, title, diverging = false, selected, 
   );
 }
 
-function legendLabels(breaks: number[], unit: string): string[] {
+const MISSING: Record<string, string> = { suppressed_by_platform: "Suppressed (small cell)", suppressed_by_source: "Withheld by the source", unreliable: "Flagged unreliable", not_applicable: "Not applicable" };
+
+function legendLabels(breaks: number[], unit: string, rows: AtlasRow[]): string[] {
   if (!breaks.length) return ["All values"];
-  const f = (v: number) => fmt(v, unit);
+  const f = (v: number) => fmt(v, unit), values = rows.flatMap((r) => (r.value === null ? [] : [r.value])), min = Math.min(...values);
+  if (values.every(Number.isInteger) && breaks[breaks.length - 1] < 1000) {
+    const starts = [min, ...breaks];
+    return starts.map((s, i) => (i === starts.length - 1 ? (Math.max(...values) === s ? f(s) : `${f(s)} or more`) : starts[i + 1] - 1 === s ? f(s) : `${f(s)} to ${f(starts[i + 1] - 1)}`));
+  }
   return [`Below ${f(breaks[0])}`, ...breaks.slice(0, -1).map((b, i) => `${f(b)} to ${f(breaks[i + 1])}`), `${f(breaks[breaks.length - 1])} and above`];
 }
 

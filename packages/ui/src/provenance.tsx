@@ -19,8 +19,11 @@ export function ProvenanceDetails({ o }: { o: Observation }) {
         ["Data source", o.source.url ? <a className="link" href={o.source.url} target="_blank" rel="noreferrer noopener">{o.source.name}</a> : o.source.name],
         ["Publisher", o.source.publisher],
         ["Dataset", `${o.dataset.name} (version ${o.version.label})`],
+        ["Data released", o.version.released],
         ["Retrieved", o.version.retrieved_at],
-        ["Last verified", o.version.last_verified ?? "Not yet verified"],
+        ["Where in the source", o.version.locator],
+        ["Checked against source", o.verification_status === "source_checked" ? "Yes, by an automated comparison with the source file" : "Not yet"],
+        ["Human review", o.version.last_verified ?? "Not yet reviewed by an editor"],
         ["Source flag", o.quality_flag],
         ["Note", o.note],
       ]} />
@@ -39,7 +42,7 @@ export function StatCard({ kpi, className }: { kpi: Kpi; className?: string }) {
     <article className={cx("flex flex-col rounded-lg border border-line bg-surface p-4", className)} aria-labelledby={`${id}-l`}>
       <h3 id={`${id}-l`} className="text-sm font-medium text-muted">{kpi.label}</h3>
       <p className="num mt-1 text-2xl font-semibold tracking-tight text-fg">
-        {missing ? <span className="text-muted">Not available</span> : formatValue(o.value, o.unit)}
+        {missing ? <span className="text-muted">Not available</span> : <>{kpi.prefix && <span className="text-base font-medium">{kpi.prefix} </span>}{formatValue(o.value, o.unit)}</>}
         {!missing && unitLabel(o.unit) && o.unit !== "index" && <span className="ml-1.5 text-sm font-normal text-muted">{unitLabel(o.unit)}</span>}
       </p>
       <p className="mt-1 text-xs text-muted">
@@ -47,10 +50,11 @@ export function StatCard({ kpi, className }: { kpi: Kpi; className?: string }) {
       </p>
       {missing && <p className="mt-1 text-xs text-caution">{suppressionLabel(o.suppression_status)}</p>}
       {kpi.note && <p className="mt-2 text-xs text-muted">{kpi.note}</p>}
+      {o.coverage && <p className="mt-1 text-xs text-muted"><span className="font-medium text-fg">Who is counted: </span>{o.coverage}</p>}
       <div className="mt-auto flex flex-wrap items-center gap-2 pt-3">
-        {o.verification_status === "verified"
-          ? <Badge tone="positive"><CircleCheck size={12} aria-hidden />Verified {o.version.last_verified}</Badge>
-          : <Badge tone="caution"><CircleHelp size={12} aria-hidden />Unverified</Badge>}
+        {o.verification_status === "source_checked"
+          ? <Badge tone="positive"><CircleCheck size={12} aria-hidden />Matches source file</Badge>
+          : <Badge tone="caution"><CircleHelp size={12} aria-hidden />Not checked</Badge>}
         {o.quality_flag && <Badge title={o.quality_flag}>{o.quality_flag.length > 26 ? "Source flag" : o.quality_flag}</Badge>}
         <button type="button" className="no-print ml-auto inline-flex items-center gap-1 rounded text-xs font-medium text-accent" aria-expanded={open} aria-controls={`${id}-d`} onClick={() => setOpen((v) => !v)}>
           Definition and source<ChevronDown size={14} aria-hidden className={cx("transition-transform", open && "rotate-180")} />

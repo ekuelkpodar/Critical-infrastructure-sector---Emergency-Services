@@ -1,0 +1,27 @@
+import type { Metadata } from "next";
+import { Badge, Card, CardTitle } from "@atlas/ui";
+import Link from "@/components/Link";
+import { NextSteps } from "@/components/Notices";
+import { PageHeader, crumbsFor } from "@/components/PageHeader";
+import { ServiceDiagram } from "@/components/ServiceDiagram";
+import { LinkCard, ReviewBadge, getList } from "@/components/content";
+
+export const metadata: Metadata = { title: "Ecosystem", description: "Disciplines, services, records, resources, funding and governments: how the parts of the sector fit together." };
+const KINDS: [string, string, string][] = [["jurisdiction_type", "Governments", "Who has authority, and where"], ["organization_type", "Kinds of organization", "How services are staffed and run"], ["event_type", "Kinds of event", "What may bring services together"], ["response_activity", "Activities", "What people do, from intake to recovery"], ["resource_category", "Resources", "What can be shared"], ["information_product", "Records", "What gets written down"], ["funding_program", "Funding", "Where some of the money comes from"]];
+const CROSS = [["Paramedic in a fire department", "Emergency medical services", "Paramedic", "Fire protection (922160)", "Fire"], ["Paramedic in a private ambulance company", "Emergency medical services", "Paramedic", "Ambulance services (621910)", "None"], ["Paramedic employed by a hospital", "Emergency medical services", "Paramedic", "Hospitals (622)", "Hospitals"], ["911 telecommunicator in a police department", "Shared capability", "Public safety telecommunicator", "Police protection (922120)", "Police"], ["Road crew worker for a city", "Public works", "Highway maintenance worker", "Regulation of transport programs or highway construction", "Highways"]];
+export default async function Page({ searchParams }: { searchParams: Promise<{ concept?: string }> }) {
+  const { concept } = await searchParams;
+  const items = (await getList("concepts")).items as any[], sel = items.find((i) => i.slug === concept);
+  return (
+    <div className="space-y-5">
+      <PageHeader title="Ecosystem" question="Who does what, and how do the pieces fit?" crumbs={crumbsFor("/ecosystem")} description="The sector is not one organization. Thousands of public, private and volunteer organizations work under different laws and budgets, and they meet when an event needs more than one of them." />
+      {concept && !sel && <Card><p>No concept has the identifier “{concept}”.</p></Card>}
+      {sel && <Card><div className="flex flex-wrap items-center gap-2"><h2 className="text-lg font-semibold">{sel.name}</h2><Badge>{sel.category}</Badge><ReviewBadge state={sel.review_state} /><Link className="link ml-auto text-sm" href="/ecosystem">Close</Link></div><p className="mt-2 max-w-[75ch]">{sel.summary}</p>{sel.details?.description && <p className="mt-2 max-w-[75ch] text-muted">{sel.details.description}</p>}{sel.details?.not_to_be_confused_with && <p className="mt-2 max-w-[75ch]"><span className="font-medium">Do not confuse it with: </span>{sel.details.not_to_be_confused_with}</p>}<p className="mt-3"><Link className="link text-sm" href={`/graph?center=concept:${sel.slug}`}>See its links in the graph</Link></p></Card>}
+      <Card><CardTitle sub="Generic working relationships. They do not show command.">Services around the communications center</CardTitle><ServiceDiagram /></Card>
+      <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">{[["/capabilities", "Shared capabilities", "Work that several disciplines do together"], ["/services", "Services", "What people receive"], ["/workforce", "Roles", "Who does the work"], ["/organizations", "Organizations", "Who sets rules, funds and publishes"]].map(([h, t, b]) => <LinkCard key={h} href={h} title={t}>{b}</LinkCard>)}</div>
+      {KINDS.map(([k, t, b]) => <section key={k} aria-labelledby={`k-${k}`}><h2 id={`k-${k}`} className="text-lg font-semibold">{t}</h2><p className="text-sm text-muted">{b}</p><div className="mt-2 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">{items.filter((i) => i.kind === k).map((i) => <LinkCard key={i.slug} href={i.route} title={i.name}>{i.summary}</LinkCard>)}</div></section>)}
+      <Card><CardTitle sub="One person can sit in four classifications at once. These examples are generic, and the last columns depend on how an employer reports.">Crosswalk: discipline, occupation, industry and government function</CardTitle><div id="crosswalk" className="scroll-mt-20 overflow-x-auto" tabIndex={0} role="region" aria-label="Crosswalk"><table className="w-full min-w-[760px] text-sm"><caption className="sr-only">How one job appears in four classifications</caption><thead className="text-left text-xs text-muted"><tr>{["Example", "Discipline", "Occupation", "Industry of the employer", "Census government function"].map((h) => <th key={h} scope="col" className="py-1.5 pr-3">{h}</th>)}</tr></thead><tbody>{CROSS.map((r) => <tr key={r[0]} className="border-t border-line align-top">{r.map((c, i) => i ? <td key={i} className="py-2 pr-3">{c}</td> : <th key={i} scope="row" className="py-2 pr-3 text-left font-medium">{c}</th>)}</tr>)}</tbody></table></div><p className="mt-3 text-sm text-muted">Adding a count of paramedics to a count of fire department jobs would count some people twice.</p></Card>
+      <NextSteps items={[{ href: "/comparison", label: "Compare the five disciplines" }, { href: "/graph", label: "Explore the links" }, { href: "/cross-sector", label: "Look beyond the sector" }]} />
+    </div>
+  );
+}
