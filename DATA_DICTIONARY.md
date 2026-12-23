@@ -44,7 +44,7 @@ Each observation stores one value for one metric, entity, region and reporting p
 
 ### `audit_logs`
 
-_59 rows after seeding._
+_11 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -188,7 +188,7 @@ _16 rows after seeding._
 
 ### `simulation_runs`
 
-_12 rows after seeding._
+_0 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -219,7 +219,7 @@ _177 rows after seeding._
 
 ### `user_profiles`
 
-_24 rows after seeding._
+_0 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -578,7 +578,7 @@ _22 rows after seeding._
 
 ### `private_assessments`
 
-Voluntary self-assessment. Always classified private_organizational; never published. _6 rows after seeding._
+Voluntary self-assessment. Always classified private_organizational; never published. _0 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -651,7 +651,7 @@ _0 rows after seeding._
 
 ### `saved_views`
 
-A shareable public collection: an ordered list of *public* application paths with filters. _6 rows after seeding._
+A shareable public collection: an ordered list of *public* application paths with filters. _0 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -750,7 +750,7 @@ _9 rows after seeding._
 
 ### `user_sessions`
 
-_18 rows after seeding._
+_0 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -784,7 +784,7 @@ A role archetype. Never a person, a post in a real organisation or a staffing pr
 
 ### `assessment_responses`
 
-_6 rows after seeding._
+_0 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -799,7 +799,7 @@ _6 rows after seeding._
 
 ### `assessment_revisions`
 
-Owner-only history: the responses as they stood at each save. _6 rows after seeding._
+Owner-only history: the responses as they stood at each save. _0 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|

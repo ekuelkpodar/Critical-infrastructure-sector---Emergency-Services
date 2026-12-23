@@ -21,7 +21,7 @@ Contact the repository owner privately. Do not open a public issue for a vulnera
 | Assistant | Read-only and has no tools. Retrieved text is treated as data |
 | Production start | The API will not start with `ATLAS_ENVIRONMENT=production` and the default secret or an insecure cookie |
 
-Tests for these are in `tests/api/test_private_api.py` and `tests/e2e/flows.spec.ts`.
+Tests for these are in `tests/api/test_private_api.py`, `tests/e2e/flows.spec.ts` and `tests/e2e/admin.spec.ts`.
 
 ## Before a public deployment
 

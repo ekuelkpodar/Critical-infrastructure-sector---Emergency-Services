@@ -36,7 +36,8 @@ export function useApi<T = any>(path: string | null): ApiState<T> {
       .catch((e) => { if (id === seq.current) setState({ data: null, error: e.message, loading: false }); });
   }, [path, tick]);
   const reload = useCallback(() => setTick((t) => t + 1), []);
-  return { ...state, reload };
+  // When a path first appears (for example, once the session is known), this render comes before the effect. It is loading, not empty.
+  return { ...state, loading: state.loading || (!!path && state.data === null && state.error === null), reload };
 }
 
 /** localStorage-backed state for guest features (bookmarks, course progress, guest assessment). */

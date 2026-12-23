@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: "Search", robots: { index: false } };
 type Hit = { key: string; type_label: string; title: string; summary: string; route: string };
 export default async function Page({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
   const q = ((await searchParams).q ?? "").trim().slice(0, 200);
-  const res = q.length >= 2 ? await api<{ count: number; results: Hit[] }>(`/search?q=${encodeURIComponent(q)}&limit=50`, { revalidate: 0 }) : null;
+  const res = q.length >= 2 ? await api<{ count: number; results: Hit[] }>(`/search?q=${encodeURIComponent(q)}&limit=50`) : null;
   return (
     <div>
       <PageHeader title={q ? `Search results for “${q}”` : "Search"} question="Where in the Atlas is this covered?" crumbs={[{ href: "/", label: "Home" }, { label: "Search" }]} actions={false} description={res ? `${res.results.length} published pages match. Private assessments are never searched.` : "Search the published pages. Private assessments are never searched."} />

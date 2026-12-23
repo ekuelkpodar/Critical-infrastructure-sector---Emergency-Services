@@ -84,7 +84,7 @@ Added here, with no reference route: `/follow-an-incident`, `/tabletop`, `/compa
 | Compare two profiles | Not present | Side by side, with shared and different fields | Verified for loading and accessibility | R |
 | Block an unsafe comparison | Not present | Reason shown in place of a result | Verified | F A |
 | Replay with corrections | Not present | Append-only events, five branches | Verified | F A |
-| Publish, correct, retract | Workflow with roles | Same, tested after caches are warm | Verified in the API. The admin screens are checked only for loading and access | A F |
+| Publish, correct, retract | Workflow with roles | Same, tested after caches are warm | Verified, including correction and retraction in the browser | A F, `admin.spec.ts` |
 | Private assessment | Owner-only | Two accounts, anonymous access, account switch and ended session | Verified | F A |
 | Ingest and stage an edition | Command line | Adds dry run, difference report and layout-change stop | Verified. Live runs were on 2026-12-23 | A |
 | Assistant without a key | Cited passages | Same, with emergency check and tested sums | Verified | F A |

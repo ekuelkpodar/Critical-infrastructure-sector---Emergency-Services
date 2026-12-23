@@ -146,7 +146,8 @@ def serve(host: str = "127.0.0.1", port: int = 8000, reload: bool = False) -> No
     import uvicorn
 
     # The app writes its own structured request log (path only); uvicorn's access log would also record query strings.
-    uvicorn.run("atlas_api.main:app", host=host, port=port, reload=reload, access_log=False)
+    # Outlast the web server's idle connections, so it never reuses one that is being closed.
+    uvicorn.run("atlas_api.main:app", host=host, port=port, reload=reload, access_log=False, timeout_keep_alive=75)
 
 
 if __name__ == "__main__":

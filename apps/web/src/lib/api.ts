@@ -5,10 +5,13 @@ export class ApiError extends Error {
   constructor(public status: number, message: string) { super(message); }
 }
 
-export async function api<T = any>(path: string, init?: RequestInit & { revalidate?: number }): Promise<T> {
+/** Never cached here: a corrected or retracted record must change on the next request. The API keeps its own caches and clears them. */
+export async function api<T = any>(path: string, init?: RequestInit): Promise<T> {
+  const get = () => fetch(`${BASE}/api/v1${path}`, { ...init, cache: "no-store" });
+  const repeatable = !init?.method || init.method === "GET";
   let res: Response;
   try {
-    res = await fetch(`${BASE}/api/v1${path}`, { ...init, next: { revalidate: init?.revalidate ?? 30 } });
+    res = await get().catch((e) => { if (repeatable) return get(); throw e; });   // one retry: an idle connection may have closed
   } catch {
     throw new ApiError(503, "The Atlas data service is not reachable. Start it with `pnpm dev:api`.");
   }
