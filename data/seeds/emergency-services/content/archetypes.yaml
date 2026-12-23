@@ -1,0 +1,580 @@
+table: archetypes
+items:
+  - slug: emergency-communications-center
+    name: Emergency communications center
+    category: Facility
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services]
+    summary: "An emergency communications center receives requests for help and connects them with response organizations. It may serve one agency, one county or many jurisdictions."
+    details:
+      purpose: "Give the public a dependable contact and responders a common coordination point."
+      technical_description: "The facility supports call intake, dispatch, transfer, training, supervision and technical service. Some centers perform every function; others answer requests and send them to a separate dispatch office."
+      alternate_terms: ["ECC", "PSAP, when emphasizing the 911 answering function", "Dispatch center", "Communications center"]
+      discipline_relationships: "Police, fire and EMS may share staff and systems or keep separate dispatch arrangements. Public works and emergency management often receive notifications."
+      organizational_context: "Ownership may rest with a police agency, county, city, independent 911 authority or regional partnership. Service agreements explain each member's role."
+      inputs: ["Requests for help", "Trained communications personnel", "Location and agency information", "Funding and partner agreements"]
+      outputs: ["Created and transferred events", "Coordinated assignments", "Time-stamped service records"]
+      units:
+        - "Center: one organization or operating site as defined; not one jurisdiction"
+        - "Workstation: a place to work; not a person on duty"
+        - "Call answered: one contact; not one event"
+      workforce_categories: ["Call takers", "Dispatchers", "Supervisors", "Trainers", "Technology and quality staff"]
+      governance: "A director or board oversees policy, budget, service agreements and complaints. State 911 bodies may set funding or program conditions."
+      lifecycle:
+        - "Agree: jurisdictions decide who will be served and how"
+        - "Establish: prepare staff, policies and supporting services"
+        - "Operate: receive, coordinate and document requests"
+        - "Assure: review quality, wellbeing and accessibility"
+        - "Adapt: change services as technology and members change"
+        - "Transition: transfer service and records during consolidation or relocation"
+      associated_technologies: ["NG911", "Computer-aided dispatch", "Radio", "GIS", "Recording systems"]
+      interoperability: "Neighboring centers need clear transfer language and contact paths. Regional consolidation can simplify some exchanges while creating new local concerns."
+      privacy: "Callers disclose intimate details under stress; recordings and transcripts need controlled access and lawful release."
+      safety: "The working environment should address fatigue, hearing, repetitive work, distressing calls and access to support."
+      resilience: "Agreements with other centers and manual records help essential work continue when a facility or service is unavailable."
+      standards: ["State 911 requirements", "FCC rules where applicable", "NENA and APCO standards, where adopted"]
+      lessons:
+        - "Consolidation changes relationships and culture as well as software."
+        - "Center staff are emergency workers even though they work indoors."
+      limits: "Provides no address, layout, protection detail, staffing model or local service map."
+      layers:
+        reporting: "People and partner agencies bring requests to one recognized service."
+        coordination: "Staff link the event with responsible organizations and neighboring centers."
+        delivery: "Callers receive a clear connection to an authorized service."
+        documentation: "Recordings and event entries preserve what was received and changed."
+        learning: "Quality review joins caller experience, staff wellbeing and accurate records."
+    sources: [fcc-ng911-order, safecom, applied-insight-editorial]
+    related:
+      - "PROVIDES service:911-call-taking"
+      - "PROVIDES service:emergency-dispatch-coordination"
+      - "REQUIRES_CATEGORY role:emergency-dispatcher"
+      - "USES technology:computer-aided-dispatch"
+      - "REQUIRES_CATEGORY equipment:backup-power"
+      - "FUNDED_BY concept:state-911-fees"
+      - "EVIDENCED_BY case:centurylink-911-outage-2018"
+    last_verified: 2026-12-23
+
+  - slug: emergency-operations-center
+    name: Emergency operations center
+    category: Facility
+    disciplines: [emergency-management, law-enforcement, fire-rescue, emergency-medical-services, public-works]
+    summary: "An emergency operations center (EOC) is a physical or virtual place where representatives share information and support an incident or event. It coordinates; it does not normally take over work at the scene."
+    details:
+      purpose: "Bring policy, information and resources together when separate departments need closer coordination."
+      technical_description: "An EOC gathers status information, supports resource requests, helps decision makers and connects public information. It can operate in a dedicated room, a borrowed space or an online environment."
+      alternate_terms: ["EOC", "Coordination center", "Virtual EOC", "Department operations center (serves one department)"]
+      discipline_relationships: "Each discipline contributes knowledge and retains authority over its organization. The center can reveal conflicts among them, but elected or appointed officials may need to resolve policy choices."
+      organizational_context: "Local, state, Tribal, territorial and federal bodies may run separate EOCs for the same incident. They communicate through agreed relationships, not a single national chain of command."
+      inputs: ["Agency status reports", "Requests that exceed local arrangements", "Policy direction", "Trained representatives"]
+      outputs: ["Situation reports", "Coordinated resource decisions", "Meeting, request and cost records"]
+      units:
+        - "Activation: a change to a defined operating level; not one incident"
+        - "Representative: one person speaking for an organization; not that organization's workforce"
+        - "Resource request: a stated need; not an available or delivered resource"
+      workforce_categories: ["EOC director", "Planning and information staff", "Agency representatives", "Logistics and finance staff", "Public information staff"]
+      governance: "Law, plans and appointments identify who opens the center and who makes policy. NIMS describes several ways an EOC team may be organized."
+      lifecycle:
+        - "Prepare: maintain plans, contacts and trained people"
+        - "Activate: open the agreed level of support"
+        - "Share: build a dated picture of needs and constraints"
+        - "Coordinate: connect requests, policy and participating agencies"
+        - "Demobilize: transfer open work and close positions"
+        - "Improve: assign and follow corrective actions"
+      associated_technologies: ["Situation boards", "GIS", "Conference tools", "Resource tracking", "Shared document services"]
+      interoperability: "Common terms, time periods and request numbers allow several centers to compare information without becoming one organization."
+      privacy: "Situation products should use aggregate information unless a narrow, authorized task truly needs personal details."
+      safety: "Long activations require rest, accessible workspaces, manageable information and support for staff affected by the event."
+      resilience: "A trained virtual option and simple printed tools can support coordination if the main facility is unavailable."
+      standards: ["National Incident Management System", "FEMA EOC reference material", "Applicable state or Tribal emergency law"]
+      lessons:
+        - "A busy room is not evidence of effective coordination."
+        - "Unresolved authority questions become harder during activation."
+      limits: "Does not reveal an activation status, room plan or location, or tell an EOC what to decide."
+      layers:
+        reporting: "Agencies send dated conditions, needs and uncertainty in a common form."
+        coordination: "Representatives compare constraints and connect decisions with the proper authority."
+        delivery: "The center supports organizations that provide direct service."
+        documentation: "Reports, requests, choices and costs preserve the reason for action."
+        learning: "Exercises and activation reviews lead to owned corrective work."
+    sources: [fema-nims, applied-insight-editorial]
+    related:
+      - "PROVIDES service:eoc-coordination"
+      - "PARTICIPATES_IN concept:coordination-activity"
+      - "REQUIRES_CATEGORY role:emergency-manager"
+      - "GOVERNED_BY regulation:nims-doctrine"
+      - "DOCUMENTS concept:situation-report"
+      - "RELATED_TO course:nims-ics-concepts"
+      - "EVIDENCED_BY case:hurricane-sandy-fema-aar"
+    last_verified: 2026-12-23
+
+  - slug: fire-station
+    name: Fire station
+    category: Facility
+    disciplines: [fire-rescue, emergency-medical-services]
+    summary: "A fire station is a base for people, equipment, training and community contact. It is one facility within a department, and its presence alone does not show what service is available at a particular moment."
+    details:
+      purpose: "Support readiness and give a local organization a place to maintain its equipment and serve its community."
+      technical_description: "Stations differ from small volunteer buildings to large shared facilities. Common functions include vehicle housing, equipment care, meeting or training space, administration and living support where people remain on site."
+      alternate_terms: ["Firehouse", "Fire hall", "Company quarters", "Public safety station"]
+      discipline_relationships: "Fire and EMS units may share a station even when they belong to different organizations. Emergency management or community groups may use suitable public space by agreement."
+      organizational_context: "A municipality, fire district, nonprofit company or landlord may own the building. The owner and operating department can therefore have separate repair responsibilities."
+      inputs: ["Assigned personnel or members", "Apparatus and supplies", "Utilities and maintenance", "Community needs"]
+      outputs: ["Prepared crews and equipment", "Training and inspection records", "Public education contact"]
+      units:
+        - "Station: a building; not a department"
+        - "Company: a named work unit; not a building or fixed number of people"
+        - "Station response: activity linked to a site; not a unique incident"
+      workforce_categories: ["Career and volunteer firefighters", "Company officers", "EMS personnel", "Maintenance staff", "Administrative members"]
+      governance: "Department policy, local building rules, worker safety law and labor or membership arrangements govern daily use."
+      lifecycle:
+        - "Assess: examine community, access and facility needs"
+        - "Design or adapt: involve users, health, accessibility and maintenance staff"
+        - "Open: transfer equipment, records and responsibilities"
+        - "Operate: maintain readiness and the building together"
+        - "Renew: correct aging systems and changed service needs"
+        - "Reuse or close: explain service, asset and community effects"
+      associated_technologies: ["Station alerting", "Maintenance software", "Exhaust capture", "Training records", "Backup power"]
+      interoperability: "Shared stations need clear rules for security, supplies, fuel, work areas and building costs among host and guest agencies."
+      privacy: "Living areas, health facilities and personnel records require separation from public visits."
+      safety: "Facility programs consider vehicle exhaust, contaminated clothing, noise, sleep, lifting and violence, with solutions chosen by qualified people."
+      resilience: "Leaders understand which work can move elsewhere if utilities, road access or the building itself is affected."
+      standards: ["Adopted building and fire codes", "Applicable worker safety rules", "NFPA station and occupational health guidance, where adopted"]
+      lessons:
+        - "Station totals say little without organization, staffing model and service context."
+        - "A public building can welcome visitors while respecting its workers' home-like spaces."
+      limits: "No floor plan, response boundary, crew number, apparatus placement or security information."
+      layers:
+        reporting: "Occupants report building, equipment and health concerns."
+        coordination: "Facility, operations and community users settle competing needs."
+        delivery: "The station supports ready personnel and local prevention work."
+        documentation: "Inspection, maintenance, training and exposure records remain connected with their owners."
+        learning: "Near misses and user experience guide renovation and work practices."
+    sources: [usfa-statistics, niosh-responders, cisa-ess-landscape, applied-insight-editorial]
+    related:
+      - "SUPPORTS discipline:fire-rescue"
+      - "SUPPORTS service:fire-response-services"
+      - "PROVIDES service:fire-prevention-education"
+      - "REQUIRES_CATEGORY equipment:response-vehicles"
+      - "REQUIRES_CATEGORY role:firefighter"
+      - "RELATED_TO guidance:facility-maintenance-assurance"
+    last_verified: 2026-12-23
+
+  - slug: ems-base
+    name: EMS base
+    category: Facility
+    disciplines: [emergency-medical-services, fire-rescue]
+    summary: "An EMS base supports the people, vehicles, supplies and records behind emergency medical service. It may be a stand-alone station, part of a hospital, a shared firehouse or an administrative site."
+    details:
+      purpose: "Prepare EMS crews and resources for service and support them when they return."
+      technical_description: "A base can provide vehicle housing, clean supply storage, report completion, equipment service, education and rest areas. Some systems use temporary posts for crews, so a post is not always a full base."
+      alternate_terms: ["Ambulance station", "EMS station", "Ambulance headquarters", "EMS post (sometimes a different function)"]
+      discipline_relationships: "EMS may occupy its own site or share with fire, police, a hospital or public health. Shared walls do not merge patient records or medical oversight."
+      organizational_context: "Public agencies, hospitals, nonprofits, volunteer squads and private companies all operate bases under differing ownership and contracts."
+      inputs: ["Credentialed personnel", "Prepared vehicles", "Approved medical supplies", "Utilities and hygiene services"]
+      outputs: ["Supported EMS crews", "Restocked and inspected assets", "Completed service records"]
+      units:
+        - "Base: a facility; not an EMS agency"
+        - "Unit based there: an assignment; not constant presence"
+        - "Shift: scheduled work time; not an activation or patient encounter"
+      workforce_categories: ["Emergency medical technicians", "Paramedics", "Supply technicians", "Supervisors", "Vehicle service personnel"]
+      governance: "State EMS licensing, medical oversight, health privacy, workplace safety and local building requirements meet at the site."
+      lifecycle:
+        - "Plan: relate the site to crew support, supply and access needs"
+        - "Prepare: approve storage, cleaning and records arrangements"
+        - "Open: confirm agreements and working services"
+        - "Support service: issue, receive, clean and restock through approved programs"
+        - "Inspect: resolve facility, supply and documentation problems"
+        - "Relocate or retire: transfer regulated stock and records correctly"
+      associated_technologies: ["Electronic patient care reporting", "Inventory tracking", "Scheduling", "Vehicle maintenance systems", "Access management"]
+      interoperability: "Hospital and mutual-aid supply arrangements need common item descriptions, ownership rules and return records."
+      privacy: "Private workspaces and controlled systems reduce accidental exposure of patient information to visitors or other tenants."
+      safety: "Design and policy address rest, violence, lifting, waste, vehicle movement and cleaning without mixing incompatible spaces."
+      resilience: "Alternate workspace, protected stock, charging and documentation options reduce dependence on one building."
+      standards: ["State EMS licensing rules", "OSHA requirements where applicable", "HIPAA Rules for covered organizations"]
+      lessons:
+        - "The distance between bases does not alone describe patient access."
+        - "Good support space can influence supply accuracy and crew wellbeing."
+      limits: "Offers no location analysis, deployment plan, medical stock list or infection-control procedure."
+      layers:
+        reporting: "Crews and supply staff report vehicle, equipment, facility and wellbeing needs."
+        coordination: "EMS leaders connect medical oversight, supply, building and partner arrangements."
+        delivery: "The site prepares people and assets that provide care elsewhere."
+        documentation: "Supply, maintenance and care-record duties follow separate access rules."
+        learning: "Reviews combine crew feedback, waste, outages and facility problems."
+    sources: [nhtsa-ems, cisa-ess-landscape, hhs-hipaa, applied-insight-editorial]
+    related:
+      - "SUPPORTS service:ems-response-services"
+      - "REQUIRES_CATEGORY role:emergency-medical-technician"
+      - "REQUIRES_CATEGORY equipment:ems-supplies-and-equipment"
+      - "USES technology:electronic-patient-care-reporting"
+      - "COORDINATES_WITH concept:hospital-based-provider"
+      - "RELATED_TO guidance:fatigue-management-principles"
+    last_verified: 2026-12-23
+
+  - slug: law-enforcement-facility
+    name: Law enforcement facility
+    category: Facility
+    disciplines: [law-enforcement]
+    summary: "A law enforcement facility supports public contact, records, administration, training and field service. Its functions vary: a neighborhood office, sheriff's building and state post should not be assumed to work the same way."
+    details:
+      purpose: "Provide an accountable place for agency work and for people who need information or assistance."
+      technical_description: "Functions can include a service counter, records office, meeting rooms, evidence administration, staff support and training. Jails and court spaces have separate missions even when they share a building."
+      alternate_terms: ["Police station", "Sheriff's office", "Precinct or district station", "State police post"]
+      discipline_relationships: "Communications, prosecutors, victim services and emergency management may be nearby or remote. Sharing a site does not give them equal access to law enforcement information."
+      organizational_context: "A city may own the building while a county or state agency occupies part of it. Public access, maintenance and records duties need named owners."
+      inputs: ["Public requests", "Agency staff and policies", "Records and technology services", "Building and accessibility support"]
+      outputs: ["Community assistance", "Managed records", "Administrative and training support"]
+      units:
+        - "Facility: a building or site; not an agency"
+        - "Precinct: often an administrative area; not always a building"
+        - "Visitor contact: one interaction; not a reported offense"
+      workforce_categories: ["Officers and supervisors", "Records specialists", "Victim advocates", "Evidence staff", "Facility and public service personnel"]
+      governance: "Agency policy, court rules, public records law, civil rights, labor duties and building requirements all shape the facility."
+      lifecycle:
+        - "Define: separate public, administrative and restricted functions"
+        - "Consult: hear staff, visitors, disability and victim-service perspectives"
+        - "Prepare: establish access, records and support responsibilities"
+        - "Operate: provide services and resolve facility concerns"
+        - "Review: compare public need, privacy and maintenance condition"
+        - "Relocate: preserve records custody and publicize accessible alternatives"
+      associated_technologies: ["Records management systems", "Digital evidence systems", "Appointment and visitor tools", "Identity management", "Computer-aided dispatch"]
+      interoperability: "Shared buildings need written rules for reception, networks, meeting space and records custody. Physical closeness cannot replace lawful information-sharing authority."
+      privacy: "Victims, youth, employees and people seeking help should be able to discuss sensitive matters away from a public counter."
+      safety: "Facility governance addresses visitors, staff, fatigue, hazardous material and evidence custody without publishing protective details."
+      resilience: "A temporary site must support public contact, records integrity and communications as well as desk space."
+      standards: ["CJIS Security Policy where criminal justice information is accessed", "ADA requirements", "Adopted building codes"]
+      lessons:
+        - "A welcoming service area and protected information can coexist."
+        - "Facility counts should not be used as a measure of patrol presence or public safety."
+      limits: "Excludes layouts, security measures, detention practice, evidence-room procedures and real vulnerabilities."
+      layers:
+        reporting: "People can report concerns or request records through an understandable public service."
+        coordination: "Agency units and partners use clear custody and access agreements."
+        delivery: "The facility supports staff assistance beyond the building."
+        documentation: "Visits, records and custody changes are recorded only as policy requires."
+        learning: "Complaints, accessibility checks and staff concerns inform changes."
+    sources: [bjs-csllea, cisa-ess-srma, ada-gov, applied-insight-editorial]
+    related:
+      - "SUPPORTS service:community-policing-services"
+      - "PROVIDES service:police-records-services"
+      - "PROVIDES service:victim-support-services"
+      - "REQUIRES_CATEGORY role:records-specialist"
+      - "GOVERNED_BY regulation:cjis-security-policy"
+      - "RELATED_TO guidance:facility-access-governance"
+    last_verified: 2026-12-23
+
+  - slug: public-works-yard
+    name: Public works yard
+    category: Facility
+    disciplines: [public-works, emergency-management]
+    summary: "A public works yard is a working base for crews, equipment and municipal materials. During an incident it can become an important support point without losing its everyday responsibilities."
+    details:
+      purpose: "Organize the tools, vehicles, materials and work orders used to maintain public services."
+      technical_description: "Yard functions may include equipment storage, repair, fuel service, road materials, sign work, crew meetings and material sorting. Large systems divide these functions among several sites."
+      alternate_terms: ["Municipal yard", "Operations yard", "Corporation yard", "Service center"]
+      discipline_relationships: "Police, fire and EMS may depend on the yard for repairs, fuel, barricades or vehicle towing. Emergency management may connect requests, while public works sets its crew assignments."
+      organizational_context: "Streets, solid waste, facilities and water divisions sometimes share the site. Water service remains connected with a separate critical infrastructure sector even when its crew parks there."
+      inputs: ["Authorized work orders", "Operators and technicians", "Fuel, parts and materials", "Environmental and site permits"]
+      outputs: ["Prepared crews and machines", "Maintained public assets", "Fuel, labor, material and equipment records"]
+      units:
+        - "Yard: one site; not a public works department"
+        - "Work order: one assignment under local rules; not one incident"
+        - "Material issued: quantity leaving stock; not proof of finished work"
+      workforce_categories: ["Crew leaders", "Equipment operators", "Mechanics", "Stock clerks", "Dispatch and work-order staff"]
+      governance: "Municipal policy covers use, fuel, contracts and assets. Stormwater, waste, fuel storage and worker safety laws may also apply."
+      lifecycle:
+        - "Set needs: identify regular services and support duties"
+        - "Prepare the site: assign material, vehicle and environmental responsibilities"
+        - "Operate: dispatch work and maintain stock"
+        - "Support an incident: distinguish emergency from routine assignments"
+        - "Restore stock: return, repair and reconcile resources"
+        - "Improve: reconsider processes, neighbors and future demand"
+      associated_technologies: ["Asset management", "Fleet telematics", "Fuel records", "GIS", "Inventory systems"]
+      interoperability: "Partners need compatible request descriptions and clear charging rules for fuel, repairs and borrowed equipment."
+      privacy: "Vehicle tracks, employee schedules and service requests containing addresses should not be displayed broadly."
+      safety: "Management covers traffic, material storage, machinery, heat or cold, noise and environmental release."
+      resilience: "If the yard floods, loses utilities or is cut off, planners may need another place for vehicles, fuel and records."
+      standards: ["Applicable OSHA rules", "Environmental permits", "Local fleet and procurement policy"]
+      lessons:
+        - "Ordinary work-order discipline makes emergency documentation much easier."
+        - "One damaged support yard can affect several disciplines at once."
+      limits: "No fuel-site details, layouts, operating methods, inventories or real sensitive locations."
+      layers:
+        reporting: "Crews and residents identify work needs that become clear orders."
+        coordination: "Yard staff match authorized work with crews, machines, materials and partners."
+        delivery: "Prepared teams maintain or restore a public service."
+        documentation: "Work, stock, fuel and equipment entries share a task reference."
+        learning: "Repeated failures reveal maintenance, supply and planning needs."
+    sources: [cisa-ess-landscape, cisa-sectors, osha-emergency, applied-insight-editorial]
+    related:
+      - "SUPPORTS discipline:public-works"
+      - "PROVIDES service:fleet-and-facility-support"
+      - "SUPPORTS service:debris-management"
+      - "REQUIRES_CATEGORY equipment:heavy-equipment"
+      - "REQUIRES_CATEGORY role:public-works-crew-member"
+      - "MEASURED_BY measure:task"
+      - "RELATED_TO guidance:fleet-lifecycle-costs"
+    last_verified: 2026-12-23
+
+  - slug: training-center
+    name: Training center
+    category: Facility
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "A training center brings learners, instructors, practice space and records together. It can be a state academy, regional partnership, college program or small shared site."
+    details:
+      purpose: "Provide organized learning and fair assessment for defined emergency service roles."
+      technical_description: "Centers may combine classrooms, simulations, controlled practice areas, online teaching and record services. The building is only one part of a quality program."
+      alternate_terms: ["Training academy", "Fire academy", "Regional training site", "Public safety training campus"]
+      discipline_relationships: "Several disciplines can share classrooms and joint exercises while keeping separate curricula, credential requirements and evaluators."
+      organizational_context: "Funding may come from a state, agencies, tuition, grants or a joint board. Host organizations need clear responsibility for students they do not employ."
+      inputs: ["Role-based curriculum", "Qualified instructors", "Suitable practice environment", "Learner access and accommodation needs"]
+      outputs: ["Learning and assessment records", "Course evaluations", "Recommendations for program improvement"]
+      units:
+        - "Learner: one person under a stated count rule; not one course enrollment"
+        - "Course completion: finishing a program; not a professional license"
+        - "Instructional hour: scheduled learning time; not competence"
+      workforce_categories: ["Instructors", "Evaluators", "Curriculum developers", "Safety staff", "Registrars and facility personnel"]
+      governance: "Boards or agencies approve curriculum, instructor status, discipline, learner support and records. A licensing body keeps its own authority."
+      lifecycle:
+        - "Analyze: connect role duties with learning needs"
+        - "Design: prepare objectives, access and fair assessment"
+        - "Teach: deliver learning with qualified supervision"
+        - "Evaluate: compare performance with published criteria"
+        - "Record: issue accurate completion information"
+        - "Revise: use learner, incident and standard changes"
+      associated_technologies: ["Learning management systems", "Simulation tools", "Training record databases", "Accessible media", "Scheduling"]
+      interoperability: "Regional partners benefit from comparable course descriptions, record formats and recognition agreements, even when legal credentials remain separate."
+      privacy: "Grades, accommodation requests, health clearances and disciplinary records need different handling from ordinary attendance."
+      safety: "Program approval, supervision, equipment inspection and the right to report concerns are central to controlled practice."
+      resilience: "Alternate instructors, venues, online materials and verified record copies limit a disruption to learning."
+      standards: ["State training and licensing rules", "Applicable accreditation standards", "NIMS qualification guidance for incident roles"]
+      lessons:
+        - "Shared classrooms do not create shared competence without coordinated objectives."
+        - "An accessible course should test the skill required, not endurance for avoidable barriers."
+      limits: "Contains no operational lesson plan, practical evolution, tactic, clinical skill or credential approval."
+      layers:
+        reporting: "Learners, instructors and employers identify needs, barriers and safety concerns."
+        coordination: "Training owners align role requirements, evaluators, sites and partner schedules."
+        delivery: "Qualified staff provide supervised learning suited to the objective."
+        documentation: "Course version, attendance, assessment and credential evidence remain distinct."
+        learning: "Results and field feedback lead to revision, not just another class."
+    sources: [fema-nims, nhtsa-ems, cisa-ess-srma, applied-insight-editorial]
+    related:
+      - "SUPPORTS capability:training-and-credentialing"
+      - "COORDINATES_WITH org:usfa"
+      - "RELATED_TO guidance:exercise-design"
+      - "RELATED_TO guidance:accessible-workplaces"
+      - "EVIDENCED_BY case:lost-training-archive"
+      - "MITIGATED_BY control:backup-protection"
+    last_verified: 2026-12-23
+
+  - slug: logistics-warehouse
+    name: Logistics warehouse
+    category: Facility
+    disciplines: [emergency-management, fire-rescue, emergency-medical-services, law-enforcement, public-works]
+    summary: "A logistics warehouse receives, stores and issues resources that support several organizations. Its most valuable product is trustworthy information about what is usable and where it goes."
+    details:
+      purpose: "Turn purchases, transfers and donations into resources that can be found, issued and accounted for."
+      technical_description: "Receiving, inspection, storage, picking, packing and dispatch form a connected workflow. A temporary staging or distribution site may perform some of these functions without being a permanent warehouse."
+      alternate_terms: ["Supply depot", "Central stores", "Resource distribution center", "Staging site (a different, often temporary function)"]
+      discipline_relationships: "Shared stock may support every discipline, but medical items, evidence, hazardous products and food can require separate custody and storage authority."
+      organizational_context: "The site may be public, nonprofit, contractor-run or shared by a region. Ownership of the building and ownership of the stock may differ."
+      inputs: ["Approved receipts and donations", "Item and condition information", "Storage and handling resources", "Valid issue requests"]
+      outputs: ["Usable items issued to receivers", "Current stock and exception information", "Transfer and disposal records"]
+      units:
+        - "Item on hand: physically present; not always usable or unassigned"
+        - "Order line: one item type in a request; not one shipment"
+        - "Storage position: a place assigned to stock; not a quantity"
+      workforce_categories: ["Warehouse managers", "Receiving clerks", "Material handlers", "Inventory controllers", "Transport coordinators"]
+      governance: "Custody rules, segregation of duties, vendor terms, donor conditions and grant requirements define who may receive, adjust and issue stock."
+      lifecycle:
+        - "Prepare: agree on item names, storage limits and owners"
+        - "Receive: match goods with the expected record"
+        - "Inspect: separate damaged, expired or unidentified goods"
+        - "Store: protect condition and maintain traceability"
+        - "Issue: confirm request, destination and receiver"
+        - "Count and close: explain adjustments, returns and disposal"
+      associated_technologies: ["Inventory management", "Barcode or RFID tags", "Shipping notices", "Resource request software", "Temperature monitoring"]
+      interoperability: "Common units, item descriptions and transfer identifiers let agencies combine information without confusing a case with an individual item."
+      privacy: "Delivery records may show a shelter, household or personal need. General stock users should see only necessary destination detail."
+      safety: "Programs consider lifting, vehicles, shelving, stored chemicals, temperature, pests and disaster-damaged goods."
+      resilience: "Alternate storage, transport and paper issue records matter when the building, network or surrounding roads are affected."
+      standards: ["Applicable OSHA workplace rules", "Uniform Guidance for covered awards", "Product-specific storage requirements"]
+      lessons:
+        - "Unlabeled donations can consume more capacity than they add."
+        - "Inventory adjustments should explain a difference, not hide it."
+      limits: "Provides no stock total, storage layout, handling instruction, release decision or location list."
+      layers:
+        reporting: "Receivers state what arrived, its condition and any mismatch."
+        coordination: "Logistics staff connect stock with prioritized requests and suitable transport."
+        delivery: "The receiver confirms possession of usable resources."
+        documentation: "Every transfer changes one traceable quantity and responsible custodian."
+        learning: "Counts, waste and unmet requests reveal poor assumptions or item descriptions."
+    sources: [fema-nims, osha-emergency, applied-insight-editorial]
+    related:
+      - "SUPPORTS capability:logistics"
+      - "REQUIRES_CATEGORY role:logistics-coordinator"
+      - "REQUIRES_CATEGORY equipment:support-supplies"
+      - "RELATED_TO concept:facility-resource"
+      - "RELATED_TO guidance:receiving-and-review"
+      - "GOVERNED_BY regulation:uniform-guidance-2-cfr-200"
+      - "EVIDENCED_BY case:hurricane-maria-fema-aar"
+    last_verified: 2026-12-23
+
+  - slug: volunteer-department
+    name: Volunteer department
+    category: Organization
+    disciplines: [fire-rescue, emergency-medical-services]
+    summary: "A volunteer department provides emergency services mainly through members who are not full-time employees. It is a real organization with governance, training, finances and duties, whether it is part of a government or a nonprofit."
+    details:
+      purpose: "Provide a locally supported service where community members share responsibility for readiness and response."
+      technical_description: "Members may respond, teach, repair equipment, manage finances or support events. Some departments rely entirely on volunteers, while others employ a few staff or pay limited stipends."
+      alternate_terms: ["Volunteer fire company", "Volunteer rescue squad", "Volunteer fire department", "Combination department, when career staff are also used"]
+      discipline_relationships: "Fire, rescue and EMS functions may be combined or divided among neighboring volunteer organizations. A county communications center and career partners often connect the system."
+      organizational_context: "A department might be a town agency, fire district or independent nonprofit serving under agreement. The distinction affects liability, property, records and authority."
+      inputs: ["Member time and skills", "Local funds, donations and grants", "Training and equipment", "Legal authority or service agreement"]
+      outputs: ["Community emergency and prevention services", "Member participation records", "Financial and incident reports"]
+      units:
+        - "Member on roster: an affiliated person; not someone currently available"
+        - "Active volunteer: a person meeting a local activity rule; not a full-time equivalent"
+        - "Volunteer hour: reported time; not a wage or service outcome"
+      workforce_categories: ["Volunteer responders", "Administrative and support volunteers", "Elected or appointed officers", "Trainers", "Paid staff in some departments"]
+      governance: "Members, a board, municipality or district may choose leaders and approve funds. Bylaws should separate corporate, financial and incident responsibilities."
+      lifecycle:
+        - "Authorize: confirm service area, legal form and public accountability"
+        - "Recruit: explain responsibilities and varied ways to contribute"
+        - "Prepare: screen, train and equip members"
+        - "Serve: schedule or notify members and document participation"
+        - "Sustain: support families, finances, leadership and renewal"
+        - "Transition: merge, add paid roles or transfer service with public notice"
+      associated_technologies: ["Member scheduling", "Training records", "Incident reporting", "Accounting software", "Notification services"]
+      interoperability: "Shared training, clear qualifications and mutual-aid terms help paid and volunteer partners work together. A volunteer label should not decide expectations by itself."
+      privacy: "Small communities can identify a person from limited facts, so member health, patient and donor details need particular restraint."
+      safety: "Training, protective equipment, fatigue, travel and mental health deserve the same serious attention as in a paid organization."
+      resilience: "Leadership succession, member availability, neighboring support and finances are key continuity questions."
+      standards: ["State service and training rules", "Nonprofit or municipal law", "NFPA consensus standards, where adopted"]
+      lessons:
+        - "Retention improves through belonging, fair treatment and manageable expectations, not recruitment alone."
+        - "Unpaid service still has a public cost and value."
+      limits: "Does not judge a real department, set membership numbers or explain an individual's legal protections."
+      layers:
+        reporting: "Members and residents raise service, safety and organizational needs."
+        coordination: "Leaders align volunteers with local government, dispatch and neighboring departments."
+        delivery: "Prepared members provide the services the organization is authorized to offer."
+        documentation: "Membership, training, participation, incidents and money use separate records."
+        learning: "Member experience and community needs guide changes to roles and support."
+    sources: [cisa-ess-landscape, cisa-ess-srma, usfa-statistics, applied-insight-editorial]
+    related:
+      - "PROVIDES service:fire-response-services"
+      - "REQUIRES_CATEGORY role:rescue-volunteer"
+      - "COORDINATES_WITH org:nvfc"
+      - "FUNDED_BY concept:safer-grants"
+      - "RELATED_TO concept:volunteer-organization"
+      - "MEASURED_BY measure:volunteer"
+      - "RELATED_TO guidance:volunteer-recruitment-retention"
+    last_verified: 2026-12-23
+
+  - slug: nonprofit-ems-provider
+    name: Nonprofit EMS provider
+    category: Organization
+    disciplines: [emergency-medical-services]
+    summary: "A nonprofit EMS provider is a mission-based organization that delivers ambulance or related medical service outside a government department. Nonprofit status describes legal and financial structure, not whether its workers are paid."
+    details:
+      purpose: "Provide licensed emergency medical service while reinvesting any surplus in the organization's stated mission."
+      technical_description: "The provider combines medical service, vehicles, credentialed personnel, billing and community governance. It may serve one town, a region or part of a health system."
+      alternate_terms: ["Community ambulance service", "Nonprofit ambulance corps", "Independent EMS agency", "Rescue squad (local usage varies)"]
+      discipline_relationships: "The organization coordinates with public dispatch, fire departments, law enforcement and hospitals even though they may have no authority over its corporate board."
+      organizational_context: "A municipal contract, state license, membership program or local subsidy can define its public role. Paid, part-time and volunteer clinicians may all work there."
+      inputs: ["State authorization and medical oversight", "Personnel and vehicles", "Service revenue, donations or public support", "Community and contract expectations"]
+      outputs: ["EMS response or transport", "Care and financial records", "Public accountability reports"]
+      units:
+        - "Provider organization: one legal entity; not one ambulance"
+        - "Contract: a service agreement; not guaranteed revenue or coverage"
+        - "Claim: a request for payment; not a unique patient or paid service"
+      workforce_categories: ["EMTs and paramedics", "Medical director", "Board members", "Billing and compliance staff", "Operations managers"]
+      governance: "The board oversees mission, leadership, conflicts and finances; the medical director oversees assigned clinical matters. Government contracts add performance and record duties."
+      lifecycle:
+        - "Form: establish mission, governance and legal status"
+        - "Authorize: obtain required license, oversight and agreements"
+        - "Prepare: recruit, equip and fund the service"
+        - "Provide: respond, document and coordinate transfers"
+        - "Account: review finances, complaints, quality and community benefit"
+        - "Adapt or transfer: preserve service and records if finances or contracts change"
+      associated_technologies: ["Electronic patient care reporting", "Billing systems", "CAD connections", "Scheduling", "Donor and membership databases"]
+      interoperability: "Service agreements should address dispatch data, event numbers, mutual aid, hospital handoff and access to records after a contract ends."
+      privacy: "Clinical, billing, employee and donor data serve different purposes and should not be joined casually."
+      safety: "The board shares responsibility for resources that support vehicle, equipment, fatigue and violence-prevention programs."
+      resilience: "Reserves, partner coverage, records portability and early notice of financial strain help a community plan for change."
+      standards: ["State EMS license", "HIPAA Rules when covered", "Applicable nonprofit reporting requirements", "NEMSIS data standard"]
+      lessons:
+        - "A donation supports the organization; it does not buy a different level of emergency care."
+        - "Billing revenue and the full cost of readiness are separate."
+      limits: "Does not assess a provider, publish patient volume, advise on charges or define local clinical service."
+      layers:
+        reporting: "Residents, patients, staff and contract partners can raise concerns through proper channels."
+        coordination: "The provider connects its board, medical director, dispatch and public partners."
+        delivery: "Authorized clinicians provide service under medical oversight and local agreements."
+        documentation: "Care, claims, donations and contract results remain clearly separated."
+        learning: "Quality and financial reviews shape training, support and future agreements."
+    sources: [nhtsa-ems, cisa-ess-srma, hhs-hipaa, nemsis, applied-insight-editorial]
+    related:
+      - "PROVIDES service:ems-response-services"
+      - "PROVIDES service:ems-transport-services"
+      - "REQUIRES_CATEGORY role:paramedic"
+      - "GOVERNED_BY regulation:hipaa-privacy-rule"
+      - "MEASURED_BY measure:transport"
+      - "USES archetype:ems-base"
+      - "RELATED_TO guidance:operating-and-capital-budgets"
+    last_verified: 2026-12-23
+
+  - slug: shared-services-authority
+    name: Shared-services authority
+    category: Organization
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "A shared-services authority lets several governments support a function together, such as dispatch, training or fleet service. It turns informal cooperation into a body with defined ownership, voting, money and accountability."
+    details:
+      purpose: "Provide a service that members can sustain more fairly or consistently together than apart."
+      technical_description: "The arrangement may be a separate public body, a joint board or one government acting as host. It can own assets, hire staff or manage a contract, depending on the powers its founding documents grant."
+      alternate_terms: ["Regional authority", "Joint powers authority (in some states)", "Consortium", "Interlocal service agency"]
+      discipline_relationships: "One authority may support all five disciplines without becoming their employer or commander. Each user needs representation when a common decision changes its work."
+      organizational_context: "State enabling law sets which governments may join and what powers they can share. Tribal participation requires respect for sovereignty and a government-to-government agreement."
+      inputs: ["Legal agreement and enabling authority", "Member funding and decisions", "Service needs and common data", "Transferred or shared assets"]
+      outputs: ["Agreed shared service", "Budgets and cost allocations", "Performance, asset and decision records"]
+      units:
+        - "Member: a participating government or organization; not a person served"
+        - "Share: a member's calculated contribution; not automatically its voting power"
+        - "Service unit: a chosen billing measure; not the quality or public value of service"
+      workforce_categories: ["Executive director or host manager", "Board representatives", "Shared service personnel", "Finance and legal staff", "Member liaisons"]
+      governance: "Founding terms cover voting, officers, conflicts, new members, cost formulas, records, disputes and dissolution. Open meeting and procurement laws may apply."
+      lifecycle:
+        - "Explore: agree on the problem and compare alternatives"
+        - "Form: approve legal powers, cost and representation"
+        - "Transition: move people, assets, contracts and records carefully"
+        - "Operate: provide service and report openly to members"
+        - "Review: test fairness, results and future obligations"
+        - "Change or dissolve: distribute assets, liabilities and preserved records"
+      associated_technologies: ["Shared CAD or records systems", "Cost allocation tools", "Cloud services", "Service desk software", "Board document portals"]
+      interoperability: "A common organization can promote standard data and training, but local differences still need documented exceptions and respectful discussion."
+      privacy: "Being a member does not open all shared data. Ownership, purpose and release authority should be decided for each information type."
+      safety: "Changes to staffing, equipment or service locations should include worker and community review before savings are assumed."
+      resilience: "Concentrating service may build depth and also create a common failure. Alternate arrangements and orderly withdrawal need funding."
+      standards: ["State intergovernmental cooperation law", "Public procurement and audit rules", "Applicable grant conditions"]
+      lessons:
+        - "Savings depend on assumptions, transition cost and whether service levels stay comparable."
+        - "A clear exit agreement can make joining easier."
+      limits: "Offers no legal formation advice, membership recommendation, cost estimate or evaluation of a real authority."
+      layers:
+        reporting: "Members describe service needs, complaints and cost concerns through a common route."
+        coordination: "A representative board resolves priorities, funding and changes."
+        delivery: "Shared personnel or systems provide the function named in the agreement."
+        documentation: "Votes, allocations, assets and results remain open to appropriate review."
+        learning: "Regular comparison asks whether the arrangement still serves every member."
+    sources: [safecom, nist-csf, crs-ng911, applied-insight-editorial]
+    related:
+      - "PARTICIPATES_IN concept:coordination-activity"
+      - "USES technology:shared-cloud-services"
+      - "SUPPORTS archetype:emergency-communications-center"
+      - "COORDINATES_WITH concept:local-government"
+      - "RELATED_TO guidance:shared-services-costing"
+      - "MITIGATED_BY control:legal-and-contract-obligations"
+      - "GOVERNED_BY regulation:uniform-guidance-2-cfr-200"
+    last_verified: 2026-12-23

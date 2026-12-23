@@ -1,0 +1,22 @@
+{
+ "dataset": "openalex-emergency-services-works",
+ "edition": "2026-12-23",
+ "publisher": null,
+ "license": null,
+ "urls": [
+  "https://api.openalex.org/works"
+ ],
+ "locator": null,
+ "retrieved_at": "2026-12-23",
+ "released": null,
+ "coverage": null,
+ "raw_checksums": {},
+ "content_checksum": "57624ed83b2aa76ce786ed4d0e306aecc6ab4bcb2477349b1847467cfe71bb03",
+ "transformation_version": "1.0.0",
+ "record_count": 135,
+ "quality_notes": [
+  "Duplicate DOIs removed. Works marked as retracted by OpenAlex are excluded at retrieval.",
+  "Ranked by citation count within each fixed query; inclusion is automated and not an endorsement."
+ ],
+ "adapter": "openalex"
+}

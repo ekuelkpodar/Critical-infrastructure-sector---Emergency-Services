@@ -1,0 +1,281 @@
+{
+ "contract": "incident-journey/1.0",
+ "scenario_id": "storm-fallen-tree",
+ "version": "1.0.0",
+ "title": "A storm, a fallen tree and three reports",
+ "notice": "Fictional teaching scenario. It describes no real community, agency or person, and it cannot receive or relay a request for help. In an emergency in the United States, call 911.",
+ "baseline": [
+  {
+   "event_id": "E-01",
+   "event_type": "report_received",
+   "effective_minute": 0,
+   "recorded_minute": 0,
+   "subject": "R1",
+   "summary": "First report of a fallen tree blocking a public access area after a storm.",
+   "perspectives": {
+    "resident": "Someone notices the blockage and reports it.",
+    "coordinator": "A new report is logged. Nothing is known yet about other reports.",
+    "analyst": "One report. A report is a message received, not an incident."
+   },
+   "terms": []
+  },
+  {
+   "event_id": "E-02",
+   "event_type": "report_received",
+   "effective_minute": 2,
+   "recorded_minute": 2,
+   "subject": "R2",
+   "summary": "Second report describing what sounds like the same obstruction.",
+   "perspectives": {
+    "resident": "Another person reports it too. They do not know about the first report.",
+    "coordinator": "A second report arrives and waits for review.",
+    "analyst": "Two reports. The number of incidents is still unknown, so it is not assumed."
+   },
+   "terms": [
+    "deduplication"
+   ]
+  },
+  {
+   "event_id": "E-03",
+   "event_type": "report_received",
+   "effective_minute": 4,
+   "recorded_minute": 4,
+   "subject": "R3",
+   "summary": "Third report mentioning a tree and blocked access.",
+   "perspectives": {
+    "resident": "A third person sees a tree down and reports it.",
+    "coordinator": "A third report arrives and waits for review.",
+    "analyst": "Three reports. Nothing here says they concern three separate events."
+   },
+   "terms": [
+    "deduplication"
+   ]
+  },
+  {
+   "event_id": "E-04",
+   "event_type": "report_linked",
+   "effective_minute": 5,
+   "recorded_minute": 5,
+   "subject": "R1",
+   "summary": "A fictional reviewer opens incident I1 and links report R1.",
+   "perspectives": {
+    "resident": "The report now has an incident record behind it.",
+    "coordinator": "The reviewer opens I1 and records the link.",
+    "analyst": "First link. Incident count becomes one."
+   },
+   "terms": [
+    "event-id"
+   ],
+   "link_target": "I1"
+  },
+  {
+   "event_id": "E-05",
+   "event_type": "report_linked",
+   "effective_minute": 5,
+   "recorded_minute": 5,
+   "subject": "R2",
+   "summary": "The reviewer links report R2 to I1.",
+   "perspectives": {
+    "resident": "The second report joins the same record.",
+    "coordinator": "The reviewer judges that R2 describes I1 and records why.",
+    "analyst": "Two reports now point to one incident."
+   },
+   "terms": [
+    "deduplication"
+   ],
+   "link_target": "I1"
+  },
+  {
+   "event_id": "E-06",
+   "event_type": "report_linked",
+   "effective_minute": 6,
+   "recorded_minute": 6,
+   "subject": "R3",
+   "summary": "The reviewer links report R3 to I1.",
+   "perspectives": {
+    "resident": "The third report joins the same record.",
+    "coordinator": "The reviewer links R3 to I1 on the information available.",
+    "analyst": "Three reports, one incident. The link is a judgment and can be corrected."
+   },
+   "terms": [
+    "deduplication"
+   ],
+   "link_target": "I1"
+  },
+  {
+   "event_id": "E-07",
+   "event_type": "participation_recorded",
+   "effective_minute": 7,
+   "recorded_minute": 7,
+   "subject": "P1",
+   "summary": "Fire and rescue services are recorded as taking part in I1.",
+   "perspectives": {
+    "resident": "One service is involved.",
+    "coordinator": "One participation record for fire and rescue.",
+    "analyst": "A participation counts a discipline on an incident. It is not a second incident."
+   },
+   "terms": [
+    "event-id"
+   ],
+   "link_target": "I1",
+   "discipline": "fire-rescue"
+  },
+  {
+   "event_id": "E-08",
+   "event_type": "participation_recorded",
+   "effective_minute": 7,
+   "recorded_minute": 7,
+   "subject": "P2",
+   "summary": "Public works is recorded as taking part in I1.",
+   "perspectives": {
+    "resident": "A second service is involved.",
+    "coordinator": "One participation record for public works.",
+    "analyst": "Two participations, still one incident."
+   },
+   "terms": [
+    "event-id"
+   ],
+   "link_target": "I1",
+   "discipline": "public-works"
+  },
+  {
+   "event_id": "E-09",
+   "event_type": "task_created",
+   "effective_minute": 8,
+   "recorded_minute": 8,
+   "subject": "W1",
+   "summary": "A single public works task is created to restore access.",
+   "perspectives": {
+    "resident": "Work to restore access is on the books.",
+    "coordinator": "Task W1 is created and assigned to public works.",
+    "analyst": "The task clock starts at minute 8, when the record was created."
+   },
+   "terms": [
+    "event-id"
+   ],
+   "link_target": "I1",
+   "discipline": "public-works"
+  },
+  {
+   "event_id": "E-10",
+   "event_type": "task_completed",
+   "effective_minute": 38,
+   "recorded_minute": 38,
+   "subject": "W1",
+   "summary": "Task W1 is recorded as complete.",
+   "perspectives": {
+    "resident": "Access is restored.",
+    "coordinator": "W1 is marked complete.",
+    "analyst": "38 minus 8 is 30 task minutes."
+   },
+   "terms": [],
+   "discipline": "public-works"
+  },
+  {
+   "event_id": "E-11",
+   "event_type": "incident_closed",
+   "effective_minute": 45,
+   "recorded_minute": 45,
+   "subject": "I1",
+   "summary": "Administrative closure of I1 after the record is checked.",
+   "perspectives": {
+    "resident": "Nothing visible changes. The paperwork is finished.",
+    "coordinator": "The record is checked and closed.",
+    "analyst": "45 minutes from first report to administrative closure. This is a record span."
+   },
+   "terms": [
+    "records-retention-term"
+   ]
+  }
+ ],
+ "branches": {
+  "baseline": {
+   "label": "Baseline",
+   "explanation": "Three reports describe one obstruction. A reviewer links all three to one incident."
+  },
+  "replay-r2": {
+   "label": "Replay report R2 unchanged",
+   "explanation": "The same record for R2 arrives a second time. It has the same ID and the same content, so it is acknowledged and every count stays fixed.",
+   "append": [
+    {
+     "repeat": "E-02"
+    }
+   ],
+   "insert_after": "E-06"
+  },
+  "correct-r3": {
+   "label": "Correct report R3",
+   "explanation": "A later review finds that R3 described a different tree. A new link supersedes the old one and opens I2. The earlier link stays in the ledger.",
+   "append": [
+    {
+     "event_id": "E-12",
+     "event_type": "report_linked",
+     "effective_minute": 6,
+     "recorded_minute": 60,
+     "subject": "R3",
+     "summary": "Correction: R3 described a different obstruction. A superseding link moves it to a new incident, I2.",
+     "perspectives": {
+      "resident": "The third person had seen a different tree.",
+      "coordinator": "The reviewer appends a correction. I2 is open and has no work or closure recorded yet.",
+      "analyst": "Three reports, two incidents. I2 has no closure time, so its duration is unknown, not zero."
+     },
+     "terms": [
+      "supersession"
+     ],
+     "link_target": "I2",
+     "status": "correction",
+     "supersedes": "E-06"
+    }
+   ]
+  },
+  "out-of-order": {
+   "label": "Records arrive out of order",
+   "explanation": "The same eleven records arrive in a different order. State is computed from effective time, so the final counts match the baseline.",
+   "order": [
+    "E-01",
+    "E-04",
+    "E-03",
+    "E-02",
+    "E-06",
+    "E-05",
+    "E-08",
+    "E-09",
+    "E-07",
+    "E-10",
+    "E-11"
+   ]
+  },
+  "conflicting-id": {
+   "label": "Conflicting duplicate ID",
+   "explanation": "A record arrives that reuses ID E-02 with different content. It is rejected and the first record stands.",
+   "append": [
+    {
+     "repeat": "E-02",
+     "change": {
+      "effective_minute": 9,
+      "recorded_minute": 9,
+      "summary": "A different message that reuses an existing ID."
+     }
+    }
+   ],
+   "insert_after": "E-09"
+  },
+  "invalid-transition": {
+   "label": "Invalid state change",
+   "explanation": "A record claims to complete a task that was never created. It is kept in the intake log and rejected, and the counts do not change.",
+   "append": [
+    {
+     "event_id": "E-13",
+     "event_type": "task_completed",
+     "effective_minute": 40,
+     "recorded_minute": 40,
+     "subject": "W9",
+     "summary": "Completion for a task that does not exist.",
+     "perspectives": {},
+     "terms": []
+    }
+   ],
+   "insert_after": "E-10"
+  }
+ }
+}

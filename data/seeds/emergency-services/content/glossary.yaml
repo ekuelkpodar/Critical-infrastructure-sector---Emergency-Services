@@ -1,0 +1,1422 @@
+table: glossary_terms
+sources:
+  - slug: asprtracie-esar-vhp
+    name: ESAR-VHP resource record
+    publisher: U.S. Department of Health and Human Services, ASPR TRACIE
+    url: https://asprtracie.hhs.gov/technical-resources/resource/8105/emncy-system-for-advance-registration-of-volunteer-health-professionals-esar-vhp
+    license: U.S. Government work
+    access_method: web
+    notes: Description of state-based volunteer health professional registries.
+  - slug: census-aspep-about
+    name: About the Annual Survey of Public Employment & Payroll
+    publisher: U.S. Census Bureau
+    url: https://www.census.gov/programs-surveys/apes/about.html
+    license: U.S. Government work
+    access_method: web
+    notes: Census and sample years, reference month and function categories.
+  - slug: cfr-2-200-1
+    name: 2 CFR 200.1, Definitions
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/2/200.1
+    license: Government text; publisher terms apply to the site
+    access_method: web
+    notes: Federal regulation text as republished by LII; check the official eCFR for current wording.
+  - slug: cfr-28-20-3
+    name: 28 CFR 20.3, Definitions
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/28/20.3
+    license: Government text; publisher terms apply to the site
+    access_method: web
+    notes: Criminal history record information definitions. Federal regulation text as republished by LII; check
+      the official eCFR for current wording.
+  - slug: cfr-45-160-103
+    name: 45 CFR 160.103, Definitions
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/45/160.103
+    license: Government text; publisher terms apply to the site
+    access_method: web
+    notes: HIPAA definitions, including protected health information. Federal regulation text as republished by
+      LII; check the official eCFR for current wording.
+  - slug: cfr-47-9-3
+    name: 47 CFR 9.3, Definitions
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/47/9.3
+    license: Government text; publisher terms apply to the site
+    access_method: web
+    notes: Federal Communications Commission 911 definitions. Federal regulation text as republished by LII; check
+      the official eCFR for current wording.
+  - slug: csrc-backup
+    name: Backup, CSRC glossary
+    publisher: National Institute of Standards and Technology
+    url: https://csrc.nist.gov/glossary/term/backup
+    license: U.S. Government work
+    access_method: web
+    notes: Definition with source publications.
+  - slug: csrc-least-privilege
+    name: Least privilege, CSRC glossary
+    publisher: National Institute of Standards and Technology
+    url: https://csrc.nist.gov/glossary/term/least_privilege
+    license: U.S. Government work
+    access_method: web
+    notes: Definition with source publications.
+  - slug: csrc-mfa
+    name: Multi-factor authentication, CSRC glossary
+    publisher: National Institute of Standards and Technology
+    url: https://csrc.nist.gov/glossary/term/multi_factor_authentication
+    license: U.S. Government work
+    access_method: web
+    notes: Definition with source publications.
+  - slug: csrc-rpo
+    name: Recovery Point Objective, CSRC glossary
+    publisher: National Institute of Standards and Technology
+    url: https://csrc.nist.gov/glossary/term/recovery_point_objective
+    license: U.S. Government work
+    access_method: web
+    notes: Definition with source publications.
+  - slug: csrc-rto
+    name: Recovery Time Objective, CSRC glossary
+    publisher: National Institute of Standards and Technology
+    url: https://csrc.nist.gov/glossary/term/recovery_time_objective
+    license: U.S. Government work
+    access_method: web
+    notes: Definition with source publications.
+  - slug: digital-gov-plain-language
+    name: Plain language guide series
+    publisher: U.S. General Services Administration, Digital.gov
+    url: https://digital.gov/guides/plain-language
+    license: U.S. Government work
+    access_method: web
+    notes: Plain language principles and testing.
+  - slug: fema-continuity
+    name: Continuity Resource Toolkit
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/national-preparedness/continuity
+    license: U.S. Government work
+    access_method: web
+    notes: Continuity concepts, planning resources and training.
+  - slug: fema-debris-monitoring
+    name: Public Assistance Debris Monitoring Guide
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/sites/default/files/documents/fema_debris-monitoring-guide_sop_3-01-2021.pdf
+    license: U.S. Government work
+    access_method: pdf
+    notes: March 2021 edition. Check FEMA for later guidance before relying on it.
+  - slug: fema-how-declared
+    name: How a Disaster Gets Declared
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/disaster/how-declared
+    license: U.S. Government work
+    access_method: web
+    notes: Emergency and major disaster declarations, who requests them and assistance types.
+  - slug: fema-hseep
+    name: Homeland Security Exercise and Evaluation Program
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/national-preparedness/exercises/hseep
+    license: U.S. Government work
+    access_method: web
+    notes: Exercise program management, design, conduct, evaluation and improvement planning.
+  - slug: fema-individual-assistance
+    name: Individual Assistance
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/assistance/individual
+    license: U.S. Government work
+    access_method: web
+    notes: Assistance to people and households after a declared disaster.
+  - slug: fema-mitigation-framework
+    name: National Mitigation Framework
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/national-preparedness/frameworks/mitigation
+    license: U.S. Government work
+    access_method: web
+    notes: Mitigation roles and concepts.
+  - slug: fema-ndrf
+    name: National Disaster Recovery Framework
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/national-preparedness/frameworks/recovery
+    license: U.S. Government work
+    access_method: web
+    notes: Recovery coordination concepts.
+  - slug: fema-nims-components
+    name: 'NIMS Components: Guidance and Tools'
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/nims/components
+    license: U.S. Government work
+    access_method: web
+    notes: Incident Command System, emergency operations centers and resource typing.
+  - slug: fema-nrf
+    name: National Response Framework
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/national-preparedness/frameworks/response
+    license: U.S. Government work
+    access_method: web
+    notes: Federal response structures, Emergency Support Functions and community lifelines.
+  - slug: fema-pa-program
+    name: Assistance for Governments and Private Non-Profits (Public Assistance)
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/assistance/public
+    license: U.S. Government work
+    access_method: web
+    notes: Program overview, applicants and types of work.
+  - slug: fema-planning-frameworks
+    name: National Planning Frameworks
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/national-preparedness/frameworks
+    license: U.S. Government work
+    access_method: web
+    notes: One framework for each of the five preparedness mission areas.
+  - slug: foia-gov-faq
+    name: 'Freedom of Information Act: Frequently Asked Questions'
+    publisher: U.S. Department of Justice
+    url: https://www.foia.gov/faq.html
+    license: U.S. Government work
+    access_method: web
+    notes: Federal FOIA. State and local agencies follow state public records laws.
+  - slug: nara-scheduling
+    name: Guide to the Inventory, Scheduling, and Disposition of Federal Records
+    publisher: National Archives and Records Administration
+    url: https://www.archives.gov/records-mgmt/scheduling
+    license: U.S. Government work
+    access_method: web
+    notes: Federal records practice, useful as a reference model for other governments.
+  - slug: nemsis-about
+    name: What is NEMSIS
+    publisher: NEMSIS Technical Assistance Center
+    url: https://nemsis.org/what-is-nemsis/
+    license: Public page; cite NEMSIS TAC
+    access_method: web
+    notes: Purpose of the EMS data standard and national database.
+  - slug: niosh-fatigue
+    name: About Fatigue and Work
+    publisher: National Institute for Occupational Safety and Health
+    url: https://www.cdc.gov/niosh/fatigue/about/index.html
+    license: U.S. Government work
+    access_method: web
+    notes: Sources and effects of workplace fatigue and shared responsibility for managing it.
+  - slug: nist-percentiles
+    name: Engineering Statistics Handbook, Percentiles
+    publisher: National Institute of Standards and Technology
+    url: https://www.itl.nist.gov/div898/handbook/prc/section2/prc262.htm
+    license: U.S. Government work
+    access_method: web
+    notes: Definition and calculation of percentiles.
+  - slug: nvfc-resources
+    name: Portal Resources
+    publisher: National Volunteer Fire Council
+    url: https://www.nvfc.org/portal-resources/
+    license: Publisher terms
+    access_method: web
+    notes: Recruitment, retention, survey and family support resources.
+  - slug: usfa-health-safety
+    name: Emergency Responder Health, Safety and Wellness
+    publisher: U.S. Fire Administration
+    url: https://www.usfa.fema.gov/a-z/health-safety-wellness/
+    license: U.S. Government work
+    access_method: web
+    notes: Responder safety program and behavioral health resources.
+  - slug: w3c-wai-images
+    name: Images Tutorial
+    publisher: W3C Web Accessibility Initiative
+    url: https://www.w3.org/WAI/tutorials/images/
+    license: W3C document license
+    access_method: web
+    notes: How to write text alternatives for images.
+items:
+  - slug: psap
+    name: Public safety answering point (PSAP)
+    category: 911 and communications
+    summary: A place designated to receive 911 calls and route them to emergency services personnel.
+    details:
+      also_known_as:
+        - 911 center
+      context: FCC rules use this term, and many newer documents say emergency communications center instead.
+    sources:
+      - applied-insight-editorial
+      - cfr-47-9-3
+    related:
+      - RELATED_TO archetype:emergency-communications-center
+      - RELATED_TO service:911-call-taking
+    last_verified: 2026-12-23
+  - slug: ecc
+    name: Emergency communications center (ECC)
+    category: 911 and communications
+    summary: A center that takes requests for emergency help and often dispatches responders and shares information
+      with them.
+    details:
+      also_known_as:
+        - 911 center
+        - Dispatch center
+      context: Some laws give ECC a specific meaning, so check whether a source treats it as the same as a PSAP.
+    sources:
+      - applied-insight-editorial
+      - fcc-ng911-order
+    related:
+      - RELATED_TO archetype:emergency-communications-center
+    last_verified: 2026-12-23
+  - slug: telecommunicator
+    name: Telecommunicator
+    category: 911 and communications
+    summary: A person who answers 911 or other emergency calls, dispatches responders, or does both.
+    details:
+      also_known_as:
+        - Call taker
+        - Dispatcher
+        - 911 professional
+      context: Job titles and training rules vary by state and agency.
+    sources:
+      - applied-insight-editorial
+      - fcc-ng911-order
+    related:
+      - RELATED_TO role:emergency-call-taker
+      - RELATED_TO role:emergency-dispatcher
+    last_verified: 2026-12-23
+  - slug: cad
+    name: Computer-aided dispatch (CAD)
+    category: 911 and communications
+    summary: Software that helps a center record requests, track units and keep a time-stamped history of events.
+    details:
+      also_known_as:
+        - Dispatch system
+      context: A CAD event is an early working record and is not the same as a final incident report.
+    sources:
+      - applied-insight-editorial
+      - cisa-ess-landscape
+    related:
+      - RELATED_TO technology:computer-aided-dispatch
+      - RELATED_TO concept:dispatch-event-record
+    last_verified: 2026-12-23
+  - slug: ng911
+    name: Next Generation 911 (NG911)
+    category: 911 and communications
+    summary: An internet protocol-based 911 system designed to carry voice, text, data and other media and to route
+      them more flexibly than older telephone networks.
+    details:
+      also_known_as:
+        - NG9-1-1
+      context: Moving to NG911 involves funding, governance and training as well as technology, and progress differs
+        by state.
+    sources:
+      - applied-insight-editorial
+      - fcc-ng911-order
+      - crs-ng911
+    related:
+      - RELATED_TO technology:next-generation-911
+      - RELATED_TO regulation:ng911-fcc-order
+    last_verified: 2026-12-23
+  - slug: e911
+    name: Enhanced 911 (E911)
+    category: 911 and communications
+    summary: A 911 service that sends the center a callback number and location information along with the call.
+    details:
+      also_known_as:
+        - E9-1-1
+      context: E911 came before Next Generation 911, and the two can operate side by side during a transition.
+    sources:
+      - applied-insight-editorial
+      - cfr-47-9-3
+      - crs-ng911
+    related:
+      - RELATED_TO capability:911-emergency-communications
+    last_verified: 2026-12-23
+  - slug: gis
+    name: Geographic information system (GIS)
+    category: 911 and communications
+    summary: Software and data used to store, study and display information tied to places.
+    details:
+      also_known_as:
+        - Mapping system
+      context: Emergency services use GIS for planning, address data and maps, and each layer needs an owner and
+        an update date.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO technology:geographic-information-systems
+    last_verified: 2026-12-23
+  - slug: interoperability
+    name: Interoperability
+    category: 911 and communications
+    summary: The ability of people in different organizations to share voice or data when needed and authorized.
+    details:
+      also_known_as: []
+      context: SAFECOM guidance treats governance, procedures, training and use as part of interoperability along
+        with technology.
+    sources:
+      - applied-insight-editorial
+      - safecom
+    related:
+      - RELATED_TO capability:interoperability
+      - RELATED_TO technology:radio-interoperability
+    last_verified: 2026-12-23
+  - slug: talkgroup
+    name: Talkgroup
+    category: 911 and communications
+    summary: A named group of users on a shared radio system who can speak with one another as if on their own channel.
+    details:
+      also_known_as: []
+      context: Talkgroups are an organizational tool, and agencies agree in advance who may use shared ones.
+    sources:
+      - applied-insight-editorial
+      - safecom
+    related:
+      - RELATED_TO technology:radio-interoperability
+    last_verified: 2026-12-23
+  - slug: nims
+    name: National Incident Management System (NIMS)
+    category: Incident management
+    summary: A shared national approach, published by FEMA, for managing incidents, resources and information across
+      organizations.
+    details:
+      also_known_as: []
+      context: NIMS gives common terms and structures, and adopting it is a condition of federal preparedness grants.
+    sources:
+      - applied-insight-editorial
+      - fema-nims
+    related:
+      - RELATED_TO regulation:nims-doctrine
+      - RELATED_TO course:nims-ics-concepts
+    last_verified: 2026-12-23
+  - slug: ics
+    name: Incident Command System (ICS)
+    category: Incident management
+    summary: A standard way to organize people, facilities, equipment and communications at an incident under defined
+      functions.
+    details:
+      also_known_as: []
+      context: ICS is one part of NIMS and can be used for planned events as well as emergencies.
+    sources:
+      - applied-insight-editorial
+      - fema-nims-components
+    related:
+      - RELATED_TO course:nims-ics-concepts
+      - RELATED_TO regulation:ics-forms-guidance
+    last_verified: 2026-12-23
+  - slug: eoc
+    name: Emergency operations center (EOC)
+    category: Incident management
+    summary: A place, physical or virtual, where organizations coordinate information and resources to support an
+      incident.
+    details:
+      also_known_as: []
+      context: An EOC usually supports and coordinates, while command stays with those responsible at the incident.
+    sources:
+      - applied-insight-editorial
+      - fema-nims-components
+    related:
+      - RELATED_TO archetype:emergency-operations-center
+      - RELATED_TO service:eoc-coordination
+    last_verified: 2026-12-23
+  - slug: incident-commander
+    name: Incident commander
+    category: Incident management
+    summary: The person with overall responsibility for managing activity at an incident scene.
+    details:
+      also_known_as:
+        - IC
+      context: The role comes from the authority having jurisdiction and can pass from one qualified person to another.
+    sources:
+      - applied-insight-editorial
+      - fema-nims
+    related: []
+    last_verified: 2026-12-23
+  - slug: unified-command
+    name: Unified command
+    category: Incident management
+    summary: An arrangement in which organizations that share responsibility for an incident set joint objectives
+      without giving up their own authority.
+    details:
+      also_known_as: []
+      context: It is often used when several jurisdictions or disciplines each have legal responsibility.
+    sources:
+      - applied-insight-editorial
+      - fema-nims
+    related:
+      - RELATED_TO capability:interoperability
+    last_verified: 2026-12-23
+  - slug: mutual-aid-agreement
+    name: Mutual aid agreement
+    category: Incident management
+    summary: A written arrangement under which organizations agree to share people, equipment or services on request.
+    details:
+      also_known_as:
+        - Mutual aid compact
+        - Assistance agreement
+      context: Good agreements settle cost, liability, credentials and how a request is made before help is needed.
+    sources:
+      - applied-insight-editorial
+      - fema-nims
+    related:
+      - RELATED_TO capability:mutual-aid
+      - RELATED_TO service:mutual-aid-coordination
+    last_verified: 2026-12-23
+  - slug: emac-term
+    name: Emergency Management Assistance Compact (EMAC)
+    category: Incident management
+    summary: A compact among states, territories and the District of Columbia for sharing resources across state
+      lines during a governor-declared emergency.
+    details:
+      also_known_as: []
+      context: EMAC is an agreement among states and is separate from federal assistance and from local mutual aid.
+    sources:
+      - applied-insight-editorial
+      - emac-site
+    related:
+      - RELATED_TO regulation:emac
+      - RELATED_TO org:emac-nema
+    last_verified: 2026-12-23
+  - slug: esf
+    name: Emergency Support Function (ESF)
+    category: Incident management
+    summary: One of 15 groupings used to coordinate federal agency support during a response, such as transportation
+      or public health.
+    details:
+      also_known_as: []
+      context: States and localities often use a similar structure, though their numbering and lead agencies can
+        differ.
+    sources:
+      - applied-insight-editorial
+      - fema-nrf
+    related:
+      - RELATED_TO service:eoc-coordination
+    last_verified: 2026-12-23
+  - slug: esar-vhp
+    name: Emergency System for Advance Registration of Volunteer Health Professionals (ESAR-VHP)
+    category: Incident management
+    summary: A network of state-based registries that check the identity and credentials of volunteer health professionals
+      before an emergency.
+    details:
+      also_known_as: []
+      context: States run their own registries, and liability protection for volunteers varies by state.
+    sources:
+      - applied-insight-editorial
+      - asprtracie-esar-vhp
+    related:
+      - RELATED_TO capability:volunteer-management
+      - RELATED_TO guidance:volunteer-program-administration
+    last_verified: 2026-12-23
+  - slug: activation
+    name: Activation
+    category: Incident management
+    summary: The start of a defined role, facility or unit. An EMS activation means a unit was asked to respond,
+      while an EOC activation means the center began operating.
+    details:
+      also_known_as: []
+      context: Because the word has several uses, always say what was activated.
+    sources:
+      - applied-insight-editorial
+      - nemsis-about
+      - fema-nims-components
+    related:
+      - RELATED_TO measure:ems-activation
+    last_verified: 2026-12-23
+  - slug: mitigation
+    name: Mitigation
+    category: Preparedness and learning
+    summary: Action taken to reduce the harm that future hazards may cause.
+    details:
+      also_known_as:
+        - Hazard mitigation
+      context: Examples include updated building codes, elevated structures and land-use planning, often funded
+        separately from response.
+    sources:
+      - applied-insight-editorial
+      - fema-mitigation-framework
+    related:
+      - RELATED_TO discipline:emergency-management
+    last_verified: 2026-12-23
+  - slug: preparedness
+    name: Preparedness
+    category: Preparedness and learning
+    summary: Planning, organizing, training, equipping and exercising so that people and organizations can act when
+      needed.
+    details:
+      also_known_as: []
+      context: Preparedness is ongoing work, and counts of plans or courses do not prove it.
+    sources:
+      - applied-insight-editorial
+      - fema-planning-frameworks
+    related:
+      - RELATED_TO guidance:preparedness-planning
+    last_verified: 2026-12-23
+  - slug: response-term
+    name: Response
+    category: Preparedness and learning
+    summary: Actions taken during and shortly after an incident to protect life, property, the environment and basic
+      needs.
+    details:
+      also_known_as: []
+      context: As a counting term, a response can also mean one unit assigned to an incident, so check which meaning
+        applies.
+    sources:
+      - applied-insight-editorial
+      - fema-nrf
+    related:
+      - RELATED_TO measure:response
+    last_verified: 2026-12-23
+  - slug: recovery-term
+    name: Recovery
+    category: Preparedness and learning
+    summary: The work of restoring and improving the systems, services and lives affected by an incident.
+    details:
+      also_known_as: []
+      context: Recovery often begins while response is under way and can continue for years.
+    sources:
+      - applied-insight-editorial
+      - fema-ndrf
+    related:
+      - RELATED_TO capability:disaster-recovery
+      - RELATED_TO guidance:recovery-coordination
+    last_verified: 2026-12-23
+  - slug: after-action-review
+    name: After-action review
+    category: Preparedness and learning
+    summary: A structured discussion after an incident or exercise about what was expected, what happened and what
+      to change.
+    details:
+      also_known_as:
+        - AAR
+        - Debrief
+      context: The review is the discussion, and the after-action report is the written result.
+    sources:
+      - applied-insight-editorial
+      - fema-hseep
+    related:
+      - RELATED_TO concept:after-action-report
+      - RELATED_TO course:after-action-learning
+    last_verified: 2026-12-23
+  - slug: corrective-action
+    name: Corrective action
+    category: Preparedness and learning
+    summary: A specific change, with an owner and due date, meant to fix a problem found in a review, audit or test.
+    details:
+      also_known_as:
+        - Improvement action
+      context: An action is complete only when someone has checked evidence of the change.
+    sources:
+      - applied-insight-editorial
+      - fema-hseep
+    related:
+      - RELATED_TO control:after-action-corrective-actions
+      - RELATED_TO control:improvement-tracking
+    last_verified: 2026-12-23
+  - slug: hseep
+    name: Homeland Security Exercise and Evaluation Program (HSEEP)
+    category: Preparedness and learning
+    summary: A federal method for planning, running and evaluating exercises and for tracking the improvements that
+      follow.
+    details:
+      also_known_as: []
+      context: It gives organizations a common approach, and grant terms may ask for its use.
+    sources:
+      - applied-insight-editorial
+      - fema-hseep
+    related:
+      - RELATED_TO guidance:exercise-design
+      - RELATED_TO control:exercise-program
+    last_verified: 2026-12-23
+  - slug: epcr
+    name: Electronic patient care report (ePCR)
+    category: EMS and health data
+    summary: The digital record that EMS personnel complete about one patient and the care provided.
+    details:
+      also_known_as:
+        - ePCR
+        - EMS chart
+      context: It is a confidential health record, so the Atlas discusses only its purpose and governance.
+    sources:
+      - applied-insight-editorial
+      - nemsis-about
+    related:
+      - RELATED_TO technology:electronic-patient-care-reporting
+      - RELATED_TO regulation:hipaa-privacy-rule
+    last_verified: 2026-12-23
+  - slug: nemsis-term
+    name: National Emergency Medical Services Information System (NEMSIS)
+    category: EMS and health data
+    summary: The national standard and database for EMS activation data submitted through states and territories.
+    details:
+      also_known_as: []
+      context: Its totals count activation records from participating agencies and not individual patients.
+    sources:
+      - applied-insight-editorial
+      - nemsis-about
+      - nemsis
+    related:
+      - RELATED_TO org:nemsis-tac
+      - RELATED_TO measure:ems-activation
+    last_verified: 2026-12-23
+  - slug: transport-term
+    name: Transport
+    category: EMS and health data
+    summary: The movement of one patient by an EMS unit to a hospital or another destination.
+    details:
+      also_known_as:
+        - Patient transport
+      context: Not every activation leads to a transport, and a transport is not a hospital admission.
+    sources:
+      - applied-insight-editorial
+      - nemsis-about
+    related:
+      - RELATED_TO measure:transport
+      - RELATED_TO service:ems-transport-services
+    last_verified: 2026-12-23
+  - slug: patient-encounter-term
+    name: Patient encounter
+    category: EMS and health data
+    summary: Contact between EMS personnel and one patient during one activation.
+    details:
+      also_known_as:
+        - Patient contact
+      context: The same person can have more than one encounter, so encounters are not a count of unique people.
+    sources:
+      - applied-insight-editorial
+      - nemsis-about
+    related:
+      - RELATED_TO measure:patient-encounter
+    last_verified: 2026-12-23
+  - slug: career-staff
+    name: Career staff
+    category: Workforce
+    summary: People who are paid employees of an emergency service, whether full time or part time.
+    details:
+      also_known_as:
+        - Paid staff
+      context: The term describes how people are employed and says nothing about skill or commitment.
+    sources:
+      - applied-insight-editorial
+      - usfa-statistics
+    related:
+      - RELATED_TO concept:career-agency
+    last_verified: 2026-12-23
+  - slug: volunteer-staff
+    name: Volunteer staff
+    category: Workforce
+    summary: People who serve an emergency service without a regular wage, although some receive expenses or stipends.
+    details:
+      also_known_as:
+        - Volunteers
+      context: Payroll-based statistics leave most volunteers out.
+    sources:
+      - applied-insight-editorial
+      - nvfc-resources
+    related:
+      - RELATED_TO measure:volunteer
+      - RELATED_TO capability:volunteer-management
+    last_verified: 2026-12-23
+  - slug: combination-department
+    name: Combination department
+    category: Workforce
+    summary: A department that uses both paid and volunteer personnel.
+    details:
+      also_known_as: []
+      context: National statistics often divide these into mostly career and mostly volunteer departments.
+    sources:
+      - applied-insight-editorial
+      - usfa-statistics
+    related:
+      - RELATED_TO concept:combination-department
+    last_verified: 2026-12-23
+  - slug: fte-term
+    name: Full-time equivalent (FTE)
+    category: Workforce
+    summary: A figure that converts part-time work into the equivalent number of full-time positions.
+    details:
+      also_known_as: []
+      context: Formulas differ by source, so two FTE figures may not be comparable.
+    sources:
+      - applied-insight-editorial
+      - bjs-csllea
+      - census-aspep-about
+    related:
+      - RELATED_TO measure:full-time-equivalent
+    last_verified: 2026-12-23
+  - slug: peer-support
+    name: Peer support
+    category: Workforce
+    summary: Help offered by trained colleagues who understand the work and can listen or point someone toward other
+      services.
+    details:
+      also_known_as: []
+      context: It adds to professional care and does not replace it, and confidentiality rules should be explained
+        first.
+    sources:
+      - applied-insight-editorial
+      - usfa-health-safety
+    related:
+      - RELATED_TO guidance:mental-health-support-programs
+      - RELATED_TO capability:responder-wellbeing
+    last_verified: 2026-12-23
+  - slug: fatigue-term
+    name: Fatigue
+    category: Workforce
+    summary: Reduced ability to work safely or think clearly because of too little rest, long hours, night work
+      or demanding conditions.
+    details:
+      also_known_as: []
+      context: NIOSH treats it as a workplace risk that employers and workers should manage together.
+    sources:
+      - applied-insight-editorial
+      - niosh-fatigue
+    related:
+      - RELATED_TO guidance:fatigue-management-principles
+    last_verified: 2026-12-23
+  - slug: nfirs-term
+    name: National Fire Incident Reporting System (NFIRS)
+    category: Data and statistics
+    summary: The national fire incident reporting system used from 1975 until its replacement by NERIS.
+    details:
+      also_known_as: []
+      context: Incidents from 2026 onward are not reported in NFIRS.
+    sources:
+      - applied-insight-editorial
+      - usfa-nfirs-sunset
+    related:
+      - RELATED_TO guidance:nfirs-to-neris-transition
+      - RELATED_TO course:fire-reporting-transition
+    last_verified: 2026-12-23
+  - slug: neris-term
+    name: National Emergency Response Information System (NERIS)
+    category: Data and statistics
+    summary: The U.S. Fire Administration's current system for fire-based, all-hazards incident reporting.
+    details:
+      also_known_as: []
+      context: Its definitions differ from NFIRS, so a trend across the change needs an explanation.
+    sources:
+      - applied-insight-editorial
+      - usfa-neris
+      - usfa-nfirs-sunset
+    related:
+      - RELATED_TO guidance:nfirs-to-neris-transition
+      - RELATED_TO org:usfa
+    last_verified: 2026-12-23
+  - slug: estimate
+    name: Estimate
+    category: Data and statistics
+    summary: A value calculated from partial information, such as a sample, instead of a full count.
+    details:
+      also_known_as: []
+      context: An estimate should come with its method and, where available, a measure of uncertainty.
+    sources:
+      - applied-insight-editorial
+      - usfa-statistics
+    related:
+      - RELATED_TO course:geographic-coverage
+    last_verified: 2026-12-23
+  - slug: census-survey
+    name: Census and survey
+    category: Data and statistics
+    summary: A census tries to collect data from every member of a group. A survey collects data from a sample and
+      may use it to estimate the whole.
+    details:
+      also_known_as: []
+      context: The Census Bureau's public employment program runs a full census every five years and a sample survey
+        in the years between.
+    sources:
+      - applied-insight-editorial
+      - census-aspep-about
+    related:
+      - RELATED_TO org:census-bureau
+    last_verified: 2026-12-23
+  - slug: coverage-term
+    name: Coverage
+    category: Data and statistics
+    summary: The share of the relevant agencies, places or periods that a data set includes.
+    details:
+      also_known_as:
+        - Reporting coverage
+      context: A rise in reports can come from better coverage with no change in the number of events.
+    sources:
+      - applied-insight-editorial
+      - nemsis
+    related:
+      - RELATED_TO guidance:reporting-coverage
+      - RELATED_TO course:geographic-coverage
+    last_verified: 2026-12-23
+  - slug: suppression-term
+    name: Suppression (data)
+    category: Data and statistics
+    summary: Withholding a value from publication to protect privacy or because it is unreliable.
+    details:
+      also_known_as:
+        - Withheld value
+      context: A suppressed value is not zero, and in fire service writing suppression can also mean putting out
+        a fire.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO control:data-minimization
+    last_verified: 2026-12-23
+  - slug: denominator
+    name: Denominator
+    category: Data and statistics
+    summary: The bottom number of a rate or share, such as the population in incidents per 1,000 residents.
+    details:
+      also_known_as:
+        - Base
+      context: It must match the top number in place, period and meaning.
+    sources:
+      - applied-insight-editorial
+      - census-popest
+    related: []
+    last_verified: 2026-12-23
+  - slug: percentile
+    name: Percentile
+    category: Data and statistics
+    summary: The value below which a given percentage of results fall. The 90th percentile is the value that about
+      90 percent of results do not exceed.
+    details:
+      also_known_as: []
+      context: Percentiles from different groups cannot be averaged, because the underlying records are needed.
+    sources:
+      - applied-insight-editorial
+      - nist-percentiles
+    related:
+      - RELATED_TO course:queue-models
+    last_verified: 2026-12-23
+  - slug: crosswalk
+    name: Crosswalk
+    category: Data and statistics
+    summary: A table that shows how categories in one system relate to categories in another.
+    details:
+      also_known_as:
+        - Mapping table
+      context: Some categories have no exact match, so a crosswalk should record gaps, version and date.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO guidance:nfirs-to-neris-transition
+    last_verified: 2026-12-23
+  - slug: deduplication
+    name: Deduplication
+    category: Data and statistics
+    summary: Finding records that describe the same thing and linking or merging them so that it is counted once.
+    details:
+      also_known_as:
+        - Duplicate resolution
+      context: The originals should be kept so that a mistaken match can be undone.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO course:incident-deduplication
+      - RELATED_TO guidance:report-to-incident-linking
+    last_verified: 2026-12-23
+  - slug: supersession
+    name: Supersession
+    category: Data and statistics
+    summary: The replacement of an earlier record, release or document by a newer one.
+    details:
+      also_known_as:
+        - Replacement
+        - Revision
+      context: Keeping the older version marked as superseded lets readers trace what changed.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO control:policy-lifecycle
+    last_verified: 2026-12-23
+  - slug: reach-term
+    name: Reach
+    category: Data and statistics
+    summary: An estimate of how many people a message or service could have contacted.
+    details:
+      also_known_as:
+        - Audience reach
+      context: Reach does not show that people received, understood or acted on a message.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO capability:accessible-public-information
+    last_verified: 2026-12-23
+  - slug: declaration-term
+    name: Disaster declaration
+    category: Disaster assistance and funding
+    summary: A formal decision that an emergency or major disaster exists, which can open access to specific powers
+      or assistance.
+    details:
+      also_known_as:
+        - Emergency declaration
+        - Major disaster declaration
+      context: Local, state, Tribal and presidential declarations have different legal effects.
+    sources:
+      - applied-insight-editorial
+      - fema-how-declared
+    related:
+      - RELATED_TO measure:declaration
+      - RELATED_TO regulation:stafford-act
+    last_verified: 2026-12-23
+  - slug: public-assistance
+    name: Public Assistance (PA)
+    category: Disaster assistance and funding
+    summary: FEMA grants to governments and certain nonprofits for work such as debris removal, protective measures
+      and repair of public facilities after a declaration.
+    details:
+      also_known_as:
+        - PA
+      context: It supports organizations, while Individual Assistance supports people and households.
+    sources:
+      - applied-insight-editorial
+      - fema-pa-program
+    related:
+      - RELATED_TO concept:public-assistance-program
+      - RELATED_TO regulation:public-assistance-policy-guide
+    last_verified: 2026-12-23
+  - slug: individual-assistance
+    name: Individual Assistance (IA)
+    category: Disaster assistance and funding
+    summary: FEMA help for eligible people and households with disaster-related needs that insurance and other sources
+      do not cover.
+    details:
+      also_known_as:
+        - IA
+      context: It is meant to meet basic needs and does not replace insurance.
+    sources:
+      - applied-insight-editorial
+      - fema-individual-assistance
+    related:
+      - RELATED_TO service:disaster-assistance-services
+    last_verified: 2026-12-23
+  - slug: obligation-term
+    name: Obligation
+    category: Disaster assistance and funding
+    summary: A legal commitment to pay money, such as a signed award or contract.
+    details:
+      also_known_as:
+        - Financial obligation
+      context: Money can be obligated long before it is paid.
+    sources:
+      - applied-insight-editorial
+      - cfr-2-200-1
+    related:
+      - RELATED_TO measure:obligation
+    last_verified: 2026-12-23
+  - slug: outlay-term
+    name: Outlay
+    category: Disaster assistance and funding
+    summary: A payment that has actually been made.
+    details:
+      also_known_as:
+        - Payment
+        - Disbursement
+      context: Outlays usually follow obligations, sometimes in a later year.
+    sources:
+      - applied-insight-editorial
+      - usaspending
+    related:
+      - RELATED_TO measure:outlay
+    last_verified: 2026-12-23
+  - slug: subaward
+    name: Subaward
+    category: Disaster assistance and funding
+    summary: An award that a grant recipient passes to another organization to carry out part of the funded work.
+    details:
+      also_known_as:
+        - Subgrant
+      context: A payment to a contractor for goods or services is not a subaward, and counting both levels can double
+        the total.
+    sources:
+      - applied-insight-editorial
+      - cfr-2-200-1
+    related:
+      - RELATED_TO guidance:grant-lifecycle
+      - RELATED_TO regulation:uniform-guidance-2-cfr-200
+    last_verified: 2026-12-23
+  - slug: force-account
+    name: Force account
+    category: Disaster assistance and funding
+    summary: Work done with an organization's own employees, equipment and materials instead of a contractor's.
+    details:
+      also_known_as:
+        - Force account labor
+        - Force account equipment
+      context: The term appears often in Public Assistance records, where time and equipment use must be documented.
+    sources:
+      - applied-insight-editorial
+      - fema-debris-monitoring
+    related:
+      - RELATED_TO guidance:damage-documentation
+    last_verified: 2026-12-23
+  - slug: debris-monitoring
+    name: Debris monitoring
+    category: Disaster assistance and funding
+    summary: Observing and recording debris removal so that the type, amount and location of work can be verified.
+    details:
+      also_known_as: []
+      context: Monitoring records support reimbursement and contract oversight.
+    sources:
+      - applied-insight-editorial
+      - fema-debris-monitoring
+    related:
+      - RELATED_TO service:debris-management
+    last_verified: 2026-12-23
+  - slug: essential-function
+    name: Essential function
+    category: Continuity and security
+    summary: An activity an organization must continue or quickly resume during a disruption.
+    details:
+      also_known_as: []
+      context: It is described by its result, not by the building or software used.
+    sources:
+      - applied-insight-editorial
+      - fema-continuity
+    related:
+      - RELATED_TO guidance:essential-functions
+    last_verified: 2026-12-23
+  - slug: coop
+    name: Continuity of operations (COOP)
+    category: Continuity and security
+    summary: The effort to keep essential functions going when normal people, places or systems are unavailable.
+    details:
+      also_known_as:
+        - Continuity planning
+      context: COOP covers the whole organization, while a system contingency plan covers particular technology.
+    sources:
+      - applied-insight-editorial
+      - fema-continuity
+      - nist-sp800-34
+    related:
+      - RELATED_TO capability:continuity
+      - RELATED_TO course:continuity-basics
+    last_verified: 2026-12-23
+  - slug: rto-term
+    name: Recovery time objective (RTO)
+    category: Continuity and security
+    summary: The planned limit on how long a system or resource can be unavailable before the effect on the mission
+      becomes unacceptable.
+    details:
+      also_known_as: []
+      context: It is a target chosen by the organization and does not promise how long recovery will take.
+    sources:
+      - applied-insight-editorial
+      - csrc-rto
+    related:
+      - RELATED_TO control:recovery-prioritization
+    last_verified: 2026-12-23
+  - slug: rpo-term
+    name: Recovery point objective (RPO)
+    category: Continuity and security
+    summary: The point in time before an outage to which data should be recovered. It expresses how much recent
+      data the organization can accept losing.
+    details:
+      also_known_as: []
+      context: An RPO guides how often backups are made, but only a restore test shows whether it can be met.
+    sources:
+      - applied-insight-editorial
+      - csrc-rpo
+    related:
+      - RELATED_TO control:backup-protection
+      - RELATED_TO control:restore-testing
+    last_verified: 2026-12-23
+  - slug: backup-term
+    name: Backup
+    category: Continuity and security
+    summary: A copy of files or programs made so that they can be restored if the original is lost or damaged.
+    details:
+      also_known_as:
+        - Data backup
+      context: A backup that has never been restored in a test is unproven. A backup generator is a different use
+        of the word.
+    sources:
+      - applied-insight-editorial
+      - csrc-backup
+    related:
+      - RELATED_TO control:backup-protection
+      - RELATED_TO control:restore-testing
+    last_verified: 2026-12-23
+  - slug: least-privilege-term
+    name: Least privilege
+    category: Continuity and security
+    summary: Giving each person or system only the access needed for its assigned work.
+    details:
+      also_known_as: []
+      context: It limits harm from mistakes and should be reviewed when roles change.
+    sources:
+      - applied-insight-editorial
+      - csrc-least-privilege
+    related:
+      - RELATED_TO control:least-privilege
+      - RELATED_TO guidance:privacy-by-role
+    last_verified: 2026-12-23
+  - slug: mfa-term
+    name: Multi-factor authentication (MFA)
+    category: Continuity and security
+    summary: Signing in with two or more different kinds of proof, such as something you know and something you
+      have.
+    details:
+      also_known_as:
+        - Two-factor authentication
+        - 2FA
+      context: Two passwords do not count, because they are the same kind of proof.
+    sources:
+      - applied-insight-editorial
+      - csrc-mfa
+    related:
+      - RELATED_TO control:multifactor-authentication
+    last_verified: 2026-12-23
+  - slug: redundancy
+    name: Redundancy
+    category: Continuity and security
+    summary: Having more than one way to do something, so that one failure does not stop it.
+    details:
+      also_known_as: []
+      context: Two options that rely on the same supplier or power source may fail together.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO control:dependency-mapping
+      - RELATED_TO capability:continuity
+    last_verified: 2026-12-23
+  - slug: records-retention-term
+    name: Records retention
+    category: Records and privacy
+    summary: The rules for how long a record must be kept and what happens to it afterward.
+    details:
+      also_known_as:
+        - Retention schedule
+      context: Schedules differ by state and record type, and a legal hold can pause disposal.
+    sources:
+      - applied-insight-editorial
+      - nara-scheduling
+    related:
+      - RELATED_TO control:retention-and-disposal
+      - RELATED_TO technology:records-retention-systems
+    last_verified: 2026-12-23
+  - slug: public-record
+    name: Public record
+    category: Records and privacy
+    summary: A record of government business that the law makes open to inspection unless an exemption applies.
+    details:
+      also_known_as: []
+      context: State law sets the definition for state and local agencies, and part of a record may be open while
+        another part is protected.
+    sources:
+      - applied-insight-editorial
+      - foia-gov-faq
+    related:
+      - RELATED_TO guidance:public-records-requests
+      - RELATED_TO regulation:state-public-records-laws
+    last_verified: 2026-12-23
+  - slug: phi-term
+    name: Protected health information (PHI)
+    category: Records and privacy
+    summary: Individually identifiable health information covered by HIPAA rules when held or sent by a covered
+      entity or its business associate.
+    details:
+      also_known_as: []
+      context: Not every responder or agency is covered by HIPAA, although other privacy laws may apply.
+    sources:
+      - applied-insight-editorial
+      - cfr-45-160-103
+    related:
+      - RELATED_TO regulation:hipaa-privacy-rule
+      - RELATED_TO guidance:privacy-by-role
+    last_verified: 2026-12-23
+  - slug: cjis-term
+    name: Criminal Justice Information Services (CJIS)
+    category: Records and privacy
+    summary: The FBI division that runs national criminal justice information systems. The name is also used for
+      its security policy.
+    details:
+      also_known_as:
+        - CJIS Division
+      context: Agencies with access to criminal justice information must meet the policy's requirements through
+        their agreements.
+    sources:
+      - applied-insight-editorial
+      - cfr-28-20-3
+    related:
+      - RELATED_TO org:fbi-cjis
+      - RELATED_TO regulation:cjis-security-policy
+    last_verified: 2026-12-23
+  - slug: redaction
+    name: Redaction
+    category: Records and privacy
+    summary: Permanently removing or hiding protected details from a copy of a record before it is released.
+    details:
+      also_known_as: []
+      context: The original stays unchanged, and digital redaction must remove the hidden text and not just cover
+        it.
+    sources:
+      - applied-insight-editorial
+      - foia-gov-faq
+    related:
+      - RELATED_TO guidance:public-records-requests
+    last_verified: 2026-12-23
+  - slug: event-id
+    name: Event identifier (event ID)
+    category: Records and privacy
+    summary: A unique code given to one event record so that it can be found, linked and corrected.
+    details:
+      also_known_as:
+        - Event number
+        - Incident number
+      context: Partner agencies may give the same event different identifiers, so links between them should be recorded.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO concept:dispatch-event-record
+      - RELATED_TO guidance:report-to-incident-linking
+    last_verified: 2026-12-23
+  - slug: plain-language
+    name: Plain language
+    category: Accessible communication
+    summary: Writing that its intended readers can find, understand and use the first time.
+    details:
+      also_known_as: []
+      context: The Plain Writing Act of 2010 applies to federal agencies, and many other organizations use the same
+        principles.
+    sources:
+      - applied-insight-editorial
+      - digital-gov-plain-language
+    related:
+      - RELATED_TO capability:accessible-public-information
+      - RELATED_TO course:accessible-information
+    last_verified: 2026-12-23
+  - slug: alt-text
+    name: Alternative text (alt text)
+    category: Accessible communication
+    summary: A short written description of an image that a screen reader can announce or that appears if the image
+      does not load.
+    details:
+      also_known_as:
+        - Text alternative
+      context: Good alt text gives the image's purpose in its setting, and decorative images should be marked so
+        they are skipped.
+    sources:
+      - applied-insight-editorial
+      - w3c-wai-images
+    related:
+      - RELATED_TO control:accessible-communications-assurance
+      - RELATED_TO course:accessible-information
+    last_verified: 2026-12-23
+  - slug: ledger
+    name: Ledger
+    category: Logistics and modeling
+    summary: A dated list of transactions in which each entry stays visible and corrections are added as new entries.
+    details:
+      also_known_as:
+        - Transaction log
+      context: The Atlas uses ledgers in teaching exercises to show how requests, receipts and issues add up.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO guidance:logistics-tracking
+    last_verified: 2026-12-23
+  - slug: commitment-term
+    name: Commitment (logistics)
+    category: Logistics and modeling
+    summary: A promise to provide a resource that has not yet arrived.
+    details:
+      also_known_as:
+        - Pledge
+        - Reserved quantity
+      context: Committed items should be shown apart from received items so that they are not counted as available.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO capability:logistics
+    last_verified: 2026-12-23
+  - slug: receipt-term
+    name: Receipt (logistics)
+    category: Logistics and modeling
+    summary: The recorded arrival of goods, with quantity, condition and date.
+    details:
+      also_known_as:
+        - Receiving record
+      context: A receipt shows that something arrived, not that it has been approved for use.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO guidance:receiving-and-review
+    last_verified: 2026-12-23
+  - slug: issue-term
+    name: Issue (logistics)
+    category: Logistics and modeling
+    summary: The recorded release of an item from stock to a person, team or partner.
+    details:
+      also_known_as:
+        - Stock issue
+        - Distribution
+      context: In project work the word also means a problem to solve, so logistics records should make the meaning
+        clear.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO guidance:logistics-tracking
+    last_verified: 2026-12-23
+  - slug: backlog-term
+    name: Backlog
+    category: Logistics and modeling
+    summary: Work that has arrived but has not been finished.
+    details:
+      also_known_as:
+        - Open work
+        - Queue
+      context: A backlog grows whenever arrivals exceed completions, and its age can matter as much as its size.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO course:queue-models
+    last_verified: 2026-12-23
+  - slug: throughput
+    name: Throughput
+    category: Logistics and modeling
+    summary: The amount of work completed in a period, such as records reviewed per day.
+    details:
+      also_known_as:
+        - Completion rate
+      context: It counts finished work and says nothing about quality or how long each item waited.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO course:queue-models
+      - RELATED_TO measure:service-completion
+    last_verified: 2026-12-23
+  - slug: critical-path
+    name: Critical path
+    category: Logistics and modeling
+    summary: The longest chain of dependent tasks in a project, which sets the earliest possible finish.
+    details:
+      also_known_as: []
+      context: Delay to a task on this path delays the whole project unless the plan changes.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO capability:disaster-recovery
+    last_verified: 2026-12-23
+  - slug: simulation-term
+    name: Simulation
+    category: Logistics and modeling
+    summary: A simplified model run to explore how something might behave under stated assumptions.
+    details:
+      also_known_as:
+        - Model run
+      context: Atlas simulations use fictional data for teaching and do not predict real events.
+    sources:
+      - applied-insight-editorial
+      - applied-insight-synthetic
+    related:
+      - RELATED_TO course:queue-models
+    last_verified: 2026-12-23
+  - slug: seed-term
+    name: Seed (random)
+    category: Logistics and modeling
+    summary: A starting number that makes a computer's random choices repeatable.
+    details:
+      also_known_as:
+        - Random seed
+      context: Using the same seed, inputs and model version should give the same result again.
+    sources:
+      - applied-insight-editorial
+    related: []
+    last_verified: 2026-12-23
+  - slug: sensitivity-analysis
+    name: Sensitivity analysis
+    category: Logistics and modeling
+    summary: Changing one or more assumptions to see how much the result moves.
+    details:
+      also_known_as:
+        - What-if analysis
+      context: It shows which assumptions matter most in the model, not which real-world factor is the cause.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO course:queue-models
+    last_verified: 2026-12-23

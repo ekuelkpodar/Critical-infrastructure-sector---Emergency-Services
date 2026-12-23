@@ -1,0 +1,25 @@
+{
+ "dataset": "census-public-employment",
+ "edition": "2022-2023",
+ "publisher": null,
+ "license": null,
+ "urls": [
+  "https://www2.census.gov/programs-surveys/apes/datasets/2022/2022_state_and_local.xlsx",
+  "https://www2.census.gov/programs-surveys/apes/datasets/2023/2023_state_and_local.xlsx"
+ ],
+ "locator": "State and local government, by state and by function",
+ "retrieved_at": "2026-12-23",
+ "released": "2023 table: May 2024 (preliminary)",
+ "coverage": "50 states and DC. 2022 is a census of governments; 2023 is a sample survey.",
+ "raw_checksums": {
+  "2022": "141c5cb85abef151cf6913214ef73bb8af080830e72100af06792e9632825630",
+  "2023": "6552297a9dfc13ac1b75498c7e60d47aa0a965aab9a03482a3e87ac7d7eefc7e"
+ },
+ "content_checksum": "72248554487f4e6ea8f714fe105af182e4af480c23d8738adbee941f2b2d4cb0",
+ "transformation_version": "1.0.0",
+ "record_count": 1456,
+ "quality_notes": [
+  "Summary tables for 2024 and 2025 were not found on the public file server on 2026-12-23. The individual unit files are a sample, so the Atlas does not add them up into state totals."
+ ],
+ "adapter": "census-employment"
+}

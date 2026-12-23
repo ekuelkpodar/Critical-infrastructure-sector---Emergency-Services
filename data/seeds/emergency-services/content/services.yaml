@@ -1,0 +1,702 @@
+table: services
+sources: []
+items:
+  - slug: 911-call-taking
+    name: 911 call-taking
+    category: Communications
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "Answering a request for help, establishing where it comes from and what kind of help is needed, and starting the record that every later service relies on."
+    details:
+      purpose: "Gives the public one well-known way to reach emergency services and turns an unstructured conversation, text or relay call into information that responding agencies can use."
+      technical_description: "Requests travel over telephone and internet-based networks to a public safety answering point (PSAP), the facility assigned to answer 911 for an area. Location and callback information usually arrive with the request, though their precision depends on the device and the network. The call-taker confirms them, classifies the request and passes it to dispatch or transfers it to another center."
+      alternate_terms: ["Call intake", "Emergency call handling", "911 answering"]
+      discipline_relationships: "The function serves all five disciplines. It is the usual entry point for police, fire and medical requests, and it hears early signs of road, utility and weather problems that matter to public works and emergency management."
+      organizational_context: "A center may sit inside a police or sheriff's office, a fire department, a county department or an independent regional authority. Some places route a request through a primary PSAP and then a secondary one for medical or fire handling."
+      inputs: ["Voice calls, and text messages where the center supports them", "Device or network location and callback data", "Relay and interpreter services", "Transfers from neighboring centers"]
+      outputs: ["Verified location and nature of the request", "An initial event entry in the dispatch system", "Transfer or referral when another agency is responsible"]
+      units: ["Call presented: one attempt to reach the center; it is not an emergency, because misdials and test calls also arrive", "Call answered: excludes abandoned attempts, so it is not total demand", "Event created: several callers can describe one event, and one call can create events for several agencies", "Transferred call: may be counted by both centers, so adding their totals double counts"]
+      workforce_categories: ["Emergency call-takers", "Shift supervisors", "Quality assurance and training staff", "Interpreters and relay operators"]
+      governance: "States and localities organize and fund 911, often through fees on phone service. The Federal Communications Commission regulates the carriers that deliver calls; it does not run the centers."
+      lifecycle: ["Access: a person places a call or sends a text", "Routing: the network selects an answering point", "Intake: location and need are established and recorded", "Handoff: the request goes to dispatch or to another center", "Review: selected recordings and entries are examined for quality"]
+      associated_technologies: ["Next Generation 911 networks", "Call-handling equipment", "Computer-aided dispatch", "Geographic information systems"]
+      interoperability: "A misrouted call must be moved with its location and notes intact. Next Generation 911 uses internet protocol standards intended to make transfer between compatible centers easier, but adoption is uneven."
+      privacy: "Recordings can capture health details, home addresses and distress. State public records laws differ on what may be released, so custody and redaction rules need to be settled in advance."
+      safety: "Call-takers are exposed to traumatic events by ear, often without learning the outcome. Peer support, breaks and supervision belong in the design of the service."
+      resilience: "Alternate answering points, diverse network paths and practiced transfer arrangements matter because an upstream network fault can stop calls while the center itself is working normally."
+      standards: ["NENA i3 architecture for Next Generation 911", "FCC 911 rules for service providers", "Americans with Disabilities Act Title II"]
+      lessons: ["A quiet call queue can mean an outage rather than low demand", "Text access and voice access should be tested as separate paths", "Location data is a starting point that still needs confirmation"]
+      limits: "Does not describe questioning scripts, medical instructions, answering-time goals or network configuration."
+      layers:
+        reporting: "A person, device or relay service brings a need to the answering point."
+        coordination: "The call-taker decides which agency or center should own the request."
+        delivery: "The caller receives attention, and the request is passed on for service."
+        documentation: "Audio, location data and an event entry preserve what was reported."
+        learning: "Sampled reviews show where intake, routing or access needs improvement."
+    sources: [fcc-ng911-order, crs-ng911, ada-gov, applied-insight-editorial]
+    related: ["USES technology:next-generation-911", "PARTICIPATES_IN capability:911-emergency-communications", "MEASURED_BY measure:call", "GOVERNED_BY regulation:kari-and-ray-baum", "FUNDED_BY concept:state-911-fees", "EVIDENCED_BY case:western-washington-911-outage-2014", "MITIGATED_BY control:accessible-communications-assurance"]
+    last_verified: 2026-12-23
+
+  - slug: emergency-dispatch-coordination
+    name: Emergency dispatch coordination
+    category: Communications
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "Matching a verified request with available crews and keeping a shared, time-stamped picture of who is assigned to what."
+    details:
+      purpose: "Connects demand with resources and gives field crews, supervisors and partner agencies a common reference while an event is active."
+      technical_description: "Dispatchers work from an event queue and a status board, usually in a computer-aided dispatch (CAD) system. Policies set by the served agencies define which resource types suit which event types. Status changes from crews are logged, producing a timeline that later feeds agency reports."
+      alternate_terms: ["Dispatching", "Resource assignment", "Telecommunications operations"]
+      discipline_relationships: "One desk may assign police, fire and ambulance resources while separate desks do so elsewhere. Emergency management receives notice of significant events, and public works crews are requested for road, signal, water or barrier needs."
+      organizational_context: "Dispatch can be combined with call-taking or performed by different people. Consolidated centers act for many agencies under service agreements, so user committees often settle policy differences between fire districts and police departments."
+      inputs: ["Event entries from call-takers", "Unit availability and location", "Agency assignment policies", "Requests from crews already in the field"]
+      outputs: ["Assignments and acknowledgments", "Status log with times", "Notifications to supervisors, utilities and neighboring agencies"]
+      units: ["Dispatch event: one CAD record; linked or duplicate records may describe the same incident", "Unit assignment: one vehicle or team sent; an event with three units is still one event", "Agency participation: one agency on one event; adding agency totals does not give a count of incidents", "Canceled assignment: work for the center, but not a service delivered"]
+      workforce_categories: ["Emergency dispatchers", "Communications supervisors", "CAD administrators", "Agency liaisons"]
+      governance: "Each served agency keeps authority over its own personnel. The center applies written policy, and service agreements define cost sharing, data ownership and how policy changes are approved."
+      lifecycle: ["Queue: a new event awaits assignment", "Assignment: suitable resources are selected and notified", "Tracking: status and further needs are recorded", "Release: resources become available again", "Closure: the event record is completed and passed to agency systems"]
+      associated_technologies: ["Computer-aided dispatch", "Land mobile radio and broadband devices", "Vehicle location services", "Paging and station alerting"]
+      interoperability: "Neighboring centers often use different CAD products and unit names. CAD-to-CAD links, shared vocabulary and agreed unit typing reduce the need to retell an event by phone."
+      privacy: "Free-text notes may hold criminal justice or medical information, each with different handling rules. Views given to partner agencies should show only what their role needs."
+      safety: "An accurate status log supports accountability for crews. Dispatchers also carry sustained cognitive load, making relief, workload review and staffing governance safety matters."
+      resilience: "Paper or offline procedures keep assignments traceable when CAD is unavailable; entries then need reconciliation so the official timeline has no gaps or duplicates."
+      standards: ["NIMS resource management concepts", "APCO and NENA consensus standards", "FBI CJIS Security Policy where criminal justice information is handled"]
+      lessons: ["Shared names for units and places prevent avoidable confusion", "Administrative closure in CAD is not proof that a need was met", "Manual fallback has to be practiced by every shift"]
+      limits: "Does not recommend assignment rules, staffing levels, radio settings or response-time goals."
+      layers:
+        reporting: "Verified requests enter a queue that all dispatch positions can see."
+        coordination: "Resources from one or more agencies are matched to each request under agreed policy."
+        delivery: "Crews are notified, tracked and supported until they are released."
+        documentation: "The status log becomes a timeline that other records reference."
+        learning: "Timeline reviews reveal handoff problems and outdated assignment policies."
+    sources: [fema-nims, safecom, cisa-ess-landscape, applied-insight-editorial]
+    related: ["USES technology:computer-aided-dispatch", "SUPPORTS service:mutual-aid-coordination", "DOCUMENTS concept:dispatch-event-record", "REQUIRES_CATEGORY equipment:portable-communications-equipment", "MITIGATED_BY control:manual-fallback-procedures", "MEASURED_BY measure:agency-participation", "RELATED_TO case:records-service-interruption", "RELATED_TO archetype:emergency-communications-center"]
+    last_verified: 2026-12-23
+
+  - slug: community-policing-services
+    name: Community policing services
+    category: Community service
+    disciplines: [law-enforcement]
+    summary: "Ongoing work between law enforcement agencies and residents to understand local problems and address them through partnership, not only through calls for service."
+    details:
+      purpose: "Builds the relationships and local knowledge that let an agency and a community define problems together and judge whether shared efforts are helping."
+      technical_description: "The approach is commonly described in three parts: community partnerships, organizational support for them, and structured problem solving. In practice it can include neighborhood meetings, liaison assignments, youth and school programs, and joint projects with housing, health or public works departments."
+      alternate_terms: ["Community-oriented policing", "Neighborhood policing", "Community engagement (broader)"]
+      discipline_relationships: "Law enforcement leads, but many concerns raised by residents belong to others: a dark intersection to public works, repeated medical needs to EMS or health agencies, and storm readiness to emergency management."
+      organizational_context: "Some agencies assign a dedicated unit; others expect every officer to take part. Municipal police, sheriffs, Tribal police and campus agencies answer to different governing bodies, which shapes who sets priorities."
+      inputs: ["Resident concerns and meeting notes", "Partner agency referrals", "Patterns in reported events", "Advisory board recommendations"]
+      outputs: ["Agreed problem statements and action plans", "Referrals to other services", "Public updates on progress"]
+      units: ["Meeting held: shows activity, not trust or representation", "Attendance: may count the same person many times and says little about who was absent", "Problem-solving project: projects differ greatly in size and should not be ranked by number alone", "Reported offense: reflects reporting behavior as well as events, so a change does not by itself show the program worked"]
+      workforce_categories: ["Patrol and community liaison officers", "Civilian outreach staff", "Crime analysts", "Community board members and volunteers"]
+      governance: "Direction comes from local elected officials, agency leadership and sometimes civilian oversight bodies. Federal COPS Office programs offer grants and guidance; grant conditions bind recipients, not every agency."
+      lifecycle: ["Listen: concerns are gathered through several channels", "Define: partners agree on a specific problem", "Plan: responsibilities are divided, including non-police options", "Act: partners carry out their commitments", "Assess: results are shared and the plan is revised"]
+      associated_technologies: ["Records management systems", "Mapping and analysis tools", "Online meeting and survey platforms"]
+      interoperability: "Referral forms and named contacts matter more than system links here. A concern handed to another department needs a visible owner and a way for its status to come back."
+      privacy: "Community notes can identify complainants or young people. Agencies should separate engagement records from investigative files and explain in plain language what may be shared or released."
+      safety: "Events need ordinary venue planning, clear roles for volunteers and options for people who do not feel safe speaking in public."
+      resilience: "Relationships weaken when one liaison changes jobs. Shared contact lists, documented commitments and paired assignments keep continuity through turnover."
+      standards: ["COPS Office community policing guidance (voluntary)", "ADA Title II effective communication requirements", "State and local oversight policies"]
+      lessons: ["Reporting back on a small commitment can matter as much as a new program", "Translated materials and varied meeting times change who takes part", "Activity totals should sit beside evidence of outcomes"]
+      limits: "Does not evaluate any agency, describe enforcement methods or claim that one model suits every community."
+      layers:
+        reporting: "Residents raise concerns in meetings, surveys or direct contact."
+        coordination: "Officers and partners decide which organization is best placed to act."
+        delivery: "Partners carry out projects, referrals and engagement activities."
+        documentation: "Commitments and progress are recorded separately from investigations."
+        learning: "Participants review whether the original problem changed and who was missed."
+    sources: [bjs-csllea, fbi-ucr, ada-gov, applied-insight-editorial]
+    related: ["FUNDED_BY concept:cops-hiring-program", "USES technology:geographic-information-systems", "COORDINATES_WITH service:victim-support-services", "SUPPORTS capability:accessible-public-information", "RELATED_TO guidance:community-engagement", "RELATED_TO archetype:law-enforcement-facility", "RELATED_TO org:iacp"]
+    last_verified: 2026-12-23
+
+  - slug: police-records-services
+    name: Police records services
+    category: Records and information
+    disciplines: [law-enforcement]
+    summary: "Creating, checking, protecting and releasing the official records of police activity, so that courts, residents and the agency can rely on them."
+    details:
+      purpose: "Preserves an accurate account of what was reported and done, and gives authorized users and the public lawful access to it."
+      technical_description: "Reports move from officers through supervisory review into a records management system (RMS), where staff check completeness, apply classification codes, link related cases and track corrections. The unit also handles copies, disclosure requests, statistical submissions and scheduled disposal."
+      alternate_terms: ["Records bureau", "Records section", "Central records"]
+      discipline_relationships: "Though rooted in law enforcement, records staff exchange references with dispatch centers, prosecutors, courts and fire investigators. Emergency management may ask for event totals but rarely needs personal details."
+      organizational_context: "Large agencies often run a separate unit with public counters. Smaller ones may combine the work with administration or buy it from a county or shared-services authority, which makes custody terms in the agreement important."
+      inputs: ["Officer and online reports", "Dispatch event references", "Court orders and correction requests", "Public records requests"]
+      outputs: ["Approved case reports", "Redacted copies and response letters", "Statistical submissions", "Retention and disposal logs"]
+      units: ["Report: one document; supplements add reports without adding incidents", "Incident: one event that may contain several offenses and people", "Offense: a classification under coding rules, not a conviction", "Records request: one request can cover hundreds of files or none that exist"]
+      workforce_categories: ["Records specialists", "Reviewing supervisors", "Public records officers", "System administrators"]
+      governance: "State law generally sets public access, retention and expungement rules for state and local agencies. The FBI CJIS Security Policy applies to those handling covered criminal justice information; the federal Freedom of Information Act covers federal agencies, not city police."
+      lifecycle: ["Create: a report is written and submitted", "Review: accuracy and coding are checked", "Maintain: supplements, links and corrections are added", "Disclose: lawful requests are answered", "Dispose: eligible records are destroyed or archived under schedule"]
+      associated_technologies: ["Records management systems", "Dispatch interfaces", "Redaction software", "Records retention systems"]
+      interoperability: "Exchange depends on shared offense codes and stable case identifiers. The National Incident-Based Reporting System offers a common structure for submissions, but local systems still map to it differently."
+      privacy: "Files may name victims, juveniles and uninvolved people. Role-based access, logged viewing and careful redaction protect them while allowing lawful transparency."
+      safety: "Prompt correction of a wrong identity or address protects residents and officers. Staff who read distressing material daily also need wellbeing support."
+      resilience: "Tested restoration matters more than the existence of a backup. Reports written on paper during an outage require numbering and later reconciliation with electronic files."
+      standards: ["FBI CJIS Security Policy", "National Incident-Based Reporting System", "State retention schedules and public records acts"]
+      lessons: ["A visible correction trail builds more trust than a silently edited record", "Coding changes can look like changes in crime", "Retention decisions should cover attachments as well as text"]
+      limits: "Does not give legal advice on a specific release, explain investigative practice or reproduce any state's schedule."
+      layers:
+        reporting: "Officers and residents submit accounts that open a file."
+        coordination: "Staff reconcile case numbers with dispatch, courts and partner agencies."
+        delivery: "Authorized users and requesters receive accurate, properly redacted copies."
+        documentation: "The approved report and its change history form the official record."
+        learning: "Error patterns guide report-writing training and form design."
+    sources: [fbi-ucr, bjs-csllea, applied-insight-editorial]
+    related: ["USES technology:records-management-systems", "GOVERNED_BY regulation:cjis-security-policy", "GOVERNED_BY regulation:state-public-records-laws", "MITIGATED_BY control:records-integrity-checks", "MEASURED_BY measure:report", "DOCUMENTS concept:incident-record", "RELATED_TO course:law-enforcement-records", "RELATED_TO case:records-service-interruption"]
+    last_verified: 2026-12-23
+
+  - slug: victim-support-services
+    name: Victim support services
+    category: Community service
+    disciplines: [law-enforcement, emergency-management]
+    summary: "Helping people harmed by crime or a mass-casualty event understand their rights, obtain practical help and stay informed after the immediate response ends."
+    details:
+      purpose: "Keeps attention on affected people when responding agencies move on, linking them with information, advocacy and longer-term assistance."
+      technical_description: "Advocates explain processes, make referrals, assist with compensation applications and arrange accompaniment or notifications. After large events, a family assistance center may bring many providers together in one place. The service is supportive and administrative; clinical care is provided by licensed professionals elsewhere."
+      alternate_terms: ["Victim assistance", "Victim advocacy", "Victim services"]
+      discipline_relationships: "Law enforcement and prosecutors often make the first referral. Emergency management may organize assistance sites after a disaster or attack, and hospitals and EMS agencies can supply information cards without becoming case managers."
+      organizational_context: "Advocates may be employed by a police agency, a prosecutor, a state office or an independent nonprofit. The employer matters, because confidentiality protections and reporting duties can differ among them."
+      inputs: ["Referrals from officers, courts and hospitals", "Direct contact by an affected person", "Program eligibility rules", "Interpreter and accessibility requests"]
+      outputs: ["Rights information in usable formats", "Referrals and completed applications", "Follow-up contacts, where the person agrees"]
+      units: ["Person served: one individual within a stated period; yearly totals can repeat people", "Service contact: one interaction, so frequent contact does not mean more victims", "Referral made: does not show that help was received", "Compensation claim: covers eligible applicants only, not everyone harmed"]
+      workforce_categories: ["Victim advocates", "Law enforcement liaisons", "Nonprofit counselors and case workers", "Trained volunteers"]
+      governance: "States set many victims' rights and compensation rules. Federal funding under the Victims of Crime Act supports state programs, with grant conditions passed to recipient organizations."
+      lifecycle: ["Outreach: the person learns that help exists", "Consent: preferences and confidentiality limits are explained", "Connection: needs are matched to providers", "Follow-through: applications and notifications are tracked", "Transition: ongoing support is transferred or closed by agreement"]
+      associated_technologies: ["Case management software", "Automated notification services", "Accessible web information"]
+      interoperability: "Warm referrals, in which one provider introduces the person to the next, spare them from retelling events. Data sharing should follow consent and law, even when systems could connect automatically."
+      privacy: "Contact details can put someone at risk if disclosed. Programs need separate storage, limited access and clear rules on phone messages, mail and public records requests."
+      safety: "A person's own view of safe contact should guide communication. Advocates need supervision and support because repeated exposure to others' trauma is a recognized occupational strain."
+      resilience: "Mass-casualty needs last longer than activation of an operations center. Prearranged agreements with nonprofits and a named long-term owner prevent an abrupt end to help."
+      standards: ["Victims of Crime Act program requirements for recipients", "State victims' rights laws", "ADA Title II and Section 504 accessibility duties where applicable"]
+      lessons: ["Independent and agency-based advocates should explain their roles early", "One published contact point lowers the burden on families", "Counting contacts alone hides unmet needs"]
+      limits: "Does not provide legal advice, counseling methods or eligibility decisions, and discusses no identifiable person."
+      layers:
+        reporting: "A referral or direct contact makes a need for support known."
+        coordination: "An advocate connects police, courts, health and nonprofit providers."
+        delivery: "The person receives information, practical help and chosen referrals."
+        documentation: "Minimal case notes record consent, contacts and open requests."
+        learning: "Feedback from those served shows gaps in access and continuity."
+    sources: [ada-gov, cisa-ess-landscape, applied-insight-editorial]
+    related: ["COORDINATES_WITH service:police-records-services", "GOVERNED_BY regulation:section-504", "SUPPORTS capability:disaster-recovery", "MITIGATED_BY control:data-minimization", "RELATED_TO guidance:privacy-by-role", "EVIDENCED_BY case:orlando-2016-review", "MEASURED_BY measure:service-completion"]
+    last_verified: 2026-12-23
+
+  - slug: fire-response-services
+    name: Fire response services
+    category: Response
+    disciplines: [fire-rescue]
+    summary: "The organized service that sends trained crews and apparatus to reported fires and related hazards, then documents what was found and done."
+    details:
+      purpose: "Limits harm to people, property and the environment from fire, and produces records that inform prevention, codes and investment."
+      technical_description: "Crews, apparatus and stations are arranged to cover a defined area, with assistance from neighbors when local capacity is not enough. An incident report records the event type, participating resources and outcome. Many departments now handle far more medical and service requests than fires, so fire response is only one part of department activity."
+      alternate_terms: ["Fire suppression service", "Fire protection", "Fire department response"]
+      discipline_relationships: "Fire and rescue leads. Police manage traffic and may investigate jointly, EMS supports patients and crew health, public works provides water and roads, and emergency management joins when an event exceeds normal resources."
+      organizational_context: "Career, volunteer and combination departments all deliver this service, under a city, county, fire district, Tribe, state, federal installation or nonprofit corporation. Wildland fire is often shared among local, state, Tribal and federal land agencies."
+      inputs: ["Dispatched events and alarm signals", "Water supply and building information", "Available crews and apparatus", "Mutual aid agreements"]
+      outputs: ["On-scene service and scene handover", "Incident reports", "Referrals for investigation, prevention or resident assistance"]
+      units: ["Fire: an incident coded as a fire; most department activity is something else", "Alarm activation: a signal, frequently with no fire present", "Department response: mutual aid can produce several department reports about one fire", "National estimate: a statistical projection, not a tally of submitted records"]
+      workforce_categories: ["Career and volunteer firefighters", "Company and chief officers", "Fire investigators", "Apparatus and logistics staff"]
+      governance: "Local or state law creates the department and its authority. National Fire Protection Association standards are voluntary unless adopted by law, contract or policy; workplace safety rules depend partly on whether a federal or state OSHA plan covers public employees."
+      lifecycle: ["Readiness: people, equipment and agreements are maintained", "Notification: dispatch assigns resources", "Service: crews work under an incident command structure", "Handover: the property or investigation passes to the responsible party", "Reporting: the incident is coded, reviewed and submitted"]
+      associated_technologies: ["Computer-aided dispatch", "National Emergency Response Information System (NERIS)", "Mapping of hydrants and districts", "Radio systems"]
+      interoperability: "Neighboring departments need compatible communications, shared terminology and an agreed way to recognize qualifications. NERIS replaced the older national reporting system, so comparisons across the change need care."
+      privacy: "Reports may identify residents, injuries or a suspected cause under review. Agencies should separate public incident facts from restricted investigative and medical details."
+      safety: "Occupational health covers more than burns and falls: contaminant exposure, cardiovascular strain, sleep loss and stress all call for long-term programs."
+      resilience: "Coverage depends on neighbors as well as local stations. Agreements for backfill, spare apparatus and alternative water planning address simultaneous or lengthy events."
+      standards: ["NFPA standards family (voluntary unless adopted)", "NIMS and the Incident Command System", "OSHA or state-plan worker protections where applicable"]
+      lessons: ["Total runs should not be presented as total fires", "Mutual aid reports need a shared incident reference", "Prevention staff need prompt access to response findings"]
+      limits: "Does not cover firefighting tactics, crew-size recommendations, response-time goals or the cause of any actual fire."
+      layers:
+        reporting: "A caller or alarm system signals a possible fire."
+        coordination: "Dispatch and incident command organize departments and supporting agencies."
+        delivery: "Qualified crews address the hazard and hand over the scene."
+        documentation: "An incident report separates fires from alarms and other activity."
+        learning: "Patterns inform prevention, training and investment choices."
+    sources: [usfa-statistics, usfa-neris, usfa-nfirs-sunset, osha-emergency]
+    related: ["REQUIRES_CATEGORY equipment:protective-equipment", "GOVERNED_BY regulation:nfpa-standards-family", "FUNDED_BY concept:assistance-to-firefighters-grants", "MEASURED_BY measure:incident", "RELATED_TO concept:structure-fire-event", "RELATED_TO guidance:nfirs-to-neris-transition", "EVIDENCED_BY case:camp-fire-2018-review", "SUPPORTS capability:mutual-aid"]
+    last_verified: 2026-12-23
+
+  - slug: fire-prevention-education
+    name: Fire prevention education
+    category: Prevention
+    disciplines: [fire-rescue]
+    summary: "Planned public teaching and outreach that helps people reduce fire risk at home, at school and at work before anyone has to call for help."
+    details:
+      purpose: "Lowers the likelihood and consequences of fire by helping people recognize hazards, maintain warning devices and plan for safe exit."
+      technical_description: "Departments use local data to choose audiences and messages, then deliver school lessons, home safety visits, workplace talks and media campaigns. The wider practice, called community risk reduction, combines education with engineering, enforcement, economic incentives and emergency response planning."
+      alternate_terms: ["Public fire education", "Fire and life safety education", "Community risk reduction (broader)"]
+      discipline_relationships: "Fire educators lead and draw content from responders and investigators. Emergency management shares preparedness messages, EMS may add injury prevention, and police or schools can help reach families."
+      organizational_context: "A large department may have a prevention bureau with educators and inspectors. In a volunteer department, the same members may respond, teach and maintain donated alarms, so partnerships with schools and nonprofits carry much of the reach."
+      inputs: ["Incident and injury patterns", "Community demographic and language information", "Curriculum materials", "Requests from schools, landlords and civic groups"]
+      outputs: ["Lessons and home visits delivered", "Educational materials in accessible formats", "Referrals to inspection or alarm installation programs"]
+      units: ["Person reached: may be an estimate and can repeat the same audience", "Home visit: one completed visit, not a guarantee that risk was removed", "Alarm installed: a device placed on a date, not proof it works later", "Social media impression: a display on a screen, not learning"]
+      workforce_categories: ["Fire and life safety educators", "Inspectors", "Firefighters assigned to outreach", "Volunteers and school partners"]
+      governance: "Education is usually a discretionary local program, while inspections rest on adopted fire codes. Federal Fire Prevention and Safety grants can support projects and require recipients to follow award terms."
+      lifecycle: ["Assess: local risks and audiences are identified", "Design: messages are chosen and tested with the audience", "Deliver: staff and partners teach or visit", "Follow up: participants are asked what changed", "Revise: materials and priorities are updated"]
+      associated_technologies: ["Geographic information systems", "Incident reporting platforms", "Learning and scheduling tools"]
+      interoperability: "Consistent messages across departments, schools and health agencies prevent contradiction. Shared definitions for visits and installations let a region combine results without counting a home twice."
+      privacy: "Visit notes may reveal disability, occupants' ages or household conditions. Collect only what the service needs and avoid publishing maps that single out a home."
+      safety: "Programs should set visitor identification, paired-visit and child-protection policies, and make sure demonstrations do not introduce a new hazard."
+      resilience: "Outreach is often the first activity paused under pressure. Reusable materials, trained partners and a calendar not tied to one educator help it continue."
+      standards: ["NFPA professional qualifications for fire and life safety educators (voluntary)", "Locally adopted fire codes", "ADA effective communication requirements"]
+      lessons: ["Data from incidents should shape topics, not tradition alone", "Materials need review by speakers of the target language", "Absence of a fire cannot be credited to one lesson"]
+      limits: "Does not replace manufacturer directions, a local fire code or an inspection, and gives no household-specific advice."
+      layers:
+        reporting: "Incident data and community requests point to a teachable risk."
+        coordination: "Educators, schools and local groups agree on audience and message."
+        delivery: "People take part in lessons, visits or campaigns suited to them."
+        documentation: "Program logs distinguish visits, devices and estimated audience."
+        learning: "Follow-up feedback shows whether knowledge or habits changed."
+    sources: [usfa-statistics, ada-gov, applied-insight-editorial]
+    related: ["COORDINATES_WITH service:public-information-services", "USES technology:geographic-information-systems", "FUNDED_BY concept:assistance-to-firefighters-grants", "SUPPORTS capability:accessible-public-information", "RELATED_TO archetype:fire-station", "RELATED_TO guidance:community-engagement", "RELATED_TO org:usfa"]
+    last_verified: 2026-12-23
+
+  - slug: rescue-services
+    name: Rescue services
+    category: Response
+    disciplines: [fire-rescue, law-enforcement, emergency-medical-services, emergency-management]
+    summary: "Specialized teams that locate and help people who cannot reach safety on their own, across settings such as wilderness, water, transport and damaged buildings."
+    details:
+      purpose: "Provides trained, equipped and accountable teams for situations beyond the capability of an ordinary crew."
+      technical_description: "Rescue is a family of capabilities, not a single service. Search concerns finding people; rescue concerns gaining access and moving them to safety. Teams are described by type of environment and by capability level, which lets a requesting agency ask for what it needs rather than for a named team."
+      alternate_terms: ["Technical rescue", "Search and rescue (SAR)", "Urban search and rescue (one specialty)"]
+      discipline_relationships: "Fire departments host many technical teams, while sheriffs or state police are responsible for land searches in a number of states. EMS supplies patient care, emergency management arranges state or federal teams, and public works contributes structural knowledge and equipment."
+      organizational_context: "Teams may be municipal, regional, volunteer or sponsored by a state. FEMA's National Urban Search and Rescue Response System draws on locally based task forces. The Coast Guard and National Park Service also have roles in certain waters and lands."
+      inputs: ["Reports of missing or trapped people", "Maps, building or terrain information", "Team availability and qualifications", "Weather and hazard assessments"]
+      outputs: ["People located or assisted", "Search area and assignment records", "Transfer to medical, family or investigative services"]
+      units: ["Mission: one authorized activity, which can last many days", "Team deployment: several can belong to one mission", "Person assisted: not the same as a life saved, a claim that needs evidence", "Volunteer hours: effort given, not the number of volunteers"]
+      workforce_categories: ["Technical rescue specialists", "Volunteer search team members", "Canine and mapping specialists", "Mission coordinators"]
+      governance: "State law or local designation decides who holds responsibility for a search. National plans coordinate federal participation without removing local authority, and agreements should settle liability and cost before a team travels."
+      lifecycle: ["Request: a need and responsible authority are confirmed", "Matching: capability type is compared with available teams", "Mission: assignments operate under incident management", "Demobilization: people and equipment are accounted for", "Requalification: training and equipment records are renewed"]
+      associated_technologies: ["Geographic information systems", "Satellite and radio communications", "Resource ordering platforms", "Unmanned aircraft where lawful"]
+      interoperability: "Common resource typing and map reference systems help teams from different places work together. Credentials need a recognized issuer, as a certificate title may mean different things in two states."
+      privacy: "Searches generate sensitive details about health, habits and family life. Briefings and public appeals should use only what helps find the person."
+      safety: "Rescuer safety carries equal weight in planning. Leaders need authority to pause a mission, and support should continue after a difficult outcome."
+      resilience: "Specialist teams are scarce and share members with other employers. Regional depth charts and overlapping agreements reveal when the same people have been promised twice."
+      standards: ["NIMS resource typing", "NFPA technical rescue standards (voluntary unless adopted)", "ASTM search and rescue standards (voluntary)"]
+      lessons: ["Clear search responsibility avoids parallel missions", "Self-deployed help is hard to track and support", "Search records should show areas not covered as well as those completed"]
+      limits: "Contains no rescue, search or rope technique and does not judge whether a team is qualified."
+      layers:
+        reporting: "Someone is reported missing, trapped or unable to reach safety."
+        coordination: "The responsible authority matches the setting to a suitable team type."
+        delivery: "Qualified teams conduct the mission and transfer the person to further help."
+        documentation: "Assignments, areas covered and personnel are recorded."
+        learning: "Reviews refine agreements, training needs and capability gaps."
+    sources: [cisa-ess-landscape, fema-nims, applied-insight-editorial]
+    related: ["PROVIDES capability:search-and-rescue", "REQUIRES_CATEGORY equipment:protective-equipment", "USES technology:geographic-information-systems", "COORDINATES_WITH service:ems-response-services", "GOVERNED_BY regulation:nims-doctrine", "EVIDENCED_BY case:i35w-bridge-2007", "MEASURED_BY measure:volunteer", "RELATED_TO role:rescue-volunteer"]
+    last_verified: 2026-12-23
+
+  - slug: ems-response-services
+    name: EMS response services
+    category: Medical response
+    disciplines: [emergency-medical-services]
+    summary: "Bringing licensed emergency medical personnel to a person who may need urgent care, under medical oversight and with a documented handoff."
+    details:
+      purpose: "Extends the health care system into homes, roads and public places when a patient cannot safely wait or travel alone."
+      technical_description: "A request creates an EMS activation, meaning a unit is asked to respond. If personnel reach a patient, they assess and care for the person within their licensed scope and under a physician medical director's oversight. The encounter may end in transport, transfer to another crew, or no transport."
+      alternate_terms: ["Prehospital care", "Ambulance response", "Out-of-hospital emergency care"]
+      discipline_relationships: "EMS is a health service and an emergency service at once. Fire departments may provide first response or the whole service, law enforcement supports scene access, and dispatch centers link the request to a unit."
+      organizational_context: "Providers include fire departments, separate municipal agencies, hospitals, nonprofits, volunteers, Tribal programs and private contractors. One county may have several, each covering a different zone or level of care."
+      inputs: ["Medical requests from dispatch", "Licensed crews and stocked vehicles", "Medical direction and approved protocols", "Hospital availability information"]
+      outputs: ["Patient assessment and care", "Handoff to a hospital or other crew", "Electronic patient care records"]
+      units: ["Activation: one unit's response record; two agencies can create two for one patient", "Patient encounter: contact with a patient, which some activations never reach", "Transport: a patient moved by a unit; care without transport is still service", "Patient: a unique person, rarely available from activation counts alone"]
+      workforce_categories: ["Emergency medical responders", "Emergency medical technicians and advanced EMTs", "Paramedics", "Medical directors and quality staff"]
+      governance: "State EMS offices license personnel and agencies, usually with local or regional medical oversight. The National Highway Traffic Safety Administration supports national education and data standards but does not license ambulance crews."
+      lifecycle: ["Preparation: licenses, supplies and oversight are current", "Activation: a unit is assigned", "Encounter: care is given within scope", "Disposition: transport, transfer or other outcome is recorded", "Quality review: records inform education and system design"]
+      associated_technologies: ["Electronic patient care reporting", "Computer-aided dispatch", "Hospital notification platforms", "Mobile data devices"]
+      interoperability: "The NEMSIS standard gives EMS records a shared data structure. Connection to hospital records and patient outcomes is a separate task that needs matching rules and agreements."
+      privacy: "Many EMS providers are covered by the HIPAA Privacy Rule, depending on how they operate and bill. State confidentiality laws may add protection, and even de-identified small-area data can reveal a person."
+      safety: "Lifting injury, vehicle collisions, infectious exposure, violence and fatigue are recognized occupational hazards that require organized prevention."
+      resilience: "Service is linked to hospital capacity: a unit waiting to transfer a patient is unavailable elsewhere. Supply alternatives, cross-agency agreements and paper records support continuity."
+      standards: ["NEMSIS data standard", "National EMS Scope of Practice Model (guidance states may adopt)", "State licensure rules"]
+      lessons: ["Counting activations as patients overstates people served", "Non-transport records deserve the same data quality as transports", "Hospital handoff is a shared process, not the end of one agency's concern"]
+      limits: "Contains no patient care guidance, protocols, triage information or response-time goals."
+      layers:
+        reporting: "A medical need reaches dispatch and becomes a request for a unit."
+        coordination: "EMS, dispatch, medical oversight and receiving facilities share essential information."
+        delivery: "Licensed personnel provide care within their scope."
+        documentation: "The care record distinguishes activation, encounter and disposition."
+        learning: "Quality review turns patterns into education and system changes."
+    sources: [nemsis, nhtsa-ems, hhs-hipaa]
+    related: ["USES technology:electronic-patient-care-reporting", "MEASURED_BY measure:ems-activation", "MEASURED_BY measure:patient-encounter", "GOVERNED_BY regulation:hipaa-privacy-rule", "REQUIRES_CATEGORY equipment:ems-supplies-and-equipment", "COORDINATES_WITH service:ems-transport-services", "RELATED_TO course:ems-measures", "RELATED_TO archetype:ems-base"]
+    last_verified: 2026-12-23
+
+  - slug: ems-transport-services
+    name: EMS transport services
+    category: Medical transport
+    disciplines: [emergency-medical-services]
+    summary: "Moving patients by ground or air to an appropriate health care facility while qualified personnel continue care and keep the record intact."
+    details:
+      purpose: "Connects a patient's location, or a first hospital, with a facility that can provide the next stage of care."
+      technical_description: "Transport follows either an emergency response or a planned transfer between facilities. The two share vehicles and staff in some systems but differ in ordering, crew qualifications and payment. Destination policies are set through state, regional and medical oversight, and a handoff ends the crew's direct responsibility."
+      alternate_terms: ["Ambulance transport", "Medical transport", "Interfacility transfer (planned movement)"]
+      discipline_relationships: "EMS leads, sometimes through a fire department ambulance. Hospitals influence turnaround and destination choices; public works affects road access; emergency management may coordinate larger patient movements during evacuations."
+      organizational_context: "Local governments may operate ambulances directly, grant a franchise or contract with a nonprofit or private company. First response and transport can therefore come from different organizations on the same event."
+      inputs: ["Transport decision or transfer order", "Vehicle and qualified crew", "Destination and facility status", "Patient information needed for continuity"]
+      outputs: ["Patient arrival and accepted handoff", "Completed care and mileage records", "Vehicle returned to readiness"]
+      units: ["Transport: one patient movement by one unit; an intercept or relay may involve two units", "Transfer: a facility-to-facility trip that should not be mixed with 911 activity", "Loaded mile: distance with a patient aboard, used in billing, not workload in full", "Bill or claim: a payment record that omits unbilled service"]
+      workforce_categories: ["EMTs and paramedics", "Ambulance operators", "Critical care and flight teams", "Billing and fleet staff"]
+      governance: "States license ambulance services and vehicles. Medicare and Medicaid have payment conditions, while local contracts may define coverage and reporting. Federal aviation rules govern the flight side of air medical service."
+      lifecycle: ["Decision: need and destination are established under policy", "Preparation: crew, vehicle and information are matched", "Movement: care and observation continue", "Handoff: receiving staff accept the patient", "Return: cleaning, restocking and records are completed"]
+      associated_technologies: ["Electronic patient care reporting", "Vehicle location systems", "Hospital status boards", "Scheduling software for planned transfers"]
+      interoperability: "A useful handoff includes both conversation and a record the hospital can receive. Shared identifiers help connect a first-response chart, transport chart and hospital visit without treating them as three patients."
+      privacy: "Transport files combine health, location and insurance data. Billing vendors and hospitals should receive only what their lawful purpose calls for, under suitable agreements."
+      safety: "Vehicle travel is a central risk to crews, patients and other road users. Governance includes driver qualification, restraint policy, vehicle maintenance and fatigue management."
+      resilience: "Planners should ask whether several facilities rely on the same ambulance contractor for evacuation. Alternate destinations, fuel access and mutual aid are common dependencies."
+      standards: ["State ambulance licensure rules", "NEMSIS data standard", "Voluntary ambulance vehicle standards adopted by some states"]
+      lessons: ["Emergency and planned trips need separate totals", "Payment rules shape records but should not define all service value", "Time at the hospital is part of system capacity"]
+      limits: "Does not advise on destination, patient condition, driving practice, billing codes or contract selection."
+      layers:
+        reporting: "A crew or facility identifies the need for patient movement."
+        coordination: "Transport, destination and medical oversight are aligned."
+        delivery: "A qualified crew moves the patient and transfers responsibility."
+        documentation: "Care, trip type and handoff are recorded under clear identifiers."
+        learning: "Delays and unmet requests inform regional planning."
+    sources: [nemsis, nhtsa-ems, hhs-hipaa, applied-insight-editorial]
+    related: ["REQUIRES_CATEGORY equipment:response-vehicles", "MEASURED_BY measure:transport", "RELATED_TO concept:private-contractor", "COORDINATES_WITH service:ems-response-services", "RELATED_TO archetype:nonprofit-ems-provider", "MITIGATED_BY control:legal-and-contract-obligations", "RELATED_TO guidance:fleet-lifecycle-costs"]
+    last_verified: 2026-12-23
+
+  - slug: fire-based-ems
+    name: Fire-based EMS
+    category: Medical response
+    disciplines: [fire-rescue, emergency-medical-services]
+    summary: "Emergency medical service delivered through a fire department: one service that belongs to two disciplines and must be counted only once."
+    details:
+      purpose: "Uses a fire department's stations, crews and command structure to provide medical response, and in some places ambulance transport as well."
+      technical_description: "Models range from firefighters providing first response, to dual-role firefighter/paramedics on engines and ambulances, to civilian EMS staff within the department. What makes the service fire-based is who operates it. Its medical content remains subject to the same licensing and physician oversight as other EMS."
+      alternate_terms: ["Fire department EMS", "Integrated fire and EMS", "Dual-role service (one staffing model)"]
+      discipline_relationships: "Fire-rescue supplies the organization; emergency medical services supplies the professional and regulatory framework. Neither discipline owns the activity exclusively, which is why this profile links to both instead of creating two services."
+      organizational_context: "Common in municipal departments and fire districts, with volunteer variations. A private or hospital provider may still handle transport after a fire crew arrives first, making agreements on roles and data essential."
+      inputs: ["Medical events from dispatch", "Fire stations and apparatus", "EMS-licensed personnel", "Medical director oversight"]
+      outputs: ["Medical first response or full EMS service", "A fire incident report and an EMS care record", "Handoff to an ambulance crew or hospital"]
+      units: ["Department run: includes medical, fire and other activity; it is not a count of fires", "EMS activation: may describe the same event already in the fire report", "Apparatus response: an engine and ambulance on one event are two units, not two patients", "Dual-role employee: one person, even when listed under both fire and EMS qualifications"]
+      workforce_categories: ["Firefighter/EMTs and firefighter/paramedics", "Single-role EMS personnel", "Fire and EMS officers", "Medical director"]
+      governance: "The fire chief usually answers to a local governing body, while the medical director oversees clinical practice and the state EMS office licenses it. Clear policy is needed where these lines of authority meet."
+      lifecycle: ["Design: the community chooses a delivery and funding model", "Qualification: members maintain both sets of credentials where required", "Response: fire resources attend a medical event", "Dual documentation: each reporting system receives its record", "Evaluation: medical and fire leaders review results together"]
+      associated_technologies: ["Computer-aided dispatch", "Electronic patient care reporting", "Fire incident reporting through NERIS", "Station alerting"]
+      interoperability: "A common dispatch number lets fire and EMS records be joined. Without it, regional reports may count one event in NERIS, again in NEMSIS and a third time in a dispatch total."
+      privacy: "A patient care record should not be copied into a general fire report. Departments performing covered health functions need HIPAA boundaries between medical and non-medical staff and files."
+      safety: "Crews face both occupational profiles: fire contaminants and exertion as well as lifting, infection and violence risks. Frequent medical activity also affects sleep and recovery."
+      resilience: "Shared crews provide flexibility, but the same people cannot cover two needs at once. Continuity planning should make this dependency visible rather than listing the capacity twice."
+      standards: ["State EMS licensure requirements", "NEMSIS and NERIS data standards", "NFPA standards on fire service and EMS deployment (voluntary unless adopted)"]
+      lessons: ["Give one event one shared identifier across both systems", "Budget reports should explain how joint costs are divided", "Comparisons with other EMS models need equal boundaries for first response and transport"]
+      limits: "Does not argue that fire-based delivery is better or worse than another model, or cover clinical and fire tactics."
+      layers:
+        reporting: "A medical request enters dispatch and is assigned to a fire department."
+        coordination: "Fire command, medical oversight and any separate ambulance provider align roles."
+        delivery: "Department personnel with EMS credentials assist the patient."
+        documentation: "Linked fire and EMS records describe one event without double counting."
+        learning: "Joint review examines both service integration and patient care quality."
+    sources: [usfa-neris, nemsis, nhtsa-ems, applied-insight-editorial]
+    related: ["PARTICIPATES_IN discipline:fire-rescue", "PARTICIPATES_IN discipline:emergency-medical-services", "RELATED_TO service:ems-response-services", "MEASURED_BY measure:ems-activation", "RELATED_TO archetype:fire-station", "RELATED_TO course:incident-deduplication", "MITIGATED_BY control:records-reconciliation", "GOVERNED_BY regulation:hipaa-privacy-rule"]
+    last_verified: 2026-12-23
+
+  - slug: community-paramedicine
+    name: Community paramedicine
+    category: Community health
+    disciplines: [emergency-medical-services]
+    summary: "Planned, non-emergency visits and care navigation by EMS personnel, working with health and social service partners where state rules allow."
+    details:
+      purpose: "Addresses needs that a 911 response does not solve well, such as gaps between a hospital stay and primary care or barriers to finding local services."
+      technical_description: "EMS clinicians see enrolled people by appointment or referral within a program approved for the area. The closely related term mobile integrated health care covers a wider set of professionals and partners. Programs differ in eligibility, length and purpose, so the name alone says little about what is offered."
+      alternate_terms: ["Mobile integrated health care (broader)", "Community EMS", "Community health paramedic program"]
+      discipline_relationships: "EMS leads operations, but this service looks outward to primary care, home health, behavioral health and social services. Fire departments host some programs, and dispatch may refer people whose repeated calls indicate an unmet need."
+      organizational_context: "Hosts include ambulance services, fire departments, hospitals and Tribal or rural health organizations. A program should fill a locally identified gap without duplicating a home health agency's licensed role."
+      inputs: ["Referrals from hospitals, clinics or EMS crews", "Participant consent", "Community needs assessment", "Partner agreements and medical oversight"]
+      outputs: ["Scheduled visits and care coordination", "Referrals with follow-up", "Program summaries for partners and funders"]
+      units: ["Enrolled participant: a person admitted to the program; not everyone referred enrolls", "Visit: one contact, with frequency depending on program design", "Completed referral: a confirmed connection, stronger evidence than a referral sent", "Avoided 911 call or hospital visit: an estimate needing a comparison method, never a direct count"]
+      workforce_categories: ["Community paramedics and EMTs", "Nurses and care coordinators", "Medical directors", "Community health and social workers"]
+      governance: "State law determines whether the role is recognized, which scope applies and how agencies are approved. Payment rules vary among Medicaid programs, insurers and local contracts, and many programs begin with grants."
+      lifecycle: ["Assess: partners identify a local service gap", "Authorize: scope, oversight and funding are confirmed", "Enroll: a person is referred and agrees to participate", "Serve: visits and referrals follow a shared plan", "Transition: the person graduates or moves to a lasting provider"]
+      associated_technologies: ["Electronic patient care reporting", "Care coordination platforms", "Telehealth services", "Health information exchanges"]
+      interoperability: "Emergency records are designed around single activations, whereas this work follows a person over time. Programs need a longitudinal record and an agreed route for sharing information with primary care."
+      privacy: "Home visits expose family, housing and social circumstances. Participants should understand which partner sees what, and program data should not become a general list of frequent callers."
+      safety: "Scheduled home visits call for policies on lone work, travel, infection prevention and leaving a setting that feels unsafe."
+      resilience: "Short grants and reliance on one champion threaten continuity. A transition plan protects participants if funding ends or staff are recalled to emergency duty."
+      standards: ["State community paramedicine or EMS scope rules", "HIPAA requirements where applicable", "Voluntary community paramedic education and certification programs"]
+      lessons: ["Start from a measured community gap, not an available vehicle", "Keep planned visits out of 911 activation totals", "Ask participants whether the service was useful, not only whether costs fell"]
+      limits: "Gives no clinical guidance and does not state whether a particular state permits or pays for the service."
+      layers:
+        reporting: "A partner or crew identifies someone with a continuing unmet need."
+        coordination: "EMS, health and social providers agree on roles and consent."
+        delivery: "Scheduled visits and navigation support connect the person to care."
+        documentation: "A person-centered record follows progress across visits."
+        learning: "Results are compared with the original community need."
+    sources: [nhtsa-ems, hhs-hipaa, applied-insight-editorial]
+    related: ["COORDINATES_WITH service:ems-response-services", "USES technology:electronic-patient-care-reporting", "GOVERNED_BY regulation:hipaa-privacy-rule", "MEASURED_BY measure:service-completion", "RELATED_TO role:paramedic", "RELATED_TO concept:hospital-based-provider", "MITIGATED_BY control:data-minimization"]
+    last_verified: 2026-12-23
+
+  - slug: emergency-planning
+    name: Emergency planning
+    category: Preparedness
+    disciplines: [emergency-management, law-enforcement, fire-rescue, emergency-medical-services, public-works]
+    summary: "The continuing process through which a community agrees who will do what, with which resources and authority, before a disruption occurs."
+    details:
+      purpose: "Exposes assumptions and gaps early and gives organizations a shared basis for cooperation when circumstances are uncertain."
+      technical_description: "Planners combine hazard and risk information with community capabilities, then define objectives, responsibilities and support arrangements. The emergency operations plan (EOP) is a central product, alongside hazard mitigation, continuity and recovery plans. FEMA's Comprehensive Preparedness Guide 101 describes one widely used process."
+      alternate_terms: ["Preparedness planning", "Emergency operations planning", "Contingency planning (often narrower)"]
+      discipline_relationships: "Emergency management convenes the process, while all five disciplines write, test and own their portions. Schools, hospitals, utilities, disability organizations and private employers contribute knowledge that responders may lack."
+      organizational_context: "A state agency may have a planning division; a small county may assign planning to one part-time emergency manager. Tribal nations plan under their own sovereign authority and may coordinate with states, FEMA or both."
+      inputs: ["Hazard and capability assessments", "Laws, delegations and agreements", "Population, access and functional needs information", "Findings from exercises and past events"]
+      outputs: ["Approved plans and annexes", "Responsibility and contact lists", "Training and exercise priorities"]
+      units: ["Plan adopted: evidence of approval, not of readiness", "Annex: a section by function or hazard; more annexes do not mean better coverage", "Exercise completed: an activity whose value depends on what was tested and corrected", "Corrective action open or closed: closure should mean verified change, not a changed status field"]
+      workforce_categories: ["Emergency managers and planners", "Discipline representatives", "Geographic and risk analysts", "Community organization partners"]
+      governance: "State law commonly requires or authorizes emergency plans, and local officials adopt them. Some federal grants set planning conditions. FEMA planning guides are guidance unless incorporated into such a condition or a local rule."
+      lifecycle: ["Convene: a planning team representing the whole community forms", "Understand: risks and capabilities are assessed", "Decide: objectives and responsibilities are set", "Adopt: leaders approve and distribute the plan", "Maintain: exercises and events lead to revision"]
+      associated_technologies: ["Geographic information systems", "Document management", "Exercise and corrective action trackers"]
+      interoperability: "Plans connect when neighbors use the same resource names, compare assumptions and check whether each expects assistance from the same source. File compatibility is a minor part of the task."
+      privacy: "Lists of people needing help require careful justification, consent and upkeep. Plans can describe community needs in aggregate and place restricted contacts in a controlled annex."
+      safety: "Responder safety, volunteer supervision and rest arrangements belong in the base plan so they are not improvised later."
+      resilience: "Alternate leaders, offline copies and printed contacts keep the plan usable when buildings, networks or key people are unavailable."
+      standards: ["FEMA Comprehensive Preparedness Guide 101 (guidance)", "National Incident Management System", "Emergency Management Accreditation Program standard (voluntary)"]
+      lessons: ["Planning relationships often outlast the document", "Two plans may rely on the same scarce resource", "People with disabilities should help write assumptions, not only review them"]
+      limits: "Does not supply a ready-made plan, evacuation instructions or an assessment of any community."
+      layers:
+        reporting: "Hazard data, exercise findings and residents identify needs."
+        coordination: "Agencies and community partners negotiate responsibilities."
+        delivery: "Leaders adopt, distribute and practice a usable plan."
+        documentation: "Version history records approvals, assumptions and changes."
+        learning: "Corrective actions feed the next planning cycle."
+    sources: [fema-nims, ada-gov, cisa-ess-landscape, applied-insight-editorial]
+    related: ["SUPPORTS capability:continuity", "GOVERNED_BY regulation:nims-doctrine", "FUNDED_BY concept:emergency-management-performance-grants", "USES technology:geographic-information-systems", "MITIGATED_BY control:exercise-program", "EVIDENCED_BY case:hurricane-katrina-coordination", "RELATED_TO guidance:preparedness-planning", "RELATED_TO role:emergency-manager"]
+    last_verified: 2026-12-23
+
+  - slug: eoc-coordination
+    name: Emergency operations center coordination
+    category: Coordination
+    disciplines: [emergency-management, law-enforcement, fire-rescue, emergency-medical-services, public-works]
+    summary: "Bringing agencies together, in a room or online, to support field operations with information, resources, policy decisions and public communication."
+    details:
+      purpose: "Handles issues larger than a single scene: competing requests, multi-agency priorities, continuity of public services and the shift toward recovery."
+      technical_description: "An emergency operations center (EOC) gathers representatives who collect information, find resources and present choices to officials. It supports incident command, which directs work in the field. EOCs may organize along Incident Command System lines, by department or by support function; NIMS recognizes different structures."
+      alternate_terms: ["EOC operations", "Multiagency coordination", "Off-site incident support"]
+      discipline_relationships: "Emergency management usually runs the facility and process. Police, fire, EMS and public works send people with authority to speak for their agencies, joined as needed by health, transport, utilities and voluntary organizations."
+      organizational_context: "Cities, counties, states, Tribes, territories and large institutions may each activate a center. Requests commonly move from local to state level, and from there to other states or federal partners; levels support one another instead of forming one national command."
+      inputs: ["Field situation updates", "Resource requests", "Weather, infrastructure and community information", "Policy direction from elected officials"]
+      outputs: ["Situation reports", "Filled or redirected resource requests", "Prioritization decisions", "Coordinated public messages"]
+      units: ["Activation: a period of heightened coordination; a virtual monitoring level differs greatly from full staffing", "Resource request: one ask, which may be revised, duplicated or split; it is not a delivery", "Situation report: a snapshot at a cutoff time, not a final account", "Agency represented: presence, not the amount of help supplied"]
+      workforce_categories: ["Emergency managers", "Agency representatives", "Planning, logistics and finance staff", "Public information officers"]
+      governance: "Local law, an emergency plan and delegated authority define who may activate the EOC and commit funds. NIMS provides common concepts, with adoption tied to certain federal preparedness funding."
+      lifecycle: ["Monitor: staff watch for conditions needing support", "Activate: roles and operating period are announced", "Coordinate: information and requests are worked through", "Transition: open tasks move to departments or recovery teams", "Review: records support cost claims and improvement"]
+      associated_technologies: ["Incident information platforms", "Geographic information systems", "Notification systems", "Shared cloud workspaces"]
+      interoperability: "Common request forms and time conventions matter when city, county and state platforms differ. Each request needs one owner and reference number as it crosses levels."
+      privacy: "Displays seen by many partners should not show patient names, criminal history or shelter residents. Restricted information belongs in role-based channels."
+      safety: "Extended activations need shift relief, quiet space and healthy work routines. Staff who are also affected residents may need time to care for family."
+      resilience: "Alternate sites, remote access, backup power and offline request logs prevent the coordination function from depending on one building."
+      standards: ["National Incident Management System", "NIMS EOC guidance", "Emergency Management Accreditation Program standard (voluntary)"]
+      lessons: ["Representatives need decision authority, not only a seat", "Duplicate requests grow when status is not visible", "Demobilization should name an owner for every unfinished task"]
+      limits: "Does not prescribe an activation level, floor plan or staffing pattern, or describe field command decisions."
+      layers:
+        reporting: "Field and community updates create a shared picture with known gaps."
+        coordination: "Agency representatives set priorities and resolve competing needs."
+        delivery: "Resources and decisions reach the people doing the work."
+        documentation: "Logs, requests and situation reports show how decisions were made."
+        learning: "An after-action review examines coordination, not individual blame."
+    sources: [fema-nims, cisa-ess-landscape, applied-insight-editorial]
+    related: ["RELATED_TO archetype:emergency-operations-center", "DOCUMENTS concept:situation-report", "USES technology:shared-cloud-services", "GOVERNED_BY regulation:ics-forms-guidance", "EVIDENCED_BY case:hurricane-maria-fema-aar", "SUPPORTS capability:logistics", "REQUIRES_CATEGORY equipment:backup-power", "RELATED_TO case:duplicate-mutual-aid-requests"]
+    last_verified: 2026-12-23
+
+  - slug: public-information-services
+    name: Public information services
+    category: Communications
+    disciplines: [emergency-management, law-enforcement, fire-rescue, emergency-medical-services, public-works]
+    summary: "Providing accurate, timely and accessible information so that people can understand a situation and find official help."
+    details:
+      purpose: "Meets the public's need for trustworthy information and reduces confusion caused by conflicting messages from many agencies."
+      technical_description: "Work includes gathering facts, obtaining approval, writing in plain language, adapting messages to several formats and correcting mistakes. During complex events a Joint Information System links communicators from different organizations; a Joint Information Center is the place, physical or virtual, where they work together."
+      alternate_terms: ["Public affairs", "Crisis communication", "Emergency public information"]
+      discipline_relationships: "Every discipline has information the public may need. Emergency management often coordinates the combined message, while police, fire, EMS and public works remain responsible for facts in their own areas."
+      organizational_context: "A large agency may employ a communications team, whereas a small department may give the duty to an officer or clerk. News media, community groups, interpreters and platform companies influence whether a message reaches its audience."
+      inputs: ["Verified incident facts", "Policy and legal review", "Questions and rumors from the public", "Language and accessibility requirements"]
+      outputs: ["Web updates, news releases and briefings", "Alerts, when authorized officials issue them", "Corrections and archived notices"]
+      units: ["Message issued: one publication, not evidence that anyone received or understood it", "Alert sent: may reach no device, one device or many devices per person", "Page view: a loaded page, not a unique reader", "Media inquiry: a question handled, not a story published"]
+      workforce_categories: ["Public information officers", "Web and social media editors", "Interpreters and accessibility specialists", "Subject matter reviewers"]
+      governance: "Agency policy sets who may speak and approve. Alerting authority is separate and limited to designated officials. The Americans with Disabilities Act requires state and local governments to communicate effectively with people with disabilities."
+      lifecycle: ["Gather: facts and uncertainties are confirmed", "Shape: the message is written for its audience", "Approve: the responsible official clears it", "Publish: accessible versions go out together", "Correct and archive: changes are visible and records retained"]
+      associated_technologies: ["Alerting and notification systems", "Websites and content management tools", "Captioning and translation services", "Media monitoring"]
+      interoperability: "The Common Alerting Protocol allows one structured alert to feed several channels. Agencies also need shared terms, matching update times and a decision about whose page is authoritative."
+      privacy: "Names, medical details and images can identify people even when an agency means well. Release decisions should consider family notification, legal limits and lasting online copies."
+      safety: "Poor information can move people toward danger, so uncertainty should be stated openly. Communicators may face harassment and need institutional backing."
+      resilience: "A lightweight web page, alternate publishing access and nondigital channels help during network trouble. No single social platform should hold the only official copy."
+      standards: ["Common Alerting Protocol", "Web Content Accessibility Guidelines", "NIMS communications and information management concepts"]
+      lessons: ["Publish what is known, what is not known and when the next update is due", "Captions and translations should not arrive as an afterthought", "Corrections work best where the original message appeared"]
+      limits: "Does not issue warnings, provide protective action wording or evaluate a particular agency's statements."
+      layers:
+        reporting: "Agencies and residents surface facts, questions and rumors."
+        coordination: "Communicators align sources, timing and approval."
+        delivery: "People receive the same meaning in formats they can use."
+        documentation: "Versions, approvals and corrections are retained."
+        learning: "Audience feedback shows where messages were missed or misunderstood."
+    sources: [fema-nims, ada-gov, safecom, applied-insight-editorial]
+    related: ["USES technology:alerting-and-notification-systems", "PROVIDES concept:public-notice", "GOVERNED_BY regulation:ada-title-ii-web-rule", "GOVERNED_BY regulation:cap-ipaws-policy", "MITIGATED_BY control:website-content-integrity", "RELATED_TO case:inaccessible-information-page", "SUPPORTS capability:accessible-public-information", "RELATED_TO role:public-information-officer"]
+    last_verified: 2026-12-23
+
+  - slug: disaster-assistance-services
+    name: Disaster assistance services
+    category: Recovery
+    disciplines: [emergency-management]
+    summary: "Connecting households, governments and eligible nonprofits with financial, material and practical help after a disaster, through programs that each have their own rules."
+    details:
+      purpose: "Helps people and public services recover when losses are greater than local means or insurance can address."
+      technical_description: "Assistance is a patchwork, not one benefit. FEMA Individual Assistance concerns households, while Public Assistance reimburses eligible costs of governments and certain nonprofits. State, Tribal, charitable, insurance and loan programs may work beside them. A federal declaration opens specified programs for named areas; it does not promise approval."
+      alternate_terms: ["Disaster relief", "Recovery assistance", "Individual and public assistance (two distinct programs)"]
+      discipline_relationships: "Emergency management coordinates requests and program administration. Public works documents infrastructure damage, first responder agencies record eligible costs, and information officers explain changing deadlines."
+      organizational_context: "Local officials gather initial evidence, and a governor or Tribal chief executive may request a presidential declaration. FEMA works with a state, Tribe or territory as recipient. Voluntary organizations often address needs that public programs cannot."
+      inputs: ["Damage assessments", "Applications and proof of eligibility", "Insurance information", "Cost and procurement records"]
+      outputs: ["Eligibility decisions and notices", "Grants or reimbursements", "Referrals for unmet needs", "Closeout files"]
+      units: ["Declaration: a legal determination; one storm can produce several across states and Tribes", "Registration or application: a request, not a unique person or an approval", "Obligation: money committed, which can later be adjusted", "Outlay: money paid; neither figure measures total damage or completed recovery"]
+      workforce_categories: ["Recovery and program specialists", "Damage assessors", "Case managers", "Grant finance and procurement staff"]
+      governance: "The Stafford Act authorizes major federal disaster programs. Regulations and FEMA policy define eligibility, and federal award rules in 2 CFR Part 200 apply to public recipients. Other programs follow separate law."
+      lifecycle: ["Assess: damage and local capacity are examined", "Request: officials seek help through the proper channel", "Apply: households or organizations submit information", "Decide: programs approve, deny or ask for more", "Close: costs, appeals and records are settled"]
+      associated_technologies: ["Grant management portals", "Geographic damage assessment", "Case management systems", "Accessible application websites"]
+      interoperability: "Programs often ask for the same facts in different formats. Consent-based sharing can reduce repeated paperwork and help prevent duplicate payment for one loss."
+      privacy: "Applications contain identity, banking, housing and household data. Partners need a lawful purpose and written terms before receiving them, and public maps should avoid household detail."
+      safety: "Applicants may be displaced and under stress. Assistance sites need accessible entrances, trained staff, fraud awareness and safe conditions for inspectors."
+      resilience: "Recovery offices should keep paper intake and mobile service options for communities without power or broadband. Surge staff must be able to pass long-running cases to permanent organizations."
+      standards: ["Stafford Act", "FEMA Public Assistance Program and Policy Guide", "2 CFR Part 200 for federal awards"]
+      lessons: ["A declared county is not a fully assisted county", "Early cost records make later reimbursement easier", "Denial letters need plain explanations of appeal options"]
+      limits: "Does not determine eligibility, predict payment, provide legal advice or list current deadlines."
+      layers:
+        reporting: "Households and local governments describe loss and need."
+        coordination: "Officials align public, charitable and insurance resources."
+        delivery: "Eligible applicants receive assistance or a clear referral."
+        documentation: "Decisions, payments and appeals form an auditable file."
+        learning: "Reviews identify unmet needs and burdens in the process."
+    sources: [fema-openfema, usaspending, ada-gov, applied-insight-editorial]
+    related: ["GOVERNED_BY regulation:stafford-act", "GOVERNED_BY regulation:public-assistance-policy-guide", "FUNDED_BY concept:public-assistance-program", "MEASURED_BY measure:obligation", "MEASURED_BY measure:declaration", "SUPPORTS capability:disaster-recovery", "EVIDENCED_BY case:hurricane-sandy-fema-aar", "RELATED_TO course:recovery-measures"]
+    last_verified: 2026-12-23
+
+  - slug: debris-management
+    name: Debris management
+    category: Recovery
+    disciplines: [public-works, emergency-management]
+    summary: "Planning, contracting, collecting, monitoring and lawfully disposing of material left by a disaster so that services and rebuilding can resume."
+    details:
+      purpose: "Restores access and removes material that blocks recovery, while protecting public health, the environment and public funds."
+      technical_description: "Disaster debris includes vegetation, building material, sediment, vehicles, appliances and regulated waste, and different materials follow different routes. Communities may use their own crews, neighbors or contractors, along with temporary storage and reduction sites. Independent monitoring links each load to a source, type and quantity."
+      alternate_terms: ["Disaster debris operations", "Debris removal", "Storm cleanup"]
+      discipline_relationships: "Public works usually leads the physical program. Emergency management aligns it with recovery and reimbursement; environmental agencies oversee disposal; police and fire can advise on restricted or hazardous areas."
+      organizational_context: "Road ownership matters: a city, county, state transport agency and private association may each be responsible for part of one route. The U.S. Army Corps of Engineers or other federal partners can support large missions when assigned."
+      inputs: ["Damage and quantity estimates", "Road and property responsibility maps", "Contracts and site permissions", "Resident reports of uncollected material"]
+      outputs: ["Cleared public areas", "Load tickets and disposal records", "Reused, reduced or disposed material", "Cost claim documentation"]
+      units: ["Cubic yard: volume, affected by how tightly material is loaded", "Ton: weight, not interchangeable with volume without a stated conversion", "Load ticket: one hauled load; moving material twice may create two tickets", "Pass: one collection round, not proof that every street was finished"]
+      workforce_categories: ["Public works crews", "Debris monitors", "Contract managers", "Environmental and safety specialists"]
+      governance: "Local authority over roads and property combines with state waste rules. FEMA policy sets conditions for federally reimbursed removal, and work on private property generally involves additional legal steps."
+      lifecycle: ["Preplan: likely materials, sites and contracts are reviewed", "Open access: priority routes are made usable", "Collect: sorted material is hauled and monitored", "Process: material is reduced, recycled or disposed", "Close: sites and claims are completed"]
+      associated_technologies: ["Geographic information systems", "Electronic load tickets", "Fleet tracking", "Resident reporting portals"]
+      interoperability: "Shared material categories and road segment identifiers let contractors, monitors and finance staff compare records. Changing definitions midway makes totals difficult to reconcile."
+      privacy: "Photos and property records may expose belongings and vacant homes. Public progress maps can show street status without personal documents or owner names."
+      safety: "Heavy equipment, unstable piles, dust, traffic and unknown materials create risks for workers and residents. A safety program must include contractors and volunteers."
+      resilience: "Regional disasters make trucks, landfill space, fuel and monitors scarce at the same time. Precompeted contracts and several disposal options reduce reliance on one source."
+      standards: ["FEMA Public Assistance Program and Policy Guide (for eligible claims)", "State solid and hazardous waste rules", "Applicable OSHA worker safety requirements"]
+      lessons: ["Monitoring should begin with the first eligible load", "Sorting instructions need consistent wording and pictures", "Site restoration belongs in the original budget and schedule"]
+      limits: "Does not provide clearing methods, hazardous material instructions or a decision on whether a cost qualifies."
+      layers:
+        reporting: "Crews, surveys and residents show where material remains."
+        coordination: "Public works, environmental agencies and contractors agree routes and rules."
+        delivery: "Material is collected and moved to a lawful destination."
+        documentation: "Tickets, photographs and disposal records support quantities and costs."
+        learning: "Final reconciliation improves estimates, contracts and site plans."
+    sources: [fema-openfema, osha-emergency, applied-insight-editorial]
+    related: ["REQUIRES_CATEGORY equipment:heavy-equipment", "FUNDED_BY concept:public-assistance-program", "GOVERNED_BY regulation:public-assistance-policy-guide", "MEASURED_BY measure:recovery-milestone", "MITIGATED_BY control:secure-procurement", "EVIDENCED_BY case:joplin-tornado-2011", "COORDINATES_WITH service:access-restoration", "RELATED_TO guidance:damage-documentation"]
+    last_verified: 2026-12-23
+
+  - slug: access-restoration
+    name: Access restoration
+    category: Recovery
+    disciplines: [public-works, emergency-management, law-enforcement]
+    summary: "Returning roads, bridges, sidewalks and entry points to a condition in which responders, residents and essential services can use them again."
+    details:
+      purpose: "Reconnects people with hospitals, utilities, supplies and homes, and permits other recovery work to begin."
+      technical_description: "The process joins condition reports, engineering inspection, temporary controls, repair and formal reopening. Access may return in stages, such as emergency vehicles first and general traffic later. A physically clear route can still be closed because its structure, signals or surrounding area has not been approved."
+      alternate_terms: ["Route restoration", "Road reopening", "Transportation access recovery"]
+      discipline_relationships: "Public works and transportation agencies assess and repair. Law enforcement may manage closures and entry points; emergency management compares community priorities; fire, EMS and utilities identify locations they cannot reach."
+      organizational_context: "Ownership can be state, county, municipal, Tribal, federal or private, sometimes along the same corridor. Utilities and railroads control their own assets, making a contact and responsibility map as useful as a road map."
+      inputs: ["Closure and damage reports", "Inspection results", "Critical service priorities", "Repair resources and permits"]
+      outputs: ["Updated access status", "Temporary or permanent repairs", "Reopening approvals", "Public travel information"]
+      units: ["Road segment: a defined length, so segment totals depend on the map used", "Closure: one restriction, which may cover several segments or directions", "Reopened route: may still carry weight, lane or time limits", "Work order completed: a finished task, not necessarily restored access"]
+      workforce_categories: ["Public works crew members", "Engineers and inspectors", "Traffic control personnel", "Utility and contractor crews"]
+      governance: "The asset owner normally decides when infrastructure may reopen, subject to engineering and state rules. An incident command may restrict an area for other reasons, so both decisions need recording."
+      lifecycle: ["Identify: a blocked or unsafe route is reported", "Assess: qualified staff inspect its condition", "Prioritize: essential connections are compared", "Restore: temporary or lasting work is completed", "Reopen: the owner approves and announces any limits"]
+      associated_technologies: ["Geographic information systems", "Asset and work order systems", "Traffic sensors and message signs", "Aerial imagery"]
+      interoperability: "Agencies should use common road names, segment references and status definitions. The words passable, cleared, inspected and open are not synonyms."
+      privacy: "Entry programs may collect identity, address or medical access needs. Records should be brief, protected and removed when the checkpoint purpose ends."
+      safety: "Crews may meet traffic, damaged structures and utility hazards. Authority to stop work and formal clearance between organizations protect workers and travelers."
+      resilience: "One bridge can support several supposedly independent backup routes. Dependency mapping should include sidewalks and accessible paths as well as vehicle lanes."
+      standards: ["Manual on Uniform Traffic Control Devices", "National Bridge Inspection Standards for covered bridges", "ADA accessibility requirements for public rights-of-way"]
+      lessons: ["Report restrictions together with the word open", "Include paratransit and pedestrian access in priorities", "Permanent repair still needs an owner after temporary access returns"]
+      limits: "Does not certify a route, provide traffic control plans or explain engineering repair methods."
+      layers:
+        reporting: "Observations and sensors identify a loss of access."
+        coordination: "Owners and affected services agree on status terms and priorities."
+        delivery: "Inspection and repair return a route to defined use."
+        documentation: "Approvals, limits and remaining work stay attached to the segment."
+        learning: "Repeated closures inform mitigation and capital planning."
+    sources: [cisa-ess-landscape, ada-gov, osha-emergency, applied-insight-editorial]
+    related: ["USES technology:geographic-information-systems", "REQUIRES_CATEGORY equipment:heavy-equipment", "COORDINATES_WITH service:debris-management", "RELATED_TO concept:infrastructure-disruption", "RELATED_TO role:public-works-crew-member", "MITIGATED_BY control:dependency-mapping", "EVIDENCED_BY case:i35w-bridge-2007", "MEASURED_BY measure:recovery-milestone"]
+    last_verified: 2026-12-23
+
+  - slug: fleet-and-facility-support
+    name: Fleet and facility support
+    category: Logistics
+    disciplines: [public-works, law-enforcement, fire-rescue, emergency-medical-services]
+    summary: "Keeping vehicles, stations, yards and building systems safe, available and affordable for the emergency services that depend on them."
+    details:
+      purpose: "Turns purchased assets into dependable service through inspection, maintenance, replacement planning and well-managed workplaces."
+      technical_description: "Fleet staff manage vehicles from specification to retirement. Facility staff care for buildings, grounds, power, heating and accessibility. Both combine preventive work with urgent repairs, using asset histories to compare condition, use and total cost instead of purchase price alone."
+      alternate_terms: ["Fleet and facilities management", "Asset support services", "Maintenance and logistics support"]
+      discipline_relationships: "A public works department often serves police, fire and general government from one shop, while a fire or EMS agency may keep specialist technicians. Emergency management relies on the same teams for shelters, fueling and operations centers."
+      organizational_context: "Models include central departments, agency-owned shops, regional cooperatives and commercial contracts. Internal service funds may charge user departments, which can improve cost visibility but may also discourage timely repair if budgets are weak."
+      inputs: ["Inspection findings and repair requests", "Usage and condition data", "Parts, fuel and utility supplies", "Capital plans and warranties"]
+      outputs: ["Vehicles returned to service", "Maintained and accessible buildings", "Replacement recommendations", "Maintenance history"]
+      units: ["Vehicle: one asset; a reserve vehicle is not the same as an available unit", "Work order: one maintenance record that may include several repairs", "Downtime: time unavailable, with definitions varying on evenings and waiting for parts", "Facility: a site or a building depending on the inventory, so state which"]
+      workforce_categories: ["Vehicle technicians", "Facility maintenance staff", "Parts and fuel specialists", "Asset and contract managers"]
+      governance: "Procurement law, building codes, vehicle rules and labor agreements all apply. User agencies set operational needs; qualified maintenance leaders need clear authority to keep an unsafe asset out of use."
+      lifecycle: ["Specify: users and technicians define needs", "Acquire: purchase, inspection and records are completed", "Maintain: planned and urgent work preserves condition", "Evaluate: cost, reliability and suitability are reviewed", "Retire: data, markings and hazardous materials are dealt with before disposal"]
+      associated_technologies: ["Fleet management systems", "Building automation", "Fuel tracking", "Asset inventories"]
+      interoperability: "Consistent asset numbers help dispatch, finance and the repair shop refer to the same vehicle. Regional standard specifications can simplify parts and shared training."
+      privacy: "Vehicle location and door access logs reveal employees' movements. Policies should define legitimate use, retention and who may view individual-level records."
+      safety: "Shops involve lifting, energy sources, chemicals and moving vehicles. Independent inspection and a no-retaliation reporting process support safe decisions."
+      resilience: "Fuel, parts and electricity are shared dependencies. Manual access to repair histories, supplier alternatives and tested backup power keep support available during disruption."
+      standards: ["Manufacturer maintenance requirements", "NFPA fire apparatus standards where adopted", "Applicable OSHA and building code requirements"]
+      lessons: ["Deferred maintenance is a cost carried forward, not money saved", "Reserve assets need inspection even when rarely used", "Technicians should help review purchases"]
+      limits: "Does not provide repair instructions, security layouts, replacement ages or supplier recommendations."
+      layers:
+        reporting: "Users and inspections identify a defect or future need."
+        coordination: "Maintenance leaders balance safety, workload and agency priorities."
+        delivery: "Assets are serviced, tested and returned to users."
+        documentation: "Each repair is tied to a lasting asset history."
+        learning: "Cost and failure patterns guide design and replacement."
+    sources: [osha-emergency, cisa-ess-landscape, applied-insight-editorial]
+    related: ["REQUIRES_CATEGORY equipment:response-vehicles", "REQUIRES_CATEGORY equipment:backup-power", "RELATED_TO archetype:public-works-yard", "MITIGATED_BY control:asset-inventory", "RELATED_TO guidance:fleet-lifecycle-costs", "SUPPORTS service:fire-response-services", "MEASURED_BY measure:task"]
+    last_verified: 2026-12-23
+
+  - slug: mutual-aid-coordination
+    name: Mutual aid coordination
+    category: Coordination
+    disciplines: [emergency-management, fire-rescue, law-enforcement, emergency-medical-services, public-works]
+    summary: "Arranging for one jurisdiction to help another under agreed terms for requests, authority, liability, tracking and cost."
+    details:
+      purpose: "Lets communities share capacity they could not reasonably maintain alone, while keeping responsibility and accountability clear."
+      technical_description: "Aid ranges from routine help across a city boundary to state-to-state deployment. A request describes the needed capability, location and duration; a potential provider offers what it can spare. Once accepted, people and equipment are tracked through arrival, assignment, release and any reimbursement."
+      alternate_terms: ["Intergovernmental assistance", "Automatic aid (prearranged dispatch, a related form)", "Interstate mutual aid"]
+      discipline_relationships: "Fire departments have extensive local aid traditions, yet police, EMS, emergency management and public works use them too. Emergency management commonly brokers larger requests and joins separate discipline networks."
+      organizational_context: "Agreements exist between neighbors, across a state and among states. The Emergency Management Assistance Compact (EMAC) operates through member states and territories; a local agency normally participates through its state rather than joining directly."
+      inputs: ["Resource request with a defined need", "Offers and availability", "Signed agreements or compact authority", "Qualification and cost information"]
+      outputs: ["Accepted mission assignment", "Tracked people and equipment", "Demobilization record", "Reimbursement package where agreed"]
+      units: ["Request: one stated need; canceled and repeated requests should remain distinguishable", "Offer: possible help, not a deployment", "Deployment: a person, team or item sent, so define which is being counted", "Shared incident: each provider may file a report, but it remains one incident"]
+      workforce_categories: ["Mutual aid coordinators", "Emergency managers", "Logistics and finance staff", "Deployed responders from many disciplines"]
+      governance: "State statutes, local agreements and EMAC define authority and protections. The assisted jurisdiction generally directs the overall mission, while the sending organization keeps defined responsibilities for its own people."
+      lifecycle: ["Agree: partners settle terms before need arises", "Request: capability and conditions are described", "Match: an offer is accepted and authorized", "Deploy: resources are received, assigned and tracked", "Return: release, costs and lessons are recorded"]
+      associated_technologies: ["Resource inventory and ordering platforms", "CAD-to-CAD links", "Credential verification tools", "Situation maps"]
+      interoperability: "Resource typing describes capability with common categories. It works only when local names, qualifications and communications arrangements have been compared before deployment."
+      privacy: "Requests should use qualifications without circulating full personnel files. Emergency contacts and medical notes require restricted access and disposal after the mission."
+      safety: "Visitors may not know local hazards, terminology or support contacts. Reception briefing, supervision, rest and safe return belong to the mission, not only travel to it."
+      resilience: "A wide disaster may affect every nearby partner. Agreements spanning different hazard areas help, as does checking whether one team is listed by several jurisdictions."
+      standards: ["Emergency Management Assistance Compact", "NIMS resource management and typing", "NIMS mutual aid guideline (guidance)"]
+      lessons: ["Verbal acceptance should be followed by a traceable record", "One request owner prevents duplicate orders", "Reimbursement questions are easier before deployment than after"]
+      limits: "Does not interpret an agreement, authorize a deployment or identify which agencies have spare resources."
+      layers:
+        reporting: "A jurisdiction states a capability gap."
+        coordination: "Partners match need, authority, qualifications and terms."
+        delivery: "Accepted resources assist under the receiving jurisdiction's mission."
+        documentation: "One tracked request links offers, deployments, reports and costs."
+        learning: "Partners revise agreements using shared review findings."
+    sources: [emac-site, fema-nims, applied-insight-editorial]
+    related: ["PROVIDES capability:mutual-aid", "GOVERNED_BY regulation:emac", "DOCUMENTS concept:resource-request-form", "MEASURED_BY measure:agency-participation", "RELATED_TO case:duplicate-mutual-aid-requests", "RELATED_TO course:mutual-aid-accounting", "COORDINATES_WITH role:logistics-coordinator", "USES technology:radio-interoperability"]
+    last_verified: 2026-12-23

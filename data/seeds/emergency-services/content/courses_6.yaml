@@ -1,0 +1,410 @@
+table: learning_courses
+sources: []
+items:
+  - slug: network-science-basics
+    name: "Network science for service systems"
+    category: Research and practice
+    track: Research and practice
+    level: advanced
+    disciplines: [emergency-management, public-works]
+    summary: "How nodes, links and paths describe dependencies among generic services, what added redundancy can show in a simulation, and where such models stop."
+    details:
+      objective: "Read a simple dependency graph, compare a baseline with added redundancy under matched conditions, and state what the model cannot show."
+      worked_example:
+        title: "One supporting service or two"
+        steps:
+          - "A fictional graph has a records service that depends on support service S1. The model makes S1 available in 3 of 4 trials."
+          - "In the baseline, the records service is supported whenever S1 is available: 3 of 4 trials."
+          - "A second option, S2, is added. In the same 4 trials S2 is available in 3, including the one in which S1 is not."
+          - "The records service is now supported if either option is available: 4 of 4 trials."
+        result: "Support rises from 3 of 4 trials to 4 of 4, using the same draws for S1 in both runs."
+        caution: "Four invented trials prove nothing about a real system. If S1 and S2 shared a hidden dependency, they could be unavailable together and the benefit would shrink."
+      diagram:
+        title: "A generic dependency path"
+        nodes: ["Generic support A", "Generic support B", "Shared information service", "Records service", "Public information"]
+        text_alternative: "Generic support A and generic support B both connect to a shared information service. That service connects to a records service, which connects to public information. All boxes are abstract and describe no real facility."
+      glossary: [redundancy, simulation-term, seed-term, sensitivity-analysis]
+      duration: "About 35 minutes"
+      audience: [students, analysts, defenders]
+      not_certification: "Completing this course grants no certification and no authority to assess or alter any real network."
+    sources: [openalex, cisa-sectors, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES control:dependency-mapping", "TEACHES capability:continuity", "TEACHES concept:infrastructure-disruption"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: nodes-links-paths
+        title: "Nodes, links and paths"
+        body:
+          - "A graph is a set of things and the connections among them. The things are called nodes and the connections are called links or edges. In this Atlas a node might be a service, a kind of organization or a standard."
+          - "A link needs a stated meaning. Depends on, coordinates with and is documented by are different relationships. Two links drawn with the same line can mislead if their meanings differ."
+          - "Direction matters as well. If a records service depends on a communications service, the reverse may not be true. A path is a chain of links, and following paths reveals indirect dependencies."
+        key_terms:
+          - {term: "Node", definition: "One item in a graph, such as a service or an organization type."}
+          - {term: "Edge", definition: "A connection between two nodes with a stated meaning and sometimes a direction."}
+        see_also: [/graph, /ecosystem, /cross-sector]
+      - slug: redundancy-in-models
+        title: "Redundancy in a model"
+        body:
+          - "Redundancy means having more than one way to provide support. In a model it can be studied by adding an alternative link and seeing how often a service is still supported when availability changes at random."
+          - "A fair comparison uses matched random draws. The baseline and the alternative face exactly the same conditions, so any difference comes from the design and not from luck. A recorded seed allows someone else to repeat the run."
+          - "Alternatives are only as independent as their own dependencies. Two suppliers that rely on the same power source may be unavailable at the same time."
+        key_terms:
+          - {term: "Matched draws", definition: "Using the same random conditions for each option being compared."}
+          - {term: "Seed", definition: "A starting number that lets a random sequence be reproduced."}
+        see_also: [/simulation, /scenario-comparison, /continuity]
+      - slug: limits-of-network-models
+        title: "Limits and responsible use"
+        body:
+          - "Public teaching models should stay generic. Mapping real dependencies in detail can expose sensitive information, so this work belongs with authorized organizations and appropriate protection."
+          - "A graph also leaves things out. Skill, trust, agreements, workload and improvisation affect service but rarely appear as links. A missing link may mean there is no relationship, or only that nobody recorded one."
+          - "When reading a published study, look for how nodes and links were defined, where the data came from, whether assumptions were varied and whether the results were compared with observations."
+        key_terms:
+          - {term: "Sensitivity analysis", definition: "Changing assumptions one at a time or together to see how much the results move."}
+          - {term: "Validation", definition: "Comparing a model's results with independent observations."}
+        see_also: [/research, /methodology, /graph]
+    quiz:
+      - q: "What does a directed link from a records service to a communications service, labeled depends on, tell you?"
+        options:
+          - "Each service depends on the other"
+          - "Communications depends on records"
+          - "Records depends on communications"
+          - "Neither depends on the other"
+        answer: 2
+        explain: "The label and direction give the meaning: the first service needs the second. A mutual dependency would need a second link."
+      - q: "Why use the same random draws for the baseline and the redundant design?"
+        options:
+          - "So that differences come from the design and not from luck"
+          - "To make both results identical"
+          - "To avoid recording a seed"
+          - "To predict real outages"
+        answer: 0
+        explain: "Matched conditions remove chance differences between the runs. They do not force equal results or turn the model into a forecast."
+      - q: "In the worked example, support rises from 3 of 4 trials to 4 of 4. What may be concluded?"
+        options:
+          - "Real services will never be interrupted"
+          - "S2 is more reliable than S1"
+          - "Redundancy always removes risk"
+          - "In these invented trials, the second option covered the one trial in which S1 was unavailable"
+        answer: 3
+        explain: "The result belongs to four fictional trials. S1 and S2 were each available in 3 of 4, so neither is shown to be more reliable."
+      - q: "Two alternative suppliers rely on the same power source. How does this affect redundancy?"
+        options:
+          - "It has no effect"
+          - "They may be unavailable together, so the benefit is smaller than it looks"
+          - "It doubles the benefit"
+          - "It makes the graph undirected"
+        answer: 1
+        explain: "The alternatives are not independent. A shared dependency can remove both options at once, which a simple diagram may hide."
+      - q: "A graph shows no link between two organizations. What does that prove?"
+        options:
+          - "They have no agreement"
+          - "They refuse to cooperate"
+          - "Nothing for certain, because the link may not have been recorded"
+          - "They are in different states"
+        answer: 2
+        explain: "Absence from a dataset can reflect missing information. The other options are specific claims that would need direct evidence."
+
+  - slug: queue-models
+    name: "Queue and backlog models"
+    category: Research and practice
+    track: Research and practice
+    level: intermediate
+    disciplines: [emergency-management, fire-rescue, law-enforcement]
+    summary: "How arrivals, processing capacity and starting backlog determine the size of an administrative queue, and what a simple model leaves out."
+    details:
+      objective: "Project an administrative backlog day by day, work out when it will clear, and recognize when it never will."
+      worked_example:
+        title: "An after-action records backlog"
+        steps:
+          - "A fictional office starts with 40 open administrative records. Each day 18 arrive and 13 are processed. Arrivals are counted before completions."
+          - "The daily change is 18 - 13 = +5. Over four days the backlog goes 45, 50, 55, 60."
+          - "Processing capacity then rises to 28 a day while 18 still arrive. The daily change is 18 - 28 = -10."
+          - "Clearing 60 at 10 a day takes 60 / 10 = 6 further days: 50, 40, 30, 20, 10, 0."
+        result: "The backlog grows from 40 to 60 in four days, then clears in six more."
+        caution: "The records are administrative and the numbers are invented. This model must not be used to plan emergency staffing or predict response."
+      diagram:
+        title: "Flow through a queue"
+        nodes: ["Arrivals", "Backlog", "Processing", "Completed records"]
+        text_alternative: "Four boxes in order: arrivals add to the backlog, processing removes records from the backlog, and removed records become completed records."
+      glossary: [backlog-term, throughput, sensitivity-analysis, simulation-term]
+      duration: "About 30 minutes"
+      audience: [students, administrators, analysts]
+      not_certification: "Completing this course grants no certification and no authority to set staffing or service levels."
+    sources: [openalex, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES concept:documentation-activity", "TEACHES guidance:records-reconciliation-after-disruption", "TEACHES role:records-specialist"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: three-numbers
+        title: "Three numbers that matter"
+        body:
+          - "A simple queue needs three inputs: how much is waiting now, how much arrives in each period and how much can be processed in each period."
+          - "The change in the backlog is arrivals minus completions. If more arrives than is completed, the backlog grows. If the two are equal, it stays where it is, however hard people are working."
+          - "Capacity and throughput differ. Capacity is what could be processed. Throughput is what was processed. When little is waiting, throughput can fall below capacity because there is nothing left to do."
+        key_terms:
+          - {term: "Backlog", definition: "Items that have arrived and are not yet complete."}
+          - {term: "Throughput", definition: "The number of items actually completed in a period."}
+        see_also: [/simulation, /definitions, /incident-reporting]
+      - slug: growing-and-clearing
+        title: "Growing and clearing"
+        body:
+          - "To estimate clearing time with steady numbers, divide the backlog by the net reduction per period. The net reduction is capacity minus arrivals, not capacity alone."
+          - "If capacity is no greater than arrivals, there is no clearing time to report. The correct output is that the backlog does not clear under these assumptions."
+          - "A backlog cannot be negative. A model has to stop at zero, and it has to state whether arrivals or completions are counted first on each day, because that choice can change the results."
+        key_terms:
+          - {term: "Net reduction", definition: "Completions minus arrivals in a period when the backlog is shrinking."}
+          - {term: "Non-clearance", definition: "A situation in which the backlog will not reach zero under the stated assumptions."}
+        see_also: [/simulation, /scenario-comparison]
+      - slug: beyond-the-simple-model
+        title: "Beyond the simple model"
+        body:
+          - "Real arrivals are uneven. When a process runs close to full capacity, variation alone can produce long waits even if the averages look comfortable. Research on queues studies this effect in detail."
+          - "Items also differ. Some records take minutes and others need several rounds of review. An average hides that, and working faster can cause rework that returns to the queue."
+          - "Test the assumptions before using a result. Raise and lower arrivals and capacity, see which change matters most, and present a range of outcomes."
+        key_terms:
+          - {term: "Variability", definition: "How much arrivals or processing times differ from their average."}
+          - {term: "Rework", definition: "Items that return to the process because something has to be corrected."}
+        see_also: [/research, /methodology, /scenario-comparison]
+    quiz:
+      - q: "A queue starts at 40. Each day 18 arrive and 13 are completed. What is the backlog after four days?"
+        options:
+          - "20"
+          - "45"
+          - "112"
+          - "60"
+        answer: 3
+        explain: "The net change is +5 a day, so 40 + 4 x 5 = 60. The value 45 is the backlog after one day, and 112 ignores the completions."
+      - q: "The backlog is 60, 18 arrive daily and capacity rises to 28. How long until it clears?"
+        options:
+          - "6 days"
+          - "About 2 days"
+          - "28 days"
+          - "It never clears"
+        answer: 0
+        explain: "Net reduction is 28 - 18 = 10 a day, and 60 / 10 = 6. Dividing 60 by 28 gives about 2 days but forgets that new records keep arriving."
+      - q: "Arrivals are 18 a day and capacity is 18 a day. The backlog is 60. What should the model report?"
+        options:
+          - "It clears in 60 days"
+          - "It clears in about 3 days"
+          - "It does not clear under these assumptions"
+          - "It doubles each day"
+        answer: 2
+        explain: "The net change is zero, so the backlog stays at 60. Reporting any clearing time would be false."
+      - q: "What is the difference between capacity and throughput?"
+        options:
+          - "They are always equal"
+          - "Capacity is what could be done; throughput is what was done"
+          - "Throughput counts arrivals"
+          - "Capacity counts only finished items"
+        answer: 1
+        explain: "An office able to process 28 records will complete fewer if fewer are waiting. That is why the two need separate names."
+      - q: "What is a sound way to present a model's result to decision-makers?"
+        options:
+          - "As one exact date with no assumptions"
+          - "As proof that staffing is adequate"
+          - "Without saying the data is invented"
+          - "As a range, with assumptions and the effect of changing them"
+        answer: 3
+        explain: "Arrivals and processing vary, so a single exact date suggests more certainty than exists. Stated assumptions let others question and improve the estimate."
+
+  - slug: recovery-measures
+    name: "Measuring recovery"
+    category: Research and practice
+    track: Research and practice
+    level: advanced
+    disciplines: [emergency-management, public-works]
+    summary: "How to describe recovery progress with milestones, elapsed days, task-days and fulfillment, and why spending and activity are not outcomes."
+    details:
+      objective: "Calculate elapsed time from task dependencies, distinguish it from total effort, and choose recovery measures that do not overstate results."
+      worked_example:
+        title: "Eight elapsed days, eleven task-days"
+        steps:
+          - "A fictional project begins with a two-day review. Two administrative tasks then run side by side, one for three days and one for five. A one-day approval follows once both are done."
+          - "Elapsed time follows the longest path: 2 + 5 + 1 = 8 days."
+          - "Total effort adds every task: 2 + 3 + 5 + 1 = 11 task-days."
+          - "Shorten the three-day task to two days. The five-day task still decides when approval can start, so elapsed time stays at 8 days and total effort becomes 10 task-days."
+        result: "8 elapsed days and 11 task-days. Shortening only the three-day task does not finish the project sooner."
+        caution: "Real recovery projects face weather, supply, legal and funding delays that this example leaves out."
+      diagram:
+        title: "Which path sets the finish date"
+        nodes: ["Review, 2 days", "Task A, 3 days", "Task B, 5 days", "Approval, 1 day"]
+        text_alternative: "A two-day review leads to two parallel tasks: Task A takes three days and Task B takes five. Both lead to a one-day approval. The longest path runs through Task B and takes eight days."
+      glossary: [critical-path, recovery-term, public-assistance, individual-assistance, obligation-term, outlay-term]
+      duration: "About 35 minutes"
+      audience: [students, administrators, analysts]
+      not_certification: "Completing this course grants no certification and no authority to approve recovery projects or funding."
+    sources: [fema-openfema, usaspending, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES capability:disaster-recovery", "TEACHES measure:recovery-milestone", "TEACHES guidance:recovery-coordination", "TEACHES concept:public-assistance-program"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: time-and-effort
+        title: "Time and effort are different"
+        body:
+          - "Elapsed time is what a calendar shows between start and finish. Effort is the work put in, for example in task-days. When tasks overlap, effort can be greater than elapsed time."
+          - "The critical path is the longest chain of tasks that depend on one another. It sets the earliest finish. Shortening a task outside that chain may free up people, but it does not bring the finish date forward."
+          - "If the task on the critical path is shortened enough, another chain becomes the longest. The path has to be worked out again after every change."
+        key_terms:
+          - {term: "Critical path", definition: "The longest chain of dependent tasks, which sets the earliest possible finish."}
+          - {term: "Task-day", definition: "One task being worked on for one day."}
+        see_also: [/simulation, /recovery, /scenario-comparison]
+      - slug: milestones-and-service
+        title: "Milestones and service"
+        body:
+          - "A milestone marks a defined point, such as a building reopening. State the test for reaching it. Reopened could mean the doors are unlocked or that every service has returned."
+          - "Service measures add detail. If demand is 100 units a day for four days and delivery is 60, 80, 90 and 100, then 330 of 400 units were delivered, or 82.5%, with 70 unmet unit-days."
+          - "Ask who is still waiting. A community total can look healthy while renters, people with disabilities or a particular neighborhood recover much more slowly."
+        key_terms:
+          - {term: "Milestone", definition: "A defined point of progress with a stated test for reaching it."}
+          - {term: "Fulfillment", definition: "Service delivered as a share of service needed in the same period."}
+        see_also: [/recovery, /definitions, /services/disaster-assistance-services]
+      - slug: money-is-not-recovery
+        title: "Money is not recovery"
+        body:
+          - "After a federal declaration, Public Assistance can support eligible public bodies and certain nonprofits, while Individual Assistance concerns people and households. The two should not be blended into one figure without explanation."
+          - "An obligated amount is a commitment. An outlay is a payment. Neither shows that a road is open or that a family is settled."
+          - "Before-and-after figures do not show cause by themselves. Conditions may have changed for other reasons, so describe what was observed and avoid crediting a program without a suitable comparison."
+        key_terms:
+          - {term: "Outcome", definition: "A change in conditions for people or places, as opposed to activity or spending."}
+          - {term: "Individual Assistance", definition: "FEMA programs that support eligible people and households after a declaration."}
+        see_also: [/public-spending, /funding, /methodology]
+    quiz:
+      - q: "A two-day review is followed by parallel tasks of three and five days, then one day of approval. How long does the project take?"
+        options:
+          - "11 days"
+          - "8 days"
+          - "6 days"
+          - "9 days"
+        answer: 1
+        explain: "Parallel tasks overlap, so only the longer one counts toward elapsed time: 2 + 5 + 1 = 8. The figure of 11 is total task-days."
+      - q: "The three-day task is shortened to two days. What happens to elapsed time?"
+        options:
+          - "It falls to 7 days"
+          - "It rises to 9 days"
+          - "It stays at 8 days"
+          - "It cannot be calculated"
+        answer: 2
+        explain: "Approval still has to wait for the five-day task, so the longest path is unchanged. Only total effort falls."
+      - q: "A report says funds of a stated amount were obligated for road repair. What does that show?"
+        options:
+          - "Funds were committed for that purpose"
+          - "The roads have reopened"
+          - "All of the money has been paid"
+          - "Residents have recovered"
+        answer: 0
+        explain: "An obligation is a commitment. Payment is an outlay, and reopening or recovery needs evidence about conditions."
+      - q: "Over four days, 330 of 400 needed units are delivered. How many unit-days were unmet?"
+        options:
+          - "17.5"
+          - "82.5"
+          - "330"
+          - "70"
+        answer: 3
+        explain: "400 - 330 = 70 units went undelivered. The figure 17.5 is the unmet percentage, which is a different unit."
+      - q: "Service levels improved after a grant was awarded. What is the most careful statement?"
+        options:
+          - "The grant caused the improvement"
+          - "The improvement would have happened anyway"
+          - "Service improved after the award, and the cause has not been established"
+          - "The grant had no effect"
+        answer: 2
+        explain: "The order of events does not prove cause. With no suitable comparison, claims of an effect and claims of no effect are both unsupported."
+
+  - slug: after-action-learning
+    name: "After-action learning"
+    category: Research and practice
+    track: Research and practice
+    level: intermediate
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "How to turn an exercise or event into documented observations, assigned improvements and verified follow-up, without assigning blame or claiming more than the evidence shows."
+    details:
+      objective: "Write an observation supported by evidence, turn it into a corrective action with an owner and a measure, and tell completed work from verified improvement."
+      worked_example:
+        title: "The recovery records are out of sync"
+        steps:
+          - "In a fictional tabletop exercise, one summary says three incidents and another says one. The ledger shows three reports linked to one incident."
+          - "Observation: the first summary counted reports and labeled them incidents. Evidence: the event ledger and the dated summary."
+          - "Corrective action: add a unit label and a definition to the summary template. Owner: the records specialist. A due date is recorded."
+          - "Follow-up measure: at the next exercise, check whether every summary states its unit and matches the ledger."
+        result: "One observation, two pieces of evidence, one owned action and one follow-up measure."
+        caution: "Changing the template completes the action. Only the later check can show whether the problem was solved."
+      diagram:
+        title: "From observation to verified improvement"
+        nodes: ["Observation", "Evidence", "Analysis", "Corrective action", "Owner and due date", "Verification"]
+        text_alternative: "Six steps in order: observation, evidence, analysis, corrective action, owner and due date, and verification. Verification may lead to a new observation."
+      glossary: [after-action-review, corrective-action, hseep, supersession]
+      duration: "About 30 minutes"
+      audience: [students, volunteers, administrators, analysts, defenders]
+      not_certification: "Completing this course grants no certification and no authority to evaluate or investigate any organization."
+    sources: [fema-nims, nist-csf, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES concept:after-action-report", "TEACHES guidance:exercise-design", "TEACHES guidance:organizational-learning", "TEACHES control:after-action-corrective-actions"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: purpose-of-review
+        title: "What a review is for"
+        body:
+          - "An after-action review asks what was expected, what happened, why there was a difference and what should change. It can follow a real event, an exercise or an ordinary project."
+          - "Its purpose is learning. Investigations, discipline and legal proceedings have their own rules and should be kept separate. Mixing them discourages people from speaking openly."
+          - "The Homeland Security Exercise and Evaluation Program, or HSEEP, offers a common approach to designing, running and evaluating exercises and to planning improvements. It is guidance; some grants or policies may call for its use."
+        key_terms:
+          - {term: "After-action review", definition: "A structured discussion of what was expected, what happened, why, and what to change."}
+          - {term: "HSEEP", definition: "Homeland Security Exercise and Evaluation Program, FEMA's common approach to exercises and improvement planning."}
+        see_also: [/tabletop, /preparedness, /cases]
+      - slug: from-observation-to-action
+        title: "From observation to action"
+        body:
+          - "A useful observation is specific and supported. Two summaries used different units for the same count can be checked. Communication was poor cannot."
+          - "Look for causes in processes, tools, training and agreements before looking at individuals. Ask what made the error easy to make."
+          - "Each corrective action needs one accountable owner, a due date and a way to tell whether it worked. A long list with no owners is rarely finished, so a few important actions may achieve more."
+        key_terms:
+          - {term: "Observation", definition: "A specific statement of what happened, backed by evidence."}
+          - {term: "Corrective action", definition: "A defined change intended to fix an identified problem, with an owner and a due date."}
+        see_also: [/tabletop, /incident-reporting, /facility-safety]
+      - slug: reading-published-reviews
+        title: "Reading published reviews"
+        body:
+          - "Published reviews vary. Some come from independent bodies, others from the organizations involved. Note who wrote it, what evidence was available and what was outside its scope."
+          - "Keep three things apart: findings, which describe what the review concluded; recommendations, which propose change; and follow-up, which shows what was done. A recommendation is not proof that anything changed."
+          - "Be careful with hindsight. A decision can look obvious once the outcome is known. Ask what information people had at the time, and correct the record openly when new evidence appears."
+        key_terms:
+          - {term: "Finding", definition: "A conclusion a review reached from its evidence."}
+          - {term: "Hindsight bias", definition: "The tendency to see an outcome as having been predictable once it is known."}
+        see_also: [/cases, /research, /methodology]
+    quiz:
+      - q: "Which observation is most useful?"
+        options:
+          - "Two summaries used different units for the same count, as shown in the ledger"
+          - "Communication was poor"
+          - "The records person was careless"
+          - "Everything went well"
+        answer: 0
+        explain: "It is specific and can be checked against evidence. The others are vague or judge a person, so they do not point to a change."
+      - q: "A summary says three incidents, while the ledger shows three reports linked to one incident. What went wrong?"
+        options:
+          - "Two incidents were deleted"
+          - "The ledger is missing reports"
+          - "Reports were counted and labeled as incidents"
+          - "The incident was closed twice"
+        answer: 2
+        explain: "The number three matches the reports, not the incidents. The count itself was right, and the unit label was wrong."
+      - q: "The template has been changed as planned. What is still needed?"
+        options:
+          - "Nothing, because the action is complete"
+          - "A check that later summaries state their unit and match the ledger"
+          - "A new exercise with different people"
+          - "Removal of the original observation"
+        answer: 1
+        explain: "Completing an action and solving a problem are different claims. Verification supplies evidence for the second."
+      - q: "A published review recommends new joint training. What does that prove?"
+        options:
+          - "The training took place"
+          - "The training was effective"
+          - "The organizations refused to train before"
+          - "Only that the review proposed it"
+        answer: 3
+        explain: "A recommendation is a proposal. Evidence of follow-up is needed before saying that anything was done or that it worked."
+      - q: "Why keep learning reviews separate from disciplinary proceedings?"
+        options:
+          - "Discipline is never appropriate"
+          - "People may speak less openly if a review could be used against them"
+          - "Reviews must stay secret from everyone"
+          - "Only outside experts may hold reviews"
+        answer: 1
+        explain: "The two processes have different purposes and rules. Mixing them makes honest accounts less likely, which weakens the learning."

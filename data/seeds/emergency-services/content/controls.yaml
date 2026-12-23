@@ -1,0 +1,1001 @@
+# Defensive governance controls. Categories follow NIST CSF 2.0; content is conceptual and educational.
+table: security_controls
+sources: []
+items:
+- slug: security-governance-charter
+  name: Security governance charter
+  category: Oversight
+  summary: A short, adopted document that says who oversees information security, what they review and how decisions are recorded. It
+    keeps security from depending on one interested person.
+  details:
+    csf_function: Govern
+    csf_category: GV.OV
+    objective: Give elected or appointed leaders a regular, documented way to review information risk and adjust direction.
+    why_it_matters: Emergency services often rely on shared systems owned by another department. Without agreed oversight, each party
+      may assume the other is watching a risk, and spending requests arrive without context.
+    owner_role: Agency head or governing board, with a named security lead
+    applicability: Any agency, from a county 911 center to a volunteer fire company whose board meets monthly. A small department may
+      use one page and an existing meeting.
+    checklist:
+    - State the purpose and which services, records and partners are in scope
+    - Name the accountable executive, the security lead and an alternate
+    - Set a standing agenda item covering open risks, overdue actions and recent events
+    - Explain how the charter fits with city, county or authority information technology governance
+    - Record decisions, including decisions to accept a risk
+    evidence:
+    - Adopted charter with approval date
+    - Meeting minutes showing security items and decisions
+    metric: Share of scheduled oversight reviews held with decisions recorded
+    review_interval: Annually, and after a change in leadership or governing body
+    limits: A charter creates accountability on paper. It does not show that safeguards work, and it cannot override state law, a joint
+      powers agreement or a labor contract.
+  sources:
+  - nist-csf
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-csf-2
+  - SUPPORTS capability:continuity
+  - SUPPORTS service:emergency-planning
+  last_verified: 2026-12-23
+- slug: risk-register
+  name: Risk register
+  category: Risk Management Strategy
+  summary: A maintained list of information and service risks, each with an owner, a decision and a review date. It lets leaders compare
+    unlike problems in one place.
+  details:
+    csf_function: Govern
+    csf_category: GV.RM
+    objective: Record risks in a consistent form so that treatment, acceptance and funding decisions can be explained later.
+    why_it_matters: A records server past support, a single dispatch vendor and an untested paper process compete for the same small
+      budget. A register makes the trade-off visible instead of leaving it to whoever asks loudest.
+    owner_role: Risk owner designated by the agency head
+    applicability: Useful for every agency. A volunteer department might track ten entries in a protected spreadsheet, while a regional
+      dispatch authority may join a county register.
+    checklist:
+    - Write each risk as a cause, an event and an effect on a service or record
+    - Assign one owner by role, not by personal name alone
+    - Use the same simple rating method for every entry
+    - 'Record the chosen response: reduce, transfer, avoid or accept'
+    - Set a review date and escalate entries that pass it
+    evidence:
+    - Current register with revision history
+    - Signed acceptance for risks that will not be reduced
+    - Links from entries to budget or work items
+    metric: Share of open risks with an owner and an unexpired review date
+    review_interval: Quarterly, and after any significant service change
+    limits: Ratings are judgments, not measurements. The register lists known weaknesses, so it needs restricted access and advice on
+      how public-records law treats it.
+  sources:
+  - nist-csf
+  - nist-sp800-34
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-csf-2
+  - GOVERNED_BY regulation:nist-sp-800-34
+  - SUPPORTS capability:continuity
+  last_verified: 2026-12-23
+- slug: roles-and-authorities
+  name: Roles and authorities
+  category: Roles, Responsibilities, and Authorities
+  summary: A clear statement of who may decide, approve, act and be informed on information security matters. It covers normal days,
+    absences and incidents.
+  details:
+    csf_function: Govern
+    csf_category: GV.RR
+    objective: Remove doubt about who can approve access, accept risk, suspend a system or notify partners.
+    why_it_matters: An outage may begin at night, when the usual administrator is away. If authority is unclear, staff may delay a sensible
+      decision or take one they were not entitled to take.
+    owner_role: Agency head, supported by human resources and the security lead
+    applicability: Most valuable where a city information technology office, a sheriff, a fire district and a contractor share systems.
+      Small departments can combine roles but should still name an alternate.
+    checklist:
+    - List recurring security decisions and the role that holds each one
+    - Name alternates for nights, leave and vacancies
+    - Separate the person who requests access from the person who approves it where staffing allows
+    - Document which decisions belong to a host agency or vendor
+    - Confirm the assignments with the people named in them
+    evidence:
+    - Responsibility table with approval date
+    - Position descriptions that mention the duties
+    - Delegation letters for alternates
+    metric: Share of listed decisions with a confirmed primary and alternate
+    review_interval: Annually, and whenever a named role becomes vacant
+    limits: This control covers administrative authority over information and systems. It does not define incident command, medical
+      direction or law enforcement authority, which come from other law and doctrine.
+  sources:
+  - nist-csf
+  - fema-nims
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-csf-2
+  - GOVERNED_BY regulation:nims-doctrine
+  - SUPPORTS capability:continuity
+  - SUPPORTS service:eoc-coordination
+  last_verified: 2026-12-23
+- slug: policy-lifecycle
+  name: Policy lifecycle
+  category: Policy
+  summary: A managed process for writing, approving, publishing, reviewing and retiring security policies. Staff can then find one current
+    version and understand it.
+  details:
+    csf_function: Govern
+    csf_category: GV.PO
+    objective: Keep policies accurate, approved, readable and matched to how the agency works.
+    why_it_matters: Binders in stations and files on shared drives drift apart. Conflicting versions confuse staff and weaken the agency's
+      position when an auditor or records requester asks which rule applied.
+    owner_role: Policy coordinator or administrative chief
+    applicability: Applies to agencies with their own rules and to those that adopt city or county policy. A volunteer company can adopt
+      a parent policy and add a short local supplement.
+    checklist:
+    - Keep an index of policies with owner, version and next review date
+    - Use plain language and state which staff, volunteers and contractors are covered
+    - Check drafts with the people who must follow them, including overnight shifts
+    - Record approval and communicate what changed
+    - Provide a documented exception process with an expiry date
+    - Withdraw superseded copies from stations, vehicles and shared drives
+    evidence:
+    - Policy index
+    - Approval records and acknowledgment logs
+    - Exception list with expiry dates
+    metric: Share of policies within their review date
+    review_interval: Each policy at least every two years, or when its legal basis changes
+    limits: An acknowledgment shows that someone received a policy, not that they understood or followed it. The suggested interval
+      is illustrative; a legal or contractual rule may require another.
+  sources:
+  - nist-csf
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-csf-2
+  - GOVERNED_BY regulation:cjis-security-policy
+  - SUPPORTS capability:training-and-credentialing
+  last_verified: 2026-12-23
+- slug: legal-and-contract-obligations
+  name: Legal and contract obligations
+  category: Organizational Context
+  summary: A maintained inventory of the laws, grant conditions, agreements and insurance terms that affect an agency's information.
+    It separates what is required from what is advised.
+  details:
+    csf_function: Govern
+    csf_category: GV.OC
+    objective: Know which obligations apply to which records and services, who confirmed that, and what evidence each one expects.
+    why_it_matters: Agencies often discover a term during an audit or after an event. Treating guidance as law wastes effort, while
+      treating a signed condition as optional can put access or funding at risk.
+    owner_role: Agency counsel or administrative chief, with the records custodian
+    applicability: Obligations differ by discipline and state. A records unit may handle criminal justice information, while an EMS
+      agency may or may not be a HIPAA covered entity depending on its activities.
+    checklist:
+    - List each obligation with its source, scope and responsible role
+    - Label it as statute, regulation, contract term, grant condition or voluntary guidance
+    - Record who gave the interpretation and when
+    - Map it to the affected records, systems and vendors
+    - Note reporting duties and the contact for each
+    evidence:
+    - Obligation inventory
+    - Written advice from counsel
+    - Agreements showing data-handling terms
+    metric: Share of listed obligations with an owner and a confirmed interpretation
+    review_interval: Annually, and before signing or renewing an agreement
+    limits: This inventory is an organizing aid, not legal advice. Applicability turns on facts that counsel must assess, and Tribal,
+      territorial and state rules vary.
+  sources:
+  - nist-csf
+  - hhs-hipaa
+  - ada-gov
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:cjis-security-policy
+  - GOVERNED_BY regulation:hipaa-privacy-rule
+  - GOVERNED_BY regulation:state-public-records-laws
+  - GOVERNED_BY regulation:ada-title-ii-web-rule
+  - SUPPORTS service:police-records-services
+  last_verified: 2026-12-23
+- slug: supplier-assurance
+  name: Supplier assurance
+  category: Cybersecurity Supply Chain Risk Management
+  summary: A proportionate way to learn whether suppliers protect the services and records an agency relies on. Attention goes first
+    to those whose failure would interrupt service.
+  details:
+    csf_function: Govern
+    csf_category: GV.SC
+    objective: Understand supplier risk before and during a relationship, and record what was accepted.
+    why_it_matters: Many agencies in one region may depend on the same provider. A single supplier problem can therefore affect several
+      disciplines at once, including partners expected to help.
+    owner_role: Contract manager with the service owner
+    applicability: Covers dispatch software, records hosting, patient care reporting, billing, alerting and maintenance firms. Small
+      agencies can rely on a state, county or cooperative review if they read its scope.
+    checklist:
+    - Rank suppliers by effect on service and by sensitivity of records held
+    - Request recent independent assurance and note what it excludes
+    - Ask which subcontractors handle agency information
+    - Confirm how support staff access is approved and ended
+    - Record gaps, compensating measures and the accepting role
+    evidence:
+    - Tiered supplier list
+    - Review notes with dates and scope
+    - Follow-up correspondence on gaps
+    metric: Share of essential suppliers reviewed within the planned period
+    review_interval: Annually for essential suppliers; at renewal for others
+    limits: Questionnaires and audit reports reflect a point in time and may omit the product in use. A small agency may have little
+      bargaining power, so acceptance and fallback planning still matter.
+  sources:
+  - nist-csf
+  - cisa-cpgs
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-csf-2
+  - GOVERNED_BY regulation:cisa-cpg
+  - SUPPORTS capability:911-emergency-communications
+  - SUPPORTS service:emergency-dispatch-coordination
+  last_verified: 2026-12-23
+- slug: secure-procurement
+  name: Secure procurement
+  category: Cybersecurity Supply Chain Risk Management
+  summary: Security, privacy, accessibility and exit terms are written into purchases before a contract is signed. Changing them later
+    is usually harder and more expensive.
+  details:
+    csf_function: Govern
+    csf_category: GV.SC
+    objective: Buy products and services with stated support periods, responsibilities and ways to leave.
+    why_it_matters: Public safety equipment can remain in use for many years. A purchase without a support date or export right may
+      leave a small district paying for a system it can neither maintain nor leave.
+    owner_role: Procurement officer with the requesting service owner
+    applicability: Applies to software, connected equipment, vehicles with data systems and donated technology. Federally funded purchases
+      may carry extra procurement conditions, which the grant office should confirm.
+    checklist:
+    - Describe the service need and record types before choosing a product
+    - Ask for the support period and how updates are delivered
+    - Include terms for event notice, data ownership, return and deletion
+    - Ask for accessibility documentation for staff and public interfaces
+    - Estimate support, training and replacement costs, not just price
+    - Review donated equipment by the same questions
+    evidence:
+    - Solicitation and evaluation records
+    - Signed terms or a documented exception
+    metric: Share of technology purchases that used the approved security and exit terms
+    review_interval: At each purchase, with templates reviewed annually
+    limits: Good terms do not guarantee good performance. Cooperative contracts may limit changes, and emergency purchasing rules differ
+      among jurisdictions.
+  sources:
+  - nist-csf
+  - cisa-cpgs
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:uniform-guidance-2-cfr-200
+  - GOVERNED_BY regulation:cisa-cpg
+  - SUPPORTS capability:interoperability
+  - SUPPORTS service:fleet-and-facility-support
+  last_verified: 2026-12-23
+- slug: cloud-shared-responsibility
+  name: Cloud shared responsibility
+  category: Cybersecurity Supply Chain Risk Management
+  summary: A written division of security duties between an agency and its cloud provider. Hosting moves some tasks to the provider,
+    but the agency keeps responsibility for its own choices.
+  details:
+    csf_function: Govern
+    csf_category: GV.SC
+    objective: Ensure every protective task for a hosted service has a named party and no task is assumed.
+    why_it_matters: An agency may believe the provider keeps deleted reports indefinitely while the provider expects the customer to
+      set retention. Such gaps usually appear when a record is needed.
+    owner_role: Service owner with the information technology lead
+    applicability: 'Relevant to hosted dispatch, records, patient care reporting, scheduling and email. If a county or shared authority
+      buys the service, use three columns: provider, host agency and user agency.'
+    checklist:
+    - List tasks such as account management, logging, backup, retention and recovery
+    - Assign each task to one party, citing the contract term
+    - Confirm what the provider's backup covers and how a restore is requested
+    - Record where data is stored if a rule or agreement limits location
+    - Agree how records will be exported at exit
+    evidence:
+    - Completed responsibility matrix
+    - Contract sections supporting each entry
+    - Record of a trial data export
+    metric: Share of matrix tasks with a confirmed owner and a source
+    review_interval: Annually, and when a hosted service changes materially
+    limits: Provider terms can change, and generic diagrams may not match the product purchased. The matrix does not verify that either
+      party performs its tasks.
+  sources:
+  - nist-csf
+  - nist-sp800-53
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:cjis-security-policy
+  - GOVERNED_BY regulation:nist-csf-2
+  - RELATED_TO technology:shared-cloud-services
+  - SUPPORTS service:police-records-services
+  last_verified: 2026-12-23
+- slug: workforce-security-roles
+  name: Workforce security in personnel practices
+  category: Roles, Responsibilities, and Authorities
+  summary: Security duties are built into recruiting, onboarding, transfers and departures. This includes volunteers, reserves, interns
+    and contractors as well as paid staff.
+  details:
+    csf_function: Govern
+    csf_category: GV.RR
+    objective: Make information duties part of each position from first day to last.
+    why_it_matters: Emergency service membership changes often and may involve retirees, seasonal help and mutual aid partners. If personnel
+      practice ignores information duties, access tends to outlast the reason for it.
+    owner_role: Human resources lead or volunteer coordinator
+    applicability: Especially useful where people hold several roles, such as a paid dispatcher who also volunteers with a fire company.
+      Screening rules depend on the position, agreement and state law.
+    checklist:
+    - Add information duties to position and volunteer descriptions
+    - Confirm which positions need screening and under what authority
+    - Obtain confidentiality agreements before access begins
+    - Give supervisors one checklist for transfers and departures
+    - Provide a fair, documented process for handling policy concerns
+    - Limit who can see screening results
+    evidence:
+    - Position descriptions with information duties
+    - Completed onboarding and departure checklists
+    - Confidentiality agreements
+    metric: Share of departures with a completed checklist by the last working day
+    review_interval: Annually, and when personnel rules change
+    limits: Screening does not predict conduct, and excessive checks can discourage volunteers or create unfair barriers. Employment,
+      privacy and labor rules need local advice.
+  sources:
+  - nist-csf
+  - nist-sp800-53
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:cjis-security-policy
+  - GOVERNED_BY regulation:nist-sp-800-53
+  - SUPPORTS capability:volunteer-management
+  - SUPPORTS capability:training-and-credentialing
+  last_verified: 2026-12-23
+- slug: service-inventory
+  name: Service inventory
+  category: Asset Management
+  summary: A plain list of what an agency provides, to whom, and which people, records and systems each service needs. It puts services
+    before equipment.
+  details:
+    csf_function: Identify
+    csf_category: ID.AM
+    objective: Give planning and protection work a shared, service-based starting point.
+    why_it_matters: Agencies often know their equipment better than their services. Starting from services reveals forgotten work, such
+      as records requests or shelter information, that also stops when a shared system stops.
+    owner_role: Operations chief or administrative chief
+    applicability: Works for any size. A volunteer department may list a dozen services, including training and equipment checks, while
+      a consolidated center lists services provided under agreement to several agencies.
+    checklist:
+    - Name each service in words the public would recognize
+    - Record the owner, users and partner agencies
+    - Note the records created and systems used
+    - Mark services that others rely on under an agreement
+    - State the acceptable form of reduced service, set by the service owner
+    - Remove services that have ended
+    evidence:
+    - Approved inventory with revision date
+    - Owner confirmation for each entry
+    - Links to agreements and continuity plans
+    metric: Share of services confirmed by their owner in the past year
+    review_interval: Annually, and when a service starts, stops or moves
+    limits: The list shows relationships, not capacity or readiness. A combined inventory of dependencies can be sensitive, so publish
+      only a suitable summary.
+  sources:
+  - nist-csf
+  - nist-sp800-34
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-csf-2
+  - GOVERNED_BY regulation:cora-continuity-guidance
+  - SUPPORTS capability:continuity
+  - SUPPORTS service:emergency-planning
+  last_verified: 2026-12-23
+- slug: asset-inventory
+  name: Asset inventory
+  category: Asset Management
+  summary: A current record of hardware, software and connected equipment, with owners and support dates. An agency cannot maintain
+    what it does not know it has.
+  details:
+    csf_function: Identify
+    csf_category: ID.AM
+    objective: Identify technology assets well enough to support maintenance, replacement and recovery.
+    why_it_matters: 'Technology enters public safety through many doors: grants, fleet purchases, donations and construction projects.
+      Items outside the inventory miss updates and are forgotten when replacement budgets are prepared.'
+    owner_role: Information technology lead with the fleet or facilities manager
+    applicability: Includes vehicle tablets, station computers, building controls, backup power monitoring and public works systems
+      as well as office equipment. A small department can start from purchase records and one walk-through.
+    checklist:
+    - Record type, owner, location category, support end date and service supported
+    - Include leased, donated, grant-funded and vendor-managed items
+    - Reconcile the list with purchasing and property records
+    - Flag items with no owner or no vendor support
+    - Restrict access to the detailed list
+    evidence:
+    - Inventory with last-checked dates
+    - Reconciliation notes
+    - Retirement and transfer records
+    metric: Share of sampled assets whose record matches what is found
+    review_interval: Twice a year, with updates at purchase and retirement
+    limits: No inventory is complete for long. Detailed versions reveal sensitive information and should never be entered into public
+      tools. Property lists kept for audit may omit software and hosted services.
+  sources:
+  - nist-csf
+  - cisa-cpgs
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-csf-2
+  - GOVERNED_BY regulation:cisa-cpg
+  - SUPPORTS service:fleet-and-facility-support
+  - SUPPORTS capability:logistics
+  last_verified: 2026-12-23
+- slug: data-inventory
+  name: Data inventory
+  category: Asset Management
+  summary: A description of the kinds of records an agency holds, why it holds them, where they go and how sensitive they are. It lists
+    record types, never the records themselves.
+  details:
+    csf_function: Identify
+    csf_category: ID.AM
+    objective: Connect each record type to a purpose, custodian, sharing rule and retention period.
+    why_it_matters: The same event can create a call recording, a fire report, a patient record and a police report under different
+      rules. Without an inventory, staff may apply one record's rule to another.
+    owner_role: Records custodian or privacy lead
+    applicability: Relevant to call recordings, dispatch events, patient care reports, case records, training files, volunteer applications
+      and damage assessments. One small-agency custodian can complete it by interviewing each unit.
+    checklist:
+    - List record types and the purpose of each
+    - Assign a sensitivity level using a few plain categories
+    - Record the custodian, storage system and routine recipients
+    - Link to the retention schedule and legal basis
+    - Look for informal copies in email, phones and paper files
+    evidence:
+    - Approved data inventory
+    - Sharing agreements linked to entries
+    - Notes from unit interviews
+    metric: Share of record types with a custodian, sensitivity level and retention rule
+    review_interval: Annually, and when a new form, feed or system is added
+    limits: Categories simplify real records, and one file can mix several sensitivities. Whether a law applies still needs qualified
+      advice.
+  sources:
+  - nist-csf
+  - hhs-hipaa
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:hipaa-privacy-rule
+  - GOVERNED_BY regulation:cjis-security-policy
+  - GOVERNED_BY regulation:state-public-records-laws
+  - SUPPORTS service:police-records-services
+  - SUPPORTS service:ems-response-services
+  last_verified: 2026-12-23
+- slug: dependency-mapping
+  name: Dependency mapping
+  category: Organizational Context
+  summary: A record of the outside services, utilities, suppliers and partner agencies that each agency service needs. It shows where
+    one failure could affect several services.
+  details:
+    csf_function: Govern
+    csf_category: GV.OC
+    objective: Make important dependencies known to leaders before a disruption reveals them.
+    why_it_matters: A backup arrangement offers little protection if it depends on the same carrier, building or host agency as the
+      primary. Mapping lets partners raise that question calmly during planning.
+    owner_role: Continuity coordinator with service owners
+    applicability: Suits 911 centers, emergency management offices, EMS agencies and public works departments that rely on each other
+      as well as on power, water, fuel, networks and vendors.
+    checklist:
+    - Start with the most important services in the service inventory
+    - List internal, supplier, utility and partner dependencies for each
+    - Mark dependencies shared by several services
+    - Ask partners whether they rely on the same provider
+    - Record the fallback, or state that none exists
+    - Store the detailed map with restricted access
+    evidence:
+    - Dependency worksheets approved by service owners
+    - Partner confirmation notes
+    - Risk entries for shared dependencies
+    metric: Share of essential services with a reviewed dependency worksheet
+    review_interval: Annually, and after an outage reveals a new dependency
+    limits: Maps show what people know and disclose. Suppliers may not reveal their own providers, and two contracts that look separate
+      may share hidden infrastructure.
+  sources:
+  - nist-csf
+  - nist-sp800-34
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-34
+  - GOVERNED_BY regulation:nist-csf-2
+  - SUPPORTS capability:continuity
+  - SUPPORTS capability:911-emergency-communications
+  - SUPPORTS service:access-restoration
+  last_verified: 2026-12-23
+- slug: risk-assessment-cycle
+  name: Risk assessment cycle
+  category: Risk Assessment
+  summary: A repeating process for asking what could harm services or records, how likely and serious it seems, and what to do next.
+    It feeds the risk register.
+  details:
+    csf_function: Identify
+    csf_category: ID.RA
+    objective: Refresh the agency's understanding of risk using current facts rather than one old report.
+    why_it_matters: Emergency planners already assess hazards, but information systems are often left out. A shared cycle connects both
+      views and avoids reports that sit unread after a grant closes.
+    owner_role: Security lead with operations, records and continuity staff
+    applicability: Fits a 911 center reviewing a new platform and a small EMS agency reviewing its laptops. Outside help may come from
+      a state, county, insurer or federal program.
+    checklist:
+    - Choose a service and define what the assessment covers
+    - Gather recent events, known gaps and supplier notices
+    - Consider accidents, equipment failure and severe weather as well as malicious acts
+    - Discuss service, privacy and accessibility effects with the people who do the work
+    - Record assumptions, uncertainty and disagreement
+    - Send results to the risk register with owners
+    evidence:
+    - Assessment record with scope and participants
+    - Risk register entries created or changed
+    metric: Share of essential services assessed within the planned cycle
+    review_interval: Annually for essential services, and before major changes
+    limits: An assessment is a dated opinion. It should be done by discussion and document review; any technical testing needs separate
+      authorization, qualified people and protection for live services.
+  sources:
+  - nist-csf
+  - cisa-cpgs
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-csf-2
+  - GOVERNED_BY regulation:cisa-cpg
+  - SUPPORTS capability:continuity
+  - SUPPORTS service:emergency-planning
+  last_verified: 2026-12-23
+- slug: improvement-tracking
+  name: Improvement tracking
+  category: Improvement
+  summary: One tracked list of improvements found through assessments, audits, exercises and daily work. Each item stays open until
+    someone checks that the change was made.
+  details:
+    csf_function: Identify
+    csf_category: ID.IM
+    objective: Turn findings from many sources into owned, prioritized and verified work.
+    why_it_matters: Findings are easily scattered across audit letters, exercise notes and email. The same weakness then appears year
+      after year, and new leaders cannot tell whether it was fixed, declined or forgotten.
+    owner_role: Quality or improvement coordinator
+    applicability: Helpful wherever findings arrive from auditors, insurers, partners and staff. A volunteer department may review the
+      list at an existing officers' meeting.
+    checklist:
+    - Enter each finding once and note its source
+    - Assign an owner, priority and realistic date
+    - Combine duplicates found by different reviews
+    - Record the resources needed and any funding decision
+    - Have someone other than the owner confirm closure
+    evidence:
+    - Improvement list with status history
+    - Closure evidence and reviewer role
+    - Leadership review notes
+    metric: Median age of open high-priority items, shown with the number of items
+    review_interval: Monthly by owners; quarterly by leadership
+    limits: A shrinking list may mean progress or less reporting. Measures should not discourage staff from raising problems, and closing
+      an item does not prove a lasting effect.
+  sources:
+  - nist-csf
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-csf-2
+  - SUPPORTS capability:training-and-credentialing
+  - RELATED_TO guidance:organizational-learning
+  last_verified: 2026-12-23
+- slug: identity-lifecycle
+  name: Identity lifecycle
+  category: Identity Management, Authentication, and Access Control
+  summary: A process that creates, changes and removes accounts as people join, change duties or leave. Every account traces to a current
+    person or an approved service purpose.
+  details:
+    csf_function: Protect
+    csf_category: PR.AA
+    objective: Keep access aligned with current membership and duties.
+    why_it_matters: A person can leave one role and keep another in the same community. Without a clear process, old access to dispatch
+      or patient records may remain simply because the person is still familiar.
+    owner_role: Identity administrator with human resources or the volunteer coordinator
+    applicability: Important where rosters change often, including volunteer companies, seasonal public works crews, reserves, students
+      and mutual aid partners using shared portals.
+    checklist:
+    - Name the trusted roster for staff, volunteers and contractors
+    - Require a supervisor request before an account is created
+    - Adjust access when duties change, not only at departure
+    - Set end dates for temporary and vendor accounts
+    - Include hosted services that are not tied to the main directory
+    - Compare accounts with the roster and resolve differences
+    evidence:
+    - Access requests and approvals
+    - Reconciliation results
+    - Departure tickets showing completion
+    metric: Share of active accounts matched to a current roster entry
+    review_interval: Quarterly reconciliation, with changes made as people join, move or leave
+    limits: Reconciliation depends on an accurate roster. Some hosted products lack central account management, so a manual list may
+      be necessary and will lag behind changes.
+  sources:
+  - nist-csf
+  - nist-sp800-53
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:cjis-security-policy
+  - GOVERNED_BY regulation:nist-sp-800-53
+  - SUPPORTS capability:volunteer-management
+  - SUPPORTS service:police-records-services
+  last_verified: 2026-12-23
+- slug: multifactor-authentication
+  name: Multifactor authentication
+  category: Identity Management, Authentication, and Access Control
+  summary: Signing in requires more than a password, such as a security key or an approved device. A stolen password alone is then less
+    useful.
+  details:
+    csf_function: Protect
+    csf_category: PR.AA
+    objective: Strengthen sign-in for remote, administrative and sensitive-record access without obstructing urgent work.
+    why_it_matters: Agency email and hosted records are often reachable from anywhere. Good planning also matters because a lost device
+      should not leave a dispatcher or paramedic unable to do assigned work.
+    owner_role: Identity administrator with operations representatives
+    applicability: Usually begins with email, remote access, administrators and hosted records. Vehicles, gloves, shared rooms and poor
+      coverage make the choice of method important for field staff.
+    checklist:
+    - List systems by sensitivity and whether they are reachable remotely
+    - Involve field, dispatch and disabled users when choosing methods
+    - Prefer methods that resist impersonation where the product supports them
+    - Provide a spare method and a verified replacement process
+    - Record exceptions with a reason, compensating measure and expiry
+    evidence:
+    - Coverage report by system category
+    - Exception list
+    - Replacement procedure and test record
+    metric: Share of in-scope accounts using multifactor sign-in, with exceptions reported separately
+    review_interval: Twice a year, and when an access method changes
+    limits: It lowers one kind of risk and does not correct excessive access. Requirements for criminal justice information should be
+      checked against the current policy and the state's responsible office.
+  sources:
+  - nist-csf
+  - cisa-cpgs
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:cisa-cpg
+  - GOVERNED_BY regulation:cjis-security-policy
+  - SUPPORTS capability:911-emergency-communications
+  - SUPPORTS service:emergency-dispatch-coordination
+  last_verified: 2026-12-23
+- slug: least-privilege
+  name: Least privilege
+  category: Identity Management, Authentication, and Access Control
+  summary: People and systems receive only the access their duties need. Access is based on role rather than rank, convenience or past
+    assignments.
+  details:
+    csf_function: Protect
+    csf_category: PR.AA
+    objective: Limit unnecessary viewing, changing or exporting of records while keeping needed access dependable.
+    why_it_matters: Public safety systems hold details about people on very difficult days. Broad access makes casual viewing easier
+      and enlarges the effect of a mistake or a compromised account.
+    owner_role: Service owner with the privacy lead
+    applicability: Applies to dispatch notes, patient care reports, case files, personnel records and alerting tools. Small departments
+      with overlapping duties can use a few simple roles.
+    checklist:
+    - Define roles from actual tasks, with input from those who perform them
+    - Separate the ability to view, edit, approve, export and administer
+    - Set new accounts to minimal access by default
+    - Provide a documented way to obtain urgent access and review it afterward
+    - Remove unused permissions and test that needed work still functions
+    evidence:
+    - Role definitions approved by the service owner
+    - Sample comparison of permissions with duties
+    - Reviews of urgent access
+    metric: Share of sampled accounts whose permissions match an approved role
+    review_interval: Annually by service owners, and at every role change
+    limits: Overly tight roles can delay care or coordination. Software may offer only broad settings, and the HIPAA minimum necessary
+      standard has exceptions that need privacy advice.
+  sources:
+  - nist-csf
+  - nist-sp800-53
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-53
+  - GOVERNED_BY regulation:hipaa-privacy-rule
+  - SUPPORTS service:police-records-services
+  - SUPPORTS service:ems-transport-services
+  last_verified: 2026-12-23
+- slug: privileged-access-review
+  name: Privileged access review
+  category: Identity Management, Authentication, and Access Control
+  summary: A scheduled check of accounts that can change settings, create users, delete records or turn off safeguards. These accounts
+    deserve more care because their mistakes reach further.
+  details:
+    csf_function: Protect
+    csf_category: PR.AA
+    objective: Confirm that each administrative account is known, needed, approved and used for its intended purpose.
+    why_it_matters: In small agencies, administrative rights build up as helpful people solve problems. After a departure, nobody may
+      know which accounts keep an essential system running.
+    owner_role: Security lead, with approval by a service owner who is not the administrator
+    applicability: Covers internal, county, vendor and service accounts. A department with one administrator can ask a chief officer
+      or partner agency to act as reviewer.
+    checklist:
+    - List administrative accounts for each essential service
+    - Confirm a named holder or documented system purpose
+    - Check that daily work uses a separate ordinary account
+    - Review vendor access and whether it is enabled only when needed
+    - Protect emergency administrator credentials and record each use
+    - Remove or reduce access that lacks a current reason
+    evidence:
+    - Signed review with decisions
+    - Before-and-after account lists, held securely
+    - Records of emergency credential use
+    metric: Share of administrative accounts reviewed on schedule and reapproved or removed
+    review_interval: Quarterly, and after an administrator or vendor departs
+    limits: A review shows access at one moment and may miss privileges hidden inside a hosted product. Reviewers need enough explanation
+      to make a real decision.
+  sources:
+  - nist-csf
+  - nist-sp800-53
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-53
+  - GOVERNED_BY regulation:cjis-security-policy
+  - SUPPORTS capability:911-emergency-communications
+  - RELATED_TO technology:computer-aided-dispatch
+  last_verified: 2026-12-23
+- slug: shared-account-elimination
+  name: Shared account elimination
+  category: Identity Management, Authentication, and Access Control
+  summary: Shared logins are replaced with individual accounts, and any that must remain are tightly governed. Actions can then be connected
+    to the person who performed them.
+  details:
+    csf_function: Protect
+    csf_category: PR.AA
+    objective: Restore individual accountability in systems that hold or change important records.
+    why_it_matters: When an incident record is changed under a shared station login, the agency may be unable to explain the change.
+      That uncertainty also leaves innocent members open to unfair suspicion.
+    owner_role: Service owner with the identity administrator
+    applicability: Common places to look include station computers, dispatch positions, training portals, social media, weather services
+      and vehicle tablets used across shifts.
+    checklist:
+    - Find shared logins by asking staff, without blame
+    - Record why each one exists and what work depends on it
+    - Replace it with individual sign-in or quick user switching where supported
+    - For unavoidable cases, assign an owner and keep a use log
+    - Change the credential when anyone who knows it leaves
+    - Retire posted or written passwords
+    evidence:
+    - Shared account list with decisions
+    - Exception approvals and use logs
+    - Confirmation from shift supervisors that work still flows
+    metric: Number of shared accounts remaining, separated into approved and unapproved
+    review_interval: Twice a year until complete, then annually
+    limits: Some older products cannot support individual accounts. Individual logins improve attribution but do not prove who was sitting
+      at an unlocked workstation.
+  sources:
+  - nist-csf
+  - nist-sp800-53
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:cjis-security-policy
+  - GOVERNED_BY regulation:nist-sp-800-53
+  - SUPPORTS service:911-call-taking
+  - SUPPORTS service:police-records-services
+  last_verified: 2026-12-23
+- slug: staff-awareness-training
+  name: Staff awareness training
+  category: Awareness and Training
+  summary: Regular, practical education that helps everyone protect information and report concerns. It covers staff, volunteers and
+    contractors in language suited to their work.
+  details:
+    csf_function: Protect
+    csf_category: PR.AT
+    objective: Help people recognize ordinary risks and know whom to tell, without fear of ridicule.
+    why_it_matters: People at the front desk or on night shift often notice trouble first. A prompt report is more likely when they
+      know the contact and expect a respectful answer.
+    owner_role: Training officer with the security lead
+    applicability: All members with an account or access to records need a version. Shift workers and volunteers may need short sessions,
+      captions, offline copies and paid or credited time.
+    checklist:
+    - Teach how to report a suspicious message, lost device or mistaken disclosure
+    - Use examples from stations, dispatch rooms, vehicles and records counters
+    - Explain why personal phones and social media can expose sensitive details
+    - Offer accessible formats and more than one time
+    - Track completion and follow up privately with those who missed it
+    evidence:
+    - Course outline and revision date
+    - Completion records
+    - Summary of questions and reports received
+    metric: Share of active members current on training, together with the number of concerns reported
+    review_interval: Annually, with short refreshers during the year
+    limits: Completion does not equal understanding. Simulated messages can harm trust if used to shame people, and training cannot
+      make up for confusing systems.
+  sources:
+  - nist-csf
+  - cisa-cpgs
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-csf-2
+  - GOVERNED_BY regulation:cjis-security-policy
+  - SUPPORTS capability:training-and-credentialing
+  - SUPPORTS capability:volunteer-management
+  last_verified: 2026-12-23
+- slug: role-based-training
+  name: Role-based security training
+  category: Awareness and Training
+  summary: Extra training for people whose duties carry particular information risk. Administrators, records staff, dispatch supervisors
+    and public information staff do not need identical lessons.
+  details:
+    csf_function: Protect
+    csf_category: PR.AT
+    objective: Give each higher-responsibility role the knowledge needed for its specific tasks.
+    why_it_matters: A general course rarely explains how to redact a report, approve an export or correct a mistaken public notice.
+      Those tasks often fall to one person whose alternate has never tried them.
+    owner_role: Training officer with service owners
+    applicability: Suits roles such as records custodian, system administrator, alerting-tool user, privacy lead, procurement officer
+      and continuity coordinator, including alternates and volunteers.
+    checklist:
+    - Identify roles with special access or decisions
+    - Write two or three observable learning outcomes per role
+    - Train before access is granted where practical
+    - Include alternates and people filling in during leave
+    - Use fictional records and separate practice environments
+    - Refresh content after a system, rule or duty changes
+    evidence:
+    - Role-to-training matrix
+    - Completion or observed-practice records
+    - Course materials showing fictional data
+    metric: Share of people in listed roles, including alternates, with current training
+    review_interval: On assignment to a role, then annually
+    limits: A certificate shows attendance or a test result at one time. It is not a professional credential unless the responsible
+      authority recognizes it.
+  sources:
+  - nist-csf
+  - nist-sp800-53
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-53
+  - GOVERNED_BY regulation:cjis-security-policy
+  - SUPPORTS capability:training-and-credentialing
+  - SUPPORTS service:public-information-services
+  last_verified: 2026-12-23
+- slug: data-minimization
+  name: Data minimization
+  category: Data Security
+  summary: The agency collects, shares and displays only the information needed for a stated purpose. Details that were never copied
+    cannot be exposed from that copy.
+  details:
+    csf_function: Protect
+    csf_category: PR.DS
+    objective: Reduce avoidable sensitive information in forms, reports, exports and public displays.
+    why_it_matters: Records are often copied for meetings, grants and public requests. In a small town, a date, street and age range
+      may identify someone even after the name is gone.
+    owner_role: Privacy lead with the records custodian
+    applicability: Relevant to patient narratives, incident summaries, volunteer forms, camera images, damage reports and public dashboards.
+      Small agencies can begin with their most-used form.
+    checklist:
+    - State the purpose of each field or feed
+    - Remove fields nobody uses, after checking legal and reporting needs
+    - Give recipients a summary where detail is unnecessary
+    - Review small counts that could identify a person in a small community
+    - Remove hidden data and comments before release
+    - Keep exercises and demonstrations free of real records
+    evidence:
+    - Reviewed forms and data-feed descriptions
+    - Release checklist
+    - Decisions to remove or keep fields
+    metric: Share of forms and routine feeds reviewed for purpose
+    review_interval: Annually, and when a form, report or data feed is created
+    limits: Required records must still be complete. Minimization is mainly a privacy practice, and this mapping to data security is
+      an editorial fit rather than exact framework wording.
+  sources:
+  - nist-csf
+  - hhs-hipaa
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:hipaa-privacy-rule
+  - GOVERNED_BY regulation:state-public-records-laws
+  - SUPPORTS capability:accessible-public-information
+  - SUPPORTS service:public-information-services
+  last_verified: 2026-12-23
+- slug: encryption-of-records
+  name: Encryption of records
+  category: Data Security
+  summary: Sensitive records are made unreadable to people without the proper key, both when stored and when sent. This helps if a device
+    is lost or a message goes astray.
+  details:
+    csf_function: Protect
+    csf_category: PR.DS
+    objective: Protect sensitive records in storage and transit, with keys that remain available to authorized users.
+    why_it_matters: Field devices travel, and staff exchange records with many organizations. If the approved method is hard to use,
+      people may turn to personal email or an unprotected drive.
+    owner_role: Information technology lead with the records custodian
+    applicability: Consider laptops, vehicle tablets, removable media, backups, hosted records and exchanges with hospitals, courts
+      or partner agencies.
+    checklist:
+    - Use the data inventory to decide which records are in scope
+    - Confirm protection for portable devices and backups
+    - Provide an approved way to send sensitive files
+    - Name who controls and recovers keys, with an alternate
+    - Check contract or regulatory specifications with the proper authority
+    - Document systems that cannot comply and the interim measure
+    evidence:
+    - Coverage summary by record type
+    - Supplier statements for hosted systems
+    - Key recovery test record
+    metric: Share of in-scope systems and portable devices with confirmed encryption
+    review_interval: Annually, and when a system or sharing method changes
+    limits: Encryption does not stop misuse by someone with valid access. Lost keys can make records permanently unreadable, and legal
+      effects after a loss need qualified advice.
+  sources:
+  - nist-csf
+  - nist-sp800-53
+  - hhs-hipaa
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:cjis-security-policy
+  - GOVERNED_BY regulation:hipaa-privacy-rule
+  - SUPPORTS service:ems-transport-services
+  - SUPPORTS service:police-records-services
+  last_verified: 2026-12-23
+- slug: records-integrity-checks
+  name: Records integrity checks
+  category: Data Security
+  summary: Routine checks that records are complete, unchanged without authority and traceable to their source. They address accidental
+    errors as well as deliberate changes.
+  details:
+    csf_function: Protect
+    csf_category: PR.DS
+    objective: Maintain confidence that a record says what was entered and shows later corrections.
+    why_it_matters: These records may support care, court, benefits, public reporting and later review. An unexplained change can cast
+      doubt on many honest entries, while an early check is often easy to resolve.
+    owner_role: Records custodian or quality coordinator
+    applicability: Useful for incident, dispatch, patient care, evidence inventory, training and volunteer-hour records. A small agency
+      can check a modest random sample by hand.
+    checklist:
+    - Define what makes each record type complete
+    - Compare a sample with its source, such as a dispatch event
+    - Confirm that corrections keep the earlier entry, time and editor
+    - Check transfers by comparing counts and selected fields
+    - Record errors, causes and approved corrections
+    evidence:
+    - Sample worksheet and method
+    - Audit trail showing corrections
+    - Transfer reconciliation record
+    metric: Share of sampled records meeting the completeness and traceability criteria, with sample size
+    review_interval: Monthly samples, and after migration or outage
+    limits: Sampling can miss rare problems. Matching systems may share the same original error, and completeness does not establish
+      that a narrative is accurate.
+  sources:
+  - nist-csf
+  - nist-sp800-53
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-53
+  - GOVERNED_BY regulation:state-public-records-laws
+  - SUPPORTS service:police-records-services
+  - SUPPORTS service:ems-response-services
+  last_verified: 2026-12-23
+- slug: retention-and-disposal
+  name: Records retention and disposal
+  category: Asset Management
+  summary: Records are kept for the approved period and then disposed of in a documented, secure way. Keeping everything forever is
+    not a neutral choice.
+  details:
+    csf_function: Identify
+    csf_category: ID.AM
+    objective: Meet retention duties, honor legal holds and dispose of records and equipment safely.
+    why_it_matters: A retired station computer or old call recording can hold sensitive information long after its use ends. Early deletion
+      is also harmful when a court, family or auditor has a right to the record.
+    owner_role: Records custodian with agency counsel
+    applicability: State schedules, grant terms and agreements may set periods. The Federal Records Act concerns federal agencies; local
+      bodies generally look to their state, territorial or Tribal rules.
+    checklist:
+    - Match record types to an approved schedule
+    - Include recordings, messages, exports, backups and paper
+    - Check for a legal hold, audit or open request before disposal
+    - Obtain the required approval and log the action
+    - Clear devices before transfer, donation or recycling
+    - Confirm that suppliers follow the same instructions
+    evidence:
+    - Current retention schedule
+    - Legal hold register
+    - Disposal approvals and certificates
+    metric: Share of disposal actions with approval, hold check and completion record
+    review_interval: Annually, and when a schedule or legal hold changes
+    limits: This profile gives no retention period. Hosted backups may keep copies for a time after deletion, which should be understood
+      and documented.
+  sources:
+  - nist-csf
+  - nist-sp800-53
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:state-public-records-laws
+  - GOVERNED_BY regulation:cjis-security-policy
+  - GOVERNED_BY regulation:federal-records-act
+  - SUPPORTS service:police-records-services
+  - RELATED_TO technology:records-retention-systems
+  last_verified: 2026-12-23

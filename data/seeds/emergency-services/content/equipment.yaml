@@ -1,0 +1,366 @@
+table: equipment_categories
+items:
+  - slug: response-vehicles
+    name: Response vehicles
+    category: Mobility
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, public-works, emergency-management]
+    summary: "Response vehicles carry people and equipment to where service is needed. The category includes patrol cars, fire apparatus, ambulances, support trucks and command vehicles, each bought and maintained for a different job."
+    details:
+      purpose: "Provide dependable transport and a mobile workplace for field personnel."
+      technical_description: "A response vehicle combines a chassis with storage, warning devices, communications and work space suited to its assignment. Specialized bodies may be built by a different company from the chassis, which affects delivery, warranty and repair."
+      alternate_terms: ["Apparatus (often fire vehicles)", "Ambulance", "Patrol vehicle", "Fleet unit"]
+      discipline_relationships: "Every discipline uses vehicles, yet one municipal garage may maintain them all. A delay in that garage can therefore reach several services."
+      organizational_context: "Agencies may own, lease, share or receive vehicles through grants. A reserve vehicle may be older and lack some equipment."
+      inputs: ["Service need and specification", "Capital funds", "Fuel or charging", "Parts and qualified maintenance"]
+      outputs: ["Transport capacity", "Inspection and repair history", "Usage and cost data"]
+      units:
+        - "Vehicle: one titled asset; not a staffed crew"
+        - "Vehicle in service: an administrative status; not proof that suitable personnel are available"
+        - "Mile or engine hour: use of the asset; not work accomplished"
+      workforce_categories: ["Authorized drivers and operators", "Fleet technicians", "Specification and purchasing staff", "Fleet managers"]
+      governance: "Owners set policies for authorized use, driver qualification, inspection, collision review, replacement and take-home vehicles. State law controls licensing and many road-use rules."
+      lifecycle:
+        - "Specify: connect features with an actual service need"
+        - "Build and accept: verify the delivered vehicle against the contract"
+        - "Operate: inspect, use and record condition"
+        - "Maintain: complete scheduled work and corrective repairs"
+        - "Reassign or replace: consider age, condition, safety and cost"
+        - "Dispose: remove data, markings and equipment before sale or recycling"
+      associated_technologies: ["Fleet management records", "Mobile data terminals", "Vehicle location", "Station and dispatch status systems"]
+      interoperability: "Shared fueling, compatible connectors and clear vehicle descriptions make mutual aid easier. Two vehicles with the same informal name may offer different capabilities."
+      privacy: "Location, camera and driver data can reveal employee behavior or a person's address, so collection and retention need stated limits."
+      safety: "Programs address driver qualification, restraints, roadside exposure, fatigue, defects and secure storage."
+      resilience: "Fleet plans consider fuel disruption, parts delays, common defects, reserve units and access to an alternate repair facility."
+      standards: ["Applicable federal motor vehicle safety standards", "NFPA standards for fire apparatus and ambulances, where adopted", "State vehicle and licensing law"]
+      lessons:
+        - "The purchase price is only one part of lifetime cost."
+        - "A fleet total should separate ready, reserve and out-of-service assets."
+      limits: "No driving instruction, emergency vehicle operation guidance, model recommendation or fleet size target."
+      layers:
+        reporting: "The vehicle record shows identity, assignment, condition and accountable owner."
+        coordination: "Fleet, operations and finance staff balance repairs, coverage and replacement."
+        delivery: "A suitable vehicle brings authorized people and their equipment to an assignment."
+        documentation: "Inspection, use, collision and repair entries follow the asset over time."
+        learning: "Defects and cost patterns inform future specifications and maintenance."
+    sources: [cisa-ess-landscape, osha-emergency, applied-insight-editorial]
+    related:
+      - "SUPPORTS service:fleet-and-facility-support"
+      - "SUPPORTS service:ems-transport-services"
+      - "SUPPORTS discipline:law-enforcement"
+      - "RELATED_TO guidance:fleet-lifecycle-costs"
+      - "GOVERNED_BY regulation:nfpa-standards-family"
+      - "COORDINATES_WITH archetype:public-works-yard"
+    last_verified: 2026-12-23
+
+  - slug: protective-equipment
+    name: Protective equipment
+    category: Personal protection
+    disciplines: [fire-rescue, emergency-medical-services, law-enforcement, public-works, emergency-management]
+    summary: "Protective equipment places a barrier between a worker and a hazard. It works only as part of a wider safety program and never makes every hazard safe."
+    details:
+      purpose: "Reduce the remaining exposure after an employer has considered safer work design and other controls."
+      technical_description: "The category ranges from gloves, eye protection and visible clothing to respiratory protection, body armor and firefighting ensembles. Each item is designed and tested for named hazards, with limits set by its manufacturer and standard."
+      alternate_terms: ["PPE", "Protective ensemble", "Turnout gear (firefighting clothing)"]
+      discipline_relationships: "A paramedic, road worker and firefighter face different hazards, so one discipline's equipment cannot simply be reassigned to another."
+      organizational_context: "Employers assess hazards and manage selection, fit, training and replacement. Volunteer organizations need to clarify which safety laws and policies cover their members."
+      inputs: ["Hazard assessment", "User measurements and fit information", "Manufacturer instructions", "Training and budget"]
+      outputs: ["Issued protection", "Fit, inspection and issue records", "Exposure or defect reports"]
+      units:
+        - "Item: one glove, helmet or garment; not a complete protective system"
+        - "Ensemble: items intended to work together; not a guarantee against all hazards"
+        - "Issued set: equipment assigned to a person; not evidence of current fit or condition"
+      workforce_categories: ["Wearers", "Safety officers", "Occupational health staff", "Inspection and cleaning personnel", "Buyers"]
+      governance: "OSHA rules apply to covered employers, while state plan rules can cover state and local public employees. NFPA consensus standards become binding only through law, contract or adopted policy."
+      lifecycle:
+        - "Assess: identify hazards and users"
+        - "Select: match certified equipment with the assessment"
+        - "Issue: confirm fit, training and individual record"
+        - "Use and inspect: report damage or poor function"
+        - "Clean and repair: use approved methods and qualified providers"
+        - "Retire: remove equipment that is expired, damaged or no longer suitable"
+      associated_technologies: ["Asset tags", "Fit and training databases", "Exposure tracking", "Maintenance records"]
+      interoperability: "Shared incidents require organizations to understand which certified components belong together and what training their personnel hold."
+      privacy: "Medical evaluations, body measurements and exposure files need tighter access than ordinary inventory."
+      safety: "Poor fit can itself cause harm. Programs should provide sizes and designs suitable for women, smaller and larger people, religious dress and disability needs."
+      resilience: "Shortages may affect many agencies together; substitutions need review by qualified safety staff, not just purchasing approval."
+      standards: ["OSHA personal protective equipment requirements", "Applicable NIOSH respirator approvals", "Applicable NFPA product and care standards"]
+      lessons:
+        - "Protection depends on selection, fit, training and care together."
+        - "A stock count does not show how many individual workers are properly equipped."
+      limits: "Does not help a reader choose, wear, decontaminate or rely on equipment for a specific hazard."
+      layers:
+        reporting: "Workers report defects, exposures and fit problems through a protected process."
+        coordination: "Safety, health, purchasing and work supervisors agree what protection a role requires."
+        delivery: "Correctly fitted equipment reaches a trained person before the work that needs it."
+        documentation: "Issue, training, inspection and retirement records establish the item's history."
+        learning: "Injury findings and wearer feedback improve hazard controls and later purchases."
+    sources: [osha-emergency, niosh-responders, applied-insight-editorial]
+    related:
+      - "SUPPORTS role:firefighter"
+      - "SUPPORTS capability:responder-wellbeing"
+      - "GOVERNED_BY regulation:osha-ppe-standard"
+      - "GOVERNED_BY regulation:nfpa-standards-family"
+      - "RELATED_TO guidance:injury-prevention-programs"
+      - "FUNDED_BY concept:assistance-to-firefighters-grants"
+    last_verified: 2026-12-23
+
+  - slug: portable-communications-equipment
+    name: Portable communications equipment
+    category: Communications
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "Portable communications equipment lets people exchange voice, text or data away from a desk. A device is useful only when its network, permissions, battery and user are ready too."
+    details:
+      purpose: "Keep mobile personnel connected with colleagues, dispatch and coordination staff."
+      technical_description: "Handheld radios, rugged phones, tablets, satellite devices and vehicle hotspots use different networks and serve different needs. Land mobile radio was designed for group voice, while broadband devices can also carry maps, forms and images."
+      alternate_terms: ["Portable radio", "Handheld", "Mobile device", "Field communications kit"]
+      discipline_relationships: "Law enforcement, fire, EMS and public works may carry similar devices but follow different policies for access, language and records."
+      organizational_context: "Devices may be assigned to a person, a vehicle or a shared cache. Personally owned phones raise separate support, privacy and public-record questions."
+      inputs: ["Approved user and device identity", "Network service", "Batteries and chargers", "Training and accessories"]
+      outputs: ["Voice and data exchange", "Device inventory", "Service and fault history"]
+      units:
+        - "Device: a physical asset; not an active user"
+        - "Subscription or authorization: permission to use a service; not network coverage"
+        - "Message or transmission: communication activity; not proof of understanding"
+      workforce_categories: ["Field users", "Radio technicians", "Mobile device administrators", "Dispatch personnel", "Interoperability coordinators"]
+      governance: "System owners control authorization, while the FCC oversees non-federal use of radio spectrum. Agency policy covers acceptable use, loss, monitoring, records and shared access."
+      lifecycle:
+        - "Plan: define users, environments and accessibility needs"
+        - "Acquire: confirm compatibility, support and total cost"
+        - "Enroll: record ownership and approve access"
+        - "Issue: train the user and supply necessary accessories"
+        - "Support: update, repair, recharge and check condition"
+        - "Retire: revoke access, preserve required records and erase stored information"
+      associated_technologies: ["Land mobile radio", "Public safety broadband", "Satellite service", "Mobile device management", "Shared cloud applications"]
+      interoperability: "Compatibility must exist at several levels: device, network, authorization, language and agreed practice. A cache of loaned devices also needs support staff and return records."
+      privacy: "Lost equipment can expose contacts, messages or incident information. Access should be limited and removable without waiting for the physical device."
+      safety: "Policies consider noise, distraction, contaminated devices and the limits of body-worn equipment in special environments."
+      resilience: "Spare batteries, chargers, alternate networks and nondigital notes address different failures; none replaces all the others."
+      standards: ["Project 25 family of radio standards, where selected", "FCC licensing and equipment rules", "Agency security and records policy"]
+      lessons:
+        - "Issuing more devices cannot repair weak governance or absent coverage."
+        - "Accessories and support belong in the original budget."
+      limits: "No device settings, encryption details, channels, coverage information or product recommendation."
+      layers:
+        reporting: "Users report lost, damaged or unreliable devices to a known support contact."
+        coordination: "Partners agree who may communicate, for what purpose and in what plain language."
+        delivery: "A working device carries useful information between authorized people."
+        documentation: "Inventory and access records connect the device with its responsible user or unit."
+        learning: "Exercises and fault reviews reveal training, support and compatibility gaps."
+    sources: [safecom, cisa-ess-landscape, applied-insight-editorial]
+    related:
+      - "USES technology:radio-interoperability"
+      - "SUPPORTS capability:interoperability"
+      - "SUPPORTS role:rescue-volunteer"
+      - "MITIGATED_BY control:device-stewardship"
+      - "COORDINATES_WITH org:firstnet-authority"
+      - "EVIDENCED_BY case:september-11-commission-communications"
+    last_verified: 2026-12-23
+
+  - slug: ems-supplies-and-equipment
+    name: EMS supplies and equipment
+    category: Medical support
+    disciplines: [emergency-medical-services, fire-rescue]
+    summary: "EMS supplies and equipment allow authorized clinicians to work away from a hospital. Managing them well means knowing ownership, condition, expiration, storage and recall status, not merely counting boxes."
+    details:
+      purpose: "Make approved medical materials available to qualified personnel under a service's medical oversight."
+      technical_description: "The category includes disposable supplies, reusable devices, carrying equipment and controlled items. Some need calibration, temperature control, sterile packaging or special legal custody."
+      alternate_terms: ["Ambulance stock", "Prehospital medical equipment", "Medical inventory"]
+      discipline_relationships: "EMS agencies are the main users. Fire departments and other organizations may hold a smaller approved set for first response."
+      organizational_context: "Items may move among a central store, base, vehicle, bag and hospital exchange program. Ownership can become unclear unless every transfer has a rule."
+      inputs: ["Medical director approval", "State vehicle and licensing requirements", "Qualified suppliers", "Suitable storage"]
+      outputs: ["Usable stock for authorized clinicians", "Replacement requests", "Lot, service and custody records"]
+      units:
+        - "Each, box or case: packaging quantities; they are not interchangeable"
+        - "Vehicle set: an approved collection; not a patient or an activation"
+        - "Usable item: stock that meets date, storage and condition requirements; not every item on hand"
+      workforce_categories: ["EMS clinicians", "Supply technicians", "Biomedical equipment technicians", "Medical directors", "Compliance staff"]
+      governance: "State EMS law, federal product regulation, controlled substance rules, medical oversight and manufacturer instructions may all apply to different items."
+      lifecycle:
+        - "Approve: qualified officials decide whether an item suits the service"
+        - "Receive: check product, quantity, lot and condition"
+        - "Store and assign: protect the item and record its location"
+        - "Check: identify expiration, damage, recall or service need"
+        - "Use and replace: connect consumption with approved records"
+        - "Dispose or return: follow the rules for waste, custody or reusable devices"
+      associated_technologies: ["Inventory databases", "Barcode or radio tags", "Temperature records", "Electronic patient care reporting"]
+      interoperability: "Shared item names and package sizes help mutual-aid partners, but clinicians may use only what their training and authority allow."
+      privacy: "Inventory work should rarely require patient identity. A link to a care record should expose only the minimum information needed."
+      safety: "Management programs address recalls, contamination, lifting injuries, sharps, damaged packaging and unauthorized access."
+      resilience: "Services examine supplier concentration, shelf life and approved alternatives. Medical leaders review substitutions."
+      standards: ["State EMS equipment rules", "Applicable FDA device and drug requirements", "Controlled substance law where relevant"]
+      lessons:
+        - "Expired or recalled stock should not be hidden inside an available total."
+        - "Replacing a disposable item and servicing a reusable device are separate processes."
+      limits: "Offers no equipment list, dosage, clinical use, substitution or treatment information."
+      layers:
+        reporting: "Staff report shortages, defects, damage and recall matches without including unnecessary patient details."
+        coordination: "Medical oversight, supply and vehicle staff agree on approved stock and replacement."
+        delivery: "Usable equipment is available to a clinician authorized to use it."
+        documentation: "Receipt, lot, storage, custody and maintenance histories make each item traceable."
+        learning: "Waste, recalls and user concerns lead to better purchasing and storage."
+    sources: [nhtsa-ems, cisa-ess-landscape, hhs-hipaa, applied-insight-editorial]
+    related:
+      - "SUPPORTS service:ems-response-services"
+      - "SUPPORTS role:paramedic"
+      - "RELATED_TO concept:supply-kit"
+      - "COORDINATES_WITH archetype:ems-base"
+      - "RELATED_TO guidance:equipment-stewardship"
+      - "USES technology:electronic-patient-care-reporting"
+    last_verified: 2026-12-23
+
+  - slug: heavy-equipment
+    name: Heavy equipment
+    category: Public works support
+    disciplines: [public-works, emergency-management, fire-rescue]
+    summary: "Heavy equipment includes loaders, excavators, dump trucks, plows and similar machines used for demanding physical work. In an emergency its value depends on qualified operators, transport, fuel, site authority and accurate records."
+    details:
+      purpose: "Move material, clear authorized access and support infrastructure restoration beyond what hand labor can accomplish."
+      technical_description: "Self-propelled and towed machines differ in size, attachments, surface needs and transport requirements. Two loaders with similar names can have very different capacity, so a useful request describes the job and constraints."
+      alternate_terms: ["Construction equipment", "Yellow iron (informal)", "Earthmoving equipment"]
+      discipline_relationships: "Public works often owns or contracts the equipment. Emergency management may coordinate a request, while fire or rescue leaders may need support at a site under defined authority."
+      organizational_context: "Sources include municipal fleets, state agencies, mutual aid, rental firms and debris contractors. An operator may come with the machine or need to be supplied separately."
+      inputs: ["Defined task and site authority", "Qualified operator", "Fuel, attachments and transport", "Utility clearance from responsible owners"]
+      outputs: ["Moved material or prepared access", "Operator and equipment records", "Damage and maintenance reports"]
+      units:
+        - "Machine: one asset; not an operator or a completed task"
+        - "Equipment hour: recorded use under a stated rule; not labor time"
+        - "Load: a trip or container amount; not a consistent volume without measurement"
+      workforce_categories: ["Equipment operators", "Haul drivers", "Mechanics", "Site supervisors", "Contract monitors"]
+      governance: "Owners define operator authorization, inspection, transport and contract oversight. Environmental, property and historic preservation rules can limit the work even during recovery."
+      lifecycle:
+        - "Request: describe the outcome, setting and duration"
+        - "Source: compare owned, shared, rented and contracted options"
+        - "Deliver and accept: note identity, condition and attachments"
+        - "Use: connect hours and output with an authorized task"
+        - "Service: inspect, refuel and correct defects"
+        - "Release: document return condition, damage and final cost"
+      associated_technologies: ["Telematics", "Fleet records", "Work-order systems", "Digital load tickets", "Geographic information systems"]
+      interoperability: "Agreements should clarify transport, fuel, attachments, operator status and damage responsibility. A common equipment type reduces confusion but does not settle those terms."
+      privacy: "Vehicle tracking can reveal worker movement and private-property locations; collection should match the work purpose."
+      safety: "Programs address operator competence, ground conditions, nearby workers, public access, traffic and buried or overhead utilities."
+      resilience: "The same machines may be sought by every affected community. Planning considers wider sources, spare parts, tires and fuel access."
+      standards: ["Applicable OSHA construction and general industry rules", "Manufacturer manuals", "State transport and licensing requirements"]
+      lessons:
+        - "Ask for a capability and outcome before asking for a familiar machine name."
+        - "Task, equipment and labor records need a shared identifier."
+      limits: "Contains no operating, lifting, demolition, excavation or debris-clearance procedure."
+      layers:
+        reporting: "Crews record task location, equipment condition and conflicts that prevent work."
+        coordination: "Public works connects machine owners, utilities, property authorities and contractors."
+        delivery: "Qualified operators use appropriate machines for an authorized assignment."
+        documentation: "Hours, loads, labor, fuel and damage are linked to one task record."
+        learning: "Reviews examine idle time, unsuitable requests, contracts and maintenance needs."
+    sources: [cisa-ess-landscape, osha-emergency, applied-insight-editorial]
+    related:
+      - "SUPPORTS service:debris-management"
+      - "SUPPORTS service:access-restoration"
+      - "REQUIRES_CATEGORY role:public-works-crew-member"
+      - "MEASURED_BY measure:task"
+      - "GOVERNED_BY regulation:uniform-guidance-2-cfr-200"
+      - "RELATED_TO concept:equipment-resource"
+      - "RELATED_TO guidance:damage-documentation"
+    last_verified: 2026-12-23
+
+  - slug: backup-power
+    name: Backup power
+    category: Facility support
+    disciplines: [emergency-management, law-enforcement, fire-rescue, emergency-medical-services, public-works]
+    summary: "Backup power helps selected functions continue when normal electricity is lost. It protects only the connected loads, for as long as its equipment, energy source and support can last."
+    details:
+      purpose: "Reduce interruption to communications, records, lighting, refrigeration and other chosen functions."
+      technical_description: "Batteries can bridge a short interruption, generators can run from stored or piped fuel, and local renewable systems with storage may support particular loads. Transfer equipment separates and connects the normal and alternate sources."
+      alternate_terms: ["Emergency or standby power", "Generator", "Uninterruptible power supply", "Alternate power"]
+      discipline_relationships: "Communications centers, coordination centers, stations, EMS bases and works yards have different essential loads and must plan together when they share fuel or technicians."
+      organizational_context: "A system may be owned by an agency, landlord, utility or service vendor. That arrangement affects who tests it, supplies fuel and answers after a fault."
+      inputs: ["Essential load information", "Fuel or stored electrical energy", "Qualified inspection and maintenance", "Safe installation"]
+      outputs: ["Limited electrical supply", "Test, fault and repair records", "Information for continuity decisions"]
+      units:
+        - "Generator: one device; not a powered facility"
+        - "Rated capacity: a stated electrical limit; not duration"
+        - "Runtime estimate: time under assumed load and conditions; not a guarantee"
+      workforce_categories: ["Facility managers", "Licensed electrical personnel", "Generator technicians", "Fuel coordinators", "Continuity planners"]
+      governance: "Building, electrical, fire, environmental and equipment requirements may apply. Facility owners should assign authority for testing, repair and load decisions."
+      lifecycle:
+        - "Identify: decide which functions truly need alternate power"
+        - "Design: qualified professionals match system and safe location to the need"
+        - "Install and accept: verify the work and give documentation to the owner"
+        - "Maintain and test: use an approved program and correct findings"
+        - "Support an outage: monitor condition, energy source and changing priorities"
+        - "Review and replace: reconsider the load as equipment and services change"
+      associated_technologies: ["Automatic transfer equipment", "Battery systems", "Building monitoring", "Fuel records", "Microgrids"]
+      interoperability: "Connections for a portable source must be designed in advance by qualified people. A shared contract can fail to serve several agencies if all need it during the same outage."
+      privacy: "Remote monitoring can expose occupancy and operating patterns, so access and public detail should be limited."
+      safety: "Electrical backfeed, exhaust, heat, stored fuel, noise and battery hazards require qualified professional controls."
+      resilience: "Backup equipment adds options and dependencies. Plans consider maintenance failure, fuel delivery, prolonged outages and what happens if the alternate source also stops."
+      standards: ["Adopted building and electrical codes", "NFPA 110 for emergency and standby power systems, where adopted", "Manufacturer maintenance instructions"]
+      lessons:
+        - "A generator on an asset list is not evidence that an essential function will continue."
+        - "Load choices belong with service leaders as well as facility staff."
+      limits: "Does not size a system, specify runtime, show connections or teach operation."
+      layers:
+        reporting: "Facility staff report faults, tests and remaining limitations to service leaders."
+        coordination: "Owners align priority functions, energy providers, fuel suppliers and technicians."
+        delivery: "Selected loads receive temporary electricity within the system's limits."
+        documentation: "Tests, corrections, load changes and outage use are retained for assurance."
+        learning: "Exercises compare the expected function with what the system actually supported."
+    sources: [cisa-ess-landscape, nist-sp800-34, osha-emergency, applied-insight-editorial]
+    related:
+      - "SUPPORTS capability:continuity"
+      - "SUPPORTS archetype:emergency-communications-center"
+      - "SUPPORTS archetype:emergency-operations-center"
+      - "RELATED_TO guidance:facility-maintenance-assurance"
+      - "GOVERNED_BY regulation:nfpa-standards-family"
+      - "MITIGATED_BY control:dependency-mapping"
+    last_verified: 2026-12-23
+
+  - slug: support-supplies
+    name: Support supplies
+    category: Consumables and workforce support
+    disciplines: [emergency-management, fire-rescue, law-enforcement, emergency-medical-services, public-works]
+    summary: "Support supplies are the ordinary items that let people keep working: water, food, hygiene goods, forms, office materials, bedding and similar goods. They rarely receive much attention until they are missing."
+    details:
+      purpose: "Meet basic human and administrative needs during daily service, long assignments and recovery."
+      technical_description: "Most items are consumable and low cost individually, but demand, storage space, shelf life and distribution labor become significant during a long event. Some belong in small kits and others in central stock."
+      alternate_terms: ["General supplies", "Expendables", "Sustainment supplies", "Commodities"]
+      discipline_relationships: "All five disciplines need them. Emergency management may coordinate a wider request, while each agency remains responsible for ordinary stock."
+      organizational_context: "Sources include routine purchasing, contracts, partner agencies and donations. A charitable donation may carry conditions and still require inspection and records."
+      inputs: ["Number and needs of expected users", "Approved purchasing source", "Storage and distribution plan", "Accessible item choices"]
+      outputs: ["Issued consumables", "Stock balance", "Unmet need and waste records"]
+      units:
+        - "Item: the smallest issued unit; not a day of support"
+        - "Kit: a defined collection; contents can differ between organizations"
+        - "Pallet: a transport unit; not a standard quantity of every product"
+      workforce_categories: ["Supply clerks", "Warehouse personnel", "Meal and facility coordinators", "Volunteers", "Purchasing staff"]
+      governance: "Procurement policy, food safety, tax, gift and donation rules may apply. Grant-funded items can carry further documentation duties."
+      lifecycle:
+        - "Estimate: state assumptions about people, duration and special needs"
+        - "Source: choose an approved supplier or accept a suitable donation"
+        - "Receive: verify quantity, date and packaging"
+        - "Store: rotate stock and protect it from damage"
+        - "Issue: record destination and quantity at a sensible level of detail"
+        - "Close: redistribute usable surplus and dispose of waste responsibly"
+      associated_technologies: ["Inventory spreadsheets or systems", "Barcode scanners", "Purchase orders", "Resource request software"]
+      interoperability: "Plain descriptions, package quantities and expiration dates help partners combine requests. A kit name alone is too vague to share reliably."
+      privacy: "Dietary, disability and hygiene requests may reveal personal matters. Collect a need or preference instead of a diagnosis."
+      safety: "Storage practices consider lifting, pests, allergens, fire hazards, food condition and blocked exits."
+      resilience: "Local stores and distributors may be closed or facing the same demand. Reasonable stock, varied sources and early replacement can help without creating excessive waste."
+      standards: ["Agency purchasing policy", "Applicable food and workplace safety rules", "Uniform Guidance for federal awards, where it applies"]
+      lessons:
+        - "Small items can decide whether a long assignment is humane."
+        - "Donations are most helpful when they answer a verified need."
+      limits: "Provides no stock target, nutrition advice, purchasing recommendation or public distribution schedule."
+      layers:
+        reporting: "Sites report current stock, expected need and unsuitable items in common units."
+        coordination: "Logistics staff combine requests without erasing accessibility or site differences."
+        delivery: "Usable goods reach workers or service locations with a clear receiver."
+        documentation: "Receipts, issues, surplus and disposal explain changes in the balance."
+        learning: "Teams compare assumptions with actual use and reduce later waste."
+    sources: [fema-nims, cisa-ess-landscape, applied-insight-editorial]
+    related:
+      - "SUPPORTS capability:logistics"
+      - "RELATED_TO concept:supply-kit"
+      - "REQUIRES_CATEGORY role:logistics-coordinator"
+      - "COORDINATES_WITH archetype:logistics-warehouse"
+      - "RELATED_TO guidance:receiving-and-review"
+      - "GOVERNED_BY regulation:uniform-guidance-2-cfr-200"
+    last_verified: 2026-12-23

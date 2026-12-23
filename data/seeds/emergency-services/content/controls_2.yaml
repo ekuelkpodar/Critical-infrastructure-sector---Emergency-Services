@@ -1,0 +1,989 @@
+# Defensive governance controls. Categories follow NIST CSF 2.0; content is conceptual and educational.
+table: security_controls
+sources: []
+items:
+- slug: change-management
+  name: Change management
+  category: Risk Assessment
+  summary: A simple way to propose, assess, schedule, approve and check changes to systems. It prevents helpful updates from surprising
+    the people who depend on them.
+  details:
+    csf_function: Identify
+    csf_category: ID.RA
+    objective: Make changes with known effects, informed users and a way to return to the prior state.
+    why_it_matters: A routine vendor update can remove a report, alter a map layer or interrupt a data feed. Dispatch and field staff
+      need to know before the change, not discover it during work.
+    owner_role: Service owner with the information technology lead
+    applicability: Applies to dispatch software, networks, phone services, records systems and alerting tools, including changes made
+      by vendors. Small agencies can use a one-page form.
+    checklist:
+    - Describe the reason, affected services and likely effect
+    - Ask operations about planned events, severe weather and shift changes
+    - Notify partner agencies that use the service
+    - Prepare and approve a way to reverse the change
+    - Check the service afterward with a real user role and test data
+    - Review urgent changes after the fact
+    evidence:
+    - Change records with approvals
+    - Notices to users and partners
+    - Post-change check results
+    metric: Share of changes completed without unplanned service interruption
+    review_interval: Each change, with a quarterly review of outcomes
+    limits: Approval cannot predict every effect, and heavy paperwork may encourage people to avoid the process. Urgent fixes need a
+      shorter path with later review.
+  sources:
+  - nist-csf
+  - nist-sp800-53
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-53
+  - GOVERNED_BY regulation:nist-csf-2
+  - SUPPORTS capability:911-emergency-communications
+  - SUPPORTS service:emergency-dispatch-coordination
+  last_verified: 2026-12-23
+- slug: patch-and-maintenance
+  name: Patching and maintenance
+  category: Platform Security
+  summary: Software and connected equipment receive supported updates on a planned schedule. Items that cannot be updated are recorded,
+    protected and scheduled for replacement.
+  details:
+    csf_function: Protect
+    csf_category: PR.PS
+    objective: Reduce known weaknesses while protecting the availability of essential services.
+    why_it_matters: Emergency services cannot always pause equipment for maintenance. Without a schedule agreed with operations, updates
+      may be postponed indefinitely or installed at an especially poor time.
+    owner_role: Information technology lead with facilities, fleet and vendor contacts
+    applicability: Include vehicle tablets, station controls, network equipment and hosted products, not only office computers. Devices
+      kept in reserve also need attention before use.
+    checklist:
+    - Receive notices from suppliers and trusted public sources
+    - Rank updates by service effect and exposure
+    - Try updates on a limited group before wider use where feasible
+    - Agree on maintenance windows with operations
+    - Track exceptions, including unsupported products
+    - Confirm results on spare and seldom-used devices
+    evidence:
+    - Update status report, held securely
+    - Exception list with replacement plans
+    - Supplier maintenance records
+    metric: Share of in-scope assets on a supported and current version, with exceptions counted
+    review_interval: Monthly status review, with prompt review of urgent supplier notices
+    limits: Updates may introduce faults, and certified products may need supplier approval first. A percentage can hide one very important
+      unsupported system.
+  sources:
+  - nist-csf
+  - cisa-cpgs
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:cisa-cpg
+  - GOVERNED_BY regulation:cjis-security-policy
+  - SUPPORTS service:fleet-and-facility-support
+  - SUPPORTS capability:911-emergency-communications
+  last_verified: 2026-12-23
+- slug: secure-configuration-baseline
+  name: Secure configuration baseline
+  category: Platform Security
+  summary: An approved starting setup for each common type of device or service. New and repaired equipment then begins in a known,
+    supportable condition.
+  details:
+    csf_function: Protect
+    csf_category: PR.PS
+    objective: Make settings consistent, documented and limited to what the work requires.
+    why_it_matters: Equipment is often set up by different vendors, volunteers and grant projects. Inconsistent settings make support
+      slower and make it difficult to know whether a replacement is ready for use.
+    owner_role: Information technology lead, with approval from affected service owners
+    applicability: Useful for dispatch workstations, vehicle tablets, station computers and hosted services. Agencies without technical
+      staff can ask a county team or supplier to provide and explain a baseline.
+    checklist:
+    - Choose device and service types to cover first
+    - Begin from a reputable supplier or public benchmark
+    - Remove default accounts and unneeded features through approved procedures
+    - Check that accessibility tools and essential functions still work
+    - Record approved differences and their reasons
+    - Compare a sample of devices with the baseline
+    evidence:
+    - Approved baseline, stored with restricted access
+    - Sample comparison results
+    - Exceptions with owner and expiry
+    metric: Share of sampled devices that match the baseline or an approved exception
+    review_interval: Annually, and when a device type or major version changes
+    limits: Public benchmarks may not suit specialized dispatch or medical products. Baselines are sensitive and do not belong in public
+      documents or this website.
+  sources:
+  - nist-csf
+  - nist-sp800-53
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-53
+  - GOVERNED_BY regulation:cisa-cpg
+  - SUPPORTS service:emergency-dispatch-coordination
+  - SUPPORTS service:fleet-and-facility-support
+  last_verified: 2026-12-23
+- slug: backup-protection
+  name: Backup protection
+  category: Data Security
+  summary: Copies of important records are made on schedule and kept separate from the systems they protect. One mistake or event should
+    not destroy both the original and the copy.
+  details:
+    csf_function: Protect
+    csf_category: PR.DS
+    objective: Maintain protected copies that match service and record needs.
+    why_it_matters: Training archives, map files and scanned permits may be overlooked because they are not in the main records system.
+      Their absence is often noticed only when someone needs them.
+    owner_role: Information technology lead with the records custodian
+    applicability: Covers dispatch data, reports, recordings, maps, training files, policies and system settings. Hosted services need
+      the same questions as local systems.
+    checklist:
+    - Let service owners state how much recent work could be re-entered
+    - List what is copied, how often and by whom
+    - Keep at least one copy that ordinary administrators cannot casually alter
+    - Protect copies containing sensitive records
+    - Investigate failed or missing jobs
+    - Include reference files people assume are safe on a shared drive
+    evidence:
+    - Backup scope approved by service owners
+    - Status reports and failure follow-up
+    - Supplier terms for hosted backup
+    metric: Share of essential record sets with a recent successful copy, judged against the owner's stated need
+    review_interval: Monthly status review and annual scope review
+    limits: A successful job report does not prove that records can be restored or are correct. Backups also follow retention and privacy
+      rules.
+  sources:
+  - nist-csf
+  - cisa-cpgs
+  - nist-sp800-34
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-34
+  - GOVERNED_BY regulation:cisa-cpg
+  - SUPPORTS capability:continuity
+  - SUPPORTS service:police-records-services
+  last_verified: 2026-12-23
+- slug: restore-testing
+  name: Restore testing
+  category: Data Security
+  summary: The agency periodically restores a sample of records in a separate place and checks the result. This is the practical proof
+    that a backup can be used.
+  details:
+    csf_function: Protect
+    csf_category: PR.DS
+    objective: Confirm that records can be recovered, understood and used by the people who need them.
+    why_it_matters: Backups can run for years while leaving out attachments or needing a key nobody holds. A calm, planned test reveals
+      that before a records unit must explain missing files.
+    owner_role: Information technology lead, with acceptance by the service owner
+    applicability: Applies to local and hosted systems. A small department can restore one training folder and one report set, or ask
+      its supplier to demonstrate a restore.
+    checklist:
+    - Select record sets and state what success means
+    - Restore to a separate area, never over live records
+    - Ask a records user to open and check the result
+    - Compare counts, dates and selected fields
+    - Record time taken, missing pieces and people needed
+    - Remove test copies safely afterward
+    evidence:
+    - Test plan and signed result
+    - List of problems and corrections
+    - Supplier demonstration record, if used
+    metric: Share of essential record sets with a successful test accepted by the owner in the past year
+    review_interval: At least annually for each essential record set
+    limits: A sample restore does not show how long full recovery would take under pressure. Results also depend on staff, licenses
+      and suppliers being available.
+  sources:
+  - nist-csf
+  - nist-sp800-34
+  - cisa-cpgs
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-34
+  - GOVERNED_BY regulation:cisa-cpg
+  - SUPPORTS capability:continuity
+  - RELATED_TO guidance:continuity-testing
+  last_verified: 2026-12-23
+- slug: network-separation-principles
+  name: Network separation principles
+  category: Technology Infrastructure Resilience
+  summary: Systems with different purposes and sensitivity are kept apart, with only necessary connections between them. Trouble in
+    one area is then less likely to reach another.
+  details:
+    csf_function: Protect
+    csf_category: PR.IR
+    objective: Limit unnecessary connections among public, office, dispatch, building and partner systems.
+    why_it_matters: Fire stations and public works buildings often mix offices, living areas, visitors and equipment. Convenience connections
+      can accumulate until an office problem affects a service that seemed unrelated.
+    owner_role: Information technology lead with service owners
+    applicability: Relevant where a station offers guest internet, a center hosts dispatch systems, or public works controls equipment.
+      Small departments can ask a qualified provider for a plain-language explanation.
+    checklist:
+    - Group systems by purpose and sensitivity at a conceptual level
+    - Record a business reason for each connection between groups
+    - Keep guest and personal devices away from agency records
+    - Give supplier connections an owner and end date
+    - Confirm that separation does not block a needed fallback
+    - Have qualified staff approve and verify the design
+    evidence:
+    - Conceptual diagram with restricted access
+    - Connection register with reasons
+    - Independent review summary
+    metric: Share of cross-group connections with a current owner and approved reason
+    review_interval: Annually, and before connecting a new system or partner
+    limits: This page states principles, not a design. Separation can fail through poor administration, and testing on live emergency
+      systems requires authorization and specialist planning.
+  sources:
+  - nist-csf
+  - nist-sp800-53
+  - cisa-cpgs
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-53
+  - GOVERNED_BY regulation:cisa-cpg
+  - SUPPORTS capability:911-emergency-communications
+  - SUPPORTS service:emergency-dispatch-coordination
+  last_verified: 2026-12-23
+- slug: device-stewardship
+  name: Device stewardship
+  category: Platform Security
+  summary: Portable devices are assigned, cared for, reported when missing and retired properly. Good stewardship combines property
+    control with information protection.
+  details:
+    csf_function: Protect
+    csf_category: PR.PS
+    objective: Know who is responsible for each device and keep it safe and usable throughout its life.
+    why_it_matters: Devices move between vehicles, stations, homes and incidents. A tablet left in a vehicle sent for repair is both
+      a property matter and a possible disclosure of patient or case information.
+    owner_role: Equipment custodian with the information technology lead
+    applicability: Includes tablets, phones, laptops, body-worn or vehicle devices and loaned equipment. Pooled devices used across
+      shifts need a custodian even when no person keeps them.
+    checklist:
+    - Record assignment, return and condition
+    - Explain acceptable use, including rules for personal devices
+    - Provide an easy, blame-free way to report loss
+    - Check that screen lock and remote protection are enabled where approved
+    - Inspect spares and chargers on a schedule
+    - Confirm records are removed at retirement
+    evidence:
+    - Assignment and return log
+    - Loss reports and follow-up
+    - Spot-check results
+    metric: Share of devices accounted for during the scheduled check
+    review_interval: Quarterly checks, and at each assignment or return
+    limits: Accounting for a device does not show how it was used. Location tracking and personal-device management raise privacy and
+      labor questions that need clear policy.
+  sources:
+  - nist-csf
+  - nist-sp800-53
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:cjis-security-policy
+  - GOVERNED_BY regulation:hipaa-privacy-rule
+  - SUPPORTS service:fleet-and-facility-support
+  - RELATED_TO equipment:portable-communications-equipment
+  last_verified: 2026-12-23
+- slug: accessible-communications-assurance
+  name: Accessible communications assurance
+  category: Incident Recovery Communication
+  summary: The agency checks that service notices, including outage and recovery updates, can be used by people with disabilities and
+    people with limited English proficiency. Access is planned rather than added later.
+  details:
+    csf_function: Recover
+    csf_category: RC.CO
+    objective: Ensure that people can receive and understand public updates through more than one format.
+    why_it_matters: A backup notice posted as a picture of text may reach some residents and exclude others. Disruption makes equal
+      access more important because usual sources of help may also be unavailable.
+    owner_role: Public information officer with the accessibility coordinator
+    applicability: Applies to websites, social media, forms, meetings, alerts and notices used when normal systems fail. State and local
+      governments have ADA duties; federal funding may add others.
+    checklist:
+    - Prepare accessible outage and recovery templates in advance
+    - Check headings, contrast, image descriptions, captions and keyboard use
+    - Plan for interpreters, translation and plain language
+    - Provide a non-web channel and a way to request assistance
+    - Invite disabled residents to review, with fair compensation where possible
+    evidence:
+    - Review results for templates and pages
+    - Interpreter and translation arrangements
+    - Assistance requests and outcomes, without personal details
+    metric: Share of public templates that passed an accessibility review by a trained person
+    review_interval: Annually, plus a check of templates before use
+    limits: Automated checks find only some barriers. The framework addresses recovery updates but not accessibility itself, so the
+      mapping is an editorial fit.
+  sources:
+  - nist-csf
+  - ada-gov
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:ada-title-ii-web-rule
+  - GOVERNED_BY regulation:section-504
+  - SUPPORTS capability:accessible-public-information
+  - SUPPORTS service:public-information-services
+  last_verified: 2026-12-23
+- slug: website-content-integrity
+  name: Website content integrity
+  category: Data Security
+  summary: Official web pages and social accounts are kept accurate, controlled and quickly correctable. Residents need to know that
+    a notice is real and current.
+  details:
+    csf_function: Protect
+    csf_category: PR.DS
+    objective: Prevent or promptly correct unauthorized, mistaken or outdated public content.
+    why_it_matters: A departed volunteer may still control the department's domain or page. An outdated shelter or road notice can mislead
+      people even when no one acted maliciously.
+    owner_role: Public information officer with the web administrator
+    applicability: Covers agency sites, pages hosted by a city or county, social accounts and third-party sign-up forms. A volunteer
+      department may have one site maintained by one member, which itself needs attention.
+    checklist:
+    - List official channels and who can publish on each
+    - Keep domain and account ownership with the agency, not one person
+    - Require a second reader for important notices where possible
+    - Show dates and remove expired notices
+    - Keep a known-good copy of essential pages
+    - Agree how a wrong notice will be corrected on every channel
+    evidence:
+    - Channel and publisher list
+    - Page review log
+    - Correction records
+    metric: Share of essential pages reviewed on schedule and found current
+    review_interval: Monthly for key pages; annually for publishing access
+    limits: The agency cannot control copies, impostor accounts or search results. Records rules may require old versions to be kept
+      even after removal.
+  sources:
+  - nist-csf
+  - cisa-cpgs
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:cisa-cpg
+  - GOVERNED_BY regulation:ada-title-ii-web-rule
+  - SUPPORTS service:public-information-services
+  - SUPPORTS capability:accessible-public-information
+  last_verified: 2026-12-23
+- slug: log-collection
+  name: Log collection
+  category: Platform Security
+  summary: Important systems keep records of sign-ins, changes and exports, and those logs are protected. They help explain what happened
+    when memory and assumptions differ.
+  details:
+    csf_function: Protect
+    csf_category: PR.PS
+    objective: Create useful, protected activity records for essential systems without collecting needless personal detail.
+    why_it_matters: When a report appears altered or an account behaves oddly, the first question is what happened. If logs expired
+      or were never enabled, an agency may be unable to answer residents or partners.
+    owner_role: Information technology lead with the privacy lead
+    applicability: Begins with dispatch, records, patient care reporting, email, remote access and administrator activity. For hosted
+      products, ask what logs customers may obtain and for how long.
+    checklist:
+    - Decide which questions the logs should be able to answer
+    - List log sources, owners and retention
+    - Keep system clocks consistent
+    - Limit who can read, change or delete logs
+    - Avoid placing patient or case narratives in technical logs
+    - Check that expected logs are still arriving
+    evidence:
+    - Log source list
+    - Sample extract with sensitive details removed
+    - Access list for log storage
+    metric: Share of essential systems supplying the agreed logs
+    review_interval: Quarterly, and when a system is added
+    limits: Logs show recorded activity, not intent. They can be incomplete, and suppliers may charge for longer retention or provide
+      only limited detail.
+  sources:
+  - nist-csf
+  - nist-sp800-53
+  - cisa-cpgs
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-53
+  - GOVERNED_BY regulation:cjis-security-policy
+  - GOVERNED_BY regulation:cisa-cpg
+  - SUPPORTS service:police-records-services
+  last_verified: 2026-12-23
+- slug: monitoring-coverage
+  name: Monitoring coverage
+  category: Continuous Monitoring
+  summary: A clear view of which services are watched, by whom, during which hours and through which signals. It also shows what nobody
+    is watching.
+  details:
+    csf_function: Detect
+    csf_category: DE.CM
+    objective: Match monitoring attention to the importance of each service and make gaps explicit.
+    why_it_matters: Partners may assume that a county team watches a system around the clock when it does not. The gap is easier to
+      discuss in a table than after a long unnoticed outage.
+    owner_role: Security lead with service owners
+    applicability: A dispatch center may operate all day while its technical support works office hours. Small agencies might rely on
+      a county, state, supplier or managed service.
+    checklist:
+    - List essential services and their current signals
+    - Record who receives notices and during what hours
+    - Include supplier status, service availability and data feeds
+    - Give staff a simple way to report what tools miss
+    - Test that a notice reaches the intended role, using a planned test message
+    - Record accepted gaps in the risk register
+    evidence:
+    - Coverage table with gaps
+    - Notification test results
+    - Service agreement describing monitoring scope
+    metric: Share of essential services with a named signal, recipient and coverage period
+    review_interval: Quarterly, and after a missed event
+    limits: Coverage does not guarantee detection. Monitoring staff and members can affect privacy, so purpose and limits need to be
+      documented and explained.
+  sources:
+  - nist-csf
+  - cisa-cpgs
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-csf-2
+  - GOVERNED_BY regulation:cisa-cpg
+  - SUPPORTS capability:911-emergency-communications
+  - SUPPORTS capability:continuity
+  last_verified: 2026-12-23
+- slug: anomaly-triage
+  name: Anomaly review and prioritization
+  category: Adverse Event Analysis
+  summary: A consistent way to look at unusual system activity, decide what it may mean and pass it to the right person. Here the word
+    triage refers only to information events, never to patients.
+  details:
+    csf_function: Detect
+    csf_category: DE.AE
+    objective: Sort unusual activity by possible effect and declare an incident using agreed criteria.
+    why_it_matters: A slow system, missing report or strange message can look minor to one person. Collecting observations in one place
+      helps an agency see that several shifts noticed the same thing.
+    owner_role: Security lead or designated information technology contact
+    applicability: Useful for agencies receiving notices from tools, suppliers, partners or staff. A small department can use a short
+      intake form and a county or supplier contact.
+    checklist:
+    - Define what is unusual enough to report
+    - Capture time, reporter, affected service and what was seen
+    - Ask whether planned maintenance or a known fault explains it
+    - Consider effects on service, records, privacy and partners
+    - Record the decision, reason and person who made it
+    - State the criteria for declaring an incident
+    evidence:
+    - Intake log with decisions
+    - Approved incident criteria
+    - Sample review of closed items
+    metric: Share of logged anomalies with a recorded decision and reason
+    review_interval: Quarterly review of a sample, and after a missed event
+    limits: Early judgments may be wrong and should be revisited. This profile offers no technical investigation steps and does not
+      replace qualified incident support.
+  sources:
+  - nist-csf
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-61
+  - GOVERNED_BY regulation:nist-csf-2
+  - SUPPORTS capability:911-emergency-communications
+  - SUPPORTS capability:continuity
+  last_verified: 2026-12-23
+- slug: data-quality-monitoring
+  name: Data quality monitoring
+  category: Continuous Monitoring
+  summary: Regular checks for missing, late, duplicate or unlikely data in records and feeds. A sudden change may signal a system fault,
+    a form change or a real event.
+  details:
+    csf_function: Detect
+    csf_category: DE.CM
+    objective: Notice data problems early enough to correct them and explain them to users.
+    why_it_matters: A feed that quietly stops can look like a quiet month. Decisions about budgets, grants or prevention may then rest
+      on missing reports rather than fewer events.
+    owner_role: Data steward or records supervisor
+    applicability: Suits agencies submitting fire, EMS or crime data and any center exchanging events with partners. Small agencies
+      can compare this month's totals with their own paper or dispatch log.
+    checklist:
+    - Pick a few checks for completeness, timeliness, duplication and valid codes
+    - Compare totals between source and receiving systems
+    - Ask whether a sudden change matches known events
+    - Tell data users about known gaps
+    - Correct at the source and keep the history
+    - Review checks after a standard changes
+    evidence:
+    - Monthly check results
+    - Correction log
+    - Notes published with affected reports
+    metric: Share of scheduled checks completed, with unresolved exceptions listed
+    review_interval: Monthly, and after a form, code list or interface changes
+    limits: Passing these checks does not make data true or comparable among agencies. The CSF category concerns adverse events, so
+      routine quality use is a broader application.
+  sources:
+  - nist-csf
+  - nemsis
+  - usfa-neris
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-csf-2
+  - SUPPORTS service:police-records-services
+  - SUPPORTS service:ems-response-services
+  - SUPPORTS service:fire-response-services
+  last_verified: 2026-12-23
+- slug: vendor-event-notification
+  name: Vendor event notification
+  category: Cybersecurity Supply Chain Risk Management
+  summary: Agreements state when and how suppliers must tell the agency about outages, security events and mistaken disclosures. Both
+    sides know whom to contact and what information to share.
+  details:
+    csf_function: Govern
+    csf_category: GV.SC
+    objective: Receive timely, usable notice from suppliers and include them in incident planning.
+    why_it_matters: A supplier may email a former employee about an outage while dispatch supervisors hear only rumors. Clear terms
+      help several affected agencies receive the same facts.
+    owner_role: Contract manager with the incident coordinator
+    applicability: Relevant to dispatch, hosted records, phone, alerting, billing and patient care reporting suppliers. If a host agency
+      holds the contract, member agencies need a path for receiving notice from it.
+    checklist:
+    - Define which events require notice in plain terms
+    - Set the timing and content with counsel, considering legal duties
+    - Name a monitored contact point and alternate on both sides
+    - Require updates, a final written account and record preservation
+    - Decide who informs partner agencies and affected people
+    - Try the contact path during an exercise
+    evidence:
+    - Contract clause or written protocol
+    - Contact check log
+    - Supplier notices and agency follow-up
+    metric: Share of essential suppliers with agreed notice terms and a successful contact check
+    review_interval: Annually, with contact checks twice a year
+    limits: Notice depends on the supplier detecting and disclosing the event. Legal deadlines vary and may begin at different times,
+      so counsel must confirm them.
+  sources:
+  - nist-csf
+  - cisa-cpgs
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:cisa-cpg
+  - GOVERNED_BY regulation:cjis-security-policy
+  - SUPPORTS capability:911-emergency-communications
+  - SUPPORTS service:emergency-dispatch-coordination
+  last_verified: 2026-12-23
+- slug: incident-governance
+  name: Incident governance
+  category: Incident Management
+  summary: An approved framework for managing information incidents, including authority, severity levels, decisions and records. It
+    connects technical work to service leadership.
+  details:
+    csf_function: Respond
+    csf_category: RS.MA
+    objective: Coordinate information incidents under agreed authority from declaration to closure.
+    why_it_matters: During an outage, leaders must weigh service, privacy, evidence and public information together. If only the technical
+      team is involved, important community effects may be learned late.
+    owner_role: Agency head, with a designated incident coordinator
+    applicability: Applies whether the incident affects one records system or a shared dispatch platform. Local plans decide how it
+      relates to an emergency operations center and incident command structures.
+    checklist:
+    - Define an information incident and a few severity levels by service effect
+    - State who declares, leads, approves major decisions and closes
+    - Describe how operations, technology, privacy, legal and public information roles work together
+    - Keep a decision log with times and reasons
+    - List outside notices that may be required and who confirms them
+    - Set closure criteria
+    evidence:
+    - Approved incident plan
+    - Decision log from an exercise or event
+    - Closure record
+    metric: Share of incidents with a named lead, decision log and closure approval
+    review_interval: Annually, and after each significant incident or exercise
+    limits: This is a governance outline, not a technical playbook. It does not alter emergency command authority or replace specialist,
+      legal or law enforcement advice.
+  sources:
+  - nist-csf
+  - fema-nims
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-61
+  - GOVERNED_BY regulation:nims-doctrine
+  - SUPPORTS capability:continuity
+  - SUPPORTS service:eoc-coordination
+  last_verified: 2026-12-23
+- slug: incident-roles-and-contacts
+  name: Incident roles and contacts
+  category: Incident Response Reporting and Communication
+  summary: A current list of the people and organizations needed during an information incident, with alternates and approved ways to
+    reach them. It remains available if usual systems do not.
+  details:
+    csf_function: Respond
+    csf_category: RS.CO
+    objective: Reach the right internal, partner and supplier roles without depending on the affected system.
+    why_it_matters: Contact lists are often stored in the same email or shared drive that stops working. Shift changes, elections and
+      supplier turnover also make yesterday's list unreliable.
+    owner_role: Incident coordinator
+    applicability: Every agency needs one, however short. A volunteer department may list its chief, alternate, city contact, software
+      supplier, insurer and state assistance office.
+    checklist:
+    - List roles first, then current holders and alternates
+    - Include host agencies, dispatch partners, suppliers, counsel and insurer
+    - Record what each contact can decide or provide
+    - Keep a protected copy that works offline
+    - Check numbers with a scheduled call or message
+    - Remove former contacts from every copy
+    evidence:
+    - Dated contact list, stored securely
+    - Contact check results
+    - Confirmation from alternates
+    metric: Share of listed contacts confirmed during the latest check
+    review_interval: Quarterly contact checks, and after any personnel change
+    limits: A correct number does not guarantee that someone will answer or has authority. Personal numbers are sensitive and must not
+      be published or entered into educational tools.
+  sources:
+  - nist-csf
+  - cisa-cpgs
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-61
+  - GOVERNED_BY regulation:cisa-cpg
+  - SUPPORTS capability:mutual-aid
+  - SUPPORTS service:eoc-coordination
+  last_verified: 2026-12-23
+- slug: evidence-preservation
+  name: Evidence preservation
+  category: Incident Analysis
+  summary: Relevant records about an information incident are kept intact, with a history of who handled them. Careful preservation
+    supports later explanation, recovery, claims and lawful investigation.
+  details:
+    csf_function: Respond
+    csf_category: RS.AN
+    objective: Protect the integrity and origin of incident records while service restoration continues.
+    why_it_matters: A well-meant cleanup can erase the only record of what happened. Even a police agency with evidence experience may
+      lack a process for logs from its own administrative systems.
+    owner_role: Incident coordinator with the records custodian and counsel
+    applicability: Relevant to internal reviews and events that may involve insurers, regulators or law enforcement. Small agencies
+      should identify qualified help beforehand rather than collect technical material themselves.
+    checklist:
+    - Decide who may authorize preservation and who can assist
+    - Pause routine deletion for relevant logs and records when directed
+    - Record what was kept, its source, time and handler
+    - Keep originals protected and work from copies where possible
+    - Log each transfer and storage location
+    - Coordinate preservation choices with service restoration needs
+    evidence:
+    - Preservation log
+    - Written hold notices
+    - Transfer receipts
+    metric: Share of preserved items with source, time, handler and storage recorded
+    review_interval: Annually, and after each incident that involved preserved material
+    limits: This profile is not forensic or legal guidance. Improper handling can harm later use, and preservation must be weighed with
+      safety and continuity by authorized people.
+  sources:
+  - nist-csf
+  - nist-sp800-53
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-61
+  - GOVERNED_BY regulation:nist-sp-800-53
+  - GOVERNED_BY regulation:state-public-records-laws
+  - SUPPORTS service:police-records-services
+  last_verified: 2026-12-23
+- slug: stakeholder-communication
+  name: Stakeholder communication
+  category: Incident Response Reporting and Communication
+  summary: A plan for telling staff, partners, officials and the public what is affected during an information incident. Messages are
+    accurate, accessible and coordinated.
+  details:
+    csf_function: Respond
+    csf_category: RS.CO
+    objective: Give each audience information it can use, from an authorized source, at a sensible pace.
+    why_it_matters: If partners learn about an outage from social media, they may duplicate work or make unsafe assumptions. Silence
+      also leaves front-line staff to answer questions without agreed facts.
+    owner_role: Public information officer with the incident coordinator
+    applicability: Applies when dispatch partners, hospitals, courts, records requesters or residents may notice a disruption. A small
+      agency can arrange support from a county information office.
+    checklist:
+    - List audiences and what each needs to know
+    - Name who approves messages, with an alternate
+    - Prepare plain-language templates that avoid technical or sensitive detail
+    - Use at least two channels, including one outside the affected system
+    - State what is known, unknown and when to expect an update
+    - Record legal notices separately from general updates
+    evidence:
+    - Communication plan and templates
+    - Message log with approvals
+    - Accessibility review of templates
+    metric: Share of planned updates issued by the promised time, including updates with no new facts
+    review_interval: Annually, and after each use of the plan
+    limits: Speed can conflict with accuracy. Required breach or regulatory notices need legal advice, and technical detail may have
+      to be withheld with an honest explanation.
+  sources:
+  - nist-csf
+  - ada-gov
+  - fema-nims
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nims-doctrine
+  - GOVERNED_BY regulation:ada-title-ii-web-rule
+  - SUPPORTS service:public-information-services
+  - SUPPORTS capability:accessible-public-information
+  last_verified: 2026-12-23
+- slug: manual-fallback-procedures
+  name: Manual fallback procedures
+  category: Technology Infrastructure Resilience
+  summary: Approved ways to keep recording and sharing essential information when a system is unavailable. They cover records work and
+    leave operational and clinical procedures to the responsible authority.
+  details:
+    csf_function: Protect
+    csf_category: PR.IR
+    objective: Maintain a usable minimum record of service during an outage and prepare for later reconciliation.
+    why_it_matters: Newer staff may never have worked without software. Paper kept in a cabinet offers little help if the form is outdated,
+      uses no event number or cannot later be matched to the system.
+    owner_role: Service owner with shift supervisors
+    applicability: Applies to call logs, patient documentation, unit status records, visitor logs, work orders and volunteer sign-in.
+      Forms must suit gloves, darkness, disability and language needs where relevant.
+    checklist:
+    - Agree which information must be captured for each service
+    - Print current forms with unique numbers and clear time fields
+    - State who authorizes the switch and the return
+    - Provide a protected place for completed forms
+    - Practice with every shift using fictional information
+    - Assign responsibility for later entry and checking
+    evidence:
+    - Approved forms and version date
+    - Practice records and staff comments
+    - Supply check log
+    metric: Share of shifts or crews that practiced the fallback within the past year
+    review_interval: Practice at least annually, and check supplies quarterly
+    limits: Manual work is slower and may omit system warnings or history. It is a temporary arrangement, and its operational use must
+      be approved locally.
+  sources:
+  - nist-csf
+  - nist-sp800-34
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-34
+  - GOVERNED_BY regulation:cora-continuity-guidance
+  - SUPPORTS capability:continuity
+  - SUPPORTS service:911-call-taking
+  - SUPPORTS service:police-records-services
+  last_verified: 2026-12-23
+- slug: service-continuity-plan
+  name: Service continuity plan
+  category: Improvement
+  summary: A maintained plan for continuing essential services when people, places, records or systems are unavailable. It includes
+    information incidents alongside weather, power and building problems.
+  details:
+    csf_function: Identify
+    csf_category: ID.IM
+    objective: Agree in advance which services continue, in what reduced form and under whose direction.
+    why_it_matters: A continuity plan prepared for a building closure may overlook loss of a hosted system. Bringing the two together
+      prevents separate plans from claiming the same room, staff or partner.
+    owner_role: Continuity coordinator, with approval by the agency head
+    applicability: Suits single departments and shared centers. Smaller agencies may join a county plan but should document their own
+      services, contacts, records and partner commitments.
+    checklist:
+    - Confirm essential services with their owners
+    - Describe people, records, locations and suppliers each one needs
+    - List alternates for leadership and hard-to-replace knowledge
+    - Record agreements with backup sites or partner agencies
+    - Address accessible work and public communication
+    - Schedule exercises and track corrections
+    evidence:
+    - Approved plan with version history
+    - Partner agreements
+    - Exercise results and updates
+    metric: Share of essential services covered by a plan section that its owner reviewed this year
+    review_interval: Annually, and after an exercise, move or disruption
+    limits: A plan describes intentions. Partners may be affected by the same event, and the plan must not be read as a guarantee of
+      capacity or service level.
+  sources:
+  - nist-csf
+  - nist-sp800-34
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:cora-continuity-guidance
+  - GOVERNED_BY regulation:nist-sp-800-34
+  - SUPPORTS capability:continuity
+  - SUPPORTS service:emergency-planning
+  - RELATED_TO guidance:essential-functions
+  last_verified: 2026-12-23
+- slug: recovery-prioritization
+  name: Recovery prioritization
+  category: Incident Recovery Plan Execution
+  summary: An agreed order for restoring services and records after a disruption, based on community effect and dependencies. The most
+    visible system is not always the first one needed.
+  details:
+    csf_function: Recover
+    csf_category: RC.RP
+    objective: Direct limited recovery effort using decisions made by service leaders in advance.
+    why_it_matters: Without prior agreement, the loudest request may set the order. A records feed that hospitals or courts depend on
+      can be overlooked while attention goes to a more visible website.
+    owner_role: Agency head with service owners and the information technology lead
+    applicability: Especially useful when police, fire, EMS and public works share one technology team. A small agency can rank its
+      five most important services on one page.
+    checklist:
+    - Ask owners what happens to people and records as an outage continues
+    - Identify supporting items that must return first
+    - Consider privacy, legal duties and accessibility as well as operations
+    - Resolve conflicts among agencies and record the reason
+    - Define a minimum acceptable service with each owner
+    - Allow leaders to revise the order when facts change
+    evidence:
+    - Approved priority list
+    - Impact discussion notes
+    - Dependency worksheets
+    metric: Share of essential services with an owner-approved priority and listed dependencies
+    review_interval: Annually, and when services or dependencies change
+    limits: Priority is a planning judgment, not a promised restoration time. Supplier decisions, damage and safety needs may require
+      a different order.
+  sources:
+  - nist-csf
+  - nist-sp800-34
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-34
+  - GOVERNED_BY regulation:cora-continuity-guidance
+  - SUPPORTS capability:disaster-recovery
+  - SUPPORTS capability:continuity
+  last_verified: 2026-12-23
+- slug: records-reconciliation
+  name: Records reconciliation after disruption
+  category: Incident Recovery Plan Execution
+  summary: Records made during an outage are entered, matched and checked against other sources once systems return. The final file
+    shows what was created when and what was added later.
+  details:
+    csf_function: Recover
+    csf_category: RC.RP
+    objective: Produce one complete, traceable record set without hiding gaps or creating duplicates.
+    why_it_matters: A restored system may look complete while a box of paper forms waits in an office. Patients, families, courts and
+      data users may later rely on an unfinished record.
+    owner_role: Records custodian with affected service supervisors
+    applicability: Applies to paper logs, temporary spreadsheets, partner agency records and messages used in an outage. The effort
+      can last much longer than the outage and needs planned staff time.
+    checklist:
+    - Collect all temporary records and count them
+    - Match events using number, time and location category
+    - Enter late records with both event time and entry time
+    - Mark uncertain matches for a second person to review
+    - Document gaps that cannot be resolved
+    - Keep originals for the required retention period
+    evidence:
+    - Reconciliation log and totals
+    - Second-review results
+    - Statement of known gaps
+    metric: Share of temporary records entered and matched, with unresolved records reported
+    review_interval: After every fallback period; review the procedure annually
+    limits: Reconciliation cannot recover facts nobody recorded. Two records may describe one event, or one record may cover several,
+      so counts need careful explanation.
+  sources:
+  - nist-csf
+  - nist-sp800-34
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-34
+  - GOVERNED_BY regulation:state-public-records-laws
+  - SUPPORTS service:police-records-services
+  - SUPPORTS service:911-call-taking
+  - RELATED_TO guidance:records-reconciliation-after-disruption
+  last_verified: 2026-12-23
+- slug: post-recovery-verification
+  name: Post-recovery verification
+  category: Incident Recovery Plan Execution
+  summary: Service owners check that a restored service works, its records are sound and its protections are back before normal use
+    is declared. Technical availability is only one part.
+  details:
+    csf_function: Recover
+    csf_category: RC.RP
+    objective: Return to normal service through a documented decision based on agreed checks.
+    why_it_matters: A system can open normally while its overnight export, backup or partner connection remains stopped. Temporary access
+      granted during recovery can also become permanent if no one owns its removal.
+    owner_role: Service owner, supported by the information technology lead
+    applicability: Used after an outage, move, major repair or supplier restoration. A volunteer department can use a one-page checklist
+      and a second person's review.
+    checklist:
+    - Agree the acceptance checks before they are needed
+    - Confirm key functions with the roles that use them
+    - Check recent records, links to partners and scheduled reports
+    - Confirm that access, logging, backup and accessibility features are working
+    - Remove temporary access and workarounds
+    - Record the decision, remaining issues and follow-up date
+    evidence:
+    - Completed acceptance checklist
+    - Partner confirmation
+    - Open issue list with owners
+    metric: Share of recoveries with owner acceptance recorded before closure
+    review_interval: After each recovery, with checklists reviewed annually
+    limits: Checks sample a service and may miss delayed problems. Early monitoring after return remains useful, and qualified specialists
+      must judge whether the cause was removed.
+  sources:
+  - nist-csf
+  - nist-sp800-34
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-34
+  - GOVERNED_BY regulation:nist-csf-2
+  - SUPPORTS capability:disaster-recovery
+  - SUPPORTS capability:911-emergency-communications
+  last_verified: 2026-12-23
+- slug: after-action-corrective-actions
+  name: After-action review and corrective actions
+  category: Improvement
+  summary: A structured review of what was expected, what happened and what should change, followed by tracked action. The review is
+    only the beginning of improvement.
+  details:
+    csf_function: Identify
+    csf_category: ID.IM
+    objective: Learn from incidents and exercises, and verify that selected improvements were made.
+    why_it_matters: Partner agencies often leave a meeting believing someone else will make the change. A tracked action with proof
+      keeps the same finding from appearing in the next report.
+    owner_role: Improvement coordinator with an impartial facilitator
+    applicability: Works for one failed records feed or a multiagency event. Volunteers, night staff, suppliers and affected community
+      representatives may offer views that managers lack.
+    checklist:
+    - Set the purpose, scope and ground rules
+    - Build a short timeline from records before discussing causes
+    - Separate confirmed facts, opinions and unanswered questions
+    - Note what worked and should be kept
+    - Assign each action an owner, date and proof of completion
+    - Check later whether the change had the intended effect
+    evidence:
+    - After-action report or summary
+    - Corrective action list
+    - Follow-up verification
+    metric: Share of corrective actions verified complete by their agreed date
+    review_interval: After each significant incident or exercise; track actions monthly
+    limits: Reviews may be affected by hindsight, legal advice or missing voices. They are separate from discipline and do not prove
+      that a recommendation would have changed the outcome.
+  sources:
+  - nist-csf
+  - fema-nims
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-csf-2
+  - GOVERNED_BY regulation:nims-doctrine
+  - SUPPORTS capability:training-and-credentialing
+  - SUPPORTS service:emergency-planning
+  - RELATED_TO guidance:organizational-learning
+  last_verified: 2026-12-23
+- slug: exercise-program
+  name: Exercise program
+  category: Improvement
+  summary: A planned series of discussions and practice sessions that test plans, roles and records during a fictional disruption. Exercises
+    build over time instead of repeating one meeting.
+  details:
+    csf_function: Identify
+    csf_category: ID.IM
+    objective: Find gaps in plans and shared understanding in a safe, respectful setting.
+    why_it_matters: Agencies regularly practice for weather and field events but may never discuss loss of records or scheduling. A
+      short exercise lets partners compare assumptions while there is time to change them.
+    owner_role: Exercise coordinator or training officer
+    applicability: A small department might hold an hour-long discussion, while a county may include several disciplines and suppliers.
+      Exercises discussed here do not involve testing live systems.
+    checklist:
+    - Choose one or two objectives linked to current risks
+    - Use fictional agencies, people and records
+    - Include shift staff, volunteers, partners and accessibility needs
+    - Label all exercise messages clearly and separate them from real channels
+    - Protect regular service and state how to stop the exercise
+    - Send findings to the improvement list
+    evidence:
+    - Multi-year exercise schedule
+    - Objectives, participant roles and evaluation notes
+    - Corrective actions with owners
+    metric: Share of planned exercises completed whose findings entered the improvement list
+    review_interval: At least one information-disruption exercise a year
+    limits: Exercises simplify reality and people know they are being observed. A successful session does not certify readiness, and
+      grant programs may set their own requirements.
+  sources:
+  - nist-csf
+  - nist-sp800-34
+  - fema-nims
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-sp-800-34
+  - GOVERNED_BY regulation:cora-continuity-guidance
+  - SUPPORTS capability:training-and-credentialing
+  - SUPPORTS capability:mutual-aid
+  - RELATED_TO guidance:exercise-design
+  last_verified: 2026-12-23

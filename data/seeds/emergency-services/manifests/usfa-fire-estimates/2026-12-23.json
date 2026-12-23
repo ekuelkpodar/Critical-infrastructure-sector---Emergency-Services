@@ -1,0 +1,24 @@
+{
+ "dataset": "usfa-fire-estimates",
+ "edition": "2026-12-23",
+ "publisher": null,
+ "license": null,
+ "urls": [
+  "https://www.usfa.fema.gov/statistics/"
+ ],
+ "locator": "National estimates table, dollar-loss table, and incidentTypeData table",
+ "retrieved_at": "2026-12-23",
+ "released": "Jul. 6, 2026",
+ "coverage": "United States, data years shown in the table.",
+ "raw_checksums": {
+  "page": "dbb6235ee7b853d7fc6ab46080a0cb3d850ad22c003915f79c96ae3269bd0be0"
+ },
+ "content_checksum": "b285aad7200364aca49ad49192136b99b7a1706461127a28098a895fda702696",
+ "transformation_version": "1.0.0",
+ "record_count": 46,
+ "quality_notes": [
+  "National estimates only. State pages give no equivalent table.",
+  "Data years end before the calendar-year 2026 move to NERIS. No NERIS value is loaded."
+ ],
+ "adapter": "usfa"
+}

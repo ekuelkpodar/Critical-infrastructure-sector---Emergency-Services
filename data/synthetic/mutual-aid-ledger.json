@@ -1,0 +1,245 @@
+{
+ "contract": "mutual-aid-ledger/1.0",
+ "scenario_id": "recovery-kits",
+ "version": "1.0.0",
+ "title": "One hundred recovery kits",
+ "notice": "Fictional teaching scenario. It describes no real community, agency or person, and it cannot receive or relay a request for help. In an emergency in the United States, call 911.",
+ "unit": "recovery kits",
+ "baseline": [
+  {
+   "entry_id": "L-01",
+   "entry_type": "request",
+   "day": 0,
+   "quantity": 100,
+   "unit": "recovery kits",
+   "party": "Requesting community",
+   "summary": "A community asks for 100 generic recovery kits.",
+   "role": "Logistics coordinator",
+   "document": "Resource request form",
+   "evidence": "Signed request with quantity, unit and category",
+   "reference": null
+  },
+  {
+   "entry_id": "L-02",
+   "entry_type": "commitment",
+   "day": 1,
+   "quantity": 60,
+   "unit": "recovery kits",
+   "party": "Partner A",
+   "summary": "Partner A agrees to supply 60.",
+   "role": "Partner approving official",
+   "document": "Written commitment",
+   "evidence": "Commitment notice that cites the request",
+   "reference": null
+  },
+  {
+   "entry_id": "L-03",
+   "entry_type": "commitment",
+   "day": 1,
+   "quantity": 40,
+   "unit": "recovery kits",
+   "party": "Partner B",
+   "summary": "Partner B agrees to supply 40.",
+   "role": "Partner approving official",
+   "document": "Written commitment",
+   "evidence": "Commitment notice that cites the request",
+   "reference": null
+  },
+  {
+   "entry_id": "L-04",
+   "entry_type": "shipment",
+   "day": 2,
+   "quantity": 55,
+   "unit": "recovery kits",
+   "party": "Partner A",
+   "summary": "Partner A ships 55 of its 60.",
+   "role": "Partner logistics staff",
+   "document": "Shipping notice",
+   "evidence": "Packing list with quantity",
+   "reference": "L-02"
+  },
+  {
+   "entry_id": "L-05",
+   "entry_type": "shipment",
+   "day": 2,
+   "quantity": 35,
+   "unit": "recovery kits",
+   "party": "Partner B",
+   "summary": "Partner B ships 35 of its 40.",
+   "role": "Partner logistics staff",
+   "document": "Shipping notice",
+   "evidence": "Packing list with quantity",
+   "reference": "L-03"
+  },
+  {
+   "entry_id": "L-06",
+   "entry_type": "delivery",
+   "day": 3,
+   "quantity": 55,
+   "unit": "recovery kits",
+   "party": "Partner A",
+   "summary": "55 kits are received from Partner A.",
+   "role": "Receiving staff",
+   "document": "Receiving report",
+   "evidence": "Count signed by two people",
+   "reference": "L-04"
+  },
+  {
+   "entry_id": "L-07",
+   "entry_type": "delivery",
+   "day": 3,
+   "quantity": 35,
+   "unit": "recovery kits",
+   "party": "Partner B",
+   "summary": "35 kits are received from Partner B.",
+   "role": "Receiving staff",
+   "document": "Receiving report",
+   "evidence": "Count signed by two people",
+   "reference": "L-05"
+  },
+  {
+   "entry_id": "L-08",
+   "entry_type": "acceptance",
+   "day": 4,
+   "quantity": 87,
+   "unit": "recovery kits",
+   "party": "Requesting community",
+   "summary": "Staff inspect the delivery and accept 87.",
+   "role": "Receiving staff",
+   "document": "Inspection record",
+   "evidence": "Inspection checklist",
+   "reference": null
+  },
+  {
+   "entry_id": "L-09",
+   "entry_type": "review_hold",
+   "day": 4,
+   "quantity": 3,
+   "unit": "recovery kits",
+   "party": "Requesting community",
+   "summary": "Three kits are held because their contents do not match the packing list.",
+   "role": "Receiving staff",
+   "document": "Discrepancy note",
+   "evidence": "Description of what is missing or unclear",
+   "reference": null
+  },
+  {
+   "entry_id": "L-10",
+   "entry_type": "issue",
+   "day": 5,
+   "quantity": 70,
+   "unit": "recovery kits",
+   "party": "Requesting community",
+   "summary": "70 accepted kits are issued for use.",
+   "role": "Distribution staff",
+   "document": "Issue record",
+   "evidence": "Issue log with quantity and date",
+   "reference": null
+  }
+ ],
+ "branches": {
+  "baseline": {
+   "label": "Baseline",
+   "explanation": "100 requested, 100 committed, 90 delivered, 87 accepted, 3 awaiting review and 70 issued leaves 17 accepted kits on hand."
+  },
+  "duplicate-delivery": {
+   "label": "Duplicate delivery notice",
+   "explanation": "Partner A's delivery notice arrives twice. The second copy is acknowledged and no quantity changes.",
+   "append": [
+    {
+     "repeat": "L-06"
+    }
+   ]
+  },
+  "release-held": {
+   "label": "Release the held kits",
+   "explanation": "Review finds the three held kits are complete. They move into accepted inventory, which leaves 20 on hand.",
+   "append": [
+    {
+     "entry_id": "L-11",
+     "entry_type": "review_release",
+     "day": 6,
+     "quantity": 3,
+     "unit": "recovery kits",
+     "party": "Requesting community",
+     "summary": "Review clears the three held kits.",
+     "role": "Receiving supervisor",
+     "document": "Review decision",
+     "evidence": "Signed decision that cites the discrepancy note",
+     "reference": "L-09"
+    }
+   ]
+  },
+  "partial-return": {
+   "label": "Return five kits",
+   "explanation": "Five accepted kits go back to a partner. They leave inventory but the record of their delivery stays.",
+   "append": [
+    {
+     "entry_id": "L-12",
+     "entry_type": "return",
+     "day": 8,
+     "quantity": 5,
+     "unit": "recovery kits",
+     "party": "Partner B",
+     "summary": "Five unused kits are returned.",
+     "role": "Distribution staff",
+     "document": "Return record",
+     "evidence": "Receipt signed by the partner",
+     "reference": null
+    }
+   ]
+  },
+  "cancel-early": {
+   "label": "Raise, then cancel, part of the request",
+   "explanation": "The community asks for ten more kits and cancels them before any partner commits. The request returns to 100. Once partners have committed, this kind of cancellation is no longer accepted.",
+   "append": [
+    {
+     "entry_id": "L-13",
+     "entry_type": "request",
+     "day": 0,
+     "quantity": 10,
+     "unit": "recovery kits",
+     "party": "Requesting community",
+     "summary": "The community asks for ten more kits.",
+     "role": "Logistics coordinator",
+     "document": "Request amendment",
+     "evidence": "Signed amendment that cites the request",
+     "reference": "L-01"
+    },
+    {
+     "entry_id": "L-15",
+     "entry_type": "cancellation",
+     "day": 0,
+     "quantity": 10,
+     "unit": "recovery kits",
+     "party": "Requesting community",
+     "summary": "The ten extra kits are cancelled before anyone commits.",
+     "role": "Logistics coordinator",
+     "document": "Cancellation notice",
+     "evidence": "Notice that cites the request",
+     "reference": "L-01"
+    }
+   ],
+   "insert_after": "L-01"
+  },
+  "unit-mismatch": {
+   "label": "Mismatched unit",
+   "explanation": "A delivery is recorded in pallets. The ledger counts kits, so the entry is rejected until someone documents a conversion.",
+   "append": [
+    {
+     "entry_id": "L-14",
+     "entry_type": "delivery",
+     "day": 6,
+     "quantity": 2,
+     "unit": "pallets",
+     "party": "Partner B",
+     "summary": "A delivery is recorded in pallets.",
+     "role": "Receiving staff",
+     "document": "Receiving report",
+     "evidence": "Count in the wrong unit",
+     "reference": null
+    }
+   ]
+  }
+ }
+}

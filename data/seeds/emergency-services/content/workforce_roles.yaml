@@ -1,0 +1,422 @@
+table: workforce_roles
+sources: []
+items:
+  - slug: emergency-call-taker
+    name: Emergency call-taker
+    category: Communications
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "The person who first listens to someone asking for help, confirms where they are and turns their account into an event others can act on."
+    details:
+      purpose: "Provides a calm, accessible first contact and makes sure essential facts are captured and sent to the right place."
+      technical_description: "The call-taker receives voice, text and relay requests, uses agency-approved questions, and enters location and event type in shared software. The job blends interviewing, listening, typing and system use. In combined positions the same person also dispatches, but the two functions remain distinct."
+      alternate_terms: ["911 call-taker", "Public safety telecommunicator (umbrella title)", "911 operator (informal)"]
+      discipline_relationships: "The role is shared by all five disciplines rather than belonging to the agency that happens to employ it. A single conversation may lead to fire, ambulance and road crew involvement."
+      organizational_context: "Employers include regional 911 authorities, counties, police departments and sheriffs. Work is shift-based, supervised in real time and usually preceded by classroom learning and a period beside an experienced trainer."
+      inputs: ["The person's own description", "Location and callback information", "Agency intake policy", "Language or relay assistance"]
+      outputs: ["Event entry and updates", "Transfer to another center", "Notes for quality or records review"]
+      units: ["Call handled: work completed by one person; workload also depends on length and difficulty", "Shift worked: scheduled presence, not the number of employees", "Authorized position: a budgeted post that may be vacant", "Call-taker/dispatcher: one combined employee, not one in each category"]
+      workforce_categories: ["Entry-level trainees", "Certified telecommunicators where a state certifies them", "Communications training officers", "Shift supervisors"]
+      governance: "Training and certification requirements are set mainly by states and employers. Federal occupational statistics have classified the job separately from firefighters and police, while some states recognize telecommunicators as first responders."
+      lifecycle: ["Selection: listening, multitasking and judgment are considered", "Initial training: systems, policy and communication are learned", "Supervised work: competence is observed on live duty", "Independent practice: quality feedback continues", "Development: the person may train others, supervise or specialize"]
+      associated_technologies: ["Call-handling consoles", "Next Generation 911 services", "Computer-aided dispatch", "Text telephone and relay access"]
+      interoperability: "Standard event terms and concise transfer summaries allow another center to continue without making the caller begin again."
+      privacy: "Call-takers hear intimate information from people who had no time to consider consent. Access logs, private work areas and limits on casual discussion protect that trust."
+      safety: "Indirect trauma, night work, prolonged sitting and verbal abuse are occupational concerns even though the worker is not at the scene."
+      resilience: "Cross-training and prepared alternate workstations preserve access, but plans must include relief so a small group is not asked to work indefinitely."
+      standards: ["APCO and NENA telecommunicator training standards (voluntary unless adopted)", "State certification rules", "ADA effective communication requirements"]
+      lessons: ["Good documentation begins with listening rather than speed of typing", "Outcome feedback can help staff process difficult calls", "Trainees need practice with text, interpreters and relay services"]
+      limits: "Does not teach interviewing, provide emergency instructions or define a certification requirement for a particular state."
+      layers:
+        reporting: "The call-taker hears or reads the first account of a need."
+        coordination: "They identify the responsible service and share essential facts."
+        delivery: "The caller gets a human point of contact until the request is passed on."
+        documentation: "Their entry becomes the first line of the event history."
+        learning: "Coached call reviews build skill and reveal system barriers."
+    sources: [crs-ng911, ada-gov, niosh-responders, applied-insight-editorial]
+    related: ["PARTICIPATES_IN service:911-call-taking", "COORDINATES_WITH role:emergency-dispatcher", "USES technology:next-generation-911", "RELATED_TO concept:call-intake", "SUPPORTS capability:911-emergency-communications", "RELATED_TO guidance:mental-health-support-programs", "RELATED_TO org:nena"]
+    last_verified: 2026-12-23
+
+  - slug: emergency-dispatcher
+    name: Emergency dispatcher
+    category: Communications
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "The communications professional who assigns resources under agency policy and maintains the shared status picture while crews are working."
+    details:
+      purpose: "Links field personnel to the wider system: current information, further resources and an accurate record of status."
+      technical_description: "A dispatcher follows several events at once, relaying information by radio, phone and data. Assignment recommendations may come from software, but the dispatcher checks them against policy and current conditions. Some specialize by discipline; others rotate among police, fire and medical positions."
+      alternate_terms: ["Radio dispatcher", "Communications officer", "Public safety telecommunicator (umbrella title)"]
+      discipline_relationships: "The dispatcher's customers are agencies as well as the public. They must understand different police, fire, EMS and public works vocabularies without assuming command over any of those crews."
+      organizational_context: "Work takes place in single-agency rooms or consolidated centers with separate desks. The chain of supervision usually belongs to the center, while policies about resources belong to the agency receiving service."
+      inputs: ["Queued event information", "Crew status messages", "Assignment and escalation policies", "Requests from supervisors and neighboring centers"]
+      outputs: ["Resource assignments", "Relayed information and notifications", "Time-stamped status entries", "Shift handover notes"]
+      units: ["Event handled: may involve many radio exchanges or almost none", "Console position: a workstation, not a person", "Radio transmission: communication activity, not a separate request", "Full-time equivalent: paid hours converted to full-time work, not headcount"]
+      workforce_categories: ["Police, fire or EMS dispatch specialists", "Combined call-taker/dispatchers", "Tactical or mobile communications staff", "Dispatch supervisors"]
+      governance: "Employers define duties, with state training requirements in many but not all places. The dispatcher coordinates resources but does not replace the incident commander who directs work at a scene."
+      lifecycle: ["Orientation: agencies, geography and systems are studied", "Mentoring: a trainer oversees each console type", "Qualification: the employer authorizes independent work", "Maintenance: policy updates and exercises keep skills current", "Transition: experienced staff move into quality, systems or leadership"]
+      associated_technologies: ["Computer-aided dispatch", "Radio consoles", "Automatic vehicle location", "Status and mapping displays"]
+      interoperability: "Plain language and shared unit identifiers help when visiting crews or another center join. Dispatchers often notice incompatibilities before formal governance groups do."
+      privacy: "Radio traffic may be heard by others and logs may be disclosed. Dispatchers need clear policy on what belongs on air, in restricted messages or in an event note."
+      safety: "Sustained vigilance, irregular sleep and responsibility without physical presence can be demanding. Adequate relief and confidential support should be normal."
+      resilience: "Dispatchers need confidence with paper cards, spare communications routes and alternate sites, plus time afterward to reconcile manual entries."
+      standards: ["APCO and NENA consensus standards (voluntary unless adopted)", "NIMS communications concepts", "CJIS security requirements where access is covered"]
+      lessons: ["Repeat key facts at handover because displays can hide context", "Include dispatchers in after-action reviews", "Software recommendations need a named policy owner"]
+      limits: "Does not cover radio channels, assignment decisions, emergency medical instructions or staffing formulas."
+      layers:
+        reporting: "Queued requests and field updates reach the dispatcher."
+        coordination: "They match policy, availability and changing needs across agencies."
+        delivery: "Crews receive assignments, information and further support."
+        documentation: "Status entries preserve the sequence of the event."
+        learning: "Dispatch perspectives improve policies and future exercises."
+    sources: [safecom, fema-nims, niosh-responders, applied-insight-editorial]
+    related: ["PARTICIPATES_IN service:emergency-dispatch-coordination", "USES technology:computer-aided-dispatch", "USES technology:radio-interoperability", "DOCUMENTS concept:dispatch-event-record", "RELATED_TO archetype:emergency-communications-center", "MITIGATED_BY control:manual-fallback-procedures", "RELATED_TO course:911-terminology", "RELATED_TO guidance:fatigue-management-principles"]
+    last_verified: 2026-12-23
+
+  - slug: paramedic
+    name: Paramedic
+    category: Medical response
+    disciplines: [emergency-medical-services, fire-rescue]
+    summary: "An EMS clinician licensed to provide advanced prehospital care within a state-defined scope and under physician medical oversight."
+    details:
+      purpose: "Brings a broad level of emergency medical knowledge to patients outside a hospital and helps connect them to continuing care."
+      technical_description: "Paramedics complete education beyond the emergency medical technician level and practice under a scope set by the state and local medical oversight. They document assessments and care, communicate with receiving facilities and may guide other EMS personnel. The title does not describe the employer: it might be a hospital, fire department or company."
+      alternate_terms: ["Nationally Registered Paramedic (certification title)", "Advanced life support provider (functional term)", "Firefighter/paramedic (dual role)"]
+      discipline_relationships: "The credential belongs to EMS. Paramedics working for fire departments also participate in fire-rescue, and some support law enforcement, disaster or community health teams under suitable agreements."
+      organizational_context: "Work settings include ambulances, engines, aircraft, event teams, clinics and community programs. A field supervisor directs employment matters, while the medical director oversees clinical practice."
+      inputs: ["Patient and scene information", "Medical protocols and oversight", "Licensure and employer authorization", "Equipment and supplies"]
+      outputs: ["Care within authorized scope", "Clinical handoff", "Patient care documentation", "Peer teaching and quality feedback"]
+      units: ["Licensed paramedic: permission in a state, not proof of current employment", "Employed paramedic: a job; one person may hold several", "Paramedic-equipped unit: a vehicle or team, not one paramedic", "Certification: a national or other credential, distinct from a state license"]
+      workforce_categories: ["Single-role paramedics", "Dual-role firefighter/paramedics", "Critical care and flight paramedics", "Community paramedics and educators"]
+      governance: "States grant the license and determine scope. Many use National Registry certification at entry, while continuing requirements differ. An interstate compact can enable practice across participating states under defined conditions."
+      lifecycle: ["Education: an approved program combines classroom, clinical and field learning", "Certification: competence is assessed", "Licensure: a state grants permission to practice", "Local authorization: an employer and medical director approve duties", "Renewal: continuing education and good standing are documented"]
+      associated_technologies: ["Electronic patient care reporting", "Mobile communications", "Medical devices under agency control", "Learning management systems"]
+      interoperability: "Common data elements and structured handoffs help paramedics exchange information with hospitals and other agencies. A license or local authorization may not transfer as easily as a chart."
+      privacy: "Access to health information follows patient care and job purpose. Curiosity, social media and informal teaching examples are poor reasons to disclose it."
+      safety: "Work can involve lifting, infectious exposure, vehicle travel, violence, night shifts and cumulative stress. Reporting a hazard should not threaten professional standing."
+      resilience: "Systems should not assume every licensed paramedic is available: the same person may be promised to a fire department, private employer and disaster team."
+      standards: ["National EMS Scope of Practice Model (model guidance)", "National EMS Education Standards", "State license and medical oversight rules"]
+      lessons: ["Verify license, employer and local authority separately", "Protect learning time from being the first cut in busy periods", "Invite paramedics into data design because they create the records"]
+      limits: "Offers no clinical direction and does not list procedures or requirements for any state."
+      layers:
+        reporting: "The paramedic receives dispatch information and the patient's account."
+        coordination: "They work with crew members, medical oversight and the receiving facility."
+        delivery: "They provide authorized care and a clear transfer of responsibility."
+        documentation: "A patient care record captures findings, actions and disposition."
+        learning: "Clinical review and continuing education maintain competence."
+    sources: [nhtsa-ems, nemsis, hhs-hipaa, niosh-responders]
+    related: ["PARTICIPATES_IN service:ems-response-services", "PARTICIPATES_IN service:community-paramedicine", "COORDINATES_WITH role:emergency-medical-technician", "REQUIRES_CATEGORY equipment:ems-supplies-and-equipment", "DOCUMENTS concept:patient-care-record-aggregate", "GOVERNED_BY regulation:hipaa-privacy-rule", "RELATED_TO capability:training-and-credentialing"]
+    last_verified: 2026-12-23
+
+  - slug: emergency-medical-technician
+    name: Emergency medical technician
+    category: Medical response
+    disciplines: [emergency-medical-services, fire-rescue, law-enforcement]
+    summary: "An EMS clinician, usually called an EMT, who provides foundational emergency care and patient transport within a licensed scope."
+    details:
+      purpose: "Makes trained medical assistance widely available, including in communities that depend on volunteers or shared crews."
+      technical_description: "EMTs assess patients, provide care permitted at their level, assist other clinicians and help move patients safely. The role sits between emergency medical responder and advanced EMT in the national model, although state names and permissions can differ. It is a complete professional role, not simply an assistant to a paramedic."
+      alternate_terms: ["EMT", "EMT-Basic (older title)", "Basic life support provider (functional term)"]
+      discipline_relationships: "EMS defines the credential, but many EMTs are also firefighters, police officers, campus staff or volunteers. Their primary occupation and their medical qualification should be recorded separately."
+      organizational_context: "Ambulance organizations, fire departments, hospitals, nonprofits and event services employ EMTs. In rural and volunteer systems, recruitment, course access and time away from paid work strongly affect availability."
+      inputs: ["Dispatch and patient information", "Agency protocols and supervision", "Current state authorization", "Prepared vehicle and supplies"]
+      outputs: ["Care at the authorized level", "Safe patient movement", "Handoff information", "Completed patient and vehicle records"]
+      units: ["Course completion: education finished, not permission to practice", "Licensed EMT: may be inactive or work in another field", "Ambulance crew member: a duty assignment that can be filled by different qualifications", "Volunteer EMT: a person giving service; stipends and paid second jobs complicate simple labels"]
+      workforce_categories: ["Career ambulance EMTs", "Volunteer EMTs", "Firefighter/EMTs", "Part-time and event-based EMTs"]
+      governance: "State EMS offices license or certify EMTs, and the agency's medical director oversees practice. A national exam may be used for entry, but passing it does not by itself authorize someone to work."
+      lifecycle: ["Entry course: core knowledge and supervised skills are completed", "Assessment: examination requirements are met", "State authorization: identity and eligibility are reviewed", "Field orientation: local policy, vehicles and teamwork are learned", "Renewal or advancement: education is maintained or a higher level pursued"]
+      associated_technologies: ["Electronic patient care reporting", "Dispatch mobile terminals", "Vehicle inspection applications", "Online continuing education"]
+      interoperability: "EMTs regularly work beside crews with different uniforms and employers. Shared terms, compatible equipment and a common event number matter more than identical organizational charts."
+      privacy: "In small communities the patient may be a neighbor. Agencies should reinforce that a familiar relationship never widens the right to view or discuss a record."
+      safety: "Patient handling, roadside work, exposure and fatigue require practical controls and time to use them. Volunteers need the same consideration as paid staff."
+      resilience: "Daytime availability may differ sharply from the membership roster. Scholarships, flexible duty, reciprocal coverage and family support can strengthen a volunteer system."
+      standards: ["National EMS Education Standards", "National EMS Scope of Practice Model (model guidance)", "State licensure and renewal rules"]
+      lessons: ["Active availability is more useful than a total license count", "Orientation should include record quality as well as skills", "Career pathways should value experienced EMTs who do not become paramedics"]
+      limits: "Does not teach patient care, compare individual scopes or give licensing advice."
+      layers:
+        reporting: "The EMT receives a request and learns what the patient is experiencing."
+        coordination: "They share tasks with crew, bystanders and other agencies."
+        delivery: "They give care within scope and support safe transport."
+        documentation: "They contribute accurate patient, crew and equipment records."
+        learning: "Refresher education and feedback sustain a broad local workforce."
+    sources: [nhtsa-ems, nemsis, niosh-responders, applied-insight-editorial]
+    related: ["PARTICIPATES_IN service:ems-transport-services", "PARTICIPATES_IN service:fire-based-ems", "COORDINATES_WITH role:paramedic", "USES equipment:response-vehicles", "MEASURED_BY measure:personnel", "RELATED_TO guidance:injury-prevention-programs", "RELATED_TO archetype:volunteer-department", "RELATED_TO org:nhtsa-oems"]
+    last_verified: 2026-12-23
+
+  - slug: firefighter
+    name: Firefighter
+    category: Fire and rescue
+    disciplines: [fire-rescue, emergency-medical-services]
+    summary: "A trained member of a fire service who responds to fires and other hazards and, in many communities, medical and rescue needs."
+    details:
+      purpose: "Supplies an organized, physically prepared and mutually accountable crew for hazards that ordinary residents cannot safely handle."
+      technical_description: "Firefighters operate as part of a company under an officer, maintain equipment, train, support prevention and document activity. Structural, wildland, airport and industrial settings require different preparation. Some members serve only in support positions, so department membership does not always mean qualification for interior firefighting."
+      alternate_terms: ["Fire service member (broader)", "Structural or wildland firefighter (specialties)", "Firefighter/EMT (dual role)"]
+      discipline_relationships: "Fire-rescue is the home discipline. EMS participation depends on local service and individual credentials, while hazardous materials, police and public works partners influence much of the daily work."
+      organizational_context: "People may be career employees, volunteers, paid on call, seasonal or part time. A combination department uses more than one arrangement. Federal, state, local, Tribal and private organizations all employ or sponsor firefighters."
+      inputs: ["Orders from company or incident leadership", "Training and medical clearance", "Protective equipment", "Building, land and hazard information"]
+      outputs: ["Coordinated crew activity", "Maintained equipment", "Prevention contacts", "Incident and exposure records"]
+      units: ["Firefighter on roster: affiliation, not active availability", "Volunteer: a person whose hours and qualifications may vary widely", "Position on duty: a place in a schedule, often filled by several people over time", "Dual-credentialed member: count once as a person, even when listed for fire and EMS"]
+      workforce_categories: ["Career firefighters", "Volunteer and paid-on-call firefighters", "Wildland and seasonal personnel", "Company officers and specialists"]
+      governance: "States and local authorities set entry and training rules, which vary by status and location. NFPA qualifications are voluntary standards until adopted. Coverage under OSHA depends on employer type and any state plan."
+      lifecycle: ["Recruitment: expectations and eligibility are explained", "Basic training: teamwork, safety and core knowledge are developed", "Probation: supervised experience confirms readiness", "Active service: skills, fitness and records are maintained", "Transition: promotion, reassignment, retirement or departure includes health follow-up where offered"]
+      associated_technologies: ["Station and mobile alerting", "Accountability systems", "NERIS-compatible reporting tools", "Training records platforms"]
+      interoperability: "Crews from two departments may use similar titles for different qualifications. Common typing, equipment knowledge and joint training make differences visible before a shared event."
+      privacy: "Medical fitness, exposure and counseling records belong in protected files separate from ordinary personnel or incident information."
+      safety: "Occupational concerns include cancer, cardiovascular disease, injuries, hearing loss, sleep disruption and behavioral health. Prevention extends across a career, including volunteer service."
+      resilience: "Volunteers may be absent because of paid work, and career crews may already be committed. Realistic availability planning considers both and includes recovery time."
+      standards: ["NFPA professional qualification and health standards (voluntary unless adopted)", "State fire training certification", "Respiratory protection rules where OSHA requirements apply"]
+      lessons: ["A roster should show current qualifications, not rank alone", "Exposure documentation may be valuable years later", "Recruitment and retention need different plans"]
+      limits: "Does not explain firefighting methods, fitness decisions, crew sizes or individual employment rights."
+      layers:
+        reporting: "Alarms, crew observations and community contacts point to a hazard."
+        coordination: "Firefighters work through officers and shared incident roles."
+        delivery: "They contribute to response, prevention and readiness as a crew."
+        documentation: "Reports record the event, participation and possible exposures."
+        learning: "Drills and reviews turn shared experience into safer practice."
+    sources: [usfa-statistics, usfa-neris, osha-emergency, niosh-responders]
+    related: ["PARTICIPATES_IN service:fire-response-services", "PARTICIPATES_IN service:fire-prevention-education", "REQUIRES_CATEGORY equipment:protective-equipment", "GOVERNED_BY regulation:osha-state-plan-coverage", "FUNDED_BY concept:safer-grants", "SUPPORTS capability:search-and-rescue", "RELATED_TO concept:combination-department", "RELATED_TO org:nvfc"]
+    last_verified: 2026-12-23
+
+  - slug: rescue-volunteer
+    name: Rescue volunteer
+    category: Volunteer service
+    disciplines: [fire-rescue, emergency-medical-services, emergency-management, law-enforcement]
+    summary: "A trained, affiliated community member who contributes time and skills to search, rescue or support work under a responsible organization."
+    details:
+      purpose: "Adds local knowledge, specialist ability and personnel depth that many communities could not sustain through paid positions alone."
+      technical_description: "Volunteers may serve in mountain, water, canine, mounted, communications, logistics or general support teams. Affiliation is the defining feature: an organization screens, trains, assigns and accounts for the person. A spontaneous volunteer who arrives without that relationship can still help, but through a separate reception process."
+      alternate_terms: ["Search and rescue volunteer", "Volunteer rescuer", "Affiliated volunteer"]
+      discipline_relationships: "Teams might belong to a fire department, sheriff, emergency management agency, EMS squad or independent nonprofit. The authority that requests the mission is not always the team's parent organization."
+      organizational_context: "Nonprofit boards, public sponsors and state associations may all have a part in administration. Members commonly balance service with employment and family, and may provide personal equipment."
+      inputs: ["Membership and screening records", "Mission request from an authorized body", "Relevant training", "Availability and personal limits"]
+      outputs: ["Assigned team contribution", "Sign-in, sign-out and hour records", "Training and equipment updates", "Observations for mission review"]
+      units: ["Registered volunteer: someone on a list, not necessarily active or qualified", "Volunteer hour: time contributed, often including training and administration", "Volunteer deployment: one person may have several in a year", "Estimated value of hours: an accounting estimate, not money received or saved"]
+      workforce_categories: ["Field team members", "Canine and mounted specialists", "Mission support volunteers", "Volunteer leaders and trainers"]
+      governance: "State law affects liability protection, workers' compensation and mission authority. These protections often depend on proper registration and assignment, so goodwill alone is not an adequate legal arrangement."
+      lifecycle: ["Interest: the person learns about duties and time commitments", "Onboarding: screening, orientation and agreements are completed", "Preparation: training is matched to an assigned role", "Service: missions and hours are tracked", "Renewal or exit: status, equipment and recognition are reviewed"]
+      associated_technologies: ["Volunteer management databases", "Notification services", "Mapping applications", "Training record systems"]
+      interoperability: "Portable credentials should state the issuer, capability and expiration instead of offering a general badge. Neighboring teams also benefit from common sign-in and mission numbering."
+      privacy: "Screening data, health information and home contacts deserve the same care as employee records. Mission photographs should not be personal souvenirs."
+      safety: "Volunteers need permission to decline without embarrassment. Preparation should account for travel, fatigue, exposure and returning to paid work after a demanding mission."
+      resilience: "The most committed members often appear on several rosters. Leaders should check overlap, develop successors and keep administration manageable."
+      standards: ["NIMS credentialing and resource typing guidance", "ASTM search and rescue standards (voluntary)", "State registration or certification rules where they exist"]
+      lessons: ["Clear expectations retain more people than broad recruitment promises", "Unaffiliated helpers need a respectful alternative to self-deployment", "Support roles deserve recognition alongside field roles"]
+      limits: "Does not qualify anyone for a mission, explain rescue techniques or interpret liability protection."
+      layers:
+        reporting: "An authorized request reaches the volunteer's organization."
+        coordination: "Leaders match available members to approved assignments."
+        delivery: "Volunteers contribute within their training and supervision."
+        documentation: "Attendance, qualifications and hours are recorded accurately."
+        learning: "Member feedback improves training, support and retention."
+    sources: [fema-nims, cisa-ess-landscape, niosh-responders, applied-insight-editorial]
+    related: ["PARTICIPATES_IN service:rescue-services", "SUPPORTS capability:volunteer-management", "MEASURED_BY measure:volunteer", "RELATED_TO concept:volunteer-organization", "RELATED_TO course:volunteer-service", "RELATED_TO guidance:volunteer-recruitment-retention", "REQUIRES_CATEGORY equipment:protective-equipment"]
+    last_verified: 2026-12-23
+
+  - slug: law-enforcement-officer
+    name: Law enforcement officer
+    category: Law enforcement
+    disciplines: [law-enforcement]
+    summary: "A sworn public official given legal authority to protect public safety, enforce law and assist the community within a defined jurisdiction."
+    details:
+      purpose: "Provides accountable public authority for calls, investigations, traffic safety, prevention and assistance during emergencies."
+      technical_description: "Sworn status means the officer has taken an oath and holds powers granted by law; exact authority depends on the office and jurisdiction. Patrol, investigations, corrections, courts and school assignments differ considerably. Professional staff such as analysts and records specialists support the agency but may not be sworn."
+      alternate_terms: ["Police officer", "Deputy sheriff", "State trooper or Tribal officer (agency-specific titles)"]
+      discipline_relationships: "Law enforcement is the officer's primary discipline. At wider incidents officers support access, traffic, notifications or investigation while fire, EMS and public works retain their own responsibilities."
+      organizational_context: "Municipal departments, elected sheriffs, state agencies, Tribal police, campus departments and federal agencies operate under different leadership. Overlap in territory does not make one an administrative branch of another."
+      inputs: ["Dispatched or observed concerns", "Legal authority and agency policy", "Community information", "Supervisory direction"]
+      outputs: ["Service or enforcement contact", "Reports and evidence references", "Referrals to courts or community services", "Testimony when required"]
+      units: ["Sworn officer: excludes most civilian employees even though both are essential", "Full-time equivalent: a work-hours measure, not a count of individuals", "Call for service: a request or activity, not a crime", "Arrest: an action involving a person, not proof of guilt or one per incident"]
+      workforce_categories: ["Patrol officers and deputies", "Detectives", "Supervisors and commanders", "Reserve or special officers where authorized"]
+      governance: "State peace officer standards bodies commonly set training and certification rules; Tribal and federal systems have their own. Constitutional limits, statutes, elected officials, courts and oversight bodies contribute to accountability."
+      lifecycle: ["Selection: eligibility and background are reviewed", "Academy: law, policy, communication and skills are taught", "Field training: performance is observed in the community", "Service: supervision, education and review continue", "Separation: credentials, equipment and records are resolved"]
+      associated_technologies: ["Mobile dispatch terminals", "Records management systems", "Body-worn cameras where adopted", "Portable communications"]
+      interoperability: "Officers from neighboring agencies need common terms, clear authority across boundaries and a way to link reports. Compatible radios do not answer the legal question of jurisdiction."
+      privacy: "Officers can access powerful information systems. Each search needs a legitimate duty purpose, and records about victims, witnesses and young people require special care."
+      safety: "Traffic, violence, exposure, shift work and accumulated trauma affect wellbeing. Confidential support and supervisors who encourage its use are part of professional practice."
+      resilience: "During long emergencies agencies must continue ordinary services as well as assist at the event. Leave, family impact and shared staffing should appear in continuity plans."
+      standards: ["State peace officer standards and training rules", "FBI CJIS Security Policy for covered access", "Agency policy and voluntary accreditation standards"]
+      lessons: ["Describe calls, incidents, offenses and arrests separately", "Referral options should be known before a crisis", "Civilian and sworn roles need equal clarity in joint plans"]
+      limits: "Does not discuss enforcement tactics, use-of-force decisions, legal rights in a specific encounter or officer staffing ratios."
+      layers:
+        reporting: "Residents, partners or observation bring a concern to an officer."
+        coordination: "The officer works with dispatch, courts and other public services."
+        delivery: "They act or refer within lawful authority and policy."
+        documentation: "Reports preserve facts without treating allegations as findings."
+        learning: "Supervision, community feedback and training guide improvement."
+    sources: [bjs-csllea, fbi-ucr, niosh-responders, applied-insight-editorial]
+    related: ["PARTICIPATES_IN service:community-policing-services", "COORDINATES_WITH role:records-specialist", "GOVERNED_BY regulation:cjis-security-policy", "MEASURED_BY measure:full-time-equivalent", "USES equipment:portable-communications-equipment", "RELATED_TO archetype:law-enforcement-facility", "SUPPORTS service:access-restoration", "EVIDENCED_BY case:navy-yard-2013-aar"]
+    last_verified: 2026-12-23
+
+  - slug: emergency-manager
+    name: Emergency manager
+    category: Coordination
+    disciplines: [emergency-management]
+    summary: "The professional who helps a community or organization plan for, coordinate through and recover from disruptions that cross normal boundaries."
+    details:
+      purpose: "Creates working relationships, shared plans and support systems so that many independent organizations can act toward common goals."
+      technical_description: "The work spans risk assessment, planning, training, exercises, grants, operations center coordination and recovery. An emergency manager generally coordinates and advises; they do not automatically command police, fire or medical crews. Much of the role takes place when no disaster is visible."
+      alternate_terms: ["Emergency management director", "Emergency management coordinator", "Emergency preparedness manager (often institutional)"]
+      discipline_relationships: "Emergency managers convene all five disciplines and reach beyond them to health, schools, utilities, businesses, disability advocates and voluntary groups. Their influence often depends more on trust than direct authority."
+      organizational_context: "The office may report to a chief executive, sheriff, fire chief or public safety director. In a small jurisdiction the title can be one of several held by the same person; hospitals, universities and companies also employ emergency managers."
+      inputs: ["Hazard and vulnerability information", "Agency capabilities and concerns", "Legal and grant requirements", "Community priorities"]
+      outputs: ["Plans, agreements and exercise programs", "Coordinated resource requests", "Briefings for officials", "Recovery and improvement plans"]
+      units: ["Emergency manager position: may be shared with unrelated duties", "Exercise hour: participation time, not demonstrated capability", "Declaration supported: administrative work, not a personal performance score", "Partner agreement: a document whose usefulness depends on renewal and practice"]
+      workforce_categories: ["Local, Tribal and state directors", "Planners and exercise specialists", "Recovery and mitigation specialists", "Institutional emergency managers"]
+      governance: "State law often requires or permits a local emergency management function, but titles and powers vary. FEMA supplies guidance, funding and training without employing or supervising local managers."
+      lifecycle: ["Preparation: education and public service experience are developed", "Appointment: authority and reporting lines are confirmed", "Relationship building: partners, risks and plans are learned", "Coordination: the manager supports events and recovery", "Renewal: reviews, professional learning and succession strengthen the program"]
+      associated_technologies: ["Incident information systems", "Geographic information systems", "Notification platforms", "Grant management tools"]
+      interoperability: "The manager serves as a translator among professional languages. Shared objectives, common request formats and agreed status terms can matter before any system integration."
+      privacy: "They receive summaries from many sources and should resist collecting personal data simply because it might be useful. Agreements can define what may be shared in an emergency."
+      safety: "Long activations and personal responsibility for unresolved community loss can be draining. Deputies, handovers and access to support prevent the role from depending on endurance."
+      resilience: "A program held in one person's memory is fragile. Accessible contact lists, written delegations and trained alternates allow continuity through leave or turnover."
+      standards: ["National Incident Management System", "Emergency Management Accreditation Program standard (voluntary)", "IAEM professional certification (voluntary)"]
+      lessons: ["Clarify coordinating versus commanding authority in advance", "Report uncertainty to officials instead of smoothing it away", "Recovery partners should join before response ends"]
+      limits: "Does not define the powers of a local office, provide response orders or claim a certification is universally required."
+      layers:
+        reporting: "The manager brings together risks, local concerns and situation updates."
+        coordination: "They help independent organizations agree on priorities and support."
+        delivery: "Partners gain plans, resources and decisions they can use."
+        documentation: "Agreements, requests and recovery actions form a program record."
+        learning: "Exercises and reviews lead to assigned improvements."
+    sources: [fema-nims, cisa-ess-landscape, applied-insight-editorial]
+    related: ["PARTICIPATES_IN service:eoc-coordination", "PARTICIPATES_IN service:emergency-planning", "COORDINATES_WITH role:logistics-coordinator", "FUNDED_BY concept:emergency-management-performance-grants", "DOCUMENTS concept:after-action-report", "RELATED_TO course:emergency-management-basics", "RELATED_TO org:iaem", "SUPPORTS capability:disaster-recovery"]
+    last_verified: 2026-12-23
+
+  - slug: records-specialist
+    name: Records specialist
+    category: Records and information
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management]
+    summary: "The staff member who keeps emergency service records complete, traceable, protected and available to people with a lawful reason to use them."
+    details:
+      purpose: "Protects the reliability of organizational memory and supports accountability, continuity, research and public access."
+      technical_description: "Specialists check entries, reconcile identifiers, process corrections, answer requests and apply retention schedules. They do not decide that an event happened differently; they ensure that changes are authorized and visible. Law enforcement, medical, fire and emergency management files follow different rules even when handled in one office."
+      alternate_terms: ["Records technician", "Records clerk", "Records manager (usually a leadership title)"]
+      discipline_relationships: "The best-known positions are in police agencies, but EMS chart review, fire reporting and disaster cost files also need this expertise. A shared specialist must keep access boundaries intact."
+      organizational_context: "Work may sit within operations, administration, legal services or information technology. City clerks, state archivists, medical privacy officers and public records officers often share related responsibilities."
+      inputs: ["Reports and system entries", "Correction and disclosure requests", "Coding guides and retention schedules", "Audit findings"]
+      outputs: ["Validated files", "Disclosure responses", "Quality reports", "Authorized disposal records"]
+      units: ["Record: may mean a row, document or full case file, so define it", "Request completed: an answer was issued, including a finding that no record exists", "Correction: one change event, not necessarily an original author's error", "Backlog item: work awaiting action, with age as important as the count"]
+      workforce_categories: ["Police records staff", "Fire and EMS data coordinators", "Disaster documentation specialists", "Public records and archives staff"]
+      governance: "State and local records laws, privacy requirements and agency schedules guide the work. The Federal Records Act applies to federal records; it is not a general rule for a city's files."
+      lifecycle: ["Orientation: record types and legal roles are learned", "Access approval: permissions match assigned duties", "Daily stewardship: files are checked, linked and released", "Quality review: recurring problems reach system and training owners", "Handover: open requests and account access are transferred or removed"]
+      associated_technologies: ["Records management systems", "Electronic patient care reporting", "Retention and archive systems", "Redaction and request tracking tools"]
+      interoperability: "Specialists understand where two systems use similar fields differently. Their data dictionaries and exception notes can prevent an automated link from joining unrelated events."
+      privacy: "Need to know applies to staff as well as outsiders. Work queues should avoid unnecessary names, and releases should be reviewed by someone who understands indirect identification."
+      safety: "Repeated exposure to disturbing narratives, repetitive computer work and public hostility can affect staff. Rotation, ergonomic design and supervision are reasonable controls."
+      resilience: "The role is central after an outage, when temporary forms and restored databases must agree. Written procedures prevent legal or technical knowledge from resting with one employee."
+      standards: ["State records retention schedules", "CJIS or HIPAA requirements where they apply", "Voluntary records management principles and certifications"]
+      lessons: ["Preserve the original when making a correction", "A missing value is more honest than a guessed one", "Records staff should help test new forms before launch"]
+      limits: "Does not authorize disclosure, interpret a specific law or describe ways around access controls."
+      layers:
+        reporting: "The specialist receives entries, questions and signs of data problems."
+        coordination: "They work with authors, legal staff and system owners to resolve them."
+        delivery: "Authorized users get dependable records in an appropriate form."
+        documentation: "Change, disclosure and disposal logs show how files were handled."
+        learning: "Common errors become improvements in forms and training."
+    sources: [fbi-ucr, hhs-hipaa, usfa-neris, applied-insight-editorial]
+    related: ["PARTICIPATES_IN service:police-records-services", "USES technology:records-retention-systems", "GOVERNED_BY regulation:state-public-records-laws", "MITIGATED_BY control:retention-and-disposal", "MITIGATED_BY control:records-reconciliation", "RELATED_TO case:lost-training-archive", "RELATED_TO guidance:public-records-requests", "MEASURED_BY measure:administrative-closure"]
+    last_verified: 2026-12-23
+
+  - slug: public-information-officer
+    name: Public information officer
+    category: Communications
+    disciplines: [emergency-management, law-enforcement, fire-rescue, emergency-medical-services, public-works]
+    summary: "The person responsible for preparing and coordinating accurate official information for the public, news media and partner organizations."
+    details:
+      purpose: "Represents the audience's needs inside an agency and helps the agency speak clearly, consistently and honestly outside it."
+      technical_description: "A public information officer (PIO) gathers verified facts, advises leaders, drafts messages, arranges briefings and monitors questions. In the Incident Command System the PIO is part of the command staff and works for the incident commander. Outside an incident, the same title may cover daily public affairs."
+      alternate_terms: ["PIO", "Public affairs officer", "Communications officer (can also mean a dispatcher)"]
+      discipline_relationships: "Every discipline can assign a PIO. At a shared event they align facts through a Joint Information System while each remains careful not to speak for another agency without agreement."
+      organizational_context: "Some are communication professionals; others are officers with an added duty. Elected officials may have separate press staff, making early agreement on approval and spokesperson roles valuable."
+      inputs: ["Confirmed facts from responsible units", "Leadership objectives and legal review", "Media and resident questions", "Accessibility and language advice"]
+      outputs: ["Releases, briefings and web copy", "Approved answers and corrections", "Internal communication updates", "Media and message logs"]
+      units: ["Release: one item, whose reach is unknown from the release count", "Briefing: a scheduled exchange, not a measure of openness", "PIO assigned: a role filled for a period; several people may rotate through it", "Correction: evidence of accountability, not automatically a failure"]
+      workforce_categories: ["Full-time agency PIOs", "Incident-assigned PIOs", "Joint Information Center specialists", "Backup spokespersons"]
+      governance: "Agency leaders or incident command approve release authority. Public records, employment, medical privacy and election rules may affect communication, and alert authority must be granted separately."
+      lifecycle: ["Preparation: contacts, templates and accessibility support are arranged", "Assignment: spokesperson authority is confirmed", "Message cycle: facts are gathered, approved, shared and updated", "Handover: open questions and next update times are passed on", "Review: feedback and archives inform later work"]
+      associated_technologies: ["Web publishing tools", "Media contact systems", "Social platforms", "Captioning and alert interfaces"]
+      interoperability: "A shared fact sheet and release schedule help several communications teams. PIOs also need to understand which wording is fixed by the alerting authority and which can be adapted."
+      privacy: "A true detail is not always appropriate to release. The PIO checks identity, medical, victim and investigation concerns with the responsible experts."
+      safety: "Exposure to distressing images, online abuse and extended public scrutiny can be harmful. Another trained person should be ready to relieve the visible spokesperson."
+      resilience: "Prepared accounts, offline contacts and alternate briefing methods keep communication possible when an office or website is unavailable."
+      standards: ["NIMS public information concepts", "FEMA PIO training (voluntary unless required locally)", "ADA Title II effective communication requirements"]
+      lessons: ["Say when a fact is still being confirmed", "Plan interpreters into the briefing, including what the camera shows", "Listen for questions that current messages do not answer"]
+      limits: "Does not supply crisis scripts, protective instructions or advice about a real media matter."
+      layers:
+        reporting: "The PIO collects facts, public questions and signs of confusion."
+        coordination: "They align approval and wording with leaders and partner agencies."
+        delivery: "Audiences receive clear, accessible updates and corrections."
+        documentation: "Message versions, times and approvals are saved."
+        learning: "Questions and feedback show how future information can improve."
+    sources: [fema-nims, ada-gov, applied-insight-editorial]
+    related: ["PARTICIPATES_IN service:public-information-services", "USES technology:alerting-and-notification-systems", "PROVIDES concept:public-notice", "GOVERNED_BY regulation:section-504", "MITIGATED_BY control:stakeholder-communication", "RELATED_TO course:accessible-information", "RELATED_TO archetype:emergency-operations-center", "EVIDENCED_BY case:boston-marathon-2013-aar"]
+    last_verified: 2026-12-23
+
+  - slug: logistics-coordinator
+    name: Logistics coordinator
+    category: Logistics
+    disciplines: [emergency-management, fire-rescue, emergency-medical-services, law-enforcement, public-works]
+    summary: "The person who connects requests with supplies, facilities, transport and services, then follows each item through receipt, use and return."
+    details:
+      purpose: "Makes promised support visible and usable, so that field staff are not left to locate their own basic resources."
+      technical_description: "Coordinators clarify needs, check stock, arrange sourcing and transport, and track delivery. They distinguish requested, ordered, shipped, received and assigned resources. During an incident they may work in a logistics section; between incidents they maintain inventories, agreements and storage arrangements."
+      alternate_terms: ["Logistics specialist", "Resource coordinator", "Logistics section chief (a specific incident position)"]
+      discipline_relationships: "All five disciplines use logistics, but their supplies and rules differ. Public works may handle vehicles and yards, EMS may control medical stock, and emergency management often coordinates needs that cross departments."
+      organizational_context: "The role appears in agencies, operations centers, warehouses, voluntary organizations and contractors. It works closely with procurement and finance, whose approval authority should not be assumed by the person arranging delivery."
+      inputs: ["Resource request and priority", "Inventory and supplier information", "Transport and site conditions", "Purchase authority and agreements"]
+      outputs: ["Filled, redirected or declined requests", "Shipment and custody records", "Receiving notices", "Return and replenishment lists"]
+      units: ["Line item: one product or service on a request, not one physical object", "Package or pallet: a handling unit whose contents must be stated", "Delivered item: arrival at a location, not acceptance or use", "Stock on hand: may include expired, reserved or damaged goods unless excluded"]
+      workforce_categories: ["Warehouse and inventory staff", "Transport and fleet coordinators", "Facilities and ground support staff", "Procurement and finance partners"]
+      governance: "Local purchasing rules, grant conditions, mutual aid terms and incident authority shape decisions. An emergency may allow a different process, but it does not remove the need to document price, purpose and approval."
+      lifecycle: ["Forecast: likely needs and limits are considered", "Request: quantity, capability and deadline are clarified", "Source: stock, partner or supplier is selected", "Move and receive: custody and condition are confirmed", "Recover: return, repair, payment and restocking are completed"]
+      associated_technologies: ["Inventory databases", "Barcode or tag readers", "Transport tracking", "Resource request platforms"]
+      interoperability: "Common item descriptions, units and location codes prevent one organization's case from being read as another's single item. A shared request number connects mutual aid, supplier and finance records."
+      privacy: "Delivery notes should not disclose a recipient's medical or shelter status. Location and personal contact details should disappear from lists when no longer needed."
+      safety: "Manual handling, storage limits, vehicle movement and driver fatigue are managed through trained staff and suitable sites. Rush should not bypass receiving checks."
+      resilience: "Apparent supplier choice may conceal one factory, warehouse or road. Coordinators can map such dependencies and agree on acceptable substitutes in advance."
+      standards: ["NIMS resource management", "2 CFR Part 200 for applicable federal awards", "Agency inventory and procurement policy"]
+      lessons: ["Ask what capability is needed before searching for a product", "Close the loop with the requester after receipt", "Plan return transport at the time of delivery"]
+      limits: "Does not specify stock levels, disclose storage locations or approve a purchase."
+      layers:
+        reporting: "A user describes a shortage or upcoming need."
+        coordination: "The coordinator joins inventory, transport, partners and purchasing."
+        delivery: "A suitable resource reaches an identified receiver."
+        documentation: "One reference follows the item from request to return."
+        learning: "Late, duplicate and unused items inform the next forecast."
+    sources: [fema-nims, usaspending, applied-insight-editorial]
+    related: ["PARTICIPATES_IN service:mutual-aid-coordination", "SUPPORTS capability:logistics", "REQUIRES_CATEGORY equipment:support-supplies", "GOVERNED_BY regulation:uniform-guidance-2-cfr-200", "DOCUMENTS concept:resource-request-form", "RELATED_TO archetype:logistics-warehouse", "RELATED_TO guidance:receiving-and-review", "MITIGATED_BY control:supplier-assurance"]
+    last_verified: 2026-12-23
+
+  - slug: public-works-crew-member
+    name: Public works crew member
+    category: Infrastructure
+    disciplines: [public-works]
+    summary: "A worker who maintains and restores the roads, drainage, water, signals, buildings and other public assets on which emergency services rely."
+    details:
+      purpose: "Keeps everyday infrastructure functioning and helps return essential access and utilities after damage."
+      technical_description: "Crew members inspect, clean, repair and operate equipment under trade, engineering and safety supervision. Emergency assignments usually extend their normal expertise: debris clearance, barricades, water service, drainage or facility support. They may be called into an event without being described publicly as responders."
+      alternate_terms: ["Street or utility maintenance worker", "Public works technician", "Public services crew member"]
+      discipline_relationships: "Public works is recognized as an Emergency Services Sector discipline. Crews support police with closures, fire departments with water and equipment, EMS with access, and emergency managers with damage information."
+      organizational_context: "Cities, counties, special districts, Tribes and contractors organize the work differently. Water, roads and solid waste may be separate employers, so a generic request for public works can miss the asset owner."
+      inputs: ["Work orders and resident reports", "Supervisor and engineer instructions", "Asset maps and maintenance history", "Vehicles, tools and materials"]
+      outputs: ["Completed maintenance or temporary repair", "Condition observations", "Restored public access", "Labor, equipment and material records"]
+      units: ["Crew: a group whose size and skills vary, not a standard person count", "Labor hour: time worked, not output", "Work order: may cover minutes or weeks of activity", "Public works employee: a department label that can include offices, parks or utilities"]
+      workforce_categories: ["Street and drainage crews", "Water and wastewater operators", "Heavy equipment operators", "Traffic signal and facilities technicians"]
+      governance: "Local management, licensing rules, labor agreements and workplace law guide assignments. Operators of some water systems and vehicles need specific credentials; emergency status does not make every worker qualified."
+      lifecycle: ["Entry: job duties and basic safety are introduced", "Skill building: equipment and trade qualifications are earned", "Routine service: assets are inspected and maintained", "Emergency assignment: tasks are matched to competence and supervision", "Recovery and review: temporary work, rest and records are followed through"]
+      associated_technologies: ["Work order systems", "Geographic information systems", "Fleet and equipment tracking", "Remote asset monitoring"]
+      interoperability: "Crews often know a place by asset numbers while dispatch uses addresses. A shared map reference and direct contact between supervisors help convert one into the other."
+      privacy: "Residents' utility accounts, home access and property photographs should be used only for the task. Vehicle tracking also needs a transparent employee policy."
+      safety: "Traffic, machinery, excavation, electricity, weather and contaminated material can be present in ordinary or emergency work. Training and stop-work authority apply in both."
+      resilience: "The same crews may be expected to clear roads, support utilities and maintain vehicles during one storm. Priorities, relief and neighboring agreements reveal competing commitments."
+      standards: ["OSHA or state-plan rules where applicable", "Manual on Uniform Traffic Control Devices", "State operator and commercial driver licensing requirements"]
+      lessons: ["Invite crew supervisors to exercises, not only department directors", "Track disaster labor separately from routine work", "Local field knowledge can correct an outdated asset map"]
+      limits: "Does not teach equipment operation, traffic control, excavation or utility repair."
+      layers:
+        reporting: "Residents, sensors and crews identify an infrastructure problem."
+        coordination: "Supervisors connect the task with asset owners and affected services."
+        delivery: "Qualified crews maintain, repair or safely isolate the asset."
+        documentation: "Work orders record condition, labor, materials and unfinished repairs."
+        learning: "Field findings improve maintenance plans and future designs."
+    sources: [cisa-ess, cisa-ess-landscape, osha-emergency, applied-insight-editorial]
+    related: ["PARTICIPATES_IN service:debris-management", "PARTICIPATES_IN service:access-restoration", "USES equipment:heavy-equipment", "GOVERNED_BY regulation:osha-state-plan-coverage", "RELATED_TO archetype:public-works-yard", "RELATED_TO course:public-works-role", "RELATED_TO org:apwa", "RELATED_TO concept:infrastructure-disruption"]
+    last_verified: 2026-12-23

@@ -1,0 +1,583 @@
+sources:
+  - slug: cisa-ess-ssp-2015
+    name: Emergency Services Sector-Specific Plan, 2015
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/sites/default/files/publications/nipp-ssp-emergency-services-2015-508.pdf
+    license: U.S. Government work
+    access_method: pdf
+    notes: Pages 4, 6, 9 and 10 describe disciplines and cross-sector interdependencies. An older plan; check CISA
+      for successors.
+  - slug: cisa-sector-chemical
+    name: Chemical Sector
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/chemical-sector
+    license: U.S. Government work
+    access_method: web
+    notes: Sector overview page, including any stated dependencies.
+  - slug: cisa-sector-commercial
+    name: Commercial Facilities Sector
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/commercial-facilities-sector
+    license: U.S. Government work
+    access_method: web
+    notes: Sector overview page, including any stated dependencies.
+  - slug: cisa-sector-communications
+    name: Communications Sector
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/communications-sector
+    license: U.S. Government work
+    access_method: web
+    notes: Sector overview page, including any stated dependencies.
+  - slug: cisa-sector-dams
+    name: Dams Sector
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/dams-sector
+    license: U.S. Government work
+    access_method: web
+    notes: Sector overview page, including any stated dependencies.
+  - slug: cisa-sector-dib
+    name: Defense Industrial Base Sector
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/defense-industrial-base-sector
+    license: U.S. Government work
+    access_method: web
+    notes: Sector overview page, including any stated dependencies.
+  - slug: cisa-sector-energy
+    name: Energy Sector
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/energy-sector
+    license: U.S. Government work
+    access_method: web
+    notes: Sector overview page, including any stated dependencies.
+  - slug: cisa-sector-financial
+    name: Financial Services Sector
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/financial-services-sector
+    license: U.S. Government work
+    access_method: web
+    notes: Sector overview page, including any stated dependencies.
+  - slug: cisa-sector-food
+    name: Food and Agriculture Sector
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/food-and-agriculture-sector
+    license: U.S. Government work
+    access_method: web
+    notes: Sector overview page, including any stated dependencies.
+  - slug: cisa-sector-government
+    name: Government Services and Facilities Sector
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/government-services-facilities-sector
+    license: U.S. Government work
+    access_method: web
+    notes: Sector overview page, including any stated dependencies.
+  - slug: cisa-sector-healthcare
+    name: Healthcare and Public Health Sector
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/healthcare-and-public-health-sector
+    license: U.S. Government work
+    access_method: web
+    notes: Sector overview page, including any stated dependencies.
+  - slug: cisa-sector-it
+    name: Information Technology Sector
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/information-technology-sector
+    license: U.S. Government work
+    access_method: web
+    notes: Sector overview page, including any stated dependencies.
+  - slug: cisa-sector-manufacturing
+    name: Critical Manufacturing Sector
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/critical-manufacturing-sector
+    license: U.S. Government work
+    access_method: web
+    notes: Sector overview page, including any stated dependencies.
+  - slug: cisa-sector-nuclear
+    name: Nuclear Reactors, Materials, and Waste Sector
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/nuclear-reactors-materials-and-waste-sector
+    license: U.S. Government work
+    access_method: web
+    notes: Sector overview page, including any stated dependencies.
+  - slug: cisa-sector-transportation
+    name: Transportation Systems Sector
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/transportation-systems-sector
+    license: U.S. Government work
+    access_method: web
+    notes: Sector overview page, including any stated dependencies.
+  - slug: cisa-sector-water
+    name: Water and Wastewater Systems Sector
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/water-and-wastewater-sector
+    license: U.S. Government work
+    access_method: web
+    notes: Sector overview page, including any stated dependencies.
+  - slug: fema-nrf
+    name: National Response Framework
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/national-preparedness/frameworks/response
+    license: U.S. Government work
+    access_method: web
+    notes: Federal response structures, Emergency Support Functions and community lifelines.
+cross_sector:
+  - sector: chemical
+    strength: Moderate
+    strength_rationale: Fire and hazardous materials services respond to chemical emergencies, and the sector uses
+      chemical products. CISA does not list Chemical among the main dependencies of emergency services.
+    provides:
+      - Hazardous materials response capability
+      - Fire protection and prevention services
+      - Emergency planning with facilities and communities
+    receives:
+      - Hazard and product information for planning
+      - Chemical products used in cleaning, water treatment and firefighting supplies
+      - Participation in local planning and exercises
+    scope: General planning and response relationships between chemical operators and public agencies. No facility,
+      substance quantity or process is described.
+    uncertainty: How closely the two work together varies with local industry, state law and planning committees.
+      The use of chemical products is an editorial inference.
+    evidence: Page 18 of the CISA Emergency Services Sector Landscape states that the sector provides public-safety
+      services to all other sectors. The same document describes hazardous materials exposure as an operational
+      hazard and includes a case study of a chemical plant emergency. CISA's Chemical Sector page says other critical
+      infrastructure sectors rely on chemicals. The specific items exchanged are inferred from these statements.
+    continuity_practices:
+      - Joint planning and exercises with agreed contacts
+      - Current hazard information shared through lawful channels
+      - Mutual aid agreements for specialized teams
+    statistical_note: Chemical incidents appear in several reporting systems with different thresholds. Do not add
+      those counts together.
+    link_kind: sourced
+    confidence: medium
+    sources:
+      - cisa-ess-landscape
+      - cisa-sector-chemical
+  - sector: commercial-facilities
+    strength: Moderate
+    strength_rationale: Places where the public gathers use fire, police and EMS services and coordinate with them
+      on events. The dependence in the other direction is less direct.
+    provides:
+      - Fire, police and EMS response
+      - Fire prevention education and code-related services where assigned
+      - Coordination for planned events
+    receives:
+      - Building and event contact information
+      - Space for training, sheltering or assistance by agreement
+      - Participation in community preparedness
+    scope: Shops, venues, lodging and other places open to the public, as a general category. No venue is named
+      or assessed.
+    uncertainty: The strength differs between a small shop and a large venue. The benefits received by emergency
+      services are inferred, and CISA does not list them.
+    evidence: Page 18 of the CISA Emergency Services Sector Landscape states that the sector provides public-safety
+      services to all other sectors. CISA's Commercial Facilities page describes sites that draw large numbers of
+      people. The specific exchanges are an editorial inference.
+    continuity_practices:
+      - Agreed contacts and event planning meetings
+      - Accessible emergency information for visitors
+      - Written agreements before a private space is used for public purposes
+    statistical_note: An incident at a commercial address is classified by property type in some systems and not
+      in others.
+    link_kind: inferred
+    confidence: medium
+    sources:
+      - cisa-ess-landscape
+      - cisa-sector-commercial
+  - sector: communications
+    strength: Strong
+    strength_rationale: Calls for help, dispatch, coordination and public alerts all depend on communications networks.
+      CISA states the dependency on the pages of both sectors.
+    provides:
+      - Public-safety services for communications workers and sites
+      - Debris clearance and access support through public works
+      - Restoration priorities shared through emergency management
+    receives:
+      - Networks that carry 911 calls and texts
+      - Voice and data service for coordination
+      - Paths for public alerts and warnings
+    scope: Functional reliance on public and private communications services. No network design, route, provider
+      or site is described.
+    uncertainty: The degree of reliance and the alternatives available differ by community and by stage of the move
+      to Next Generation 911.
+    evidence: The CISA Emergency Services Sector Landscape (2019, page 18) says the sector relies heavily on operational
+      and public communications, including 911 services and alerting systems. CISA's Communications Sector page
+      says emergency services depend on communications to direct resources, coordinate response, operate alerts
+      and receive 911 calls.
+    continuity_practices:
+      - Documented fallback communication methods
+      - Notification arrangements with service providers
+      - Exercises that include loss of a communications service
+    statistical_note: 911 call volumes describe use of emergency communications. They do not measure communications
+      sector activity or outages.
+    link_kind: sourced
+    confidence: high
+    sources:
+      - cisa-ess-landscape
+      - cisa-sector-communications
+      - cisa-ess-ssp-2015
+  - sector: critical-manufacturing
+    strength: Indirect
+    strength_rationale: Vehicles and equipment come from manufacturers, but the link runs through suppliers and
+      purchasing over months or years.
+    provides:
+      - Fire, EMS and police services for workplaces
+      - Emergency planning support
+      - Safety education where offered
+    receives:
+      - Vehicles and heavy equipment
+      - Metal, machinery and electrical products used in equipment and buildings
+      - Replacement parts through suppliers
+    scope: General supply of durable goods and general public-safety services. No supplier or product dependency
+      is identified.
+    uncertainty: Many products used by responders come from manufacturers outside this sector's formal definition
+      or outside the United States. No source reviewed measures the link.
+    evidence: Page 18 of the CISA Emergency Services Sector Landscape states that the sector provides public-safety
+      services to all other sectors. CISA's Critical Manufacturing page says the sector makes transportation equipment
+      such as trucks, along with machinery and electrical equipment. The link to emergency service purchasing is
+      inferred.
+    continuity_practices:
+      - Multi-year replacement planning
+      - Maintenance that extends the useful life of equipment
+      - Shared purchasing or loan agreements
+    statistical_note: Spending on equipment in government finance data does not show which manufacturing industry
+      supplied it.
+    link_kind: inferred
+    confidence: medium
+    sources:
+      - cisa-ess-landscape
+      - cisa-sector-manufacturing
+  - sector: dams
+    strength: Indirect
+    strength_rationale: Emergency managers plan with dam owners and downstream communities, and some dams support
+      water supply and power. For most agencies the relationship is occasional.
+    provides:
+      - Community emergency planning and public information
+      - Coordination among jurisdictions
+      - General public-safety services
+    receives:
+      - Planning information from owners, shared through proper channels
+      - Flood control and water storage that lower some community risks
+      - Participation in exercises
+    scope: General planning relationships around dams and levees. No structure, condition or inundation information
+      is included.
+    uncertainty: Relevance depends on geography. Some communities have a strong relationship and others have none.
+      No source reviewed rates it nationally.
+    evidence: Page 18 of the CISA Emergency Services Sector Landscape states that the sector provides public-safety
+      services to all other sectors. CISA's Dams Sector page describes services such as flood control, municipal
+      water supply and hydroelectric power. The planning relationship is an editorial inference.
+    continuity_practices:
+      - Up-to-date contact lists held by the responsible parties
+      - Joint exercises
+      - Accessible public information about flood risk
+    statistical_note: Flood incidents and declarations cannot be assigned to the Dams Sector without a stated cause.
+    link_kind: inferred
+    confidence: medium
+    sources:
+      - cisa-ess-landscape
+      - cisa-sector-dams
+  - sector: defense-industrial-base
+    strength: Indirect
+    strength_rationale: Defense contractors use ordinary local emergency services, and some defense suppliers make
+      goods that responders also buy. Little public evidence describes the link.
+    provides:
+      - Local fire, EMS and police services for workplaces
+      - Emergency planning coordination with surrounding communities
+    receives:
+      - Some protective, communications or vehicle products from shared suppliers
+      - Site emergency contacts for community planning
+    scope: General community services and commercial supply only. Military operations and support to civil authorities
+      are outside this item.
+    uncertainty: The size of the link is not known from the sources reviewed. The supply relationship is plausible,
+      but it is not documented here.
+    evidence: Page 18 of the CISA Emergency Services Sector Landscape states that the sector provides public-safety
+      services to all other sectors. CISA's Defense Industrial Base page describes companies that design, produce
+      and maintain military systems. It does not describe an emergency services relationship, so the specific items
+      are inferred.
+    continuity_practices:
+      - Community planning that includes large employers
+      - Purchasing requirements that allow more than one supplier
+      - Clear points of contact
+    statistical_note: Defense contract spending should not be counted as emergency services spending.
+    link_kind: inferred
+    confidence: low
+    sources:
+      - cisa-ess-landscape
+      - cisa-sector-dib
+  - sector: energy
+    strength: Strong
+    strength_rationale: Fuel and electricity support almost every emergency service activity. CISA names Energy
+      as a dependency.
+    provides:
+      - Public works coordination on road access and debris during restoration
+      - Fire, police and EMS services for energy workers and sites
+      - Emergency management coordination of community needs
+    receives:
+      - Electric power for buildings and systems
+      - Fuel for vehicles and generators
+      - Restoration status information
+    scope: Functional reliance on power and fuel, and coordination between public works and utilities. Some local
+      governments run electric or gas utilities, but not every utility belongs to the Emergency Services Sector.
+      Utility operations are generally described under Energy.
+    uncertainty: The border between public works and utility work depends on local organization. The extent of backup
+      arrangements is not known and is not assessed here.
+    evidence: The CISA Emergency Services Sector Landscape (2019, page 18) says fuel and electrical power are essential
+      to sector operations and supporting facilities. CISA's Energy Sector page says all sectors have some dependence
+      on energy. The items on debris and access are consistent with the public works description in the 2015 sector
+      plan.
+    continuity_practices:
+      - Maintained backup power for essential functions
+      - Fuel agreements reviewed before they are needed
+      - Agreed contacts between utilities, public works and emergency management
+    statistical_note: Power outage counts, utility employment and utility spending are not emergency services measures.
+      A joint public works department may need its figures split by function.
+    link_kind: sourced
+    confidence: high
+    sources:
+      - cisa-ess-landscape
+      - cisa-sector-energy
+      - cisa-ess-ssp-2015
+  - sector: financial-services
+    strength: Indirect
+    strength_rationale: Payroll, purchasing, insurance and disaster payments pass through financial institutions.
+      The effect on emergency work is real but usually delayed.
+    provides:
+      - Public-safety services for workplaces and customers
+      - Emergency planning and public information
+      - Official records used in insurance claims, where law allows
+    receives:
+      - Payroll and supplier payments
+      - Insurance and risk products
+      - Bond and grant payment services
+    scope: Ordinary financial and public-safety relationships. No payment system or institution is described.
+    uncertainty: No source reviewed describes this link directly. How long an agency could work through a payment
+      disruption depends on local arrangements.
+    evidence: Page 18 of the CISA Emergency Services Sector Landscape states that the sector provides public-safety
+      services to all other sectors. CISA's Financial Services page describes deposits, payments, credit and insurance-type
+      services. The use of these by emergency service agencies is an editorial inference.
+    continuity_practices:
+      - Documented alternate payment approvals
+      - Emergency purchasing rules set in advance
+      - Records kept so that delayed transactions can be reconciled
+    statistical_note: Grant obligations and payments are government finance measures, not financial sector activity.
+    link_kind: inferred
+    confidence: medium
+    sources:
+      - cisa-ess-landscape
+      - cisa-sector-financial
+  - sector: food-and-agriculture
+    strength: Indirect
+    strength_rationale: Emergency services protect farms, food businesses and rural communities, and disaster support
+      relies on food supply. Neither link is listed as a main dependency.
+    provides:
+      - Fire, EMS and rescue services in farm and rural areas
+      - Emergency management planning for animals and agriculture
+      - Road clearance and access support
+    receives:
+      - Food for shelters and for personnel during long incidents
+      - Local equipment and knowledge offered by agreement
+      - Agricultural hazard information
+    scope: General community protection and support during long incidents. No supply site or route is described.
+    uncertainty: Rural arrangements vary widely and often involve volunteers. The direction and strength are inferred.
+    evidence: Page 18 of the CISA Emergency Services Sector Landscape states that the sector provides public-safety
+      services to all other sectors. The Food and Agriculture page lists water, transportation, energy and chemicals
+      as critical dependencies and does not list emergency services. The National Response Framework includes support
+      functions for mass care and for agriculture and natural resources.
+    continuity_practices:
+      - Agreements with food suppliers and voluntary organizations
+      - Planning that includes farms, workers and animals
+      - Accessible information in languages used locally
+    statistical_note: Meals served during a disaster are an assistance measure. They do not measure food sector
+      output.
+    link_kind: inferred
+    confidence: medium
+    sources:
+      - cisa-ess-landscape
+      - cisa-sector-food
+      - fema-nrf
+  - sector: government-services-and-facilities
+    strength: Strong
+    strength_rationale: Most emergency services are run by governments and rely on public budgets, buildings, courts,
+      elections and administrative staff. The two sectors overlap in practice.
+    provides:
+      - Public-safety services for government buildings, schools and staff
+      - Emergency management coordination across departments
+      - Continuity planning support
+    receives:
+      - Legal authority, budgets and oversight
+      - Human resources, purchasing, legal and technology support
+      - Buildings and shared facilities
+    scope: Administrative and institutional support. Education facilities are part of the Government Services and
+      Facilities Sector.
+    uncertainty: The two sectors are separate in federal policy, but one city department may do work in both. Private
+      and nonprofit providers rely on government in different ways.
+    evidence: Page 18 of the CISA Emergency Services Sector Landscape states that the sector provides public-safety
+      services to all other sectors. CISA's Emergency Services page describes emergency management as an essential
+      government service and says all five parts of the sector are found at several levels of government. The specific
+      administrative support listed is inferred from that structure.
+    continuity_practices:
+      - Shared continuity plans between departments
+      - Written service agreements for internal support
+      - Clear succession and delegation of authority
+    statistical_note: General government employment includes many people outside emergency services. Use function-level
+      categories and avoid counting shared support staff twice.
+    link_kind: inferred
+    confidence: high
+    sources:
+      - cisa-ess-landscape
+      - cisa-ess
+      - cisa-sector-government
+  - sector: healthcare-and-public-health
+    strength: Strong
+    strength_rationale: EMS carries patients to hospitals, and the two exchange information at handoff. CISA names
+      each sector as connected to the other.
+    provides:
+      - Prehospital care and medical transport
+      - Coordination of community needs during public health emergencies
+      - Security and emergency management support
+    receives:
+      - Hospital care after EMS handoff
+      - Medical direction and supplies under local arrangements
+      - Public health information for responder protection and planning
+    scope: Medical transport and hospital care cross sector boundaries. EMS activity up to transfer of care is generally
+      described within Emergency Services, and care inside a hospital within Healthcare and Public Health. A hospital
+      may own an EMS service, and the same person may appear in the records of both.
+    uncertainty: Organizational boundaries differ. Fire departments, hospitals, private companies, nonprofits and
+      separate public agencies may all provide EMS.
+    evidence: The CISA Emergency Services Sector Landscape (2019, page 18) says EMS and other first responders coordinate
+      with the healthcare sector. CISA's Healthcare and Public Health page lists Emergency Services among the sectors
+      it highly depends on. The 2015 sector plan also describes law enforcement support in public health emergencies.
+    continuity_practices:
+      - Agreed handoff and record-sharing processes
+      - Joint planning for high demand
+      - Alternate communication arrangements between EMS and hospitals
+    statistical_note: An EMS activation, a transport, an emergency department visit and an admission are four different
+      units. Do not add them, treat them as one patient count or present them as one sector's activity.
+    link_kind: sourced
+    confidence: high
+    sources:
+      - cisa-ess-landscape
+      - cisa-sector-healthcare
+      - cisa-ess-ssp-2015
+  - sector: information-technology
+    strength: Strong
+    strength_rationale: Dispatch, records, mapping and administration increasingly run on digital systems. CISA
+      names IT as a dependency.
+    provides:
+      - Public-safety services for technology workplaces
+      - Law enforcement handling of reported cybercrime, within its authority
+      - Emergency management coordination during large disruptions
+    receives:
+      - Software and hosting for dispatch, records and administration
+      - Security updates and technical support
+      - Data exchange and identity services
+    scope: Functional reliance on software, hardware and services. No product, configuration or weakness is described.
+    uncertainty: Reliance differs by agency size and by how much work can continue on paper. Contracts, not sector
+      membership, define most duties.
+    evidence: The CISA Emergency Services Sector Landscape (2019, page 18) says greater use of automation, computer-aided
+      dispatch and warning systems shows increasing dependence on digital assets, and that reliable IT supports
+      personnel. The 2015 sector plan makes a similar statement.
+    continuity_practices:
+      - Practiced manual fallback procedures
+      - Tested restoration of important records
+      - Vendor contracts with notification and exit terms
+    statistical_note: Technology spending may sit in a central IT budget, so an emergency service budget can understate
+      it.
+    link_kind: sourced
+    confidence: high
+    sources:
+      - cisa-ess-landscape
+      - cisa-sector-it
+      - cisa-ess-ssp-2015
+  - sector: nuclear
+    strength: Moderate
+    strength_rationale: CISA says the nuclear sector needs trained emergency responders during any incident. The
+      relationship is close near some facilities and slight elsewhere.
+    provides:
+      - Trained emergency responders
+      - Off-site community planning and public information
+      - General fire, EMS and police services
+    receives:
+      - Planning information and training support
+      - Electricity, through the wider energy system
+      - Participation in required exercises
+    scope: General off-site preparedness relationships for reactors, materials and waste. No site, plan or protective
+      measure is described.
+    uncertainty: The strength is geographic. Detailed duties come from federal and state radiological preparedness
+      requirements that are not summarized here.
+    evidence: CISA's Nuclear Reactors, Materials, and Waste page lists Emergency Services as an interdependent sector
+      because the hazards involved require trained responders. It also refers to FEMA's Radiological Emergency Preparedness
+      Program.
+    continuity_practices:
+      - Regular joint exercises where required
+      - Accessible public information prepared in advance
+      - Current contacts among operators and governments
+    statistical_note: Exercise counts show activity under a program. They do not measure incidents or readiness.
+    link_kind: sourced
+    confidence: high
+    sources:
+      - cisa-sector-nuclear
+      - cisa-ess-landscape
+  - sector: transportation-systems
+    strength: Strong
+    strength_rationale: Responders travel on roads and other networks, and public works crews often maintain and
+      reopen them. CISA names Transportation as a dependency.
+    provides:
+      - Debris clearance and road reopening through public works
+      - Traffic incident coordination
+      - Emergency services for travelers and transport workers
+    receives:
+      - Usable roads, bridges and other routes
+      - Movement of personnel, equipment and supplies
+      - Traffic and closure information
+    scope: The interface between public works and transportation agencies. Local crews may be part of a public works
+      department that belongs to the Emergency Services Sector, while transit, aviation, rail and state highway
+      systems are generally described under Transportation Systems.
+    uncertainty: Responsibility for a road may rest with a city, county, state, Tribe or private owner. The sector
+      boundary is not a clean organizational line.
+    evidence: The CISA Emergency Services Sector Landscape (2019, page 18) says the sector depends on a resilient
+      transportation network to move people, goods and services. The 2015 sector plan describes public works assessing
+      and repairing roads and bridges and clearing debris.
+    continuity_practices:
+      - Agreed road status information among agencies
+      - Agreements for equipment and crews
+      - Access and re-entry arrangements made before an incident
+    statistical_note: Highway spending and transportation employment are not emergency services totals. An EMS transport
+      is a patient movement, not a transportation sector trip.
+    link_kind: sourced
+    confidence: high
+    sources:
+      - cisa-ess-landscape
+      - cisa-sector-transportation
+      - cisa-ess-ssp-2015
+  - sector: water-and-wastewater
+    strength: Strong
+    strength_rationale: Firefighting, public works, health and sanitation depend on water service. CISA names Water
+      as a dependency, and its water page names firefighting as a service that disruption could affect.
+    provides:
+      - Public works support for repair access and debris removal
+      - Emergency management coordination and public notices
+      - General public-safety services
+    receives:
+      - Water for firefighting and facilities
+      - Wastewater service
+      - Service status and water quality notices
+    scope: The interface between public works and water utilities. A city public works department may run the water
+      system, or a separate district or private company may do so. Not every water utility belongs to the Emergency
+      Services Sector, and utility operations are generally described under Water and Wastewater Systems.
+    uncertainty: Local organization decides where the boundary falls. The Atlas has not assessed any real supply
+      or alternative.
+    evidence: The CISA Emergency Services Sector Landscape (2019, page 18) says firefighting and public works require
+      a clean and reliable water supply. CISA's Water and Wastewater Systems page says firefighting could face severe
+      consequences from service disruption. CISA's Emergency Services page lists water and wastewater management
+      among specialized public works capabilities.
+    continuity_practices:
+      - Notification arrangements between utilities and emergency services
+      - Mutual aid among utilities and public works agencies
+      - Accessible public notices prepared in advance
+    statistical_note: Utility staff and spending are often reported separately from public works. State which is
+      included before comparing places.
+    link_kind: sourced
+    confidence: high
+    sources:
+      - cisa-ess-landscape
+      - cisa-sector-water
+      - cisa-ess
+      - cisa-ess-ssp-2015

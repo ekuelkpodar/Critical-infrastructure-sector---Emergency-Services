@@ -1,0 +1,930 @@
+table: concepts
+sources:
+  - slug: bia-faq
+    name: Frequently Asked Questions
+    publisher: U.S. Department of the Interior, Indian Affairs
+    url: https://www.bia.gov/frequently-asked-questions
+    license: U.S. Government work
+    access_method: web
+    notes: Tribal sovereignty and federal recognition.
+  - slug: census-gus-about
+    name: About the Government Units Survey
+    publisher: U.S. Census Bureau
+    url: https://www.census.gov/programs-surveys/gus/about.html
+    license: U.S. Government work
+    access_method: web
+    notes: Five basic types of local government, including special districts. The survey itself was discontinued
+      in April 2025.
+  - slug: cfr-2-200-313
+    name: 2 CFR 200.313, Equipment
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/2/200.313
+    license: Government text; publisher terms apply to the site
+    access_method: web
+    notes: Federal regulation text as republished by LII; check the official eCFR for current wording.
+  - slug: cfr-28-35-160
+    name: 28 CFR 35.160, General (Communications)
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/28/35.160
+    license: Government text; publisher terms apply to the site
+    access_method: web
+    notes: ADA Title II effective communication. Federal regulation text as republished by LII; check the official
+      eCFR for current wording.
+  - slug: cfr-45-160-103
+    name: 45 CFR 160.103, Definitions
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/45/160.103
+    license: Government text; publisher terms apply to the site
+    access_method: web
+    notes: HIPAA definitions, including protected health information. Federal regulation text as republished by
+      LII; check the official eCFR for current wording.
+  - slug: cops-chp
+    name: COPS Hiring Program
+    publisher: U.S. Department of Justice, Office of Community Oriented Policing Services
+    url: https://cops.usdoj.gov/chp
+    license: U.S. Government work
+    access_method: web
+    notes: Purpose and eligible applicants of the competitive hiring award program.
+  - slug: digital-gov-plain-language
+    name: Plain language guide series
+    publisher: U.S. General Services Administration, Digital.gov
+    url: https://digital.gov/guides/plain-language
+    license: U.S. Government work
+    access_method: web
+    notes: Plain language principles and testing.
+  - slug: fema-empg
+    name: Emergency Management Performance Grant
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/grants/preparedness/emergency-management-performance
+    license: U.S. Government work
+    access_method: web
+    notes: Program purpose and links to funding notices.
+  - slug: fema-fire-grants
+    name: Assistance to Firefighters Grants Program
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/grants/preparedness/firefighters
+    license: U.S. Government work
+    access_method: web
+    notes: Overview of the AFG, SAFER and Fire Prevention and Safety programs.
+  - slug: fema-how-declared
+    name: How a Disaster Gets Declared
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/disaster/how-declared
+    license: U.S. Government work
+    access_method: web
+    notes: Emergency and major disaster declarations, who requests them and assistance types.
+  - slug: fema-hseep
+    name: Homeland Security Exercise and Evaluation Program
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/national-preparedness/exercises/hseep
+    license: U.S. Government work
+    access_method: web
+    notes: Exercise program management, design, conduct, evaluation and improvement planning.
+  - slug: fema-hsgp
+    name: Homeland Security Grant Program
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/grants/preparedness/homeland-security
+    license: U.S. Government work
+    access_method: web
+    notes: Program purpose and component programs.
+  - slug: fema-ndrf
+    name: National Disaster Recovery Framework
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/national-preparedness/frameworks/recovery
+    license: U.S. Government work
+    access_method: web
+    notes: Recovery coordination concepts.
+  - slug: fema-nims-components
+    name: 'NIMS Components: Guidance and Tools'
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/nims/components
+    license: U.S. Government work
+    access_method: web
+    notes: Incident Command System, emergency operations centers and resource typing.
+  - slug: fema-nrf
+    name: National Response Framework
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/national-preparedness/frameworks/response
+    license: U.S. Government work
+    access_method: web
+    notes: Federal response structures, Emergency Support Functions and community lifelines.
+  - slug: fema-pa-process
+    name: 'Public Assistance Program: Process'
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/assistance/public/process
+    license: U.S. Government work
+    access_method: web
+    notes: Impact reporting, damage documentation, project obligation, monitoring and closeout.
+  - slug: fema-pa-program
+    name: Assistance for Governments and Private Non-Profits (Public Assistance)
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/assistance/public
+    license: U.S. Government work
+    access_method: web
+    notes: Program overview, applicants and types of work.
+  - slug: nara-scheduling
+    name: Guide to the Inventory, Scheduling, and Disposition of Federal Records
+    publisher: National Archives and Records Administration
+    url: https://www.archives.gov/records-mgmt/scheduling
+    license: U.S. Government work
+    access_method: web
+    notes: Federal records practice, useful as a reference model for other governments.
+  - slug: nemsis-about
+    name: What is NEMSIS
+    publisher: NEMSIS Technical Assistance Center
+    url: https://nemsis.org/what-is-nemsis/
+    license: Public page; cite NEMSIS TAC
+    access_method: web
+    notes: Purpose of the EMS data standard and national database.
+  - slug: nist-privacy-framework
+    name: Privacy Framework
+    publisher: National Institute of Standards and Technology
+    url: https://www.nist.gov/privacy-framework
+    license: U.S. Government work
+    access_method: web
+    notes: Voluntary tool for managing privacy risk.
+  - slug: nvfc-resources
+    name: Portal Resources
+    publisher: National Volunteer Fire Council
+    url: https://www.nvfc.org/portal-resources/
+    license: Publisher terms
+    access_method: web
+    notes: Recruitment, retention, survey and family support resources.
+items:
+  - slug: incident-record
+    name: Incident record
+    category: Information products
+    kind: information_product
+    summary: The main account of one incident, kept by an agency. It ties together reports, participants, actions
+      and later corrections.
+    details:
+      description: An incident record holds an identifier, times, location, type, agencies involved and a narrative.
+        It may link to calls, patient care records and evidence kept elsewhere under stricter rules. Each agency
+        usually keeps its own version, so one event may have several records.
+      not_to_be_confused_with: A call or dispatch record, which shows a request and assignments but not the full
+        account.
+    sources:
+      - applied-insight-editorial
+      - usfa-neris
+    related:
+      - MEASURED_BY measure:incident
+      - RELATED_TO technology:records-management-systems
+      - RELATED_TO guidance:report-to-incident-linking
+    last_verified: 2026-12-23
+  - slug: patient-care-record-aggregate
+    name: Patient care record aggregate
+    category: Information products
+    kind: information_product
+    summary: A summary built from many patient care records, with nothing that identifies a person. It lets people
+      study EMS activity without seeing anyone's file.
+    details:
+      description: Aggregates report totals, such as activations by month, after identifying details are removed
+        and small groups are protected. The Atlas uses aggregates only and never handles individual patient records.
+      not_to_be_confused_with: An individual electronic patient care report, which is a confidential health record.
+    sources:
+      - applied-insight-editorial
+      - nemsis
+      - cfr-45-160-103
+    related:
+      - RELATED_TO technology:electronic-patient-care-reporting
+      - MEASURED_BY measure:ems-activation
+      - GOVERNED_BY regulation:hipaa-privacy-rule
+    last_verified: 2026-12-23
+  - slug: situation-report
+    name: Situation report
+    category: Information products
+    kind: information_product
+    summary: A dated summary of what is known, what is being done and what is needed. It gives partners the same
+      picture at the same time.
+    details:
+      description: Situation reports, often shortened to sitreps, are issued at intervals during an incident. Good
+        ones show the time of the information, its source and what remains unconfirmed. Later reports replace earlier
+        ones, and all should be kept.
+      not_to_be_confused_with: A public notice, which is written for residents, or an after-action report, which
+        looks back.
+    sources:
+      - applied-insight-editorial
+      - fema-nims
+    related:
+      - RELATED_TO service:eoc-coordination
+      - RELATED_TO archetype:emergency-operations-center
+      - SUPPORTS concept:coordination-activity
+    last_verified: 2026-12-23
+  - slug: after-action-report
+    name: After-action report
+    category: Information products
+    kind: information_product
+    summary: A structured review written after an incident or exercise. It records what was planned, what happened
+      and what should change.
+    details:
+      description: The report compares objectives with observations and leads to an improvement plan with owners
+        and dates. HSEEP provides a common federal format for exercises. Reports on real incidents may be public,
+        partly withheld or restricted.
+      not_to_be_confused_with: A formal investigation or audit, which has its own authority and standard of evidence.
+    sources:
+      - applied-insight-editorial
+      - fema-hseep
+    related:
+      - SUPPORTS guidance:organizational-learning
+      - RELATED_TO control:after-action-corrective-actions
+      - RELATED_TO course:after-action-learning
+    last_verified: 2026-12-23
+  - slug: resource-request-form
+    name: Resource request form
+    category: Information products
+    kind: information_product
+    summary: The record that asks another organization or level for people, equipment or supplies. It states the
+      need, the amount, the time and who is asking.
+    details:
+      description: A complete request describes the capability needed as well as the item, and carries an identifier
+        that partners keep. National Incident Management System materials include standard forms, though agencies
+        may use their own systems.
+      not_to_be_confused_with: A purchase order, which commits money, or a mutual aid agreement, which sets the
+        terms for sharing.
+    sources:
+      - applied-insight-editorial
+      - fema-nims
+    related:
+      - SUPPORTS capability:logistics
+      - GOVERNED_BY regulation:ics-forms-guidance
+      - RELATED_TO case:duplicate-mutual-aid-requests
+    last_verified: 2026-12-23
+  - slug: public-notice
+    name: Public notice
+    category: Information products
+    kind: information_product
+    summary: Information an authority releases for residents to read, hear or act on. It should be clear, accessible,
+      dated and easy to correct.
+    details:
+      description: Notices range from a planned road closure to an official alert. Each needs an owner, an approval
+        path, accessible formats and an archived copy. State and local governments must communicate effectively
+        with people with disabilities under ADA Title II.
+      not_to_be_confused_with: An internal situation report, or a warning sent through an alerting system, which
+        follows additional rules.
+    sources:
+      - applied-insight-editorial
+      - cfr-28-35-160
+      - digital-gov-plain-language
+    related:
+      - SUPPORTS capability:accessible-public-information
+      - RELATED_TO role:public-information-officer
+      - RELATED_TO case:inaccessible-information-page
+    last_verified: 2026-12-23
+  - slug: dispatch-event-record
+    name: Dispatch event record
+    category: Information products
+    kind: information_product
+    summary: The time-stamped record that a dispatch system creates for a request for service. It shows what was
+      asked for and which units were assigned.
+    details:
+      description: The record collects times, status changes, unit assignments and notes. It can cover planned work
+        and officer-initiated activity as well as emergency calls. Types are often assigned early and corrected
+        later.
+      not_to_be_confused_with: An incident record, which is completed afterward and gives the reviewed account.
+    sources:
+      - applied-insight-editorial
+      - cisa-ess-landscape
+    related:
+      - RELATED_TO technology:computer-aided-dispatch
+      - MEASURED_BY measure:event
+      - RELATED_TO service:emergency-dispatch-coordination
+    last_verified: 2026-12-23
+  - slug: severe-weather-event
+    name: Severe weather event
+    category: Event types
+    kind: event_type
+    summary: Weather that threatens people, property or services, such as a hurricane, tornado, ice storm or extreme
+      heat.
+    details:
+      description: One weather system can cross many jurisdictions and cause thousands of separate incidents over
+        several days. Agencies therefore need agreed names, dates and areas before they compare records.
+      not_to_be_confused_with: A disaster declaration, which is a legal decision and does not follow every severe
+        event.
+    sources:
+      - applied-insight-editorial
+      - cisa-ess-landscape
+    related:
+      - MITIGATED_BY guidance:preparedness-planning
+      - RELATED_TO discipline:emergency-management
+      - RELATED_TO capability:disaster-recovery
+    last_verified: 2026-12-23
+  - slug: structure-fire-event
+    name: Structure fire event
+    category: Event types
+    kind: event_type
+    summary: A fire involving a building or other structure. It is one category within the wider work of fire departments.
+    details:
+      description: Reporting systems define structure fires in detail, including what counts as a structure and
+        whether fires that stay in a cooking pan are included. Those definitions affect totals and trends.
+      not_to_be_confused_with: All fire department incidents, many of which are medical, hazard or service calls.
+    sources:
+      - applied-insight-editorial
+      - usfa-statistics
+    related:
+      - MITIGATED_BY service:fire-prevention-education
+      - RELATED_TO service:fire-response-services
+      - MEASURED_BY measure:incident
+    last_verified: 2026-12-23
+  - slug: medical-event
+    name: Medical event
+    category: Event types
+    kind: event_type
+    summary: A situation in which someone may need emergency medical attention. It can lead to EMS, fire and hospital
+      activity, each counted separately.
+    details:
+      description: A medical event may involve several units, one or more patients, or no patient at all. EMS data
+        describe activations, while hospitals describe visits, so totals from the two do not match.
+      not_to_be_confused_with: A patient encounter or a hospital admission.
+    sources:
+      - applied-insight-editorial
+      - nemsis-about
+    related:
+      - MEASURED_BY measure:ems-activation
+      - RELATED_TO service:ems-response-services
+      - RELATED_TO discipline:emergency-medical-services
+    last_verified: 2026-12-23
+  - slug: infrastructure-disruption
+    name: Infrastructure disruption
+    category: Event types
+    kind: event_type
+    summary: An interruption to a service that others rely on, such as power, water, roads or communications.
+    details:
+      description: A disruption may be the main event or a result of another one. Emergency services can be both
+        responders and affected customers. Records should separate the start of the outage, the restoration of service
+        and the final repair.
+      not_to_be_confused_with: A cybersecurity incident, which is one possible cause, or a planned maintenance outage.
+    sources:
+      - applied-insight-editorial
+      - cisa-ess-landscape
+    related:
+      - MITIGATED_BY guidance:continuity-planning-cycle
+      - RELATED_TO service:access-restoration
+      - RELATED_TO control:dependency-mapping
+    last_verified: 2026-12-23
+  - slug: planned-event
+    name: Planned event
+    category: Event types
+    kind: event_type
+    summary: A scheduled gathering or activity that needs coordination among public services, such as a festival,
+      race or parade.
+    details:
+      description: Because the date is known, agencies can agree roles, information and records in advance. Planned
+        events are often used to practice coordination methods that are also used in emergencies.
+      not_to_be_confused_with: An exercise, which is a simulated activity designed for learning.
+    sources:
+      - applied-insight-editorial
+      - fema-nims
+    related:
+      - RELATED_TO guidance:preparedness-planning
+      - RELATED_TO service:public-information-services
+      - RELATED_TO discipline:law-enforcement
+    last_verified: 2026-12-23
+  - slug: hazardous-materials-event
+    name: Hazardous materials event
+    category: Event types
+    kind: event_type
+    summary: A release or possible release of a substance that could harm people, property or the environment.
+    details:
+      description: These events often involve fire services, environmental agencies, carriers or facility owners,
+        and public health. Several reporting systems with different thresholds may apply. The Atlas covers governance
+        only.
+      not_to_be_confused_with: Routine handling of hazardous materials under a permit.
+    sources:
+      - applied-insight-editorial
+      - cisa-ess-landscape
+    related:
+      - RELATED_TO capability:hazardous-materials-governance
+      - RELATED_TO discipline:fire-rescue
+      - RELATED_TO case:east-palestine-derailment-ntsb
+    last_verified: 2026-12-23
+  - slug: call-intake
+    name: Call intake
+    category: Response activities
+    kind: response_activity
+    summary: The work of receiving a request, understanding it and creating a record. It is the first organized
+      step for many incidents.
+    details:
+      description: Intake turns a person's words into structured information that others can use. It includes language
+        and accessibility support, and it produces the first timestamp in the record.
+      not_to_be_confused_with: Dispatch, which assigns resources and may be done by another person or another center.
+    sources:
+      - applied-insight-editorial
+      - fcc-ng911-order
+    related:
+      - RELATED_TO service:911-call-taking
+      - PARTICIPATES_IN capability:911-emergency-communications
+      - MEASURED_BY measure:call
+    last_verified: 2026-12-23
+  - slug: coordination-activity
+    name: Coordination activity
+    category: Response activities
+    kind: response_activity
+    summary: Work that aligns people, information and resources across organizations. Its results are decisions
+      and shared understanding.
+    details:
+      description: Coordination includes briefings, resource tracking, agreements and joint messages. It often takes
+        place in an emergency operations center or a coordination group, and is recorded through decisions and requests.
+      not_to_be_confused_with: Command, which directs work at an incident under a specific authority.
+    sources:
+      - applied-insight-editorial
+      - fema-nims
+    related:
+      - RELATED_TO service:eoc-coordination
+      - MEASURED_BY measure:task
+      - RELATED_TO capability:mutual-aid
+    last_verified: 2026-12-23
+  - slug: service-delivery
+    name: Service delivery
+    category: Response activities
+    kind: response_activity
+    summary: The part of the work that people experience directly, such as a visit, repair, transport or class.
+    details:
+      description: Delivery sits between a request and its documentation. Many services rely on support staff whose
+        work is less visible. A delivered service has its own start and end times, separate from the paperwork.
+      not_to_be_confused_with: Administrative closure, which is when the record is finished.
+    sources:
+      - applied-insight-editorial
+      - cisa-ess
+    related:
+      - MEASURED_BY measure:service-completion
+      - RELATED_TO concept:documentation-activity
+      - MEASURED_BY measure:response
+    last_verified: 2026-12-23
+  - slug: documentation-activity
+    name: Documentation activity
+    category: Response activities
+    kind: response_activity
+    summary: The work of recording what happened, who was involved and what was decided.
+    details:
+      description: Documentation supports continuity between shifts, legal duties, payment, statistics and learning.
+        It takes time, and that time should appear in staffing plans. Late or missing records can affect later services
+        to the same person.
+      not_to_be_confused_with: Data analysis, which uses the records afterward.
+    sources:
+      - applied-insight-editorial
+      - nara-scheduling
+    related:
+      - MEASURED_BY measure:administrative-closure
+      - RELATED_TO role:records-specialist
+      - RELATED_TO technology:records-management-systems
+    last_verified: 2026-12-23
+  - slug: reconciliation-activity
+    name: Reconciliation activity
+    category: Response activities
+    kind: response_activity
+    summary: Checking two or more records of the same work against each other and resolving differences.
+    details:
+      description: Reconciliation is needed after outages, between partner agencies and before payment or publication.
+        It preserves the originals and records why each correction was made.
+      not_to_be_confused_with: Restoring a system from backup, which returns the technology but does not check the
+        content.
+    sources:
+      - applied-insight-editorial
+      - nist-sp800-34
+    related:
+      - RELATED_TO guidance:records-reconciliation-after-disruption
+      - RELATED_TO control:records-reconciliation
+      - RELATED_TO case:records-service-interruption
+    last_verified: 2026-12-23
+  - slug: recovery-activity
+    name: Recovery activity
+    category: Response activities
+    kind: response_activity
+    summary: Work that restores or improves community services and places after an incident.
+    details:
+      description: Recovery activity may overlap with response and can last for years. It includes debris work,
+        repair, assistance, planning and support for people. Milestones help show progress when total recovery cannot
+        be measured.
+      not_to_be_confused_with: Restoration of one utility or system, which is a single part of recovery.
+    sources:
+      - applied-insight-editorial
+      - fema-ndrf
+    related:
+      - RELATED_TO capability:disaster-recovery
+      - MEASURED_BY measure:recovery-milestone
+      - RELATED_TO service:debris-management
+    last_verified: 2026-12-23
+  - slug: personnel-resource
+    name: Personnel resource
+    category: Resource categories
+    kind: resource_category
+    summary: People described by role and qualification so that they can be requested, shared and supported.
+    details:
+      description: A personnel resource might be one specialist or a whole team. Useful records include role, current
+        credentials, home agency and any limits on assignment. The National Incident Management System promotes
+        common qualification terms.
+      not_to_be_confused_with: Total staff of an agency, most of whom are not available to be shared.
+    sources:
+      - applied-insight-editorial
+      - fema-nims-components
+    related:
+      - MEASURED_BY measure:personnel
+      - RELATED_TO capability:training-and-credentialing
+      - RELATED_TO capability:mutual-aid
+    last_verified: 2026-12-23
+  - slug: equipment-resource
+    name: Equipment resource
+    category: Resource categories
+    kind: resource_category
+    summary: A durable item, such as a vehicle, generator or radio, that can be assigned and returned.
+    details:
+      description: Equipment is tracked as individual items with a custodian, a condition and a maintenance history.
+        Resource typing groups equipment by capability, so that a request in one state means the same in another.
+      not_to_be_confused_with: Supplies, which are used up and tracked by quantity.
+    sources:
+      - applied-insight-editorial
+      - fema-nims-components
+      - cfr-2-200-313
+    related:
+      - RELATED_TO guidance:equipment-stewardship
+      - RELATED_TO equipment:response-vehicles
+      - RELATED_TO equipment:heavy-equipment
+    last_verified: 2026-12-23
+  - slug: supply-kit
+    name: Supply kit
+    category: Resource categories
+    kind: resource_category
+    summary: A defined set of consumable or small items packed together for a purpose.
+    details:
+      description: A kit has a contents list, an owner and a check schedule. When part of a kit is used, the kit
+        is incomplete even if it is still on the shelf, so counts should separate complete and incomplete kits.
+      not_to_be_confused_with: A single supply item, or a piece of durable equipment.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO equipment:support-supplies
+      - RELATED_TO capability:logistics
+      - RELATED_TO guidance:receiving-and-review
+    last_verified: 2026-12-23
+  - slug: facility-resource
+    name: Facility resource
+    category: Resource categories
+    kind: resource_category
+    summary: A building or space that can be used for a defined purpose, such as a training room, shelter site or
+      temporary office.
+    details:
+      description: Useful information includes owner, permitted use, accessibility, capacity basis and agreement
+        terms. The Atlas describes types of facility and never lists real sites as resources.
+      not_to_be_confused_with: A facility archetype, which is a general description of a kind of place.
+    sources:
+      - applied-insight-editorial
+      - fema-nims-components
+    related:
+      - RELATED_TO archetype:training-center
+      - RELATED_TO guidance:alternate-work-arrangements
+      - RELATED_TO guidance:facility-access-governance
+    last_verified: 2026-12-23
+  - slug: information-resource
+    name: Information resource
+    category: Resource categories
+    kind: resource_category
+    summary: Data, maps, directories or documents that others need in order to do their work.
+    details:
+      description: An information resource needs an owner, a date, known limits and rules for sharing. Unlike equipment,
+        it can be used by many people at once, and an outdated copy can keep circulating.
+      not_to_be_confused_with: The technology system that stores it.
+    sources:
+      - applied-insight-editorial
+      - nist-privacy-framework
+    related:
+      - RELATED_TO control:data-inventory
+      - RELATED_TO technology:geographic-information-systems
+      - RELATED_TO guidance:sensitive-information-handling
+    last_verified: 2026-12-23
+  - slug: assistance-to-firefighters-grants
+    name: Assistance to Firefighters Grants
+    category: Funding programs
+    kind: funding_program
+    summary: A federal grant program that helps fire departments and other first responders obtain needed resources.
+    details:
+      description: FEMA has run the program since 2001. Its stated aim is to protect the public and emergency personnel
+        from fire and related hazards. Awards are competitive, and each year's funding notice sets who may apply
+        and what is covered.
+      not_to_be_confused_with: SAFER grants, which focus on staffing, and Fire Prevention and Safety grants, which
+        fund prevention and safety projects.
+    sources:
+      - applied-insight-editorial
+      - fema-fire-grants
+    related:
+      - SUPPORTS discipline:fire-rescue
+      - RELATED_TO concept:safer-grants
+      - RELATED_TO guidance:grant-lifecycle
+    last_verified: 2026-12-23
+  - slug: safer-grants
+    name: SAFER grants
+    category: Funding programs
+    kind: funding_program
+    summary: Staffing for Adequate Fire and Emergency Response grants fund fire departments and volunteer firefighter
+      interest organizations to increase capacity.
+    details:
+      description: SAFER helps departments hire firefighters or recruit and retain volunteers. Awards last for a
+        limited period, so communities need a plan for costs that continue. The yearly funding notice sets the terms.
+      not_to_be_confused_with: Assistance to Firefighters Grants, which mainly support equipment, training and similar
+        needs.
+    sources:
+      - applied-insight-editorial
+      - fema-fire-grants
+    related:
+      - SUPPORTS capability:volunteer-management
+      - SUPPORTS role:firefighter
+      - RELATED_TO guidance:volunteer-recruitment-retention
+    last_verified: 2026-12-23
+  - slug: emergency-management-performance-grants
+    name: Emergency Management Performance Grants
+    category: Funding programs
+    kind: funding_program
+    summary: Federal grants that help state, local, Tribal and territorial emergency management agencies build and
+      sustain core capabilities.
+    details:
+      description: FEMA administers the program to support the National Preparedness System. Funding commonly reaches
+        local agencies through the state. Current notices set match, eligible costs and reporting.
+      not_to_be_confused_with: Public Assistance, which follows a disaster declaration.
+    sources:
+      - applied-insight-editorial
+      - fema-empg
+    related:
+      - SUPPORTS discipline:emergency-management
+      - SUPPORTS service:emergency-planning
+      - RELATED_TO guidance:grant-lifecycle
+    last_verified: 2026-12-23
+  - slug: homeland-security-grant-program
+    name: Homeland Security Grant Program
+    category: Funding programs
+    kind: funding_program
+    summary: A group of risk-based federal grants supporting state, local, Tribal and territorial preparedness.
+    details:
+      description: 'FEMA lists three components: the State Homeland Security Program, the Urban Area Security Initiative
+        and Operation Stonegarden. Each has its own purpose and eligibility, so a combined total hides important
+        differences.'
+      not_to_be_confused_with: The Department of Homeland Security's own operating budget.
+    sources:
+      - applied-insight-editorial
+      - fema-hsgp
+    related:
+      - SUPPORTS capability:interoperability
+      - GOVERNED_BY regulation:uniform-guidance-2-cfr-200
+      - RELATED_TO org:fema
+    last_verified: 2026-12-23
+  - slug: cops-hiring-program
+    name: COPS Hiring Program
+    category: Funding programs
+    kind: funding_program
+    summary: A competitive U.S. Department of Justice award program that helps law enforcement agencies hire or
+      rehire career officers for community policing.
+    details:
+      description: The Office of Community Oriented Policing Services runs the program. Eligible applicants are
+        established state, local, territorial and Tribal law enforcement agencies with primary law enforcement authority,
+        as set out in the current notice. Awards cover part of the cost for a limited period.
+      not_to_be_confused_with: General federal aid to police departments, or an estimate of how many officers a
+        community needs.
+    sources:
+      - applied-insight-editorial
+      - cops-chp
+    related:
+      - SUPPORTS discipline:law-enforcement
+      - SUPPORTS service:community-policing-services
+      - RELATED_TO guidance:grant-lifecycle
+    last_verified: 2026-12-23
+  - slug: public-assistance-program
+    name: Public Assistance program
+    category: Funding programs
+    kind: funding_program
+    summary: FEMA grants that help governments and certain private nonprofits respond to and recover from declared
+      disasters.
+    details:
+      description: Work can include debris removal, emergency protective measures and permanent restoration of public
+        facilities. It must relate to the declared event, fall within the designated area and be the applicant's
+        legal responsibility. Records of damage and cost are central to the process.
+      not_to_be_confused_with: Individual Assistance, which helps people and households.
+    sources:
+      - applied-insight-editorial
+      - fema-pa-program
+      - fema-pa-process
+    related:
+      - GOVERNED_BY regulation:stafford-act
+      - GOVERNED_BY regulation:public-assistance-policy-guide
+      - SUPPORTS capability:disaster-recovery
+      - RELATED_TO guidance:damage-documentation
+    last_verified: 2026-12-23
+  - slug: state-911-fees
+    name: State 911 fees
+    category: Funding programs
+    kind: funding_program
+    summary: Charges on telephone or other communications service that states or localities collect to pay for 911.
+    details:
+      description: Names, rates, collection methods and permitted uses are set by state or local law. The Federal
+        Communications Commission reports to Congress on how fees are collected and spent, including use for purposes
+        outside 911, known as fee diversion.
+      not_to_be_confused_with: A federal grant, or a charge for placing a 911 call.
+    sources:
+      - applied-insight-editorial
+      - crs-ng911
+      - fcc-ng911-order
+    related:
+      - SUPPORTS capability:911-emergency-communications
+      - SUPPORTS technology:next-generation-911
+      - RELATED_TO org:fcc
+    last_verified: 2026-12-23
+  - slug: federal-government
+    name: Federal government
+    category: Jurisdiction types
+    kind: jurisdiction_type
+    summary: The national government. In emergencies it mostly supports state, local, Tribal and territorial authorities.
+    details:
+      description: Federal agencies fund programs, publish standards, share information and run some direct services,
+        such as federal law enforcement and services on federal land. They do not form a single command over local
+        emergency services.
+      not_to_be_confused_with: The state-to-state help that the Emergency Management Assistance Compact arranges.
+    sources:
+      - applied-insight-editorial
+      - cisa-ess
+      - fema-nrf
+    related:
+      - COORDINATES_WITH concept:state-government
+      - COORDINATES_WITH concept:tribal-nation
+      - RELATED_TO org:cisa
+    last_verified: 2026-12-23
+  - slug: state-government
+    name: State government
+    category: Jurisdiction types
+    kind: jurisdiction_type
+    summary: One of the 50 state governments. States hold broad powers over public safety, licensing and emergency
+      management.
+    details:
+      description: States license EMS personnel, set public records laws, run emergency management agencies and
+        pass through many federal grants. Governors request most disaster declarations. The District of Columbia
+        is often listed with states in statistics but has its own status.
+      not_to_be_confused_with: The state-level office of a federal agency.
+    sources:
+      - applied-insight-editorial
+      - fema-how-declared
+    related:
+      - COORDINATES_WITH concept:local-government
+      - GOVERNED_BY regulation:emac
+      - COORDINATES_WITH concept:federal-government
+    last_verified: 2026-12-23
+  - slug: local-government
+    name: Local government
+    category: Jurisdiction types
+    kind: jurisdiction_type
+    summary: Counties, cities, towns, townships and similar governments. They provide many of the emergency services
+      residents use.
+    details:
+      description: Powers come from state law and vary widely. The Census Bureau groups local governments into county,
+        municipal, township, special district and school district types. In one place several of them may share
+        responsibility for a service.
+      not_to_be_confused_with: A local agency or department, which is a part of a government.
+    sources:
+      - applied-insight-editorial
+      - census-gus-about
+    related:
+      - PROVIDES service:police-records-services
+      - COORDINATES_WITH concept:special-district
+      - COORDINATES_WITH concept:state-government
+    last_verified: 2026-12-23
+  - slug: tribal-nation
+    name: Tribal Nation
+    category: Jurisdiction types
+    kind: jurisdiction_type
+    summary: A sovereign government with its own authority over its people and lands. Relations with the United
+      States are government to government.
+    details:
+      description: Tribal Nations may run police, fire, EMS and emergency management services, contract for them
+        or share them by agreement. A federally recognized Tribe may ask the President directly for a disaster declaration.
+        Practices differ among Nations.
+      not_to_be_confused_with: A local government or a unit of a state.
+    sources:
+      - applied-insight-editorial
+      - bia-faq
+      - fema-how-declared
+    related:
+      - COORDINATES_WITH concept:federal-government
+      - COORDINATES_WITH concept:state-government
+      - RELATED_TO guidance:community-engagement
+    last_verified: 2026-12-23
+  - slug: territory
+    name: Territory
+    category: Jurisdiction types
+    kind: jurisdiction_type
+    summary: A U.S. jurisdiction outside the 50 states and the District of Columbia, such as Puerto Rico or Guam.
+    details:
+      description: Territorial governments run emergency services and can receive many federal preparedness and
+        disaster programs. Distance, island geography and data gaps make some state comparisons unsuitable. Some
+        national data sets leave territories out, and that should be stated.
+      not_to_be_confused_with: A state, or a foreign country.
+    sources:
+      - applied-insight-editorial
+      - cisa-ess
+      - fema-pa-program
+    related:
+      - COORDINATES_WITH concept:federal-government
+      - RELATED_TO course:geographic-coverage
+      - RELATED_TO case:hurricane-maria-fema-aar
+    last_verified: 2026-12-23
+  - slug: special-district
+    name: Special district
+    category: Jurisdiction types
+    kind: jurisdiction_type
+    summary: A local government created for one or a few purposes, such as fire protection, water or ambulance service.
+    details:
+      description: Special districts usually have their own board, budget and boundary, which may cross city or
+        county lines. The Census Bureau counts them as a separate type of local government. Their spending can be
+        missed when only city budgets are examined.
+      not_to_be_confused_with: A department of a city, or an informal service area.
+    sources:
+      - applied-insight-editorial
+      - census-gus-about
+    related:
+      - COORDINATES_WITH concept:local-government
+      - RELATED_TO discipline:fire-rescue
+      - RELATED_TO discipline:public-works
+    last_verified: 2026-12-23
+  - slug: career-agency
+    name: Career agency
+    category: Organization types
+    kind: organization_type
+    summary: An organization staffed mainly by paid personnel.
+    details:
+      description: Career agencies may still use volunteers, reserves or contractors for some roles. The term describes
+        how staff are paid, not how skilled they are.
+      not_to_be_confused_with: A full-time station, or an agency with better trained staff.
+    sources:
+      - applied-insight-editorial
+      - usfa-statistics
+    related:
+      - MEASURED_BY measure:full-time-equivalent
+      - RELATED_TO concept:combination-department
+      - RELATED_TO archetype:fire-station
+    last_verified: 2026-12-23
+  - slug: volunteer-organization
+    name: Volunteer organization
+    category: Organization types
+    kind: organization_type
+    summary: An organization that relies mainly on people who serve without a regular wage.
+    details:
+      description: It may be a public department, an independent nonprofit or a team attached to an agency. Volunteers
+        may receive expenses or stipends. Training and safety duties still apply, depending on state law and role.
+      not_to_be_confused_with: An unorganized group of people who arrive to help during an incident.
+    sources:
+      - applied-insight-editorial
+      - nvfc-resources
+    related:
+      - MEASURED_BY measure:volunteer
+      - RELATED_TO archetype:volunteer-department
+      - RELATED_TO capability:volunteer-management
+    last_verified: 2026-12-23
+  - slug: combination-department
+    name: Combination department
+    category: Organization types
+    kind: organization_type
+    summary: A fire or EMS department that uses both paid and volunteer personnel.
+    details:
+      description: The mix varies. Some use paid staff on weekdays and volunteers at other times, while others mix
+        both on every shift. Statistics need a stated rule for sorting departments that are mostly career or mostly
+        volunteer.
+      not_to_be_confused_with: A department that combines fire and EMS services, which is a different kind of combination.
+    sources:
+      - applied-insight-editorial
+      - usfa-statistics
+    related:
+      - RELATED_TO concept:career-agency
+      - RELATED_TO concept:volunteer-organization
+      - RELATED_TO guidance:volunteer-recruitment-retention
+    last_verified: 2026-12-23
+  - slug: hospital-based-provider
+    name: Hospital-based provider
+    category: Organization types
+    kind: organization_type
+    summary: An EMS service owned or operated by a hospital or health system.
+    details:
+      description: The provider works where emergency services and healthcare meet. Its EMS activity belongs with
+        prehospital measures, while care inside the hospital belongs to the healthcare sector. Shared ownership
+        does not merge the two counts.
+      not_to_be_confused_with: A hospital emergency department.
+    sources:
+      - applied-insight-editorial
+      - nemsis-about
+      - cisa-ess-landscape
+    related:
+      - PROVIDES service:ems-transport-services
+      - RELATED_TO discipline:emergency-medical-services
+      - RELATED_TO archetype:ems-base
+    last_verified: 2026-12-23
+  - slug: private-contractor
+    name: Private contractor
+    category: Organization types
+    kind: organization_type
+    summary: A company that delivers a service for a public body or another organization under contract.
+    details:
+      description: Examples include ambulance companies, debris haulers and technology suppliers. The contract should
+        cover duties, records, privacy, insurance and ending the arrangement. The public body stays accountable
+        for its own legal duties.
+      not_to_be_confused_with: A nonprofit partner working under a mutual aid agreement.
+    sources:
+      - applied-insight-editorial
+      - cisa-ess
+    related:
+      - RELATED_TO guidance:procurement-basics
+      - RELATED_TO control:supplier-assurance
+      - RELATED_TO service:debris-management
+    last_verified: 2026-12-23

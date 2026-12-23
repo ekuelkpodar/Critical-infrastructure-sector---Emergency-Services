@@ -1,0 +1,1402 @@
+# Case studies. Historical cases summarize public official reports; fictional cases are labeled and invented for teaching.
+table: case_studies
+sources:
+- slug: case-911-commission-report
+  name: The 9/11 Commission Report (2004)
+  publisher: National Commission on Terrorist Attacks Upon the United States
+  url: https://www.9-11commission.gov/report/911Report.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: report download (PDF)
+  notes: Relevant sections of chapters 9 and 12 read directly in the report.
+- slug: case-katrina-white-house-ch5
+  name: 'The Federal Response to Hurricane Katrina: Lessons Learned, chapter 5 (2006)'
+  publisher: The White House (archived)
+  url: https://georgewbush-whitehouse.archives.gov/reports/katrina-lessons-learned/chapter5.html
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Archived chapter read directly.
+- slug: case-katrina-white-house-ch6
+  name: 'The Federal Response to Hurricane Katrina: Lessons Learned, chapter 6 (2006)'
+  publisher: The White House (archived)
+  url: https://georgewbush-whitehouse.archives.gov/reports/katrina-lessons-learned/chapter6.html
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Archived chapter read directly.
+- slug: case-katrina-gao-06-618
+  name: GAO-06-618, Catastrophic Disasters (2006)
+  publisher: U.S. Government Accountability Office
+  url: https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-06-618/pdf/GAOREPORTS-GAO-06-618.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: report download (PDF)
+  notes: Relevant sections read in the GovInfo copy; the GAO site blocks automated access.
+- slug: case-katrina-senate-109-322
+  name: 'S. Rept. 109-322, Hurricane Katrina: A Nation Still Unprepared (2006)'
+  publisher: U.S. Senate Committee on Homeland Security and Governmental Affairs
+  url: https://www.govinfo.gov/content/pkg/CRPT-109srpt322/pdf/CRPT-109srpt322.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: report download (PDF)
+  notes: Listed for further reading. The file was confirmed on GovInfo but not reviewed in detail.
+- slug: case-joplin-nist-ncstar-3
+  name: NIST NCSTAR 3, Technical Investigation of the May 22, 2011, Tornado in Joplin, Missouri (2014)
+  publisher: National Institute of Standards and Technology
+  url: https://nvlpubs.nist.gov/nistpubs/NCSTAR/NIST.NCSTAR.3.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: report download (PDF)
+  notes: Executive summary, findings and recommendations read directly.
+- slug: case-joplin-pays-it-forward
+  name: 'Joplin Pays It Forward: Community Leaders Share Our Recovery Lessons (2013)'
+  publisher: City of Joplin community leaders; copy hosted by the Washington Military Department
+  url: https://mil.wa.gov/asset/5ba4208d6085c
+  license: Public document; summarized, not reproduced. Check the publisher for reuse terms.
+  access_method: report download (PDF)
+  notes: Read in the copy hosted by a Washington State agency. It is a collection of local leaders' own accounts, not an independent
+    investigation.
+- slug: case-boston-aar-mass-gov
+  name: After Action Report for the Response to the 2013 Boston Marathon Bombings (2014)
+  publisher: Commonwealth of Massachusetts
+  url: https://www.mass.gov/doc/after-action-report-for-the-response-to-the-2013-boston-marathon-bombings/download
+  license: Public document; summarized, not reproduced. Check the publisher for reuse terms.
+  access_method: report download (PDF)
+  notes: Confirmed only through search results because the site blocks automated access. The full report was not read for this record.
+- slug: case-boston-aar-asprtracie
+  name: ASPR TRACIE resource record for the Boston Marathon after action report
+  publisher: U.S. Department of Health and Human Services, ASPR TRACIE
+  url: https://asprtracie.hhs.gov/technical-resources/resource/2721/after-action-report-for-the-response-to-the-2013-boston-marathon-bombings
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Catalog page read directly. It describes the report but does not reproduce it.
+- slug: case-sandy-fema-aar
+  name: Hurricane Sandy FEMA After-Action Report (July 1, 2013)
+  publisher: Federal Emergency Management Agency; copy hosted by the California Governor's Office of Emergency Services
+  url: https://www.caloes.ca.gov/wp-content/uploads/AFN/Documents/General/sandy_fema_after-action-report.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: report download (PDF)
+  notes: Read in the copy hosted by a California State agency; the FEMA site blocks automated access.
+- slug: case-2017-hurricanes-fema-aar
+  name: 2017 Hurricane Season FEMA After-Action Report (July 12, 2018)
+  publisher: Federal Emergency Management Agency; copy hosted by the City of Columbia, South Carolina
+  url: https://em.columbiasc.gov/wp-content/uploads/2018/09/2017FEMAHurricaneAARv20180730.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: report download (PDF)
+  notes: Read in the copy hosted by a city emergency management office; the FEMA site blocks automated access.
+- slug: case-dhs-oig-21-25
+  name: OIG-21-25, summary of prior work on FEMA disaster response and recovery (March 3, 2021)
+  publisher: U.S. Department of Homeland Security Office of Inspector General
+  url: https://www.oversight.gov/sites/default/files/oig-reports/DHS/OIG-21-25-Mar21.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: report download (PDF)
+  notes: Read directly on Oversight.gov. Figures describe status on September 30, 2020 only.
+- slug: case-fcc-april-2014-outage
+  name: 'April 2014 Multistate 911 Outage: Cause and Impact (October 2014)'
+  publisher: Federal Communications Commission, Public Safety and Homeland Security Bureau
+  url: https://docs.fcc.gov/public/attachments/DOC-330012A1.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: report download (PDF)
+  notes: Read directly on the FCC document server.
+- slug: case-fcc-da-15-406
+  name: DA 15-406, order and consent decree (April 2015)
+  publisher: Federal Communications Commission, Enforcement Bureau
+  url: https://transition.fcc.gov/Daily_Releases/Daily_Business/2015/db0406/DA-15-406A1.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: report download (PDF)
+  notes: Confirmed through search results on the FCC host; the order itself was not read in full.
+- slug: case-fcc-december-2018-outage
+  name: December 27, 2018 CenturyLink Network Outage Report (August 2019)
+  publisher: Federal Communications Commission, Public Safety and Homeland Security Bureau
+  url: https://docs.fcc.gov/public/attachments/DOC-359134A1.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: report download (PDF)
+  notes: Read directly on the FCC document server.
+- slug: case-navy-yard-mpd-aar
+  name: After Action Report, Washington Navy Yard, September 16, 2013 (July 2014)
+  publisher: Metropolitan Police Department, Washington, D.C.
+  url: https://mpdc.dc.gov/sites/default/files/dc/sites/mpdc/publication/attachments/MPD%20AAR_Navy%20Yard_07-11-14.pdf
+  license: Public document; summarized, not reproduced. Check the publisher for reuse terms.
+  access_method: report download (PDF)
+  notes: Read directly. It is an internal review from one department's perspective.
+- slug: case-east-palestine-ntsb
+  name: NTSB/RIR-24-05, Norfolk Southern Railway train derailment, East Palestine, Ohio (2024)
+  publisher: National Transportation Safety Board
+  url: https://www.ntsb.gov/investigations/AccidentReports/Reports/RIR2405%20CORRECTED.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: report download (PDF)
+  notes: Corrected version; findings, probable cause and recommendations read directly.
+- slug: case-east-palestine-ntsb-status
+  name: East Palestine safety recommendations status as of February 3, 2025
+  publisher: National Transportation Safety Board
+  url: https://www.ntsb.gov/investigations/Documents/East%20Palestine%20Safety%20Recommendations%20status%20as%20of%202-3-2025.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: report download (PDF)
+  notes: Read directly. It is a snapshot for one date; later status was not checked.
+- slug: case-i35w-usfa-tr-166
+  name: USFA-TR-166, I-35W Bridge Collapse and Response, Minneapolis, Minnesota
+  publisher: U.S. Fire Administration
+  url: https://www.govinfo.gov/content/pkg/GOVPUB-HS5_200-PURL-LPS106418/pdf/GOVPUB-HS5_200-PURL-LPS106418.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: report download (PDF)
+  notes: Read in the GovInfo copy.
+- slug: case-i35w-ntsb-har-08-03
+  name: NTSB/HAR-08/03, Collapse of I-35W Highway Bridge, Minneapolis, Minnesota (2008)
+  publisher: National Transportation Safety Board
+  url: https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR0803.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: report download (PDF)
+  notes: Findings, probable cause and recommendations read directly.
+- slug: case-atlanta-isms-audit-2018
+  name: ISO/IEC 27001 ISMS Precertification Audit (January 2018)
+  publisher: City of Atlanta, City Auditor's Office
+  url: https://www.atlaudit.org/uploads/3/9/5/8/39584481/2017_iso-iec_27001_isms_precertification_audit_-_january_2018.pdf
+  license: Public document; summarized, not reproduced. Check the publisher for reuse terms.
+  access_method: report download (PDF)
+  notes: Read directly. It was issued before the March 2018 event and is not a review of it.
+- slug: case-atlanta-audit-plan-fy20
+  name: Annual Audit Plan, Fiscal Year 2020
+  publisher: City of Atlanta, City Auditor's Office
+  url: https://www.atlaudit.org/uploads/3/9/5/8/39584481/annual_audit_plan_fy20.pdf
+  license: Public document; summarized, not reproduced. Check the publisher for reuse terms.
+  access_method: report download (PDF)
+  notes: Read directly for its short description of changes after March 2018.
+- slug: case-atlanta-doj-2018
+  name: Department of Justice announcement on the City of Atlanta ransomware attack (December 5, 2018)
+  publisher: U.S. Attorney's Office, Northern District of Georgia
+  url: https://www.justice.gov/usao-ndga/pr/atlanta-us-attorney-charges-iranian-nationals-city-atlanta-ransomware-attack
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Confirmed only through search results because the page did not load for automated access.
+- slug: case-camp-fire-caloes-aar
+  name: 'After Action Report: 2018 Camp Fire (final copy dated November 17, 2025)'
+  publisher: California Governor's Office of Emergency Services
+  url: https://www.caloes.ca.gov/wp-content/uploads/Preparedness/Documents/FINAL-AAR-2018-Camp-Fire-508-Clean-Copy-11.17.25.pdf
+  license: Public document; summarized, not reproduced. Check the publisher for reuse terms.
+  access_method: report download (PDF)
+  notes: Read directly.
+- slug: case-orlando-cops-review
+  name: 'Rescue, Response, and Resilience: a critical incident review of the Orlando public safety response (2017)'
+  publisher: U.S. Department of Justice COPS Office and the Police Foundation (now National Policing Institute)
+  url: https://www.policinginstitute.org/wp-content/uploads/2017/12/Orlando-Pulse.pdf
+  license: Public document; summarized, not reproduced. Check the publisher for reuse terms.
+  access_method: report download (PDF)
+  notes: Executive summary and selected observations read in the copy published by the co-author.
+items:
+- slug: september-11-commission-communications
+  name: 'September 11, 2001: command and communications lessons'
+  category: Multi-agency coordination
+  kind: historical
+  date: '2001-09-11'
+  case_category: Multi-agency coordination
+  investigation_status: 'Complete: final Commission report published July 2004'
+  official_url: https://www.9-11commission.gov/report/911Report.pdf
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  summary: The 9/11 Commission compared how agencies worked together at the Pentagon and in New York City. It drew lessons about shared
+    command, shared information and agreements made in advance.
+  lessons:
+  - lesson: The report linked the Pentagon response's strengths to relationships, a common command structure and regional planning that
+      already existed.
+    kind: finding
+    evidence_status: verified
+  - lesson: Adopt a common incident management system and unified command across agencies.
+    kind: recommendation
+    evidence_status: verified
+  - lesson: Settle liability and cost questions in mutual aid agreements before they are needed.
+    kind: recommendation
+    evidence_status: verified
+  - lesson: Shared equipment helps only when agencies have also agreed who shares what information with whom.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'September 11, 2001: Local, regional, state and federal agencies responded in New York City and at the Pentagon in Arlington,
+      Virginia.'
+    - At the Pentagon, the report describes an incident command (one agreed structure for directing a response) established within minutes
+      and mutual aid (help from neighboring agencies) requested through the Arlington emergency communications center.
+    - 'May 2004: New York City adopted a new emergency response plan, which the Commission discussed in its report.'
+    - 'July 2004: The Commission published its final report.'
+    impacts:
+    - Very large loss of life, including many emergency responders.
+    - In New York City, agencies did not have a full shared picture of what the others knew and were doing.
+    - The Commission declined to measure how far coordination problems changed the outcome, and said they did not adversely affect the
+      evacuation of civilians.
+    contributing_factors:
+    - 'Pentagon: the report credits established working relationships, use of the Incident Command System and a regional approach to
+      preparedness.'
+    - 'Pentagon: the report still noted communications problems and people arriving without being requested.'
+    - 'New York City: the report found that the response lacked the integrated communications and unified command contemplated in the
+      city''s own directive.'
+    - 'New York City: command posts were in different places and information was not consistently shared, so some work was duplicated.'
+    recommended_actions:
+    - Emergency response agencies nationwide should adopt the Incident Command System and use unified command when several agencies
+      or jurisdictions are involved.
+    - Regions should form mutual aid agreements, and Congress should address liability and indemnification questions that discourage
+      them.
+    - Congress should support more radio spectrum for public safety use.
+    verified_follow_up:
+    - No follow-up was verified for this record.
+    unknowns:
+    - The effect of coordination problems on outcomes was not quantified.
+    - The present status of each recommendation was not researched for this record.
+    source_locator: The 9/11 Commission Report, chapter 9, pp. 314-315 and 319-322; chapter 12, pp. 396-397
+    teaching_use: Compare the two locations. Ask which advantages existed before the day began, and which of those a small county or
+      volunteer department could also build.
+  sources:
+  - case-911-commission-report
+  - applied-insight-editorial
+  related:
+  - MITIGATED_BY control:roles-and-authorities
+  - MITIGATED_BY control:incident-roles-and-contacts
+  - RELATED_TO course:nims-ics-concepts
+  - RELATED_TO capability:interoperability
+  - RELATED_TO capability:mutual-aid
+  last_verified: 2026-12-23
+- slug: hurricane-katrina-coordination
+  name: 'Hurricane Katrina: coordination, debris and public works'
+  category: Catastrophic disaster coordination
+  kind: historical
+  date: '2005-08-29'
+  case_category: Catastrophic disaster coordination
+  investigation_status: 'Complete: White House, Senate and GAO reviews published in 2006'
+  official_url: https://georgewbush-whitehouse.archives.gov/reports/katrina-lessons-learned/chapter5.html
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: Federal reviews of Hurricane Katrina looked at how all levels of government worked together during a catastrophe. Debris,
+    infrastructure and logistics stood beside rescue as central problems.
+  lessons:
+  - lesson: Debris removal and infrastructure restoration shaped the pace of the wider response and recovery.
+    kind: finding
+    evidence_status: verified
+  - lesson: Agree on debris roles, contracts and private property rules before a disaster.
+    kind: recommendation
+    evidence_status: verified
+  - lesson: Clarify, train on and exercise leadership roles across levels of government.
+    kind: recommendation
+    evidence_status: verified
+  - lesson: Public works belongs in planning meetings from the start because other disciplines depend on access.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'August 29, 2005: Hurricane Katrina made landfall on the Gulf Coast.'
+    - 'Following months: Federal, state, local and voluntary organizations and other states supported response and early recovery.'
+    - '2006: The White House, a Senate committee and the Government Accountability Office (GAO) published separate reviews.'
+    impacts:
+    - Emergency communications were severely damaged, including 911 centers, and about three million customers lost telephone service.
+    - The White House review cited an estimate of 118 million cubic yards of debris, with 71 million removed in the first five months.
+    - Interstate help under the Emergency Management Assistance Compact for Katrina and Rita was among the largest mutual aid deployments
+      in U.S. history, according to GAO.
+    contributing_factors:
+    - The White House review found that federal coordination with state and local infrastructure restoration was inadequate and that
+      links between infrastructure systems were not well understood.
+    - It described complicated rules for removing debris from private property as slowing the work.
+    - It found that help offered by nongovernmental organizations was not well integrated.
+    - GAO pointed to unclear leadership roles and to the difficulty of balancing speed with accountability for funds.
+    recommended_actions:
+    - The White House review listed 17 lessons and 125 recommendations.
+    - Plan debris removal as an integrated effort with state and local governments before a disaster.
+    - GAO recommended that federal leaders train and exercise on clarified roles and lines of authority.
+    - GAO recommended more detailed operational plans and advance contracting practices for disaster needs, including debris removal.
+    verified_follow_up:
+    - No follow-up was verified for this record.
+    unknowns:
+    - Changes in law, policy and programs since 2006 were not traced for this record.
+    - Some figures were estimates made while recovery was still under way.
+    source_locator: White House Lessons Learned, chapters 5 and 6; GAO-06-618, sections beginning pp. 19, 36, 71 and 84, and recommendations
+      pp. 98-99
+    teaching_use: Follow one public works task, such as debris removal, from the street to the reimbursement file. List each agency
+      and record it passes through.
+  sources:
+  - case-katrina-white-house-ch5
+  - case-katrina-white-house-ch6
+  - case-katrina-gao-06-618
+  - case-katrina-senate-109-322
+  - applied-insight-editorial
+  related:
+  - MITIGATED_BY control:roles-and-authorities
+  - MITIGATED_BY control:dependency-mapping
+  - RELATED_TO course:public-works-role
+  - RELATED_TO service:debris-management
+  - RELATED_TO regulation:stafford-act
+  - RELATED_TO regulation:emac
+  last_verified: 2026-12-23
+- slug: joplin-tornado-2011
+  name: 'Joplin tornado, 2011: warning, volunteers and debris'
+  category: Severe weather
+  kind: historical
+  date: '2011-05-22'
+  case_category: Severe weather
+  investigation_status: 'Complete: federal technical investigation published in 2014; local lessons compiled in 2013'
+  official_url: https://nvlpubs.nist.gov/nistpubs/NCSTAR/NIST.NCSTAR.3.pdf
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: A federal technical investigation studied how people received and understood warnings in Joplin, Missouri. Local leaders
+    separately recorded their own lessons about volunteers, mutual aid and debris.
+  lessons:
+  - lesson: Mixed messages can delay understanding even when an alert reaches people.
+    kind: finding
+    evidence_status: verified
+  - lesson: Develop common guidelines for alerting and for public sheltering.
+    kind: recommendation
+    evidence_status: verified
+  - lesson: Police and fire leaders described depending heavily on public works crews to open streets.
+    kind: finding
+    evidence_status: reported
+  - lesson: Documented volunteer hours helped meet the local share of disaster costs.
+    kind: finding
+    evidence_status: reported
+  - lesson: A sign-in sheet is both a safety record and a financial record.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'May 22, 2011: Tornado warnings were issued and sirens sounded before a tornado rated EF5, the highest rating on the scale, struck
+      Joplin.'
+    - 'Following weeks: Residents, volunteers, contractors and agencies cleared debris and began recovery.'
+    - '2013: Community leaders published a collection of recovery lessons.'
+    - '2014: The National Institute of Standards and Technology (NIST) published its final report.'
+    impacts:
+    - NIST reported 161 deaths and more than 1,000 injuries.
+    - City leaders reported about 7,500 damaged structures, about 4,000 of them destroyed, and the loss of two fire stations.
+    - City leaders reported more than three million cubic yards of debris removed.
+    contributing_factors:
+    - NIST found that sirens alerted many people, but multiple and conflicting information added to confusion.
+    - NIST found that the country had no standard practice for how communities use outdoor sirens.
+    - Utility service was lost across the damaged area.
+    recommended_actions:
+    - NIST recommended national guidelines for public tornado sheltering and for choosing refuge areas in existing buildings.
+    - NIST recommended wider use of technologies that push alerts to people, and research on how people perceive risk.
+    - NIST recommended better threat information for emergency managers.
+    - Local leaders advised others to track volunteer hours carefully, because documented hours and donations counted toward the local
+      cost share.
+    - Local leaders advised requesting help through established mutual aid channels and accounting for everyone who arrives.
+    verified_follow_up:
+    - No follow-up was verified for this record.
+    unknowns:
+    - Adoption of the NIST recommendations was not traced for this record.
+    - Local figures come from participants' published accounts rather than an independent audit.
+    source_locator: NIST NCSTAR 3, executive summary (findings and recommendations 8, 9 and 14-16); Joplin Pays It Forward, approximately
+      pp. 8 and 16-23
+    teaching_use: 'Use the case to connect three jobs that are often taught apart: public information, volunteer records and street
+      clearance.'
+  sources:
+  - case-joplin-nist-ncstar-3
+  - case-joplin-pays-it-forward
+  - applied-insight-editorial
+  related:
+  - MITIGATED_BY control:stakeholder-communication
+  - MITIGATED_BY control:accessible-communications-assurance
+  - RELATED_TO course:public-works-role
+  - RELATED_TO course:volunteer-service
+  - RELATED_TO service:debris-management
+  - RELATED_TO capability:volunteer-management
+  last_verified: 2026-12-23
+- slug: boston-marathon-2013-aar
+  name: 'Boston Marathon, 2013: planning and unified command'
+  category: Mass gathering and multi-agency response
+  kind: historical
+  date: '2013-04-15'
+  case_category: Mass gathering and multi-agency response
+  investigation_status: 'Reported complete: state after action report dated December 2014. The full report was not read for this record.'
+  official_url: https://www.mass.gov/doc/after-action-report-for-the-response-to-the-2013-boston-marathon-bombings/download
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  summary: Massachusetts agencies reviewed the response to the 2013 Boston Marathon bombings together. Catalog and search descriptions
+    highlight joint planning, unified command and care for the workforce.
+  lessons:
+  - lesson: Regular joint exercises and planned events were credited with strengthening the response.
+    kind: finding
+    evidence_status: reported
+  - lesson: Bring all public safety partners into one shared event plan.
+    kind: recommendation
+    evidence_status: reported
+  - lesson: Plan for employee wellbeing after a difficult event.
+    kind: recommendation
+    evidence_status: reported
+  - lesson: A planned parade or race is a safe place to practice shared command and shared information.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'April 15, 2013: Bombings occurred near the finish line of the Boston Marathon, followed by several days of response and investigation.'
+    - 'December 2014: Date shown on the after action report, according to search results. It was released publicly in 2015.'
+    impacts:
+    - The event caused deaths and many injuries and required a sustained response by many agencies.
+    - The federal catalog entry says the report evaluates the public safety, public health and medical response.
+    contributing_factors:
+    - 'Reported strengths: earlier joint exercises, existing relationships and a well-prepared medical system.'
+    - 'Reported area to improve: the public safety organizations did not share one integrated operational plan for the event.'
+    - 'Reported area to improve: work across several command and operations centers was not uniformly coordinated.'
+    recommended_actions:
+    - 'Reported: use unified command and shared planning for large planned events.'
+    - 'Reported: make mental health services available to employees after a critical incident.'
+    verified_follow_up:
+    - Search excerpts say that most participating agencies adopted a number of improvements before the 2014 Marathon. This was not checked
+      in the report itself, so it is reported rather than verified.
+    unknowns:
+    - Exact page references, the full recommendation list and the status of each recommendation were not confirmed.
+    source_locator: Page references not confirmed. ASPR TRACIE resource record 2721 was read; the report on Mass.gov was seen only through
+      search results.
+    teaching_use: Use the case to discuss how a yearly community event can build the relationships that a later emergency depends on.
+  sources:
+  - case-boston-aar-mass-gov
+  - case-boston-aar-asprtracie
+  - applied-insight-editorial
+  related:
+  - MITIGATED_BY control:exercise-program
+  - MITIGATED_BY control:incident-roles-and-contacts
+  - RELATED_TO course:nims-ics-concepts
+  - RELATED_TO course:responder-wellbeing-basics
+  - RELATED_TO capability:responder-wellbeing
+  last_verified: 2026-12-23
+- slug: hurricane-sandy-fema-aar
+  name: 'Hurricane Sandy: FEMA after-action review'
+  category: Hurricane response and recovery
+  kind: historical
+  date: '2012-10-29'
+  case_category: Hurricane response and recovery
+  investigation_status: 'Complete: FEMA after-action report dated July 1, 2013'
+  official_url: https://www.caloes.ca.gov/wp-content/uploads/AFN/Documents/General/sandy_fema_after-action-report.pdf
+  disciplines:
+  - emergency-management
+  - public-works
+  summary: FEMA reviewed its own work after Hurricane Sandy. The report covers coordination across government, access to services, staffing
+    and the complexity of recovery programs.
+  lessons:
+  - lesson: FEMA found that its own coordination and mission assignment processes needed refinement.
+    kind: finding
+    evidence_status: verified
+  - lesson: The report identified equal access to services as an area for improvement.
+    kind: finding
+    evidence_status: verified
+  - lesson: FEMA reported setting up a standing group to follow improvement work.
+    kind: follow_up
+    evidence_status: verified
+  - lesson: Damage photographs, labor records and equipment logs started on the first day make reimbursement easier later.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'Before landfall: FEMA positioned supplies and sent more than 900 personnel.'
+    - 'October 29, 2012: Sandy made landfall in southern New Jersey.'
+    - 'February 2013: A FEMA working group on continuous improvement held its first meeting.'
+    - 'July 1, 2013: FEMA issued its after-action report.'
+    impacts:
+    - The report counted at least 162 deaths in the United States and effects in 24 states.
+    - More than 8.5 million customers lost power, and fuel shortages affected the region.
+    - More than 23,000 people used temporary shelters.
+    - By the time of the report, FEMA had obligated more than $800 million for debris removal and infrastructure restoration.
+    contributing_factors:
+    - Strengths named in the report include quick disaster declarations, work with nongovernmental organizations and a large deployment.
+    - Areas for improvement include coordination among senior leaders and support functions, and the process for assigning work to other
+      federal agencies.
+    - The report also discusses equal access to services and the complexity of the Public Assistance program, which reimburses eligible
+      public costs.
+    recommended_actions:
+    - Strengthen unity of effort across the federal response and across the whole community, including states, localities and tribes.
+    - Keep programs centered on survivors, with equal access to services.
+    - Continue building a qualified, well-supported disaster workforce.
+    verified_follow_up:
+    - The report says FEMA formed a Continuous Improvement Working Group, which first met in February 2013.
+    - The report says FEMA had updated its Incident Management Handbook.
+    - These are actions stated by FEMA in its own report. Later results were not verified.
+    unknowns:
+    - Final costs, later program changes and long-term recovery results fall outside this report.
+    source_locator: Hurricane Sandy FEMA After-Action Report, executive summary, pp. iii-v
+    teaching_use: 'Ask learners to sort the findings into three groups: coordination, people and paperwork. Then discuss which group
+      a town government could improve on its own.'
+  sources:
+  - case-sandy-fema-aar
+  - applied-insight-editorial
+  related:
+  - MITIGATED_BY control:after-action-corrective-actions
+  - MITIGATED_BY control:accessible-communications-assurance
+  - RELATED_TO regulation:public-assistance-policy-guide
+  - RELATED_TO service:debris-management
+  - RELATED_TO guidance:damage-documentation
+  - RELATED_TO course:after-action-learning
+  last_verified: 2026-12-23
+- slug: hurricane-maria-fema-aar
+  name: 'Hurricane Maria and the 2017 season: logistics and long outages'
+  category: Hurricane response and recovery
+  kind: historical
+  date: '2017-09-20'
+  case_category: Hurricane response and recovery
+  investigation_status: 'Complete: FEMA after-action report dated July 12, 2018'
+  official_url: https://em.columbiasc.gov/wp-content/uploads/2018/09/2017FEMAHurricaneAARv20180730.pdf
+  disciplines:
+  - emergency-management
+  - public-works
+  - fire-rescue
+  summary: FEMA reviewed its work across hurricanes Harvey, Irma and Maria. The Puerto Rico sections show how long power and communications
+    outages affect every other service.
+  lessons:
+  - lesson: Loss of communications limited situational awareness and forced teams to adapt how they worked.
+    kind: finding
+    evidence_status: verified
+  - lesson: FEMA had difficulty tracking commodities across several modes of transportation.
+    kind: finding
+    evidence_status: verified
+  - lesson: Emphasize stabilization of critical lifelines and coordination across infrastructure sectors.
+    kind: recommendation
+    evidence_status: verified
+  - lesson: Continuity plans should consider outages that last for months as well as hours.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'August and early September 2017: Hurricanes Harvey and Irma affected Texas, Florida, the U.S. Virgin Islands, Puerto Rico and
+      other areas.'
+    - 'September 19, 2017: Maria passed close to St. Croix in the U.S. Virgin Islands.'
+    - 'September 20, 2017: Maria made landfall in Puerto Rico.'
+    - 'July 12, 2018: FEMA published a review covering August 25 through November 30, 2017.'
+    impacts:
+    - The report describes 3.7 million Puerto Rico residents without electricity and 95 percent of cell towers out of service.
+    - It describes the longest sustained air mission of food and water in FEMA history.
+    - It puts combined damage from the three hurricanes at $265 billion.
+    contributing_factors:
+    - Several very large disasters overlapped, and FEMA started the season with fewer staff than its target.
+    - Lost communications limited everyone's picture of conditions in Puerto Rico.
+    - Distance and several stages of transport made shipments difficult to track from start to finish.
+    - FEMA took on distribution work that is usually managed at the state or territory level.
+    recommended_actions:
+    - Revise national response planning to emphasize stabilizing critical lifelines, meaning the basic services on which other services
+      depend.
+    - Encourage durable, backup communications and more resilient infrastructure.
+    - Support states, localities, tribes and territories with contracts and supplies arranged in advance.
+    - Build a national incident workforce that includes state, local, tribal and territorial emergency managers.
+    verified_follow_up:
+    - A 2021 Inspector General summary counted 115 earlier recommendations on FEMA disaster work, 98 of them not yet implemented on
+      September 30, 2020. That count covers more than this hurricane season and describes only that date; many of the recommendations
+      were then recent.
+    - Later status was not verified.
+    unknowns:
+    - The report is FEMA's review of its own work, so territory, local and resident perspectives need other sources.
+    - This record does not state a death toll, because the material reviewed was not used to confirm one.
+    source_locator: 2017 Hurricane Season FEMA After-Action Report, pp. vi-ix and focus areas beginning pp. 6, 14, 25, 33 and 39; OIG-21-25
+      for later status
+    teaching_use: Draw a dependency map that starts with electricity and ends with a resident getting medicine. Mark where a paper or
+      in-person fallback would be needed.
+  sources:
+  - case-2017-hurricanes-fema-aar
+  - case-dhs-oig-21-25
+  - applied-insight-editorial
+  related:
+  - MITIGATED_BY control:dependency-mapping
+  - MITIGATED_BY control:service-continuity-plan
+  - MITIGATED_BY control:manual-fallback-procedures
+  - RELATED_TO capability:logistics
+  - RELATED_TO course:continuity-basics
+  - RELATED_TO concept:infrastructure-disruption
+  last_verified: 2026-12-23
+- slug: western-washington-911-outage-2014
+  name: April 2014 multistate 911 outage, including Washington State
+  category: 911 service disruption
+  kind: historical
+  date: '2014-04-09'
+  case_category: 911 service disruption
+  investigation_status: 'Complete: FCC Public Safety and Homeland Security Bureau report, October 2014'
+  official_url: https://docs.fcc.gov/public/attachments/DOC-330012A1.pdf
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  summary: A software error at a vendor facility stopped some 911 calls from reaching call centers in seven states, including all of
+    Washington. The federal report focuses on monitoring, notification and shared responsibility.
+  lessons:
+  - lesson: A single software fault affected call centers in several states because they relied on shared facilities.
+    kind: finding
+    evidence_status: verified
+  - lesson: Alarm priority and unclear communication lengthened the outage.
+    kind: finding
+    evidence_status: verified
+  - lesson: Keep reliability responsibilities clear through every contract layer.
+    kind: recommendation
+    evidence_status: verified
+  - lesson: A supplier agreement should name who is notified, how and by whom.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'April 9, 2014, shortly before midnight Pacific time: The outage began.'
+    - 'About six hours later: Service was restored after traffic was moved to a redundant facility.'
+    - 'October 2014: The Federal Communications Commission (FCC) bureau published its report.'
+    - 'April 2015: The FCC announced settlements with two companies.'
+    impacts:
+    - 81 public safety answering points (911 call centers) in seven states were affected, including centers across all of Washington.
+    - More than 6,600 911 calls were not delivered.
+    - The report said more than 11 million people were at risk of not reaching 911 during the outage.
+    contributing_factors:
+    - A preventable software coding error at a call-routing hub.
+    - An alarm was categorized as low priority, and early troubleshooting was confused by an unrelated outage.
+    - Several contracted companies shared responsibility, and communication among them was poor.
+    - Some call centers said they were not told; one provider disputed part of that account.
+    recommended_actions:
+    - Develop and share best practices for the transition to Next Generation 911, which uses internet-based technology.
+    - Improve awareness of outages across providers, call centers and government.
+    - Monitor contractual relationships so that responsibility for reliability stays clear.
+    verified_follow_up:
+    - The report describes software, alarm and notification changes made by the providers.
+    - Search results on FCC hosts show April 2015 consent decrees with compliance plans and reporting. The orders were not read in full,
+      and completion was not verified.
+    unknowns:
+    - The report does not establish an outcome for every undelivered call.
+    - The register title mentions western Washington, but the FCC report describes a statewide and multistate outage.
+    source_locator: 'FCC PSHSB, April 2014 Multistate 911 Outage: Cause and Impact, PS Docket 14-72, section 3.4 (pp. 16-17) and section
+      5 (pp. 25-26)'
+    teaching_use: Ask learners to draw who told whom, and when. Then ask what a call center would want its agreements to say about notification.
+  sources:
+  - case-fcc-april-2014-outage
+  - case-fcc-da-15-406
+  - applied-insight-editorial
+  related:
+  - MITIGATED_BY control:supplier-assurance
+  - MITIGATED_BY control:vendor-event-notification
+  - MITIGATED_BY control:change-management
+  - RELATED_TO technology:next-generation-911
+  - RELATED_TO course:911-terminology
+  - RELATED_TO capability:911-emergency-communications
+  last_verified: 2026-12-23
+- slug: centurylink-911-outage-2018
+  name: December 2018 CenturyLink network outage and 911
+  category: 911 service disruption
+  kind: historical
+  date: '2018-12-27'
+  case_category: 911 service disruption
+  investigation_status: 'Complete: FCC Public Safety and Homeland Security Bureau report, August 2019'
+  official_url: https://docs.fcc.gov/public/attachments/DOC-359134A1.pdf
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  summary: A long-haul network failure lasting almost 37 hours affected communications, including 911, in many states. The federal report
+    shows how separate services can depend on the same underlying network.
+  lessons:
+  - lesson: Many services and providers were affected because they shared an underlying network.
+    kind: finding
+    evidence_status: verified
+  - lesson: Prepare procedures for working when monitoring tools are unavailable.
+    kind: recommendation
+    evidence_status: verified
+  - lesson: Turn off unused features and review alarm coverage.
+    kind: recommendation
+    evidence_status: verified
+  - lesson: Ask suppliers what they depend on, and prepare an accessible public message about alternate ways to get help.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'December 27, 2018: The outage began.'
+    - 'December 28, 2018: Officials in Massachusetts sent wireless alerts about other ways to reach emergency help.'
+    - 'December 28, 2018: The outage ended after almost 37 hours.'
+    - 'August 2019: The FCC bureau published its report.'
+    impacts:
+    - As many as 22 million customers in 39 states were affected.
+    - About 17 million customers in 29 states lacked reliable access to 911.
+    - At least 886 calls to 911 were not delivered.
+    - The bureau said it was not aware of harm to life or property resulting from the outage.
+    contributing_factors:
+    - Equipment failure, made worse by a configuration error.
+    - The failure interfered with the tools normally used to monitor and repair the network remotely.
+    - Several communications providers depended on the same transport network.
+    recommended_actions:
+    - Turn off system features that are not in use.
+    - Review whether monitoring alarms cover the right conditions.
+    - Keep standard procedures for repairing a network when normal monitoring is unavailable.
+    verified_follow_up:
+    - The report says the provider replaced the failed equipment, turned off the unused feature, improved monitoring and updated procedures,
+      with some work expected to finish in fall 2019.
+    - Completion of that remaining work was not verified.
+    unknowns:
+    - The report counts calls known not to have been delivered; the number of people who gave up trying is not known.
+    - A planned follow-up public notice was mentioned in the report but was not located for this record.
+    source_locator: FCC PSHSB, December 27, 2018 CenturyLink Network Outage Report, paragraphs 38-41
+    teaching_use: Teach the idea of a hidden shared dependency. Two services from two suppliers may still rest on one network.
+  sources:
+  - case-fcc-december-2018-outage
+  - applied-insight-editorial
+  related:
+  - MITIGATED_BY control:dependency-mapping
+  - MITIGATED_BY control:monitoring-coverage
+  - MITIGATED_BY control:secure-configuration-baseline
+  - MITIGATED_BY control:manual-fallback-procedures
+  - RELATED_TO capability:911-emergency-communications
+  - RELATED_TO course:continuity-basics
+  last_verified: 2026-12-23
+- slug: navy-yard-2013-aar
+  name: 'Washington Navy Yard, 2013: interagency review'
+  category: 'Mass violence: organizational lessons'
+  kind: historical
+  date: '2013-09-16'
+  case_category: 'Mass violence: organizational lessons'
+  investigation_status: 'Complete: internal Metropolitan Police Department report dated July 2014'
+  official_url: https://mpdc.dc.gov/sites/default/files/dc/sites/mpdc/publication/attachments/MPD%20AAR_Navy%20Yard_07-11-14.pdf
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  summary: The District of Columbia police department reviewed its part in the response at the Washington Navy Yard. This record covers
+    only organizational lessons, such as agreements, communications centers and family support.
+  lessons:
+  - lesson: Calls reached more than one communications center, which made information sharing between centers important.
+    kind: finding
+    evidence_status: verified
+  - lesson: Set up written agreements and joint training in advance.
+    kind: recommendation
+    evidence_status: verified
+  - lesson: Exercise family reunification, victim services and public information as well as the first response.
+    kind: recommendation
+    evidence_status: verified
+  - lesson: A review can help neighbors most when it is honest about its own agency and careful about what it publishes.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'September 16, 2013: Police, fire and emergency medical personnel from several agencies responded to an attack at the Washington
+      Navy Yard.'
+    - 'July 2014: The Metropolitan Police Department published its internal review.'
+    impacts:
+    - Twelve people were killed and others were injured.
+    - Hundreds of personnel from several agencies took part.
+    contributing_factors:
+    - Emergency calls arrived at two separate communications centers.
+    - Before the event there had been limited joint training between local police and the installation.
+    - Several command locations operated at once, and some personnel arrived without being assigned.
+    - Family reunification needed early coordination among agencies.
+    recommended_actions:
+    - Build relationships, written agreements and joint training between communications centers.
+    - Include dispatchers in exercises.
+    - Extend exercises beyond the first phase to cover investigation, victim services and family reunification.
+    - Choose one primary command location and train public information officers to work in a joint information center.
+    verified_follow_up:
+    - The report says the department restated its policy on personnel who respond without being assigned.
+    - Other actions and their completion were not verified.
+    unknowns:
+    - The report presents one department's view. Other agencies' reviews were not compared for this record.
+    source_locator: MPD After Action Report, Washington Navy Yard, observations 1, 9, 13, 15, 20 and 28; recommendations appendix beginning
+      p. 69
+    teaching_use: Use at the organizational level only. Ask which agreements between a large site and its neighbors should exist before
+      any emergency.
+  sources:
+  - case-navy-yard-mpd-aar
+  - applied-insight-editorial
+  related:
+  - MITIGATED_BY control:legal-and-contract-obligations
+  - MITIGATED_BY control:exercise-program
+  - MITIGATED_BY control:stakeholder-communication
+  - RELATED_TO service:victim-support-services
+  - RELATED_TO course:after-action-learning
+  last_verified: 2026-12-23
+- slug: east-palestine-derailment-ntsb
+  name: 'East Palestine derailment, 2023: information for responders'
+  category: Hazardous materials transportation
+  kind: historical
+  date: '2023-02-03'
+  case_category: Hazardous materials transportation
+  investigation_status: 'Complete: final NTSB investigation report published in 2024'
+  official_url: https://www.ntsb.gov/investigations/AccidentReports/Reports/RIR2405%20CORRECTED.pdf
+  disciplines:
+  - fire-rescue
+  - emergency-management
+  summary: The National Transportation Safety Board investigated a freight train derailment and hazardous materials release in East
+    Palestine, Ohio. Several findings concern training, shared communications and how quickly cargo information reached local responders.
+  lessons:
+  - lesson: Late cargo information delayed protective decisions and increased exposure.
+    kind: finding
+    evidence_status: verified
+  - lesson: A lack of common communications made coordination harder.
+    kind: finding
+    evidence_status: verified
+  - lesson: Write a policy for passing cargo information to all response partners at once.
+    kind: recommendation
+    evidence_status: verified
+  - lesson: Three state and county recommendations were still open, with responses received, on February 3, 2025.
+    kind: follow_up
+    evidence_status: verified
+  - lesson: Training rules should reflect the time and travel limits of volunteer departments.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'February 3, 2023: A freight train derailed in East Palestine, and fire and a hazardous materials release followed.'
+    - 'Following days: Residents were evacuated, and officials made decisions about damaged tank cars.'
+    - '2024: The National Transportation Safety Board (NTSB) published its final report.'
+    - 'February 3, 2025: Date of the recommendation status list used here.'
+    impacts:
+    - Residents were evacuated and responders and the public were exposed to hazardous materials risks.
+    - The NTSB later concluded that the intentional release and burning of one cargo was not necessary to prevent a tank failure.
+    contributing_factors:
+    - 'Probable cause: failure of an overheated wheel bearing, which led to the derailment.'
+    - The railroad was slow to give responders the train's cargo list, which the NTSB found delayed the evacuation and increased exposure.
+    - Responding agencies lacked common radio channels.
+    - The NTSB found that Ohio's training requirement for volunteer firefighters was not sufficient for this kind of emergency.
+    - Expert disagreement was not passed to the incident commander.
+    recommended_actions:
+    - The state should align volunteer firefighter certification with a national professional standard.
+    - The county emergency management agency should adopt a policy to share a train's cargo list immediately with the incident commander
+      and response agencies.
+    - National organizations should help identify barriers to hazardous materials training for volunteers.
+    - Federal regulators should pursue hazard placards that survive fire, along with research on bearing detection.
+    verified_follow_up:
+    - On February 3, 2025, the NTSB listed the recommendation to Ohio (R-24-16) as open with an acceptable response.
+    - On the same date, it listed two recommendations to the county agency (R-24-17 and R-24-18) as open with an initial response received.
+    - Status after that date was not verified.
+    unknowns:
+    - Long-term health and environmental questions fall outside the NTSB report and this record.
+    - Recommendation status may have changed since February 2025.
+    source_locator: NTSB/RIR-24-05, findings pp. 166-170 (especially 12-14, 16 and 31-34), probable cause pp. 170-171, recommendations
+      from p. 172
+    teaching_use: Ask who in a small community would receive cargo information, and how it would reach a volunteer chief, neighboring
+      agencies and residents in plain language.
+  sources:
+  - case-east-palestine-ntsb
+  - case-east-palestine-ntsb-status
+  - applied-insight-editorial
+  related:
+  - MITIGATED_BY control:stakeholder-communication
+  - MITIGATED_BY control:role-based-training
+  - RELATED_TO capability:hazardous-materials-governance
+  - RELATED_TO capability:training-and-credentialing
+  - RELATED_TO concept:hazardous-materials-event
+  - RELATED_TO course:volunteer-service
+  last_verified: 2026-12-23
+- slug: i35w-bridge-2007
+  name: 'I-35W bridge collapse, 2007: public works as a responder'
+  category: Infrastructure failure
+  kind: historical
+  date: '2007-08-01'
+  case_category: Infrastructure failure
+  investigation_status: 'Complete: NTSB investigation report (2008) and U.S. Fire Administration technical report'
+  official_url: https://www.govinfo.gov/content/pkg/GOVPUB-HS5_200-PURL-LPS106418/pdf/GOVPUB-HS5_200-PURL-LPS106418.pdf
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: A highway bridge collapsed in Minneapolis during evening traffic. One federal report examined the cause, and another examined
+    the response, including the central role of public works.
+  lessons:
+  - lesson: Public works staff had incident management training and a recent debris plan, and they filled important logistics roles.
+    kind: finding
+    evidence_status: verified
+  - lesson: Outdated contact lists and limited space made coordination harder.
+    kind: finding
+    evidence_status: verified
+  - lesson: Check bridge designs with stronger quality control.
+    kind: recommendation
+    evidence_status: verified
+  - lesson: Test the contact list on an ordinary day, and include public works in shared communications planning.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'August 1, 2007: The I-35W bridge over the Mississippi River collapsed.'
+    - 'Following weeks: Agencies continued recovery, traffic, debris and family support work.'
+    - '2008: The National Transportation Safety Board (NTSB) published its investigation report.'
+    impacts:
+    - Thirteen people died.
+    - 'The reports give different injury totals: 145 in the NTSB report and 121 in the U.S. Fire Administration report.'
+    - A major river crossing was lost, and heavy steel and concrete debris had to be managed.
+    contributing_factors:
+    - 'Probable cause: a design error left certain connecting plates in the bridge too weak, and added weight over the years and on
+      that day exceeded what they could carry.'
+    - The NTSB found that design review had not caught the error.
+    - Response strengths included earlier joint training, relationships and incident management training across city departments, including
+      public works.
+    - Response challenges included separate police and fire command posts at first, a crowded emergency operations center, outdated
+      contact lists and radio limits for public works.
+    recommended_actions:
+    - The NTSB recommended stronger quality checks for bridge design.
+    - The NTSB recommended better inspection methods and inspector training.
+    - The U.S. Fire Administration report advised including every discipline in the operations center and settling in advance which
+      agency leads family assistance.
+    verified_follow_up:
+    - No follow-up was verified for this record.
+    unknowns:
+    - Injury totals differ between the two reports and are not reconciled here.
+    - Action on individual recommendations was not traced.
+    source_locator: NTSB/HAR-08/03, findings pp. 149-151, probable cause p. 152, recommendations from p. 153; USFA-TR-166, pp. 35-36
+      and 43-47
+    teaching_use: 'Use the case to show public works as a full response partner: barriers, detours, logistics, debris and expert knowledge
+      of structures.'
+  sources:
+  - case-i35w-usfa-tr-166
+  - case-i35w-ntsb-har-08-03
+  - applied-insight-editorial
+  related:
+  - MITIGATED_BY control:incident-roles-and-contacts
+  - MITIGATED_BY control:exercise-program
+  - RELATED_TO course:public-works-role
+  - RELATED_TO service:access-restoration
+  - RELATED_TO service:debris-management
+  - RELATED_TO concept:infrastructure-disruption
+  last_verified: 2026-12-23
+- slug: atlanta-ransomware-audit-2018
+  name: 'City of Atlanta, 2018: audits around a ransomware event'
+  category: Cybersecurity governance
+  kind: historical
+  date: 2018-03
+  case_category: Cybersecurity governance
+  investigation_status: 'Partial: city audits from before and after the event are public; no public audit of the event itself was found'
+  official_url: https://www.atlaudit.org/uploads/3/9/5/8/39584481/2017_iso-iec_27001_isms_precertification_audit_-_january_2018.pdf
+  disciplines:
+  - emergency-management
+  summary: Ransomware, which is malicious software that locks data and demands payment, affected City of Atlanta computers in March
+    2018. City audit records show the value of independent review, but no public audit of the event itself was found.
+  lessons:
+  - lesson: An independent audit gave leaders a list of governance improvements to manage.
+    kind: finding
+    evidence_status: verified
+  - lesson: The city reported strengthening security practices and following a national framework after the event.
+    kind: follow_up
+    evidence_status: verified
+  - lesson: Track audit actions to completion, and record which questions public evidence cannot answer.
+    kind: teaching_point
+    evidence_status: editorial
+  - lesson: Services that share city technology should know how they would keep working during an outage.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'January 2018: The City Auditor''s Office issued an audit of the city''s information security management system.'
+    - 'March 2018: A ransomware attack affected city computers.'
+    - 'December 2018: Federal prosecutors announced charges, according to search results.'
+    - 'Later years: City audit plans and public memos show further cybersecurity reviews.'
+    impacts:
+    - Search results for the federal announcement describe about 3,789 affected city computers. The page itself could not be read.
+    - Effects on particular emergency services were not verified, so none are described here.
+    contributing_factors:
+    - No public official report reviewed for this record explains how the event happened.
+    - The January 2018 audit found progress since 2015 along with gaps in policies, risk processes and measures. It came before the
+      event and does not say that any gap caused it.
+    recommended_actions:
+    - The January 2018 audit recommended completing policies and making risk and supplier review processes more formal. City management
+      agreed.
+    verified_follow_up:
+    - The city's fiscal year 2020 audit plan says the city strengthened its security practices after March 2018 and chose to follow
+      the NIST Cybersecurity Framework.
+    - Recovery details and later audit results were not verified. Some audit details are withheld from publication by law.
+    unknowns:
+    - Cause, service-by-service effects, recovery time and total cost were not confirmed in an official report.
+    - The absence of a public report does not mean that no internal review took place.
+    source_locator: ISO/IEC 27001 ISMS Precertification Audit, January 2018; Annual Audit Plan, Fiscal Year 2020 (cybersecurity entry)
+    teaching_use: Use the case to practice reading evidence carefully. An audit finding before an event is not proof of what caused
+      it.
+  sources:
+  - case-atlanta-isms-audit-2018
+  - case-atlanta-audit-plan-fy20
+  - case-atlanta-doj-2018
+  - applied-insight-editorial
+  related:
+  - MITIGATED_BY control:improvement-tracking
+  - MITIGATED_BY control:policy-lifecycle
+  - MITIGATED_BY control:restore-testing
+  - RELATED_TO course:cyber-governance
+  - RELATED_TO regulation:nist-csf-2
+  last_verified: 2026-12-23
+- slug: camp-fire-2018-review
+  name: 'Camp Fire, 2018: state after action review'
+  category: Wildfire response and recovery
+  kind: historical
+  date: '2018-11-08'
+  case_category: Wildfire response and recovery
+  investigation_status: 'Complete: California Governor''s Office of Emergency Services report, final copy dated November 17, 2025'
+  official_url: https://www.caloes.ca.gov/wp-content/uploads/Preparedness/Documents/FINAL-AAR-2018-Camp-Fire-508-Clean-Copy-11.17.25.pdf
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-management
+  - public-works
+  summary: California's emergency management agency reviewed the state response to the Camp Fire in Butte County. The report covers
+    warnings, mutual aid, shelter, debris removal and tracking of resources.
+  lessons:
+  - lesson: Opt-in alert systems reach only the people who have signed up.
+    kind: finding
+    evidence_status: verified
+  - lesson: Clear, specific requests and asset records reduce confusion in a large mutual aid effort.
+    kind: finding
+    evidence_status: verified
+  - lesson: The state reported new training and an updated tracking system.
+    kind: follow_up
+    evidence_status: verified
+  - lesson: Use several accessible ways to share a message, and test it with residents.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'November 8, 2018: The fire was reported in the early morning, and evacuation notices for nearby communities, including Paradise,
+      began that morning.'
+    - 'November 9 and 12, 2018: Federal emergency and major disaster declarations followed.'
+    - 'November 25, 2018: The fire was contained.'
+    - 'November 2025: Date on the final copy of the state report.'
+    impacts:
+    - The report counts 85 deaths, more than 18,000 structures destroyed and 153,336 acres burned.
+    - About 52,000 people were evacuated.
+    - The debris program cleared about 11,000 of 14,000 parcels and removed more than 3.66 million tons.
+    contributing_factors:
+    - Fewer than 40 percent of residents had signed up for the county notification system, and some evacuation messages were confusing.
+    - Strengths included a broad unified command and mutual aid from many local governments and 14 other states.
+    - Information sharing between field, operations center, local and state levels was uneven.
+    - Unclear resource requests and limited asset tracking created extra work.
+    recommended_actions:
+    - Improve information sharing between the field, operations centers and state agencies.
+    - Make resource requests specific, and track assets from request to return.
+    - Improve shelter planning, donation management, training and the clarity of evacuation messages.
+    verified_follow_up:
+    - The report says state agencies formed a working group on mass care and health functions.
+    - The report says the state updated its resource tracking system and added procurement training.
+    - The report says a state mass fatality resource guide was issued in April 2024.
+    - These actions are stated by the state in its own report and were not checked independently.
+    unknowns:
+    - The report centers on state agencies. Local, utility and resident perspectives need other sources.
+    source_locator: 'Cal OES, After Action Report: 2018 Camp Fire, summary pp. 4-8, events pp. 9-12, successes pp. 19-20, improvements
+      from p. 33'
+    teaching_use: Trace one resource request from a local need to the final reimbursement record. Then rewrite one public message in
+      plain language.
+  sources:
+  - case-camp-fire-caloes-aar
+  - applied-insight-editorial
+  related:
+  - MITIGATED_BY control:accessible-communications-assurance
+  - MITIGATED_BY control:stakeholder-communication
+  - MITIGATED_BY control:asset-inventory
+  - RELATED_TO course:mutual-aid-accounting
+  - RELATED_TO service:debris-management
+  - RELATED_TO capability:accessible-public-information
+  last_verified: 2026-12-23
+- slug: orlando-2016-review
+  name: 'Orlando, 2016: independent critical incident review'
+  category: 'Mass violence: organizational lessons'
+  kind: historical
+  date: '2016-06-12'
+  case_category: 'Mass violence: organizational lessons'
+  investigation_status: 'Complete: COPS Office and Police Foundation review published December 2017'
+  official_url: https://www.policinginstitute.org/wp-content/uploads/2017/12/Orlando-Pulse.pdf
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  summary: A review supported by the U.S. Department of Justice studied the public safety response to the 2016 attack at an Orlando
+    nightclub. This record covers coordination, community relationships and workforce wellbeing only.
+  lessons:
+  - lesson: Community and interagency relationships built earlier supported the response.
+    kind: finding
+    evidence_status: verified
+  - lesson: Unified command was incomplete without fire and emergency medical leaders.
+    kind: finding
+    evidence_status: verified
+  - lesson: Provide continuing wellbeing support for personnel in every role.
+    kind: recommendation
+    evidence_status: verified
+  - lesson: Notification methods need a backup and regular testing.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'June 12, 2016: Agencies responded to an attack at a nightclub in Orlando, Florida.'
+    - 'Following days: Agencies supported families, survivors, the community and their own personnel.'
+    - 'December 2017: The independent review was published.'
+    impacts:
+    - The review reports 49 people killed and 53 injured by gunfire.
+    - Twenty-seven agencies coordinated during the response.
+    contributing_factors:
+    - Strengths included existing relationships with community groups and among agencies, and consistent public messages.
+    - Law enforcement agencies formed a unified command early, but fire and emergency medical leaders were not part of it.
+    - An outdated paging system delayed notice to a fire service leader.
+    - Many personnel arrived without being assigned.
+    recommended_actions:
+    - Include fire and emergency medical services in unified command and joint training.
+    - Keep more than one way to notify leaders.
+    - Plan ahead for family reunification and assistance.
+    - Offer lasting mental health support to all personnel.
+    verified_follow_up:
+    - No follow-up was verified for this record.
+    unknowns:
+    - A separate fire department review was seen in search results but was not read.
+    - Progress on the review's recommendations was not checked.
+    source_locator: COPS-W0857, executive summary pp. x-xii; observations 2.4, 3.4, 3.5, 4.5, 6.3-6.5, 7.1 and 7.2
+    teaching_use: Use at the organizational level only. Discuss how relationships with community groups, built over years, support trust
+      after a tragedy.
+  sources:
+  - case-orlando-cops-review
+  - applied-insight-editorial
+  related:
+  - MITIGATED_BY control:incident-roles-and-contacts
+  - MITIGATED_BY control:exercise-program
+  - RELATED_TO capability:responder-wellbeing
+  - RELATED_TO service:victim-support-services
+  - RELATED_TO course:responder-wellbeing-basics
+  last_verified: 2026-12-23
+- slug: records-service-interruption
+  name: Records service interruption in Alder County (fictional)
+  category: Continuity of records
+  kind: fictional
+  date: '2026'
+  case_category: Continuity of records
+  investigation_status: Fictional teaching scenario; no real agency, person or event
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  summary: In this invented scenario, a shared county records service becomes unavailable for two days after a routine update. Staff
+    use paper forms and then reconcile the records.
+  lessons:
+  - lesson: A fallback form should be designed with later data entry in mind.
+    kind: teaching_point
+    evidence_status: editorial
+  - lesson: Service being available again is different from records being complete.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'Day 1, morning: Staff cannot open the shared records service after planned maintenance.'
+    - 'Day 1, midday: The county declares an interruption and moves to approved paper forms. 911 service is not affected.'
+    - 'Day 2: The supplier restores the service, and the county checks it before use.'
+    - 'Following week: Staff enter and reconcile paper records.'
+    impacts:
+    - Report copies and public records responses are delayed.
+    - Staff spend extra hours entering paper forms.
+    - A small volunteer fire department misses its usual monthly report date.
+    contributing_factors:
+    - The update was approved without a written plan for returning to the earlier version.
+    - The paper form lacked a field needed for matching records later.
+    recommended_actions:
+    - Require a return plan for each change to a shared service.
+    - Revise the paper form so that each entry has a unique number.
+    - Practice the paper process twice a year with every partner agency.
+    verified_follow_up:
+    - In the scenario, the records manager reports at 30 days that the form is revised and the first practice session is complete.
+    unknowns:
+    - The scenario leaves open whether the supplier agreement allows a service credit.
+    source_locator: 'Not applicable: fictional scenario written for this site'
+    teaching_use: Have learners list what must be true before staff return to the electronic service, and who may decide.
+    responsibilities:
+    - The records manager owns the business decision to use paper and to return to the service.
+    - The county technology lead coordinates with the supplier.
+    - Each partner agency names one person to collect its paper forms.
+    communications:
+    - Partner agencies receive one update at a set time each day.
+    - The public page explains that report copies are delayed and gives a phone and in-person option.
+    preservation:
+    - Keep the supplier notices, change request, decision log and all original paper forms under the retention schedule.
+    restoration_verification:
+    - Compare record counts for a sample of days before and after the interruption.
+    - Match every numbered paper form to one electronic record.
+    - Have the records manager sign off before normal use resumes.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - MITIGATED_BY control:change-management
+  - MITIGATED_BY control:manual-fallback-procedures
+  - MITIGATED_BY control:records-reconciliation
+  - MITIGATED_BY control:post-recovery-verification
+  - RELATED_TO technology:records-management-systems
+  - RELATED_TO course:continuity-basics
+  last_verified: 2026-12-23
+- slug: inaccessible-information-page
+  name: Inaccessible storm information page in Port Linden (fictional)
+  category: Accessible public information
+  kind: fictional
+  date: '2026'
+  case_category: Accessible public information
+  investigation_status: Fictional teaching scenario; no real agency, person or event
+  disciplines:
+  - emergency-management
+  - public-works
+  summary: In this invented scenario, a city posts storm information as an image with no text. Residents who use screen readers cannot
+    read it, and the city corrects both the page and its process.
+  lessons:
+  - lesson: Accessibility belongs in the template, so that it does not depend on one person.
+    kind: teaching_point
+    evidence_status: editorial
+  - lesson: Thank the person who reports a barrier, and tell them what changed.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'Hour 0: The city posts a picture of a flyer listing warming centers and road closures.'
+    - 'Hour 2: A resident who is blind calls to say their screen reader finds no text.'
+    - 'Hour 3: Staff publish a text version in plain language, with a phone number.'
+    - 'Two weeks later: The city adopts a short publishing checklist.'
+    impacts:
+    - Some residents receive the information late.
+    - Call volume rises at the city information line.
+    - Residents who read other languages cannot use automatic translation on an image.
+    contributing_factors:
+    - The usual web editor was away, and no backup editor was trained.
+    - The template allowed an image to be posted without a text version.
+    recommended_actions:
+    - Use a text-first template for public notices.
+    - Train at least two backup editors.
+    - Ask disability community partners to review templates before storm season.
+    verified_follow_up:
+    - In the scenario, partners test the new template, and the city fixes two problems they report.
+    unknowns:
+    - The scenario does not say how many residents were affected.
+    source_locator: 'Not applicable: fictional scenario written for this site'
+    teaching_use: Give learners a flyer image and ask them to write the text version, including contact options and the time of the
+      next update.
+    responsibilities:
+    - The public information officer approves content.
+    - The web editor checks accessibility before posting.
+    - Public works supplies the road closure list and confirms changes.
+    communications:
+    - The corrected notice goes out as web text, by phone line and through community partners.
+    - The city tells the resident who called that the page has been corrected.
+    preservation:
+    - Keep the original image, the corrected page, posting times and the complaint record as public records.
+    restoration_verification:
+    - Test the page with a keyboard and a screen reader.
+    - Check that the page, phone recording and partner messages give the same details.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - MITIGATED_BY control:accessible-communications-assurance
+  - MITIGATED_BY control:website-content-integrity
+  - RELATED_TO regulation:ada-title-ii-web-rule
+  - RELATED_TO capability:accessible-public-information
+  - RELATED_TO course:accessible-information
+  last_verified: 2026-12-23
+- slug: duplicate-mutual-aid-requests
+  name: Duplicate mutual aid requests in the Three Rivers region (fictional)
+  category: Mutual aid and resource tracking
+  kind: fictional
+  date: '2026'
+  case_category: Mutual aid and resource tracking
+  investigation_status: Fictional teaching scenario; no real agency, person or event
+  disciplines:
+  - emergency-management
+  - fire-rescue
+  - public-works
+  summary: In this invented scenario, two offices request the same generators during a flood. Several neighbors send equipment, and
+    the costs are difficult to sort out later.
+  lessons:
+  - lesson: A single identifier connects operations, finance and return of equipment.
+    kind: teaching_point
+    evidence_status: editorial
+  - lesson: A duplicate request is usually a process problem, so review it without blame.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'Day 1: A town public works office and the county emergency operations center each request two generators.'
+    - 'Day 2: Four generators arrive, along with one from a neighbor who saw the request on a shared list.'
+    - 'Day 3: Staff notice the duplication and reassign the extra units.'
+    - 'Week 3: Finance staff cannot match two invoices to a request number.'
+    impacts:
+    - One neighboring town is without its backup generator longer than necessary.
+    - Reimbursement paperwork is delayed.
+    contributing_factors:
+    - Requests were accepted by phone, email and form, with no single number.
+    - No one was assigned to compare new requests with open ones.
+    recommended_actions:
+    - Use one request form and one numbering system.
+    - Assign a person to check for duplicates before a request is sent out.
+    - Record when each resource is requested, received, reassigned and returned.
+    verified_follow_up:
+    - In the scenario, partners test the new form in a tabletop exercise (a discussion-based practice) and correct one unclear field.
+    unknowns:
+    - The scenario leaves open who pays for the extra generator.
+    source_locator: 'Not applicable: fictional scenario written for this site'
+    teaching_use: Give learners five requests with small differences and ask them which describe the same need.
+    responsibilities:
+    - The operations center logistics lead owns the request list.
+    - Each town names one person who may submit requests.
+    - Finance staff review the list each day.
+    communications:
+    - Neighbors receive a clear message when a need has been met.
+    - The lending town receives a return date and a contact.
+    preservation:
+    - Keep request forms, delivery receipts, equipment condition photographs and reassignment notes.
+    restoration_verification:
+    - Match each item to one request, one receipt and one return record.
+    - Confirm with each lender that equipment came back in the agreed condition.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - MITIGATED_BY control:records-reconciliation
+  - MITIGATED_BY control:roles-and-authorities
+  - RELATED_TO capability:mutual-aid
+  - RELATED_TO service:mutual-aid-coordination
+  - RELATED_TO course:mutual-aid-accounting
+  - RELATED_TO concept:resource-request-form
+  last_verified: 2026-12-23
+- slug: lost-training-archive
+  name: Lost training archive at Juniper Valley Volunteer Fire Company (fictional)
+  category: Records retention and backup
+  kind: fictional
+  date: '2026'
+  case_category: Records retention and backup
+  investigation_status: Fictional teaching scenario; no real agency, person or event
+  disciplines:
+  - fire-rescue
+  - emergency-medical-services
+  summary: In this invented scenario, a volunteer fire company loses years of training records when one old computer fails. Members
+    rebuild the archive and change how records are kept.
+  lessons:
+  - lesson: A backup that has never been restored is only a hope.
+    kind: teaching_point
+    evidence_status: editorial
+  - lesson: Mark a gap as a gap. Do not recreate a record from memory as if it were original.
+    kind: teaching_point
+    evidence_status: editorial
+  details:
+    chronology:
+    - 'Week 1: The training computer fails, and the officer finds that the only backup drive cannot be read.'
+    - 'Week 2: Members collect paper certificates and ask outside course providers for copies.'
+    - 'Week 6: Most records are rebuilt, and gaps are listed openly.'
+    - 'Month 3: The company board adopts a simple records policy.'
+    impacts:
+    - Members cannot quickly show which courses they completed.
+    - The company delays a grant application that asks for training totals.
+    contributing_factors:
+    - One person kept the only copy.
+    - The backup had never been tested.
+    - No retention schedule listed how long to keep training records.
+    recommended_actions:
+    - Keep records in a shared location approved by the board, with a protected second copy.
+    - Test a restore twice a year.
+    - Name a primary and a backup records keeper.
+    verified_follow_up:
+    - In the scenario, the first restore test succeeds, and the board notes the date in its minutes.
+    unknowns:
+    - A few older class dates cannot be confirmed and are marked as unverified.
+    source_locator: 'Not applicable: fictional scenario written for this site'
+    teaching_use: Ask learners to write a one-page records policy that a small volunteer board could follow.
+    responsibilities:
+    - The training officer leads the rebuild.
+    - The board approves the policy and the storage location.
+    - Each member confirms their own record.
+    communications:
+    - Members are told what was lost, what is being rebuilt and how to correct an entry.
+    - Course providers receive a short written request, with no more personal information than necessary.
+    preservation:
+    - Keep the failed drive, the list of missing records and the source of each rebuilt entry.
+    restoration_verification:
+    - Compare rebuilt records with certificates or provider lists.
+    - Have a second person check a sample.
+    - Label entries that rest only on a member's statement.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - MITIGATED_BY control:backup-protection
+  - MITIGATED_BY control:restore-testing
+  - MITIGATED_BY control:retention-and-disposal
+  - RELATED_TO technology:records-retention-systems
+  - RELATED_TO capability:training-and-credentialing
+  - RELATED_TO guidance:volunteer-program-administration
+  last_verified: 2026-12-23

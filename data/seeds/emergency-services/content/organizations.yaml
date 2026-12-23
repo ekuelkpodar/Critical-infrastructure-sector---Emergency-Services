@@ -1,0 +1,828 @@
+# Organizations. Neutral descriptions; listing here is not an endorsement.
+table: organizations
+sources:
+- slug: org-cisa-site
+  name: 'Cybersecurity and Infrastructure Security Agency (CISA): official website'
+  publisher: Cybersecurity and Infrastructure Security Agency
+  url: https://www.cisa.gov/about
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Official site opened and checked directly.
+- slug: org-fema-site
+  name: 'Federal Emergency Management Agency (FEMA): official website'
+  publisher: Federal Emergency Management Agency
+  url: https://www.fema.gov/about
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: The official site blocks automated access; details were confirmed through search results.
+- slug: org-usfa-site
+  name: 'U.S. Fire Administration (USFA): official website'
+  publisher: U.S. Fire Administration
+  url: https://www.usfa.fema.gov/about/
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Official site opened and checked directly.
+- slug: org-nhtsa-oems-site
+  name: 'NHTSA Office of Emergency Medical Services: official website'
+  publisher: NHTSA Office of Emergency Medical Services
+  url: https://www.ems.gov/
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: The official site blocks automated access; details were confirmed through search results.
+- slug: org-nemsis-tac-site
+  name: 'NEMSIS Technical Assistance Center: official website'
+  publisher: NEMSIS Technical Assistance Center
+  url: https://nemsis.org/
+  license: Public document; summarized, not reproduced. Check the publisher for reuse terms.
+  access_method: web page
+  notes: Official site opened and checked directly.
+- slug: org-fbi-cjis-site
+  name: 'FBI Criminal Justice Information Services Division (CJIS): official website'
+  publisher: FBI Criminal Justice Information Services Division
+  url: https://le.fbi.gov/cjis-division
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Official site opened and checked directly.
+- slug: org-bjs-site
+  name: 'Bureau of Justice Statistics (BJS): official website'
+  publisher: Bureau of Justice Statistics
+  url: https://bjs.ojp.gov/about
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Official site opened and checked directly.
+- slug: org-fcc-site
+  name: 'Federal Communications Commission (FCC): official website'
+  publisher: Federal Communications Commission
+  url: https://www.fcc.gov/about/overview
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: The official site blocks automated access; details were confirmed through search results.
+- slug: org-firstnet-authority-site
+  name: 'First Responder Network Authority (FirstNet Authority): official website'
+  publisher: First Responder Network Authority
+  url: https://www.firstnet.gov/
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Official site opened and checked directly.
+- slug: org-nist-site
+  name: 'National Institute of Standards and Technology (NIST): official website'
+  publisher: National Institute of Standards and Technology
+  url: https://www.nist.gov/about-nist
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Official site opened and checked directly.
+- slug: org-dol-osha-site
+  name: 'Occupational Safety and Health Administration (OSHA): official website'
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/aboutosha
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: The official site blocks automated access; details were confirmed through search results.
+- slug: org-census-bureau-site
+  name: 'U.S. Census Bureau: official website'
+  publisher: U.S. Census Bureau
+  url: https://www.census.gov/about/who.html
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Official site opened and checked directly.
+- slug: org-bls-site
+  name: 'U.S. Bureau of Labor Statistics (BLS): official website'
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/bls/infohome.htm
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: The official site blocks automated access; details were confirmed through search results.
+- slug: org-nena-site
+  name: 'NENA: The 9-1-1 Association: official website'
+  publisher: 'NENA: The 9-1-1 Association'
+  url: https://www.nena.org/
+  license: Copyrighted web page; facts summarized.
+  access_method: web page
+  notes: The official site blocks automated access; details were confirmed through search results.
+- slug: org-apco-site
+  name: 'APCO International: official website'
+  publisher: APCO International
+  url: https://www.apcointl.org/community/about/
+  license: Copyrighted web page; facts summarized.
+  access_method: web page
+  notes: Official site opened and checked directly.
+- slug: org-nemsma-site
+  name: 'National EMS Management Association (NEMSMA): official website'
+  publisher: National EMS Management Association
+  url: https://www.nemsma.org/
+  license: Copyrighted web page; facts summarized.
+  access_method: web page
+  notes: The official site blocks automated access; details were confirmed through search results.
+- slug: org-iafc-site
+  name: 'International Association of Fire Chiefs (IAFC): official website'
+  publisher: International Association of Fire Chiefs
+  url: https://www.iafc.org/about/
+  license: Copyrighted web page; facts summarized.
+  access_method: web page
+  notes: Official site opened and checked directly.
+- slug: org-nvfc-site
+  name: 'National Volunteer Fire Council (NVFC): official website'
+  publisher: National Volunteer Fire Council
+  url: https://www.nvfc.org/about/
+  license: Copyrighted web page; facts summarized.
+  access_method: web page
+  notes: Official site opened and checked directly.
+- slug: org-iaem-site
+  name: 'International Association of Emergency Managers (IAEM): official website'
+  publisher: International Association of Emergency Managers
+  url: https://www.iaem.org/
+  license: Copyrighted web page; facts summarized.
+  access_method: web page
+  notes: Official site opened and checked directly.
+- slug: org-apwa-site
+  name: 'American Public Works Association (APWA): official website'
+  publisher: American Public Works Association
+  url: https://www.apwa.org/
+  license: Copyrighted web page; facts summarized.
+  access_method: web page
+  notes: The official site blocks automated access; details were confirmed through search results.
+- slug: org-emac-nema-site
+  name: 'National Emergency Management Association (NEMA) and EMAC administration: official website'
+  publisher: National Emergency Management Association
+  url: https://www.emacweb.org/
+  license: Copyrighted web page; facts summarized.
+  access_method: web page
+  notes: Official site opened and checked directly. The association site, nemaweb.org, also responded.
+- slug: org-iacp-site
+  name: 'International Association of Chiefs of Police (IACP): official website'
+  publisher: International Association of Chiefs of Police
+  url: https://www.theiacp.org/about-iacp
+  license: Copyrighted web page; facts summarized.
+  access_method: web page
+  notes: Official site opened and checked directly.
+items:
+- slug: cisa
+  name: Cybersecurity and Infrastructure Security Agency (CISA)
+  category: Federal agencies
+  website: https://www.cisa.gov/about
+  hq_country: United States
+  org_type: Federal agency
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: The federal agency that leads national work on cyber and physical risk to critical infrastructure.
+  details:
+    role: Helps infrastructure owners and governments understand and reduce risk. It also supports emergency communications planning.
+    level_of_government: Federal, within the Department of Homeland Security
+    relationship_to_sector: Serves as the federal lead agency for coordination with the Emergency Services Sector.
+    what_it_publishes:
+    - Sector overviews
+    - Cybersecurity goals and advisories
+    - Emergency communications guidance
+    does_not_do: It does not command local responders, and most of its services and guidance are voluntary.
+  sources:
+  - org-cisa-site
+  - cisa-ess
+  - cisa-ess-srma
+  - applied-insight-editorial
+  related:
+  - DOCUMENTS regulation:cisa-cpg
+  - SUPPORTS capability:interoperability
+  - COORDINATES_WITH org:fema
+  - SUPPORTS course:sector-organization
+  last_verified: 2026-12-23
+- slug: fema
+  name: Federal Emergency Management Agency (FEMA)
+  category: Federal agencies
+  website: https://www.fema.gov/about
+  hq_country: United States
+  org_type: Federal agency
+  disciplines:
+  - emergency-management
+  - fire-rescue
+  - public-works
+  - law-enforcement
+  - emergency-medical-services
+  summary: The federal agency that coordinates federal help for disasters and supports preparedness, mitigation and recovery.
+  details:
+    role: Coordinates federal disaster assistance and manages preparedness grants, national doctrine and training.
+    level_of_government: Federal, within the Department of Homeland Security
+    relationship_to_sector: Works with states, tribal nations and territories, which in turn support local emergency management.
+    what_it_publishes:
+    - National incident management doctrine
+    - Assistance program policy
+    - Open disaster and grant data
+    - Training materials
+    does_not_do: It does not replace state or local response, and help under a disaster declaration is not automatic. Changes to its
+      structure were proposed in 2026, so check the official site for current details.
+  sources:
+  - org-fema-site
+  - fema-nims
+  - fema-openfema
+  - applied-insight-editorial
+  related:
+  - DOCUMENTS regulation:nims-doctrine
+  - DOCUMENTS regulation:public-assistance-policy-guide
+  - SUPPORTS capability:disaster-recovery
+  - SUPPORTS discipline:emergency-management
+  last_verified: 2026-12-23
+- slug: usfa
+  name: U.S. Fire Administration (USFA)
+  category: Federal agencies
+  website: https://www.usfa.fema.gov/about/
+  hq_country: United States
+  org_type: Federal agency
+  disciplines:
+  - fire-rescue
+  - emergency-medical-services
+  summary: The federal agency that supports fire and emergency medical services with public education, training, data and research.
+  details:
+    role: Leads national fire prevention education, data work and training, including the National Fire Academy.
+    level_of_government: Federal, within FEMA
+    relationship_to_sector: Supports career, combination and volunteer departments and their communities.
+    what_it_publishes:
+    - Fire statistics and reports
+    - Fire safety education materials
+    - Training courses
+    - Information on national fire reporting systems
+    does_not_do: It does not run local fire departments or enforce local fire codes.
+  sources:
+  - org-usfa-site
+  - usfa-statistics
+  - usfa-neris
+  - applied-insight-editorial
+  related:
+  - SUPPORTS discipline:fire-rescue
+  - SUPPORTS service:fire-prevention-education
+  - RELATED_TO guidance:nfirs-to-neris-transition
+  - RELATED_TO course:fire-reporting-transition
+  last_verified: 2026-12-23
+- slug: nhtsa-oems
+  name: NHTSA Office of Emergency Medical Services
+  category: Federal agencies
+  website: https://www.ems.gov/
+  hq_country: United States
+  org_type: Federal agency
+  disciplines:
+  - emergency-medical-services
+  - fire-rescue
+  summary: A federal office that supports emergency medical services (EMS) systems and works with national partners.
+  details:
+    role: Supports EMS system planning, data, education standards and workforce topics. It also houses the National 911 Program.
+    level_of_government: Federal, within the National Highway Traffic Safety Administration, U.S. Department of Transportation
+    relationship_to_sector: Connects national EMS work with state EMS offices, local agencies and 911 partners.
+    what_it_publishes:
+    - EMS system guidance
+    - National education documents
+    - Links to EMS data
+    does_not_do: It does not license clinicians or ambulance services; states do that.
+  sources:
+  - org-nhtsa-oems-site
+  - nhtsa-ems
+  - 911-gov
+  - applied-insight-editorial
+  related:
+  - SUPPORTS discipline:emergency-medical-services
+  - SUPPORTS capability:911-emergency-communications
+  - COORDINATES_WITH org:nemsis-tac
+  - RELATED_TO course:ems-measures
+  last_verified: 2026-12-23
+- slug: nemsis-tac
+  name: NEMSIS Technical Assistance Center
+  category: Federal agencies
+  website: https://nemsis.org/
+  hq_country: United States
+  org_type: Federally supported technical center
+  disciplines:
+  - emergency-medical-services
+  - fire-rescue
+  summary: The center that maintains the national standard for emergency medical services records and helps states use it.
+  details:
+    role: Maintains the National Emergency Medical Services Information System (NEMSIS) data standard and supports states and software
+      developers.
+    level_of_government: Federally supported; operated with a university partner
+    relationship_to_sector: Receives data through states and supports national reporting on EMS activity.
+    what_it_publishes:
+    - Data standard and dictionaries
+    - Public research datasets
+    - Annual reports
+    does_not_do: It does not provide patient care, hold a complete record of every EMS call or release records that identify patients.
+  sources:
+  - org-nemsis-tac-site
+  - nemsis
+  - applied-insight-editorial
+  related:
+  - SUPPORTS technology:electronic-patient-care-reporting
+  - SUPPORTS control:data-quality-monitoring
+  - COORDINATES_WITH org:nhtsa-oems
+  - RELATED_TO course:ems-measures
+  last_verified: 2026-12-23
+- slug: fbi-cjis
+  name: FBI Criminal Justice Information Services Division (CJIS)
+  category: Federal agencies
+  website: https://le.fbi.gov/cjis-division
+  hq_country: United States
+  org_type: Federal agency
+  disciplines:
+  - law-enforcement
+  summary: The FBI division that runs national criminal justice information services and collects national crime data.
+  details:
+    role: Provides information services to authorized agencies and manages the Uniform Crime Reporting Program.
+    level_of_government: Federal, within the Department of Justice
+    relationship_to_sector: Works with state agencies, which help manage local access and data submission.
+    what_it_publishes:
+    - CJIS Security Policy
+    - National crime data
+    - Reporting manuals
+    does_not_do: It does not supervise local police, and its data do not include every crime.
+  sources:
+  - org-fbi-cjis-site
+  - fbi-ucr
+  - applied-insight-editorial
+  related:
+  - DOCUMENTS regulation:cjis-security-policy
+  - SUPPORTS service:police-records-services
+  - SUPPORTS discipline:law-enforcement
+  - RELATED_TO course:law-enforcement-records
+  last_verified: 2026-12-23
+- slug: bjs
+  name: Bureau of Justice Statistics (BJS)
+  category: Federal agencies
+  website: https://bjs.ojp.gov/about
+  hq_country: United States
+  org_type: Federal statistical agency
+  disciplines:
+  - law-enforcement
+  summary: The main statistical agency of the U.S. Department of Justice.
+  details:
+    role: Collects, analyzes and publishes statistics on crime, victims and justice agencies at every level of government.
+    level_of_government: Federal, within the Department of Justice
+    relationship_to_sector: Conducts censuses and surveys that describe law enforcement agencies and their workforces.
+    what_it_publishes:
+    - Statistical reports
+    - Survey and census datasets
+    - Methodology notes
+    does_not_do: It does not investigate crimes, rate individual agencies or set policing policy.
+  sources:
+  - org-bjs-site
+  - bjs-csllea
+  - applied-insight-editorial
+  related:
+  - SUPPORTS discipline:law-enforcement
+  - RELATED_TO course:law-enforcement-records
+  - RELATED_TO course:geographic-coverage
+  - RELATED_TO control:data-quality-monitoring
+  last_verified: 2026-12-23
+- slug: fcc
+  name: Federal Communications Commission (FCC)
+  category: Federal agencies
+  website: https://www.fcc.gov/about/overview
+  hq_country: United States
+  org_type: Independent federal regulator
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  summary: The federal regulator of communications by radio, television, wire, satellite and cable.
+  details:
+    role: Makes and enforces rules for communications providers, including 911, public alerts and public safety use of radio spectrum.
+    level_of_government: Federal, independent agency
+    relationship_to_sector: Its rules shape how calls, locations and alerts reach public safety agencies.
+    what_it_publishes:
+    - Rules and orders
+    - Public outage investigation reports
+    - Reports on state 911 fees
+    does_not_do: It does not run 911 centers, which are state, regional, tribal or local services.
+  sources:
+  - org-fcc-site
+  - fcc-ng911-order
+  - applied-insight-editorial
+  related:
+  - DOCUMENTS regulation:ng911-fcc-order
+  - DOCUMENTS regulation:kari-and-ray-baum
+  - SUPPORTS capability:911-emergency-communications
+  - RELATED_TO concept:state-911-fees
+  last_verified: 2026-12-23
+- slug: firstnet-authority
+  name: First Responder Network Authority (FirstNet Authority)
+  category: Federal agencies
+  website: https://www.firstnet.gov/
+  hq_country: United States
+  org_type: Independent federal authority
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: The federal authority that oversees a nationwide broadband network dedicated to public safety.
+  details:
+    role: Oversees the network, which a private partner builds and operates under contract, and consults with public safety agencies.
+    level_of_government: Federal, an independent authority within the Department of Commerce
+    relationship_to_sector: Offers a broadband service that public safety agencies may choose to use.
+    what_it_publishes:
+    - Network planning documents
+    - Annual reports
+    - Public safety engagement resources
+    does_not_do: It does not require agencies to subscribe, and the network does not replace every local radio system.
+  sources:
+  - org-firstnet-authority-site
+  - applied-insight-editorial
+  related:
+  - SUPPORTS capability:interoperability
+  - SUPPORTS technology:radio-interoperability
+  - COORDINATES_WITH org:cisa
+  - RELATED_TO control:supplier-assurance
+  last_verified: 2026-12-23
+- slug: nist
+  name: National Institute of Standards and Technology (NIST)
+  category: Federal agencies
+  website: https://www.nist.gov/about-nist
+  hq_country: United States
+  org_type: Federal science agency
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: A federal science agency that advances measurement, standards and technology.
+  details:
+    role: Carries out research and publishes voluntary frameworks, including work on cybersecurity, fire, disasters and public safety
+      communications.
+    level_of_government: Federal, within the Department of Commerce
+    relationship_to_sector: Its publications help agencies talk about risk, and its disaster investigations inform codes and practice.
+    what_it_publishes:
+    - Cybersecurity Framework
+    - Security and privacy publications
+    - Disaster and failure study reports
+    does_not_do: It is not a regulator of local emergency services, and most of its guidance is voluntary for them.
+  sources:
+  - org-nist-site
+  - nist-csf
+  - applied-insight-editorial
+  related:
+  - DOCUMENTS regulation:nist-csf-2
+  - DOCUMENTS regulation:nist-sp-800-53
+  - SUPPORTS control:risk-assessment-cycle
+  - RELATED_TO case:joplin-tornado-2011
+  last_verified: 2026-12-23
+- slug: dol-osha
+  name: Occupational Safety and Health Administration (OSHA)
+  category: Federal agencies
+  website: https://www.osha.gov/aboutosha
+  hq_country: United States
+  org_type: Federal regulator
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: The federal agency that sets and enforces many workplace safety and health rules.
+  details:
+    role: Issues standards, enforces them for covered employers and approves State Plans that run their own programs.
+    level_of_government: Federal, within the Department of Labor
+    relationship_to_sector: Its reach over public responders depends on whether a state operates an approved State Plan.
+    what_it_publishes:
+    - Workplace standards
+    - Safety guidance
+    - Training materials
+    does_not_do: It does not directly cover state and local government workers outside State Plan jurisdictions.
+  sources:
+  - org-dol-osha-site
+  - osha-emergency
+  - applied-insight-editorial
+  related:
+  - DOCUMENTS regulation:osha-state-plan-coverage
+  - DOCUMENTS regulation:osha-ppe-standard
+  - SUPPORTS capability:responder-wellbeing
+  - RELATED_TO guidance:injury-prevention-programs
+  last_verified: 2026-12-23
+- slug: census-bureau
+  name: U.S. Census Bureau
+  category: Federal agencies
+  website: https://www.census.gov/about/who.html
+  hq_country: United States
+  org_type: Federal statistical agency
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: The federal agency that produces statistics about people, places, governments and the economy.
+  details:
+    role: Conducts the population census and many surveys, including surveys of government employment and finance.
+    level_of_government: Federal, within the Department of Commerce
+    relationship_to_sector: Its data help describe communities, public payrolls and spending on police, fire and other functions.
+    what_it_publishes:
+    - Population estimates
+    - Government employment and finance data
+    - Geographic reference files
+    does_not_do: It does not measure service quality or publish information that identifies respondents.
+  sources:
+  - org-census-bureau-site
+  - census-apes
+  - census-govfin
+  - census-popest
+  - applied-insight-editorial
+  related:
+  - SUPPORTS course:geographic-coverage
+  - SUPPORTS course:workforce-and-funding
+  - SUPPORTS technology:geographic-information-systems
+  - RELATED_TO concept:local-government
+  last_verified: 2026-12-23
+- slug: bls
+  name: U.S. Bureau of Labor Statistics (BLS)
+  category: Federal agencies
+  website: https://www.bls.gov/bls/infohome.htm
+  hq_country: United States
+  org_type: Federal statistical agency
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: The federal agency that publishes statistics on jobs, pay, prices and workplace injuries.
+  details:
+    role: Measures employment, wages, occupations and workplace injuries across the economy.
+    level_of_government: Federal, within the Department of Labor
+    relationship_to_sector: Its data describe paid emergency service jobs by industry, occupation and place.
+    what_it_publishes:
+    - Employment and wage data
+    - Occupational descriptions
+    - Injury and illness statistics
+    does_not_do: Its employment data generally do not count unpaid volunteers, so they do not show the whole fire and EMS workforce.
+  sources:
+  - org-bls-site
+  - bls-qcew
+  - applied-insight-editorial
+  related:
+  - SUPPORTS course:workforce-and-funding
+  - RELATED_TO capability:responder-wellbeing
+  - RELATED_TO course:volunteer-service
+  - RELATED_TO guidance:injury-prevention-programs
+  last_verified: 2026-12-23
+- slug: nena
+  name: 'NENA: The 9-1-1 Association'
+  category: Associations
+  website: https://www.nena.org/
+  hq_country: United States
+  org_type: Professional association
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  summary: A membership association for people who work in and support 911 services.
+  details:
+    role: Develops consensus standards, training and certification, and speaks for the 911 community.
+    level_of_government: None; a nongovernmental membership association
+    relationship_to_sector: Its documents help 911 centers and suppliers plan consistent services, including internet-based 911.
+    what_it_publishes:
+    - Standards and information documents
+    - Training and certification resources
+    - Public education materials
+    does_not_do: It does not run 911 centers, and its standards are voluntary unless adopted.
+  sources:
+  - org-nena-site
+  - applied-insight-editorial
+  related:
+  - SUPPORTS capability:911-emergency-communications
+  - SUPPORTS technology:next-generation-911
+  - COORDINATES_WITH org:apco
+  - RELATED_TO course:911-terminology
+  last_verified: 2026-12-23
+- slug: apco
+  name: APCO International
+  category: Associations
+  website: https://www.apcointl.org/community/about/
+  hq_country: United States
+  org_type: Professional association
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  summary: The Association of Public-Safety Communications Officials, a membership association for public safety communications professionals.
+  details:
+    role: Offers professional development, standards work, technical assistance and advocacy.
+    level_of_government: None; a nongovernmental membership association
+    relationship_to_sector: Supports the people who answer calls, dispatch responders and manage communications systems.
+    what_it_publishes:
+    - Standards
+    - Training programs
+    - Professional publications
+    does_not_do: It does not regulate communications centers or assign local policy.
+  sources:
+  - org-apco-site
+  - applied-insight-editorial
+  related:
+  - SUPPORTS service:emergency-dispatch-coordination
+  - SUPPORTS capability:training-and-credentialing
+  - COORDINATES_WITH org:nena
+  - SUPPORTS capability:interoperability
+  last_verified: 2026-12-23
+- slug: nemsma
+  name: National EMS Management Association (NEMSMA)
+  category: Associations
+  website: https://www.nemsma.org/
+  hq_country: United States
+  org_type: Professional association
+  disciplines:
+  - emergency-medical-services
+  - fire-rescue
+  summary: A professional association for leaders and managers of emergency medical services.
+  details:
+    role: Supports EMS leadership through education, advocacy and shared management practice.
+    level_of_government: None; a nongovernmental membership association
+    relationship_to_sector: Brings together managers from different kinds of EMS agencies, including public, private, hospital and fire-based
+      services.
+    what_it_publishes:
+    - Leadership resources
+    - Position statements
+    - Professional development information
+    does_not_do: It does not license agencies or set medical protocols.
+  sources:
+  - org-nemsma-site
+  - applied-insight-editorial
+  related:
+  - SUPPORTS discipline:emergency-medical-services
+  - SUPPORTS capability:training-and-credentialing
+  - RELATED_TO service:ems-response-services
+  - RELATED_TO course:ems-measures
+  last_verified: 2026-12-23
+- slug: iafc
+  name: International Association of Fire Chiefs (IAFC)
+  category: Associations
+  website: https://www.iafc.org/about/
+  hq_country: United States
+  org_type: Professional association
+  disciplines:
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  summary: A membership association for fire and emergency service leaders.
+  details:
+    role: Provides leadership education, advocacy and networks for career and volunteer chiefs.
+    level_of_government: None; a nongovernmental membership association
+    relationship_to_sector: Offers a national voice and shared learning for fire service leaders.
+    what_it_publishes:
+    - Leadership resources
+    - Position statements
+    - Program toolkits
+    does_not_do: It does not command fire departments or make binding rules.
+  sources:
+  - org-iafc-site
+  - applied-insight-editorial
+  related:
+  - SUPPORTS discipline:fire-rescue
+  - SUPPORTS capability:mutual-aid
+  - COORDINATES_WITH org:nvfc
+  - SUPPORTS capability:hazardous-materials-governance
+  last_verified: 2026-12-23
+- slug: nvfc
+  name: National Volunteer Fire Council (NVFC)
+  category: Associations
+  website: https://www.nvfc.org/about/
+  hq_country: United States
+  org_type: Nonprofit membership association
+  disciplines:
+  - fire-rescue
+  - emergency-medical-services
+  summary: A nonprofit association that represents volunteer fire, emergency medical and rescue services.
+  details:
+    role: Supports volunteer and combination departments through education, advocacy and leadership development.
+    level_of_government: None; a nongovernmental membership association
+    relationship_to_sector: Speaks for volunteer responders, who serve many small towns and rural areas.
+    what_it_publishes:
+    - Recruitment and retention resources
+    - Health and safety materials
+    - Online training
+    does_not_do: It does not run local departments or set state certification rules.
+  sources:
+  - org-nvfc-site
+  - applied-insight-editorial
+  related:
+  - SUPPORTS capability:volunteer-management
+  - SUPPORTS capability:responder-wellbeing
+  - RELATED_TO course:volunteer-service
+  - RELATED_TO case:east-palestine-derailment-ntsb
+  last_verified: 2026-12-23
+- slug: iaem
+  name: International Association of Emergency Managers (IAEM)
+  category: Associations
+  website: https://www.iaem.org/
+  hq_country: United States
+  org_type: Professional association
+  disciplines:
+  - emergency-management
+  summary: A nonprofit professional association for emergency managers.
+  details:
+    role: Supports the profession with networking, education and certification programs.
+    level_of_government: None; a nongovernmental membership association
+    relationship_to_sector: Connects emergency managers in local, state, tribal, federal, campus, health care and private roles.
+    what_it_publishes:
+    - Professional certification information
+    - Newsletters
+    - Position papers
+    does_not_do: It does not declare disasters, distribute federal aid or direct local offices.
+  sources:
+  - org-iaem-site
+  - applied-insight-editorial
+  related:
+  - SUPPORTS discipline:emergency-management
+  - SUPPORTS capability:training-and-credentialing
+  - SUPPORTS service:emergency-planning
+  - RELATED_TO course:emergency-management-basics
+  last_verified: 2026-12-23
+- slug: apwa
+  name: American Public Works Association (APWA)
+  category: Associations
+  website: https://www.apwa.org/
+  hq_country: United States
+  org_type: Professional association
+  disciplines:
+  - public-works
+  - emergency-management
+  summary: A membership association for people who plan, build, operate and maintain public works.
+  details:
+    role: Supports public works professionals through education, advocacy and professional exchange.
+    level_of_government: None; a nongovernmental membership association
+    relationship_to_sector: Highlights the public works part in emergencies, such as opening roads, managing debris and keeping vehicles
+      and buildings working.
+    what_it_publishes:
+    - Professional publications
+    - Education and credential programs
+    - Emergency management resources for public works
+    does_not_do: It does not operate local public works departments or approve reimbursement.
+  sources:
+  - org-apwa-site
+  - applied-insight-editorial
+  related:
+  - SUPPORTS discipline:public-works
+  - SUPPORTS service:debris-management
+  - SUPPORTS service:access-restoration
+  - RELATED_TO course:public-works-role
+  last_verified: 2026-12-23
+- slug: emac-nema
+  name: National Emergency Management Association (NEMA) and EMAC administration
+  category: Associations
+  website: https://www.emacweb.org/
+  hq_country: United States
+  org_type: Association of state officials
+  disciplines:
+  - emergency-management
+  - fire-rescue
+  - law-enforcement
+  - emergency-medical-services
+  - public-works
+  summary: The association of state emergency management directors, which also administers the Emergency Management Assistance Compact
+    (EMAC).
+  details:
+    role: Brings state directors together and supports the interstate mutual aid system with training, tools and coordination.
+    level_of_government: Nongovernmental association of state, territorial and District of Columbia officials
+    relationship_to_sector: Helps states share people and equipment across state lines under the compact.
+    what_it_publishes:
+    - Compact guidance and training
+    - Mutual aid planning tools
+    - State emergency management reports
+    does_not_do: It does not order deployments; member states make requests and offers.
+  sources:
+  - org-emac-nema-site
+  - emac-site
+  - applied-insight-editorial
+  related:
+  - DOCUMENTS regulation:emac
+  - SUPPORTS service:mutual-aid-coordination
+  - SUPPORTS capability:mutual-aid
+  - RELATED_TO course:mutual-aid-accounting
+  last_verified: 2026-12-23
+- slug: iacp
+  name: International Association of Chiefs of Police (IACP)
+  category: Associations
+  website: https://www.theiacp.org/about-iacp
+  hq_country: United States
+  org_type: Professional association
+  disciplines:
+  - law-enforcement
+  summary: A professional association for police leaders in the United States and other countries.
+  details:
+    role: Supports the policing profession through research, training, advocacy and outreach.
+    level_of_government: None; a nongovernmental membership association
+    relationship_to_sector: Offers policy resources and learning for agencies of different sizes.
+    what_it_publishes:
+    - Policy discussion resources
+    - Research and training materials
+    - A professional magazine
+    does_not_do: It does not regulate police agencies, and its model documents are not law.
+  sources:
+  - org-iacp-site
+  - applied-insight-editorial
+  related:
+  - SUPPORTS discipline:law-enforcement
+  - SUPPORTS service:community-policing-services
+  - SUPPORTS service:victim-support-services
+  - SUPPORTS capability:responder-wellbeing
+  last_verified: 2026-12-23

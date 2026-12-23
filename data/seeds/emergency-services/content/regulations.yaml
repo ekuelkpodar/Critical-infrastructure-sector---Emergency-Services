@@ -1,0 +1,1575 @@
+# Regulations, standards and guidance. Plain-language summaries for education; not legal advice.
+table: regulatory_documents
+sources:
+- slug: reg-nist-csf-site
+  name: NIST Cybersecurity Framework
+  publisher: National Institute of Standards and Technology
+  url: https://www.nist.gov/cyberframework
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Page or document opened and checked directly.
+- slug: reg-sp-800-53r5
+  name: NIST SP 800-53 Rev. 5 publication page
+  publisher: National Institute of Standards and Technology
+  url: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Page or document opened and checked directly.
+- slug: reg-sp-800-34r1
+  name: NIST SP 800-34 Rev. 1 publication page
+  publisher: National Institute of Standards and Technology
+  url: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Page or document opened and checked directly.
+- slug: reg-sp-800-61r3
+  name: NIST SP 800-61 Rev. 3 publication page
+  publisher: National Institute of Standards and Technology
+  url: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Page or document opened and checked directly.
+- slug: reg-cisa-cpg-2-0
+  name: Cybersecurity Performance Goals 2.0
+  publisher: Cybersecurity and Infrastructure Security Agency
+  url: https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Page or document opened and checked directly.
+- slug: reg-fema-ics-forms
+  name: ICS Forms, ICS Resource Center
+  publisher: Federal Emergency Management Agency, Emergency Management Institute
+  url: https://training.fema.gov/icsresource/icsforms.aspx
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Page or document opened and checked directly.
+- slug: reg-stafford-compilation
+  name: Robert T. Stafford Disaster Relief and Emergency Assistance Act, statute compilation
+  publisher: U.S. Government Publishing Office, GovInfo
+  url: https://www.govinfo.gov/content/pkg/COMPS-2977/pdf/COMPS-2977.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Opened directly. The copy checked was current through Public Law 118-44 (March 18, 2024).
+- slug: reg-fema-pappg-v5
+  name: Public Assistance Program and Policy Guide, version 5
+  publisher: Federal Emergency Management Agency
+  url: https://www.fema.gov/sites/default/files/documents/fema_public-assistance-program-and-policy-guide_v5_june2024.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Confirmed through search results on the official host because the site blocks automated access. An amended copy dated January
+    2025 is hosted by state agencies.
+- slug: reg-crs-if11529
+  name: CRS In Focus IF11529 (December 7, 2026 version)
+  publisher: Congressional Research Service, archived by EveryCRSReport.com
+  url: https://www.everycrsreport.com/reports/IF11529.html
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: A December 2026 version was seen in search results; it still cites version 5 of the guide.
+- slug: reg-emac-statute
+  name: Public Law 104-321, Emergency Management Assistance Compact
+  publisher: U.S. Congress
+  url: https://www.congress.gov/104/plaws/publ321/PLAW-104publ321.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Page or document opened and checked directly.
+- slug: reg-hhs-privacy-rule
+  name: The HIPAA Privacy Rule
+  publisher: U.S. Department of Health and Human Services
+  url: https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Confirmed through search results on the official host because the site blocks automated access.
+- slug: reg-cjis-resource-center
+  name: CJIS Security Policy Resource Center
+  publisher: Federal Bureau of Investigation
+  url: https://le.fbi.gov/cjis-division/cjis-security-policy-resource-center
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Page or document opened and checked directly.
+- slug: reg-foia-statute
+  name: The Freedom of Information Act, 5 U.S.C. 552
+  publisher: U.S. Department of Justice, Office of Information Policy
+  url: https://www.justice.gov/oip/freedom-information-act-5-usc-552
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: The page responded to a direct check; scope was confirmed through search results from Department of Justice and National Archives
+    pages.
+- slug: reg-foia-faq
+  name: FOIA.gov frequently asked questions
+  publisher: U.S. Department of Justice
+  url: https://www.foia.gov/faq.html
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: The page responded to a direct check; its content was confirmed mainly through search results.
+- slug: reg-ada-web-rule-summary
+  name: 'Fact sheet and guidance: web content and mobile app accessibility rule'
+  publisher: U.S. Department of Justice, Civil Rights Division
+  url: https://www.ada.gov/resources/2024-03-08-web-rule/
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Page or document opened and checked directly.
+- slug: reg-ada-web-rule-extension
+  name: Interim final rule extending ADA Title II web accessibility compliance dates (April 20, 2026)
+  publisher: Federal Register
+  url: https://www.govinfo.gov/content/pkg/FR-2026-04-20/html/2026-07663.htm
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Page or document opened and checked directly.
+- slug: reg-section508-laws
+  name: IT Accessibility Laws and Policies
+  publisher: U.S. General Services Administration, Section508.gov
+  url: https://www.section508.gov/manage/laws-and-policies/
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Page or document opened and checked directly.
+- slug: reg-access-board-ict
+  name: Revised 508 Standards and 255 Guidelines
+  publisher: U.S. Access Board
+  url: https://www.access-board.gov/ict/
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Page or document opened and checked directly.
+- slug: reg-hhs-504-extension
+  name: HHS interim final rule on Section 504 web accessibility compliance dates (May 11, 2026)
+  publisher: Federal Register
+  url: https://www.govinfo.gov/content/pkg/FR-2026-05-11/html/2026-09266.htm
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Confirmed through search results on GovInfo; not read in full.
+- slug: reg-osha-state-plans
+  name: State Plans
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/stateplans
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Confirmed through search results on the official host because the site blocks automated access.
+- slug: reg-osha-er-rulemaking
+  name: Emergency Response rulemaking
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/emergency-response/rulemaking
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Confirmed through search results on the official host because the site blocks automated access.
+- slug: reg-osha-1910-132
+  name: 29 CFR 1910.132, General requirements for personal protective equipment
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.132
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Confirmed through search results on the official host because the site blocks automated access.
+- slug: reg-nfpa-codes
+  name: Codes and Standards
+  publisher: National Fire Protection Association
+  url: https://www.nfpa.org/codes-and-standards
+  license: Copyrighted standards; only general facts are described.
+  access_method: web page
+  notes: The page responded to a direct check. The text of the standards was not reviewed.
+- slug: reg-fcc-mlts
+  name: 'Multi-line telephone systems: Kari''s Law and RAY BAUM''S Act 911 requirements'
+  publisher: Federal Communications Commission
+  url: https://www.fcc.gov/mlts-911-requirements
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Confirmed through search results on the official host because the site blocks automated access.
+- slug: reg-fema-ipaws-authorities
+  name: 'Integrated Public Alert and Warning System: alerting authorities'
+  publisher: Federal Emergency Management Agency
+  url: https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public-safety-officials/alerting-authorities
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Confirmed through search results on the official host because the site blocks automated access.
+- slug: reg-ng911-fr-2024
+  name: Facilitating Implementation of Next Generation 911 Services, final rule (September 24, 2024)
+  publisher: Federal Register
+  url: https://www.govinfo.gov/content/pkg/FR-2024-09-24/html/2024-18603.htm
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Page or document opened and checked directly.
+- slug: reg-fcc-26-39
+  name: FCC 26-39, order on Next Generation 911 reliability and interoperability (June 2026)
+  publisher: Federal Communications Commission
+  url: https://docs.fcc.gov/public/attachments/FCC-26-39A1.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Opening summary and ordering clauses read directly. The August 10, 2026 effective date comes from search results.
+- slug: reg-fema-cgc-2024
+  name: Continuity Guidance Circular (August 2024)
+  publisher: Federal Emergency Management Agency
+  url: https://www.fema.gov/sites/default/files/documents/fema_continuity-guidance-circular_082024.pdf
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Confirmed through search results on the official host because the site blocks automated access.
+- slug: reg-nara-fed-agencies
+  name: Federal records management laws for agencies
+  publisher: National Archives and Records Administration
+  url: https://www.archives.gov/about/laws/fed-agencies.html
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Page or document opened and checked directly.
+- slug: reg-omb-2024-revision
+  name: Guidance for Federal Financial Assistance, final revisions (April 22, 2024)
+  publisher: Federal Register, Office of Management and Budget
+  url: https://www.govinfo.gov/content/pkg/FR-2024-04-22/html/2024-07496.htm
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Page or document opened and checked directly.
+- slug: reg-naco-omb-proposal
+  name: OMB proposed rule on 2 CFR Part 200, resource page
+  publisher: National Association of Counties
+  url: https://www.naco.org/resource/omb-proposed-rule-2-cfr-part-200-advocacy-hub
+  license: Copyrighted web page; facts summarized.
+  access_method: web page
+  notes: Seen through search results only; used for the status of the 2026 proposal.
+- slug: reg-dhs-hsa-2002
+  name: Homeland Security Act of 2002
+  publisher: U.S. Department of Homeland Security
+  url: https://www.dhs.gov/homeland-security-act-2002
+  license: U.S. federal government work; generally public domain.
+  access_method: web page
+  notes: Page or document opened and checked directly.
+items:
+- slug: nist-csf-2
+  name: NIST Cybersecurity Framework 2.0
+  category: Cybersecurity
+  issuing_authority: National Institute of Standards and Technology (NIST)
+  jurisdiction: United States; voluntary use
+  doc_type: voluntary_standard
+  publication_date: '2014'
+  revision_date: '2024-02-26'
+  legal_status: Voluntary for most organizations. A contract, grant or state policy may separately ask for its use.
+  official_url: https://www.nist.gov/cyberframework
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: A voluntary framework that helps any organization describe, organize and improve how it manages cybersecurity risk.
+  versions:
+  - label: Version 1.0
+    date: '2014'
+    change_summary: First release.
+  - label: Version 1.1
+    date: '2018'
+    change_summary: Update to the first release.
+  - label: Version 2.0
+    date: '2024-02-26'
+    change_summary: Widened the intended audience to all organizations and added a Govern function.
+  details:
+    what_it_covers: 'Desired cybersecurity outcomes grouped under six functions: Govern, Identify, Protect, Detect, Respond and Recover.'
+    who_it_may_apply_to: Any organization, including cities, counties, 911 centers, fire districts and small volunteer departments.
+    what_it_does_not_do: It does not list required products, certify anyone or replace laws and contracts.
+    relevance: It gives public safety leaders and technology staff a shared vocabulary for priorities and progress.
+    key_points:
+    - Outcomes can be adapted to the size and mission of an agency.
+    - Profiles compare the present state with a target state.
+    - The Govern function connects cybersecurity to leadership and policy.
+    source_locator: CSF 2.0 publication and the framework home page
+    uncertainty: Version 2.0 was the current version found on the NIST site when checked.
+    questions_to_ask:
+    - Which outcomes matter most to services the public depends on?
+    - Does a grant, contract or state policy ask us to use a framework?
+  sources:
+  - reg-nist-csf-site
+  - nist-csf
+  - applied-insight-editorial
+  related:
+  - RELATED_TO control:security-governance-charter
+  - RELATED_TO control:risk-register
+  - RELATED_TO course:cyber-governance
+  - RELATED_TO org:nist
+  last_verified: 2026-12-23
+- slug: nist-sp-800-53
+  name: NIST SP 800-53 Revision 5, security and privacy controls
+  category: Cybersecurity
+  issuing_authority: National Institute of Standards and Technology (NIST)
+  jurisdiction: United States (federal)
+  doc_type: guidance
+  publication_date: '2005'
+  revision_date: 2020-09
+  legal_status: Used for federal information systems under federal law and policy. Generally voluntary for state, local, tribal and
+    territorial agencies unless another requirement refers to it.
+  official_url: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: A large catalog of security and privacy controls. Federal systems use it under federal policy, and other organizations may
+    use it as a reference.
+  versions:
+  - label: Revision 5
+    date: 2020-09
+    change_summary: Major revision that brought security and privacy controls into one catalog; updates were included on December 10,
+      2020.
+  - label: Release 5.2.0
+    date: '2025-08-27'
+    change_summary: Minor release that updated part of the catalog.
+  details:
+    what_it_covers: Families of controls, such as access, training, contingency planning and supply chain risk management.
+    who_it_may_apply_to: Federal agencies and those running systems for them. Other agencies may choose it as a detailed reference.
+    what_it_does_not_do: It does not say that every control fits every organization, and it is not a checklist to finish.
+    relevance: Policies used in public safety, including criminal justice information rules, may refer to or draw on these controls.
+    key_points:
+    - Controls are selected and tailored according to risk.
+    - Security and privacy appear in one catalog.
+    - Companion publications cover selection and assessment.
+    source_locator: SP 800-53 Rev. 5 publication page
+    uncertainty: Minor releases can change the catalog between major revisions. Check the publication page for the current release.
+    questions_to_ask:
+    - Which requirement, if any, points us to this catalog?
+    - Who decides which controls fit a small agency?
+  sources:
+  - reg-sp-800-53r5
+  - nist-sp800-53
+  - applied-insight-editorial
+  related:
+  - RELATED_TO control:secure-configuration-baseline
+  - RELATED_TO control:least-privilege
+  - RELATED_TO course:cyber-governance
+  - RELATED_TO org:nist
+  last_verified: 2026-12-23
+- slug: nist-sp-800-34
+  name: NIST SP 800-34 Revision 1, contingency planning
+  category: Continuity
+  issuing_authority: National Institute of Standards and Technology (NIST)
+  jurisdiction: United States (federal)
+  doc_type: guidance
+  publication_date: '2002'
+  revision_date: '2010-11-11'
+  legal_status: Guidance written for federal information systems; voluntary for others unless another requirement refers to it.
+  official_url: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: Federal guidance on planning for interruptions to information systems, from identifying priorities to testing plans.
+  versions:
+  - label: Revision 1
+    date: 2010-05
+    change_summary: Current revision; an updated copy is dated November 11, 2010.
+  details:
+    what_it_covers: A planning cycle for information system contingencies, including impact analysis, recovery strategies, testing and
+      maintenance.
+    who_it_may_apply_to: Federal agencies. State and local agencies, including 911 centers, may borrow the approach.
+    what_it_does_not_do: It does not cover full organizational continuity or set recovery times for an agency.
+    relevance: It helps connect technology recovery with the public services that depend on it.
+    key_points:
+    - Begin with a business impact analysis, which ranks services by the effect of losing them.
+    - Plans need testing, training and upkeep.
+    - Information system plans should fit with wider continuity plans.
+    source_locator: SP 800-34 Rev. 1 publication page
+    uncertainty: The document is from 2010 and predates many current technologies. No newer final revision was found.
+    questions_to_ask:
+    - Which services would the public miss first?
+    - When was the plan last tested, and what changed afterward?
+  sources:
+  - reg-sp-800-34r1
+  - nist-sp800-34
+  - applied-insight-editorial
+  related:
+  - RELATED_TO control:service-continuity-plan
+  - RELATED_TO control:restore-testing
+  - RELATED_TO control:recovery-prioritization
+  - RELATED_TO capability:continuity
+  - RELATED_TO course:continuity-basics
+  last_verified: 2026-12-23
+- slug: nist-sp-800-61
+  name: NIST SP 800-61 Revision 3, incident response recommendations
+  category: Cybersecurity
+  issuing_authority: National Institute of Standards and Technology (NIST)
+  jurisdiction: United States (federal)
+  doc_type: guidance
+  publication_date: '2004'
+  revision_date: 2025-04
+  legal_status: Guidance; voluntary for most nonfederal organizations unless another requirement refers to it.
+  official_url: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: NIST recommendations for making cybersecurity incident response part of everyday risk management.
+  versions:
+  - label: Revision 2
+    date: '2012-08-06'
+    change_summary: Earlier computer security incident handling guide; now superseded.
+  - label: Revision 3
+    date: 2025-04
+    change_summary: Replaced Revision 2 and was reorganized as a community profile of Cybersecurity Framework 2.0.
+  details:
+    what_it_covers: Considerations for preparing for, managing and learning from cybersecurity incidents across the six framework functions.
+    who_it_may_apply_to: Organizations of any size that want a common structure for incident planning.
+    what_it_does_not_do: It does not provide step-by-step technical procedures or replace legal notification duties.
+    relevance: Public safety agencies can use it to agree on roles, supplier contacts and lessons learned before an incident.
+    key_points:
+    - Response is treated as part of continuing risk management.
+    - Improvement happens throughout the work as well as at the end.
+    - Suppliers and other partners share responsibilities.
+    source_locator: SP 800-61 Rev. 3 publication page
+    uncertainty: Older plans and contracts may still cite Revision 2, which has been superseded.
+    questions_to_ask:
+    - Do our plans refer to the current revision?
+    - Which partners must be told about an event, and who tells them?
+  sources:
+  - reg-sp-800-61r3
+  - applied-insight-editorial
+  related:
+  - RELATED_TO control:incident-governance
+  - RELATED_TO control:incident-roles-and-contacts
+  - RELATED_TO control:after-action-corrective-actions
+  - RELATED_TO regulation:nist-csf-2
+  last_verified: 2026-12-23
+- slug: cisa-cpg
+  name: CISA Cross-Sector Cybersecurity Performance Goals
+  category: Cybersecurity
+  issuing_authority: Cybersecurity and Infrastructure Security Agency (CISA)
+  jurisdiction: United States; voluntary use
+  doc_type: guidance
+  publication_date: 2022-10
+  revision_date: 2025-12
+  legal_status: Voluntary. A grant or state program may separately ask for or encourage use of the goals.
+  official_url: https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: A short set of voluntary goals that point organizations toward basic, high-value cybersecurity practices.
+  versions:
+  - label: Version 1.0
+    date: 2022-10
+    change_summary: First release.
+  - label: Version 1.0.1
+    date: 2023-03
+    change_summary: Reorganized to match the functions of the NIST framework more closely.
+  - label: Version 2.0
+    date: 2025-12
+    change_summary: Aligned with Cybersecurity Framework 2.0, added governance goals and combined information technology and operational
+      technology goals.
+  details:
+    what_it_covers: A prioritized group of cybersecurity outcomes for critical infrastructure owners and operators.
+    who_it_may_apply_to: Critical infrastructure organizations of any size, including those with small technology teams.
+    what_it_does_not_do: The goals are not a full security program, a certification or a regulation.
+    relevance: A small agency can use the goals to begin a conversation about priorities and budget.
+    key_points:
+    - Written as a starting point rather than a complete program.
+    - Aligned with the NIST Cybersecurity Framework.
+    - Version 2.0 gives more attention to leadership and accountability.
+    source_locator: CISA CPG 2.0 page
+    uncertainty: The version was checked on CISA's page. The December 2025 release month comes from search results and secondary reporting.
+    questions_to_ask:
+    - Which goals already have an owner in our agency?
+    - Does an older assessment need to be matched to version 2.0?
+  sources:
+  - reg-cisa-cpg-2-0
+  - cisa-cpgs
+  - applied-insight-editorial
+  related:
+  - RELATED_TO control:risk-assessment-cycle
+  - RELATED_TO control:multifactor-authentication
+  - RELATED_TO control:asset-inventory
+  - RELATED_TO org:cisa
+  last_verified: 2026-12-23
+- slug: nims-doctrine
+  name: National Incident Management System (NIMS)
+  category: Emergency management
+  issuing_authority: Federal Emergency Management Agency (FEMA)
+  jurisdiction: United States; national guidance
+  doc_type: guidance
+  publication_date: '2004'
+  revision_date: 2017-10
+  legal_status: Guidance for most users. Adoption is commonly a condition of federal preparedness grants, so it can become a duty through
+    a grant or a state or local policy.
+  official_url: https://www.fema.gov/emergency-managers/nims
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: National doctrine that gives organizations a shared approach to managing resources, command, coordination and information
+    during incidents.
+  versions:
+  - label: First edition
+    date: '2004'
+    change_summary: Initial national doctrine.
+  - label: Second edition
+    date: '2008'
+    change_summary: Revised edition.
+  - label: Third edition
+    date: 2017-10
+    change_summary: Current edition found; refined guidance on coordination and resource management.
+  details:
+    what_it_covers: Resource management, command and coordination, and communications and information management.
+    who_it_may_apply_to: Governments at every level, nongovernmental organizations and private partners. Agencies seeking federal preparedness
+      funds may need to show adoption.
+    what_it_does_not_do: It does not transfer legal authority from one jurisdiction to another, and it is not an operational plan.
+    relevance: It gives all five disciplines, including public works, common terms and structures for working together.
+    key_points:
+    - Common terms help agencies from different places work together.
+    - It covers planned events as well as emergencies.
+    - Training and resource inventories are part of preparation.
+    source_locator: National Incident Management System, third edition
+    uncertainty: No newer edition of the doctrine was found. The FEMA page could be confirmed only through search.
+    questions_to_ask:
+    - What do our current grant terms ask us to show?
+    - Are public works and communications staff included in training?
+  sources:
+  - fema-nims
+  - applied-insight-editorial
+  related:
+  - RELATED_TO course:nims-ics-concepts
+  - RELATED_TO control:roles-and-authorities
+  - RELATED_TO capability:mutual-aid
+  - RELATED_TO org:fema
+  last_verified: 2026-12-23
+- slug: ics-forms-guidance
+  name: Incident Command System (ICS) forms
+  category: Emergency management
+  issuing_authority: Federal Emergency Management Agency (FEMA)
+  jurisdiction: United States; voluntary templates
+  doc_type: guidance
+  legal_status: Templates and guidance. An agency plan, agreement or program may require particular forms.
+  official_url: https://training.fema.gov/icsresource/icsforms.aspx
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: Standard federal forms that help organizations record objectives, assignments, resources and decisions in a consistent way.
+  versions:
+  - label: Forms library
+    date: null
+    change_summary: FEMA maintains a public library of forms; individual forms carry their own version labels.
+  details:
+    what_it_covers: Forms for recording incident objectives, assignments, resource requests, activity and similar information.
+    who_it_may_apply_to: Agencies that use the Incident Command System for incidents, exercises or planned events.
+    what_it_does_not_do: A completed form does not grant authority or approval, and the forms are not a substitute for a records system.
+    relevance: Consistent records support shift changes, mutual aid accounting, after action review and reimbursement.
+    key_points:
+    - Several forms work together to document a period of activity.
+    - Forms can be used for exercises and community events.
+    - Completed forms may be public records and may contain sensitive details.
+    source_locator: ICS Resource Center, forms page
+    uncertainty: Versions differ from form to form. Check the date on the form that a partner expects.
+    questions_to_ask:
+    - Which form version do our partners use?
+    - Who files the completed forms, and for how long?
+  sources:
+  - reg-fema-ics-forms
+  - applied-insight-editorial
+  related:
+  - RELATED_TO concept:resource-request-form
+  - RELATED_TO concept:situation-report
+  - RELATED_TO course:nims-ics-concepts
+  - RELATED_TO control:retention-and-disposal
+  last_verified: 2026-12-23
+- slug: stafford-act
+  name: Robert T. Stafford Disaster Relief and Emergency Assistance Act
+  category: Disaster assistance
+  issuing_authority: U.S. Congress
+  jurisdiction: United States (federal)
+  doc_type: statute
+  publication_date: '1974-05-22'
+  legal_status: Federal law, 42 U.S.C. 5121 and following sections. It sets authorities and conditions for federal disaster assistance.
+  official_url: https://www.govinfo.gov/content/pkg/COMPS-2977/pdf/COMPS-2977.pdf
+  disciplines:
+  - emergency-management
+  - public-works
+  - fire-rescue
+  - law-enforcement
+  - emergency-medical-services
+  summary: The main federal law under which a president may declare an emergency or major disaster and provide federal assistance.
+  versions:
+  - label: Public Law 93-288
+    date: '1974-05-22'
+    change_summary: Disaster Relief Act of 1974, the starting point of the present law.
+  - label: Stafford amendments
+    date: '1988'
+    change_summary: Major amendments that gave the law its present name.
+  - label: Compilation checked
+    date: '2024-03-18'
+    change_summary: Official compilation current through Public Law 118-44.
+  details:
+    what_it_covers: Presidential declarations, types of federal assistance, cost sharing, hazard mitigation and FEMA responsibilities.
+    who_it_may_apply_to: States, tribal nations and territories that request a declaration, and local governments, eligible nonprofits
+      and people who apply for help.
+    what_it_does_not_do: It does not make federal help automatic, and it does not replace state and local responsibility for response.
+    relevance: It connects local damage records with possible reimbursement for work such as debris removal and repairs.
+    key_points:
+    - A governor or tribal chief executive normally requests a declaration.
+    - Assistance depends on the kind of declaration and the programs approved.
+    - Costs are normally shared among levels of government.
+    source_locator: GovInfo statute compilation COMPS-2977
+    uncertainty: Congress may have amended the law after the compilation that was checked. Proposals to change federal disaster assistance
+      were under discussion in 2026.
+    questions_to_ask:
+    - Which programs were approved for this declaration?
+    - What records will we need to show eligible costs?
+  sources:
+  - reg-stafford-compilation
+  - applied-insight-editorial
+  related:
+  - RELATED_TO concept:public-assistance-program
+  - RELATED_TO regulation:public-assistance-policy-guide
+  - RELATED_TO capability:disaster-recovery
+  - RELATED_TO service:disaster-assistance-services
+  - RELATED_TO org:fema
+  last_verified: 2026-12-23
+- slug: public-assistance-policy-guide
+  name: Public Assistance Program and Policy Guide, version 5
+  category: Disaster assistance
+  issuing_authority: Federal Emergency Management Agency (FEMA)
+  jurisdiction: United States (federal)
+  doc_type: agency_policy
+  publication_date: '2016'
+  revision_date: 2025-01
+  effective_date: '2025-01-06'
+  legal_status: Agency policy that explains how FEMA applies the law and regulations to the Public Assistance program. Conditions apply
+    to those who seek or receive funds.
+  official_url: https://www.fema.gov/sites/default/files/documents/fema_public-assistance-program-and-policy-guide_v5_june2024.pdf
+  disciplines:
+  - emergency-management
+  - public-works
+  - fire-rescue
+  - law-enforcement
+  - emergency-medical-services
+  summary: FEMA policy on how eligible governments and certain nonprofits may be reimbursed for disaster costs.
+  versions:
+  - label: Version 5.0 (amended)
+    date: '2025-01-06'
+    change_summary: Applies to incidents declared on or after January 6, 2025.
+  details:
+    what_it_covers: Eligibility of applicants, facilities, work and costs, including debris removal, emergency protective measures and
+      permanent repairs.
+    who_it_may_apply_to: States, tribal nations, territories, local governments and certain private nonprofits after an approved declaration.
+    what_it_does_not_do: It does not guarantee payment and does not apply where Public Assistance was not approved.
+    relevance: Public works, fire, police and emergency management costs may depend on records described in the policy.
+    key_points:
+    - The date of the declaration decides which version applies.
+    - Eligibility is considered for the applicant, facility, work and cost.
+    - Procurement and record rules affect reimbursement.
+    source_locator: FP 104-009-2, version 5.0 (amended)
+    uncertainty: A December 2026 Congressional Research Service update still cited version 5. FEMA may issue changes or temporary policies
+      at any time.
+    questions_to_ask:
+    - Which version applies to our declaration date?
+    - Are labor, equipment and contract records complete?
+  sources:
+  - reg-fema-pappg-v5
+  - reg-crs-if11529
+  - applied-insight-editorial
+  related:
+  - RELATED_TO concept:public-assistance-program
+  - RELATED_TO guidance:damage-documentation
+  - RELATED_TO service:debris-management
+  - RELATED_TO regulation:stafford-act
+  - RELATED_TO regulation:uniform-guidance-2-cfr-200
+  last_verified: 2026-12-23
+- slug: emac
+  name: Emergency Management Assistance Compact (EMAC)
+  category: Mutual aid
+  issuing_authority: U.S. Congress and the member states
+  jurisdiction: United States; member states and territories
+  doc_type: statute
+  publication_date: '1996-10-19'
+  legal_status: Interstate compact approved by Public Law 104-321 and enacted into the law of each member. It binds members under its
+    terms.
+  official_url: https://www.congress.gov/104/plaws/publ321/PLAW-104publ321.pdf
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: An agreement among states, approved by Congress, that lets them share people and equipment when a governor declares an emergency.
+  versions:
+  - label: Public Law 104-321
+    date: '1996-10-19'
+    change_summary: Congressional consent to the compact.
+  details:
+    what_it_covers: How states request and provide help, and how the compact treats licenses, liability, workers' compensation and reimbursement.
+    who_it_may_apply_to: Member states and territories. Local personnel may deploy through their state's process.
+    what_it_does_not_do: It does not cover ordinary mutual aid between neighboring towns, and it does not let responders deploy on their
+      own.
+    relevance: It gives a legal route for sending help across state lines, with costs and protections addressed in advance.
+    key_points:
+    - It is used after a governor declares an emergency or disaster.
+    - The requesting state normally reimburses the assisting state.
+    - Each member must have enacted the compact in its own law.
+    source_locator: Public Law 104-321, 110 Stat. 3877; compact articles
+    uncertainty: State enactments and procedures vary, so check with the state emergency management agency.
+    questions_to_ask:
+    - How does a local agency join a deployment in our state?
+    - What must be agreed in writing before anyone leaves?
+  sources:
+  - reg-emac-statute
+  - emac-site
+  - applied-insight-editorial
+  related:
+  - RELATED_TO capability:mutual-aid
+  - RELATED_TO service:mutual-aid-coordination
+  - RELATED_TO course:mutual-aid-accounting
+  - RELATED_TO org:emac-nema
+  last_verified: 2026-12-23
+- slug: hipaa-privacy-rule
+  name: HIPAA Privacy Rule
+  category: Privacy
+  issuing_authority: U.S. Department of Health and Human Services (HHS)
+  jurisdiction: United States (federal)
+  doc_type: regulation
+  publication_date: '2000'
+  revision_date: '2002'
+  legal_status: Federal regulation at 45 CFR Part 160 and Part 164, Subparts A and E. It binds covered entities and, in part, their
+    business associates.
+  official_url: https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html
+  disciplines:
+  - emergency-medical-services
+  - fire-rescue
+  - law-enforcement
+  - emergency-management
+  summary: Federal rules on how certain health care organizations may use and share health information that identifies a person.
+  versions:
+  - label: Privacy Rule
+    date: '2000'
+    change_summary: Original final rule.
+  - label: Modified rule
+    date: '2002'
+    change_summary: Changes made before general compliance began.
+  - label: 2024 reproductive health amendments
+    date: '2025-06-18'
+    change_summary: A federal court vacated most of these amendments. Changes to privacy notices about substance use disorder records
+      remained, with a February 16, 2026 compliance date.
+  details:
+    what_it_covers: Permitted uses and disclosures of protected health information, individual rights and administrative duties.
+    who_it_may_apply_to: Health plans, clearinghouses and health care providers that conduct certain electronic transactions. An ambulance
+      service that bills electronically is a common example.
+    what_it_does_not_do: It does not cover every agency that knows health information, and it does not ban all sharing in an emergency.
+    relevance: Emergency medical, fire and communications agencies need to know whether they are covered and which other privacy laws
+      apply.
+    key_points:
+    - Whether an agency is covered depends on what it does, so its name alone does not settle the question.
+    - The rule allows certain disclosures, including some to law enforcement, under stated conditions.
+    - State privacy law may add protections.
+    source_locator: 45 CFR Parts 160 and 164; HHS Privacy Rule summary page
+    uncertainty: HHS pages could be confirmed only through search. The status of separate proposed Security Rule changes was not verified.
+    questions_to_ask:
+    - Is our agency, or one part of it, a covered entity?
+    - Who answers questions about disclosures and patient requests?
+  sources:
+  - reg-hhs-privacy-rule
+  - hhs-hipaa
+  - applied-insight-editorial
+  related:
+  - RELATED_TO control:data-minimization
+  - RELATED_TO course:privacy-foundations
+  - RELATED_TO technology:electronic-patient-care-reporting
+  - RELATED_TO guidance:privacy-by-role
+  - RELATED_TO service:ems-response-services
+  last_verified: 2026-12-23
+- slug: cjis-security-policy
+  name: FBI CJIS Security Policy
+  category: Cybersecurity and records
+  issuing_authority: Federal Bureau of Investigation, Criminal Justice Information Services (CJIS) Division
+  jurisdiction: United States; agencies with access to FBI criminal justice information
+  doc_type: agency_policy
+  revision_date: '2026-06-25'
+  legal_status: Binding through user agreements and state programs for agencies and contractors with access. It is not a general law
+    for all public safety agencies.
+  official_url: https://le.fbi.gov/cjis-division/cjis-security-policy-resource-center
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  summary: Minimum security requirements for agencies and suppliers that handle criminal justice information from FBI systems.
+  versions:
+  - label: Version 6.0
+    date: '2024-12-27'
+    change_summary: Major version aligned more closely with NIST controls.
+  - label: Version 6.1
+    date: '2026-06-25'
+    change_summary: Latest version found on the FBI resource page.
+  details:
+    what_it_covers: Protection of criminal justice information, including access, training, agreements, audits and supplier duties.
+    who_it_may_apply_to: Law enforcement and other authorized agencies, along with 911 centers, technology departments and contractors
+      that handle the information for them.
+    what_it_does_not_do: It does not cover all police data, and it does not replace state records or privacy law.
+    relevance: Shared 911, records and cloud services may need to meet the policy when they carry criminal justice information.
+    key_points:
+    - State agencies help administer access and audits.
+    - Contractors may need signed agreements and screening.
+    - Versions change regularly, and audit timing can differ by state.
+    source_locator: CJIS Security Policy Resource Center, version 6.1
+    uncertainty: States set their own schedules for auditing against a new version. At least one state was still using an earlier version
+      for audits in this period.
+    questions_to_ask:
+    - Which version will our state use at the next audit?
+    - Which shared services carry criminal justice information?
+  sources:
+  - reg-cjis-resource-center
+  - applied-insight-editorial
+  related:
+  - RELATED_TO control:multifactor-authentication
+  - RELATED_TO control:supplier-assurance
+  - RELATED_TO course:law-enforcement-records
+  - RELATED_TO service:police-records-services
+  - RELATED_TO org:fbi-cjis
+  last_verified: 2026-12-23
+- slug: freedom-of-information-act
+  name: Freedom of Information Act (FOIA)
+  category: Public records
+  issuing_authority: U.S. Congress
+  jurisdiction: United States (federal)
+  doc_type: statute
+  publication_date: '1966'
+  legal_status: Federal law, 5 U.S.C. 552. It binds federal executive branch agencies.
+  official_url: https://www.justice.gov/oip/freedom-information-act-5-usc-552
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: The federal law that gives people a right to request records from federal executive branch agencies.
+  versions:
+  - label: Original law
+    date: '1966'
+    change_summary: Created the federal right of access.
+  - label: FOIA Improvement Act
+    date: '2016'
+    change_summary: Added a presumption of openness and other changes.
+  details:
+    what_it_covers: Requests for federal agency records, response duties, exemptions and appeals.
+    who_it_may_apply_to: Federal agencies such as FEMA and CISA. Anyone may submit a request.
+    what_it_does_not_do: It does not apply to state, local or tribal agencies, Congress or the federal courts.
+    relevance: Residents often use the word FOIA for a local request, but a city or county request follows state law.
+    key_points:
+    - Nine exemptions protect certain interests.
+    - Many records are already published, so searching first can save time.
+    - Records a local agency sends to a federal agency may become subject to federal law.
+    source_locator: 5 U.S.C. 552; FOIA.gov frequently asked questions
+    uncertainty: Agency procedures and fees vary. Check the regulations of the agency that holds the record.
+    questions_to_ask:
+    - Is the record held by a federal, state or local agency?
+    - Is it already published?
+  sources:
+  - reg-foia-statute
+  - reg-foia-faq
+  - applied-insight-editorial
+  related:
+  - RELATED_TO regulation:state-public-records-laws
+  - RELATED_TO guidance:public-records-requests
+  - RELATED_TO concept:federal-government
+  - RELATED_TO control:records-integrity-checks
+  last_verified: 2026-12-23
+- slug: state-public-records-laws
+  name: State public records laws
+  category: Public records
+  issuing_authority: State legislatures and courts
+  jurisdiction: Each state; also the District of Columbia and territories
+  doc_type: statute
+  legal_status: Binding state law. Names, deadlines, exemptions and remedies differ from state to state.
+  official_url: https://www.foia.gov/faq.html
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: Each state sets its own rules on access to state and local government records, including many public safety records.
+  versions:
+  - label: State laws as a group
+    date: null
+    change_summary: There is no single version. Check the current law of the state concerned.
+  details:
+    what_it_covers: Which records are public, how to request them, fees, response duties and exemptions.
+    who_it_may_apply_to: State and local agencies. Coverage of nonprofit volunteer departments and private ambulance services depends
+      on state law and the facts.
+    what_it_does_not_do: They do not make every record public, and they do not follow one national model.
+    relevance: Dispatch, incident, patient care, training and body-worn camera records may each be treated differently.
+    key_points:
+    - Exemptions often protect investigations, health information and personal details.
+    - Retention schedules determine how long a record exists to be requested.
+    - Drafts and electronic messages can be records.
+    source_locator: No single locator; see the statute and guidance of the state concerned
+    uncertainty: This is a general description. No state's law was reviewed for this record.
+    questions_to_ask:
+    - Who is our records officer?
+    - What does our state say about incident and 911 records?
+  sources:
+  - reg-foia-faq
+  - applied-insight-editorial
+  related:
+  - RELATED_TO guidance:public-records-requests
+  - RELATED_TO control:retention-and-disposal
+  - RELATED_TO course:law-enforcement-records
+  - RELATED_TO concept:state-government
+  - RELATED_TO technology:records-retention-systems
+  last_verified: 2026-12-23
+- slug: ada-title-ii-web-rule
+  name: ADA Title II rule on web and mobile app accessibility
+  category: Accessibility
+  issuing_authority: U.S. Department of Justice
+  jurisdiction: United States (federal); state and local governments
+  doc_type: regulation
+  publication_date: '2024-04-24'
+  revision_date: '2026-04-20'
+  effective_date: '2026-04-20'
+  legal_status: Federal regulation at 28 CFR Part 35, Subpart H. It binds state and local government entities. An interim final rule
+    in April 2026 moved the compliance dates.
+  official_url: https://www.govinfo.gov/content/pkg/FR-2026-04-20/html/2026-07663.htm
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: A federal rule that sets an accessibility standard for the websites and mobile apps of state and local governments.
+  versions:
+  - label: Final rule
+    date: '2024-04-24'
+    change_summary: Adopted WCAG 2.1 Level AA, a widely used web accessibility standard.
+  - label: Interim final rule
+    date: '2026-04-20'
+    change_summary: Moved compliance to April 26, 2027 for governments serving 50,000 or more people, and to April 26, 2028 for smaller
+      governments and special districts.
+  details:
+    what_it_covers: Web content and mobile apps that a government provides or makes available, including through contractors, with limited
+      exceptions.
+    who_it_may_apply_to: States, counties, cities, special districts and their departments, including public fire districts and 911
+      centers.
+    what_it_does_not_do: It does not delay the existing duty to communicate effectively and provide equal access.
+    relevance: Emergency information, permits, records requests and training registration may all be web content under the rule.
+    key_points:
+    - Compliance dates depend on population and type of government.
+    - Contracts with web suppliers should address accessibility.
+    - Exceptions are limited and need careful reading.
+    source_locator: 28 CFR Part 35, Subpart H; Federal Register, April 20, 2026
+    uncertainty: Public comments on the interim rule closed June 22, 2026. No later action was found, but further changes are possible.
+    questions_to_ask:
+    - Which compliance date applies to our government or district?
+    - Can people use our emergency pages with a keyboard and a screen reader today?
+  sources:
+  - reg-ada-web-rule-extension
+  - reg-ada-web-rule-summary
+  - ada-gov
+  - applied-insight-editorial
+  related:
+  - RELATED_TO control:accessible-communications-assurance
+  - RELATED_TO capability:accessible-public-information
+  - RELATED_TO course:accessible-information
+  - RELATED_TO service:public-information-services
+  - RELATED_TO regulation:section-504
+  last_verified: 2026-12-23
+- slug: section-508
+  name: Section 508 of the Rehabilitation Act
+  category: Accessibility
+  issuing_authority: U.S. Congress; standards issued by the U.S. Access Board
+  jurisdiction: United States (federal)
+  doc_type: statute
+  publication_date: '1998'
+  revision_date: '2017-01-18'
+  effective_date: '2018-01-18'
+  legal_status: Federal law, 29 U.S.C. 794d, with standards at 36 CFR Part 1194. It binds federal agencies. States may adopt similar
+    rules.
+  official_url: https://www.section508.gov/manage/laws-and-policies/
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: A federal law requiring federal agencies to make their information and communication technology accessible to people with
+    disabilities.
+  versions:
+  - label: Section 508 amendments
+    date: '1998'
+    change_summary: Strengthened the law and called for standards.
+  - label: Revised 508 Standards
+    date: '2017-01-18'
+    change_summary: Updated technical standards, with compliance required from January 18, 2018.
+  details:
+    what_it_covers: Technology that federal agencies develop, buy, maintain or use, such as websites, documents and software.
+    who_it_may_apply_to: Federal agencies, and suppliers through federal contracts.
+    what_it_does_not_do: It does not directly apply to state and local governments, which have other accessibility duties.
+    relevance: Federal training, forms and grant systems used by responders fall within its scope.
+    key_points:
+    - It covers staff as well as the public.
+    - Purchasing decisions matter because agencies must consider accessibility.
+    - Some states use the standards in their own policies.
+    source_locator: 29 U.S.C. 794d; 36 CFR Part 1194; Section508.gov laws page
+    uncertainty: State adoption varies and was not surveyed.
+    questions_to_ask:
+    - Does our state have its own technology accessibility law?
+    - Do our purchases ask suppliers for accessibility information?
+  sources:
+  - reg-section508-laws
+  - reg-access-board-ict
+  - applied-insight-editorial
+  related:
+  - RELATED_TO control:secure-procurement
+  - RELATED_TO control:accessible-communications-assurance
+  - RELATED_TO regulation:ada-title-ii-web-rule
+  - RELATED_TO course:accessible-information
+  last_verified: 2026-12-23
+- slug: section-504
+  name: Section 504 of the Rehabilitation Act
+  category: Accessibility
+  issuing_authority: U.S. Congress; each federal funding agency issues its own rules
+  jurisdiction: United States (federal); recipients of federal funds
+  doc_type: statute
+  publication_date: '1973'
+  legal_status: Federal law, 29 U.S.C. 794. It binds recipients of federal financial assistance and federal agencies themselves.
+  official_url: https://www.section508.gov/manage/laws-and-policies/
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: A federal civil rights law that prohibits disability discrimination in programs that receive federal financial assistance.
+  versions:
+  - label: Rehabilitation Act
+    date: '1973'
+    change_summary: Original law.
+  - label: HHS web accessibility dates
+    date: '2026-05-11'
+    change_summary: An HHS interim final rule moved web compliance dates for its recipients to May 11, 2027 (15 or more employees) and
+      May 10, 2028 (fewer than 15).
+  details:
+    what_it_covers: Equal opportunity to take part in funded programs, effective communication and accessible facilities.
+    who_it_may_apply_to: Agencies and nonprofits that receive federal funds, which may include fire, police, emergency medical and emergency
+      management grant recipients.
+    what_it_does_not_do: It does not replace the Americans with Disabilities Act; both may apply.
+    relevance: Shelters, public meetings, volunteer programs and emergency information can all be funded activities.
+    key_points:
+    - Duties can follow the money, including funds passed through a state.
+    - Each funding agency has its own regulation.
+    - Planning together with people with disabilities helps find barriers early.
+    source_locator: 29 U.S.C. 794; Federal Register, May 11, 2026, for HHS recipients
+    uncertainty: The HHS dates were confirmed only through search and apply to HHS recipients. Other funding agencies' rules were not
+      surveyed.
+    questions_to_ask:
+    - Which federal agencies fund us, directly or through the state?
+    - Who handles accessibility requests and complaints?
+  sources:
+  - reg-section508-laws
+  - reg-hhs-504-extension
+  - applied-insight-editorial
+  related:
+  - RELATED_TO capability:accessible-public-information
+  - RELATED_TO guidance:grant-lifecycle
+  - RELATED_TO regulation:ada-title-ii-web-rule
+  - RELATED_TO course:accessible-information
+  last_verified: 2026-12-23
+- slug: osha-state-plan-coverage
+  name: OSHA State Plans and public employee coverage
+  category: Worker safety
+  issuing_authority: Occupational Safety and Health Administration (OSHA) and State Plan agencies
+  jurisdiction: States and territories with approved State Plans
+  doc_type: regulation
+  publication_date: '1970'
+  legal_status: The Occupational Safety and Health Act of 1970 leaves state and local government employers outside direct federal coverage.
+    In State Plan jurisdictions, state rules bind them.
+  official_url: https://www.osha.gov/stateplans
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: Federal OSHA does not directly cover state and local government workers. They gain OSHA protections where their state runs
+    an approved State Plan.
+  versions:
+  - label: Occupational Safety and Health Act
+    date: '1970'
+    change_summary: Created OSHA and allowed approved State Plans.
+  - label: Emergency response proposal
+    date: '2024-02-05'
+    change_summary: OSHA proposed replacing its fire brigade standard, 29 CFR 1910.156. No final rule was found.
+  details:
+    what_it_covers: Which government enforces workplace safety rules for private, state and local employees.
+    who_it_may_apply_to: State and local employees in State Plan jurisdictions. Private employers fall under federal OSHA or a State
+      Plan.
+    what_it_does_not_do: It does not mean that workers elsewhere have no protection, since other state laws, contracts or local policies
+      may apply.
+    relevance: A municipal firefighter, a police employee and a private ambulance worker in the same town may fall under different safety
+      programs.
+    key_points:
+    - Twenty-two State Plans cover both private and state and local government workers.
+    - Seven more plans cover state and local government workers only.
+    - State Plans must be at least as effective as the federal program.
+    - Volunteer coverage depends on state law; federal law does not cover true volunteers, but some states may treat them as employees.
+    source_locator: OSHA State Plans page and frequently asked questions
+    uncertainty: OSHA pages could be confirmed only through search. The 2026 federal regulatory agenda listed the emergency response
+      rule at the final rule stage, but sources gave different target dates, and a target date is not a decision.
+    questions_to_ask:
+    - Is our state a State Plan state, and does it cover volunteers?
+    - Which agency would answer a safety question from our workforce?
+  sources:
+  - reg-osha-state-plans
+  - reg-osha-er-rulemaking
+  - osha-emergency
+  - applied-insight-editorial
+  related:
+  - RELATED_TO guidance:injury-prevention-programs
+  - RELATED_TO capability:responder-wellbeing
+  - RELATED_TO capability:volunteer-management
+  - RELATED_TO org:dol-osha
+  - RELATED_TO regulation:osha-ppe-standard
+  last_verified: 2026-12-23
+- slug: osha-ppe-standard
+  name: OSHA general requirements for personal protective equipment
+  category: Worker safety
+  issuing_authority: Occupational Safety and Health Administration (OSHA)
+  jurisdiction: United States (federal) and State Plan jurisdictions
+  doc_type: regulation
+  legal_status: Federal regulation at 29 CFR 1910.132. It binds covered employers. State and local government employers are reached
+    through State Plans where those exist.
+  official_url: https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.132
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: A workplace rule on assessing hazards and on providing, using and maintaining personal protective equipment (PPE).
+  versions:
+  - label: 29 CFR 1910.132
+    date: null
+    change_summary: Codified general industry rule. Check the official text for the latest amendments.
+  details:
+    what_it_covers: Workplace hazard assessment, selection and fit of equipment, training, condition of equipment and who pays.
+    who_it_may_apply_to: Covered employers in general industry, including private emergency medical and industrial fire services.
+    what_it_does_not_do: It does not list the exact ensemble for each emergency role, and other standards cover particular equipment.
+    relevance: Emergency service employers can use the same questions about hazards, fit, training and condition when managing equipment.
+    key_points:
+    - Hazard assessments must be documented in writing.
+    - Equipment has to fit the worker who uses it.
+    - Employers generally pay for required equipment, with listed exceptions.
+    - Damaged or defective equipment may not be used.
+    source_locator: 29 CFR 1910.132
+    uncertainty: The text was confirmed only through search results. Other OSHA standards or a State Plan rule may add to it.
+    questions_to_ask:
+    - Does this rule, or a state version, cover our workforce?
+    - Who checks fit, condition and training records?
+  sources:
+  - reg-osha-1910-132
+  - osha-emergency
+  - applied-insight-editorial
+  related:
+  - RELATED_TO guidance:equipment-stewardship
+  - RELATED_TO guidance:injury-prevention-programs
+  - RELATED_TO control:asset-inventory
+  - RELATED_TO regulation:osha-state-plan-coverage
+  - RELATED_TO org:dol-osha
+  last_verified: 2026-12-23
+- slug: nfpa-standards-family
+  name: NFPA codes and standards in general
+  category: Consensus standards
+  issuing_authority: National Fire Protection Association (NFPA)
+  jurisdiction: United States and other countries; adoption varies
+  doc_type: voluntary_standard
+  legal_status: Voluntary unless a law, regulation, contract, grant or local policy adopts a particular edition.
+  official_url: https://www.nfpa.org/codes-and-standards
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: Private consensus codes and standards on fire, life safety and emergency services. They become law only where a government
+    adopts them.
+  versions:
+  - label: Family of standards
+    date: null
+    change_summary: Each document has its own edition and revision cycle. NFPA has been combining many emergency responder standards
+      into fewer documents.
+  details:
+    what_it_covers: Topics such as building fire safety, responder qualifications, health and safety, equipment and emergency communications.
+    who_it_may_apply_to: Governments that adopt a code, and organizations that choose or agree to follow a standard.
+    what_it_does_not_do: A published standard is not automatically a legal duty, and it does not describe what every department does.
+    relevance: Fire departments, building officials, equipment purchasers and training programs often refer to these documents.
+    key_points:
+    - Committees with members from several interest groups write the documents, with public input.
+    - The adopted edition may be older than the newest one.
+    - Combined documents can carry new numbers, so older references need checking.
+    source_locator: NFPA codes and standards page
+    uncertainty: The standards are copyrighted and their text was not reviewed. This record does not state which editions any place
+      has adopted.
+    questions_to_ask:
+    - Which edition did our state or city adopt, and with what changes?
+    - Does a contract or grant refer to a standard by an old number?
+  sources:
+  - reg-nfpa-codes
+  - applied-insight-editorial
+  related:
+  - RELATED_TO capability:training-and-credentialing
+  - RELATED_TO service:fire-prevention-education
+  - RELATED_TO guidance:equipment-stewardship
+  - RELATED_TO discipline:fire-rescue
+  last_verified: 2026-12-23
+- slug: kari-and-ray-baum
+  name: Kari's Law and RAY BAUM'S Act 911 rules
+  category: 911 communications
+  issuing_authority: U.S. Congress and the Federal Communications Commission (FCC)
+  jurisdiction: United States (federal)
+  doc_type: regulation
+  publication_date: '2018'
+  revision_date: '2019'
+  effective_date: '2020-02-16'
+  legal_status: Federal statutes, with FCC regulations in 47 CFR Part 9. They bind makers, sellers, installers, managers and operators
+    of covered phone systems and certain service providers.
+  official_url: https://www.fcc.gov/mlts-911-requirements
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  summary: Federal requirements that help people call 911 directly from office, hotel, campus and similar phone systems and help send
+    a usable location.
+  versions:
+  - label: Kari's Law and RAY BAUM'S Act
+    date: '2018'
+    change_summary: Congress enacted both laws.
+  - label: FCC rules
+    date: '2019'
+    change_summary: FCC 19-76 put the laws into effect.
+  - label: Multi-line system rules
+    date: '2020-02-16'
+    change_summary: Apply to systems made, first sold or installed after this date.
+  - label: Location dates
+    date: '2021-01-06'
+    change_summary: Location duties began for fixed devices, with other devices following on January 6, 2022.
+  details:
+    what_it_covers: Direct dialing of 911, notice to a front desk or similar point, and dispatchable location, meaning an address with
+      details such as a floor or room.
+    who_it_may_apply_to: Organizations that install, manage or operate covered multi-line phone systems, which can include government
+      buildings and fire stations.
+    what_it_does_not_do: It does not require every older system to be replaced, and it does not regulate how 911 centers answer calls.
+    relevance: A public safety agency may be both a receiver of 911 calls and the operator of its own office phone system.
+    key_points:
+    - A caller should not need a prefix to reach 911 on a covered system.
+    - A notice helps someone on site meet responders.
+    - Better location detail supports callers who cannot describe where they are.
+    source_locator: 47 CFR Part 9, including 9.15 to 9.17; FCC multi-line telephone page
+    uncertainty: The FCC page and rule text were confirmed only through search. State law may add duties.
+    questions_to_ask:
+    - When was our phone system installed, and who manages it?
+    - Is the location information for each site up to date?
+  sources:
+  - reg-fcc-mlts
+  - applied-insight-editorial
+  related:
+  - RELATED_TO capability:911-emergency-communications
+  - RELATED_TO service:911-call-taking
+  - RELATED_TO course:911-terminology
+  - RELATED_TO org:fcc
+  last_verified: 2026-12-23
+- slug: cap-ipaws-policy
+  name: Common Alerting Protocol and IPAWS participation
+  category: Public alerting
+  issuing_authority: Federal Emergency Management Agency (FEMA); message format from OASIS
+  jurisdiction: United States; participating alerting authorities
+  doc_type: agency_policy
+  legal_status: Voluntary to join. Agencies that take part accept federal agreement terms, and FCC rules separately cover alert distributors.
+  official_url: https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/public-safety-officials/alerting-authorities
+  disciplines:
+  - emergency-management
+  - law-enforcement
+  - fire-rescue
+  - public-works
+  summary: The shared message format and federal participation terms that let approved agencies send public alerts through several channels.
+  versions:
+  - label: Common Alerting Protocol 1.2
+    date: '2010'
+    change_summary: Message format used with a U.S. profile for the national system.
+  details:
+    what_it_covers: The Common Alerting Protocol (CAP) message format, and the steps to become an approved user of the Integrated Public
+      Alert and Warning System (IPAWS).
+    who_it_may_apply_to: State, local, tribal and territorial agencies with legal authority to alert the public.
+    what_it_does_not_do: It does not decide when a community should issue an alert, and it does not reach every person.
+    relevance: A common format lets one message reach phones, broadcast stations and other channels.
+    key_points:
+    - Agencies sign an agreement with FEMA, and the state normally reviews the request.
+    - Regular practice helps users stay proficient.
+    - Messages should be plain, accessible and offered in languages the community uses.
+    source_locator: FEMA IPAWS alerting authorities page
+    uncertainty: FEMA pages could be confirmed only through search. Agreement terms can change, so check them with FEMA and the state.
+    questions_to_ask:
+    - Who in our area is authorized to alert the public?
+    - How do we reach people who do not receive phone alerts?
+  sources:
+  - reg-fema-ipaws-authorities
+  - applied-insight-editorial
+  related:
+  - RELATED_TO technology:alerting-and-notification-systems
+  - RELATED_TO concept:public-notice
+  - RELATED_TO capability:accessible-public-information
+  - RELATED_TO control:stakeholder-communication
+  - RELATED_TO org:fema
+  last_verified: 2026-12-23
+- slug: ng911-fcc-order
+  name: FCC Next Generation 911 transition order (FCC 24-78)
+  category: 911 communications
+  issuing_authority: Federal Communications Commission (FCC)
+  jurisdiction: United States (federal)
+  doc_type: regulation
+  publication_date: '2024-07-19'
+  revision_date: '2026-06-26'
+  effective_date: '2024-11-25'
+  legal_status: Federal regulation in 47 CFR Part 9. It mainly binds communications providers after a valid request from a 911 authority.
+  official_url: https://www.govinfo.gov/content/pkg/FR-2024-09-24/html/2024-18603.htm
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  summary: Federal rules that set duties for communications providers when state and local 911 authorities move to internet-based 911
+    service.
+  versions:
+  - label: FCC 24-78
+    date: '2024-07-19'
+    change_summary: Adopted July 18, 2024 and released the next day; it set a phased transition framework.
+  - label: Effective date
+    date: '2024-11-25'
+    change_summary: Most rules took effect. Some sections waited for further approval, with compliance announced from March 25, 2025.
+  - label: FCC 26-39
+    date: '2026-06-26'
+    change_summary: Release date of a later order on reliability and interoperability of Next Generation 911 networks, with phased compliance.
+  details:
+    what_it_covers: Provider delivery of 911 traffic in internet-based formats, phases, delivery points and default responsibility for
+      certain costs.
+    who_it_may_apply_to: Covered wireline, wireless, internet-based voice and relay providers. State, regional, tribal and local 911
+      authorities start the process.
+    what_it_does_not_do: It does not require every 911 center to change by one date, and it does not pay for local upgrades.
+    relevance: The rules clarify which costs and tasks fall to providers and which stay with 911 authorities, unless they agree otherwise.
+    key_points:
+    - The transition happens in phases after a 911 authority makes a valid request.
+    - Authorities and providers may agree on different terms.
+    - The 2026 order also changes how certain 911 network providers certify reliability.
+    source_locator: 89 FR (September 24, 2024), document 2024-18603; FCC 26-39, opening summary
+    uncertainty: The August 10, 2026 effective date of the later order and the March 2025 compliance date were confirmed only through
+      search.
+    questions_to_ask:
+    - Which state or regional body is our 911 authority?
+    - What records show that we are ready to make a valid request?
+  sources:
+  - reg-ng911-fr-2024
+  - reg-fcc-26-39
+  - fcc-ng911-order
+  - applied-insight-editorial
+  related:
+  - RELATED_TO technology:next-generation-911
+  - RELATED_TO concept:state-911-fees
+  - RELATED_TO capability:911-emergency-communications
+  - RELATED_TO control:supplier-assurance
+  - RELATED_TO org:fcc
+  last_verified: 2026-12-23
+- slug: cora-continuity-guidance
+  name: Federal continuity guidance for non-federal organizations
+  category: Continuity
+  issuing_authority: Federal Emergency Management Agency (FEMA)
+  jurisdiction: United States; voluntary for non-federal organizations
+  doc_type: guidance
+  publication_date: 2018-02
+  revision_date: 2024-08
+  legal_status: Guidance, not a mandate, for non-federal organizations. State law, a grant or local policy may separately require continuity
+    planning.
+  official_url: https://www.fema.gov/sites/default/files/documents/fema_continuity-guidance-circular_082024.pdf
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: FEMA guidance that helps governments and other organizations plan to keep essential functions going through a disruption.
+  versions:
+  - label: Continuity Guidance Circular
+    date: 2018-02
+    change_summary: Earlier edition for a whole community audience.
+  - label: Continuity Guidance Circular update
+    date: 2024-08
+    change_summary: Updated edition found in search results.
+  details:
+    what_it_covers: Essential functions, leadership succession, delegations of authority, communications, records and planning cycles.
+    who_it_may_apply_to: State, local, tribal and territorial governments, nonprofits and private organizations that provide essential
+      services.
+    what_it_does_not_do: It does not set one plan format or replace emergency operations plans.
+    relevance: All five disciplines need to know which services must continue when a building, system or key person is unavailable.
+    key_points:
+    - Begin with essential functions, then identify what each depends on.
+    - Plan for loss of people, places, technology and suppliers.
+    - Practice and update the plan.
+    source_locator: Continuity Guidance Circular, August 2024 edition
+    uncertainty: The abbreviation in this record's web address (CORA) could not be matched to an official document title. The record
+      therefore describes the Continuity Guidance Circular, which was confirmed only through search.
+    questions_to_ask:
+    - Which essential functions have no backup person or location?
+    - Who may activate the continuity plan?
+  sources:
+  - reg-fema-cgc-2024
+  - applied-insight-editorial
+  related:
+  - RELATED_TO guidance:essential-functions
+  - RELATED_TO guidance:continuity-planning-cycle
+  - RELATED_TO control:service-continuity-plan
+  - RELATED_TO capability:continuity
+  - RELATED_TO course:continuity-basics
+  last_verified: 2026-12-23
+- slug: federal-records-act
+  name: Federal Records Act
+  category: Public records
+  issuing_authority: U.S. Congress; overseen by the National Archives and Records Administration
+  jurisdiction: United States (federal)
+  doc_type: statute
+  publication_date: '1950'
+  legal_status: Federal law in 44 U.S.C. Chapters 21, 29, 31 and 33. It binds federal agencies, not state or local agencies.
+  official_url: https://www.archives.gov/about/laws/fed-agencies.html
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: The federal laws that govern how federal agencies create, manage, protect and dispose of their records.
+  versions:
+  - label: Federal Records Act
+    date: '1950'
+    change_summary: Original law.
+  - label: Amendments
+    date: '2014'
+    change_summary: Updated the law for electronic records and messages.
+  details:
+    what_it_covers: Creating and keeping adequate records, records schedules, disposal approval and transfer of permanent records.
+    who_it_may_apply_to: Federal agencies and the contractors that manage records for them.
+    what_it_does_not_do: It does not set retention periods for city, county or volunteer department records.
+    relevance: It explains how federal disaster, grant and public safety records are kept, and it is a useful comparison for state rules.
+    key_points:
+    - Records are defined by content and use, whatever their format.
+    - Disposal needs an approved schedule.
+    - State and local agencies normally follow schedules from a state archives or records board.
+    source_locator: 44 U.S.C. Chapters 21, 29, 31 and 33; National Archives laws page
+    uncertainty: State rules differ and were not reviewed.
+    questions_to_ask:
+    - Which schedule covers our records?
+    - Could an agreement with a federal agency affect who keeps a record?
+  sources:
+  - reg-nara-fed-agencies
+  - applied-insight-editorial
+  related:
+  - RELATED_TO control:retention-and-disposal
+  - RELATED_TO technology:records-retention-systems
+  - RELATED_TO regulation:freedom-of-information-act
+  - RELATED_TO concept:federal-government
+  last_verified: 2026-12-23
+- slug: uniform-guidance-2-cfr-200
+  name: Uniform Guidance for federal awards (2 CFR Part 200)
+  category: Grants
+  issuing_authority: Office of Management and Budget (OMB)
+  jurisdiction: United States (federal); recipients of federal awards
+  doc_type: grant_condition
+  publication_date: '2013'
+  revision_date: '2024-04-22'
+  effective_date: '2024-10-01'
+  legal_status: Government-wide guidance that federal agencies put into effect through their own rules. It binds recipients and subrecipients
+    through award terms.
+  official_url: https://www.govinfo.gov/content/pkg/FR-2024-04-22/html/2024-07496.htm
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: Common federal rules on managing grants and cooperative agreements, including costs, purchasing, records and audits.
+  versions:
+  - label: Original guidance
+    date: '2013'
+    change_summary: Combined several earlier circulars.
+  - label: 2024 revision
+    date: '2024-04-22'
+    change_summary: Plain-language and policy changes, effective October 1, 2024.
+  - label: 2026 proposal
+    date: '2026-05-29'
+    change_summary: OMB proposed major changes. No final rule was found.
+  details:
+    what_it_covers: Administrative requirements, allowable costs, procurement, property, records, subrecipient oversight and audits.
+    who_it_may_apply_to: Governments, nonprofits and others that receive federal awards directly or through a state.
+    what_it_does_not_do: It does not create a grant program or replace the terms of a particular award.
+    relevance: Fire, police, emergency medical, 911 and emergency management grants commonly carry these terms.
+    key_points:
+    - The version that applies can depend on the award date and terms.
+    - Written purchasing procedures matter even in small departments.
+    - Pass-through entities, often states, oversee their subrecipients.
+    source_locator: 2 CFR Part 200; Federal Register, April 22, 2024
+    uncertainty: Search results say appropriations language bars OMB from finalizing the 2026 proposal through March 19, 2027. This
+      was confirmed only through secondary pages.
+    questions_to_ask:
+    - Which version do our award terms cite?
+    - Are purchasing and time records ready for an audit?
+  sources:
+  - reg-omb-2024-revision
+  - reg-naco-omb-proposal
+  - applied-insight-editorial
+  related:
+  - RELATED_TO guidance:grant-lifecycle
+  - RELATED_TO guidance:procurement-basics
+  - RELATED_TO control:secure-procurement
+  - RELATED_TO concept:homeland-security-grant-program
+  - RELATED_TO course:workforce-and-funding
+  last_verified: 2026-12-23
+- slug: homeland-security-act
+  name: Homeland Security Act of 2002
+  category: Government organization
+  issuing_authority: U.S. Congress
+  jurisdiction: United States (federal)
+  doc_type: statute
+  publication_date: '2002-11-25'
+  legal_status: Federal law, Public Law 107-296, as amended. It mainly organizes federal agencies and their duties.
+  official_url: https://www.dhs.gov/homeland-security-act-2002
+  disciplines:
+  - law-enforcement
+  - fire-rescue
+  - emergency-medical-services
+  - emergency-management
+  - public-works
+  summary: The federal law that created the U.S. Department of Homeland Security and brought many existing agencies into it.
+  versions:
+  - label: Public Law 107-296
+    date: '2002-11-25'
+    change_summary: Created the department.
+  - label: Cybersecurity and Infrastructure Security Agency Act
+    date: '2018-11-16'
+    change_summary: Amended the law to establish CISA in its present form.
+  details:
+    what_it_covers: The department's mission and structure, information sharing, and emergency preparedness and response roles.
+    who_it_may_apply_to: Federal agencies directly. State, local, tribal and territorial agencies meet it through grants, partnerships
+      and information sharing.
+    what_it_does_not_do: It does not place local police, fire or emergency medical agencies under federal command.
+    relevance: It explains why FEMA, the U.S. Fire Administration and CISA sit within one department.
+    key_points:
+    - It is a foundation for several preparedness programs.
+    - Congress has amended it many times.
+    - Local agencies keep their own legal authority.
+    source_locator: Public Law 107-296; DHS Homeland Security Act page
+    uncertainty: Proposals to change FEMA's place in government were under discussion in 2026. No enacted change was found.
+    questions_to_ask:
+    - Which federal office supports the program we are using?
+    - What does our own state law say about local authority?
+  sources:
+  - reg-dhs-hsa-2002
+  - applied-insight-editorial
+  related:
+  - RELATED_TO org:cisa
+  - RELATED_TO org:fema
+  - RELATED_TO concept:federal-government
+  - RELATED_TO concept:homeland-security-grant-program
+  - RELATED_TO course:sector-organization
+  last_verified: 2026-12-23

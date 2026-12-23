@@ -1,0 +1,412 @@
+table: learning_courses
+sources: []
+items:
+  - slug: emergency-management-basics
+    name: "Emergency management basics"
+    category: Coordination
+    track: Coordination
+    level: beginner
+    disciplines: [emergency-management, public-works]
+    summary: "How emergency management connects planning, coordination and recovery, and what a disaster declaration does and does not mean."
+    details:
+      objective: "Describe the phases of emergency management work and count disaster declarations correctly when several counties are listed."
+      worked_example:
+        title: "Three county rows, one declaration"
+        steps:
+          - "A fictional table has three rows. Each row shows the same declaration number and a different county."
+          - "Count the rows: 3. These are geographic associations, meaning a declaration paired with a county."
+          - "Count distinct declaration numbers: 1."
+          - "Report the two figures separately, each with its own label."
+        result: "1 distinct declaration and 3 geographic associations."
+        caution: "Saying three disasters occurred would be wrong. The number of designated counties also does not measure how severe the damage was."
+      diagram:
+        title: "A cycle of connected work"
+        nodes: ["Mitigation", "Preparedness", "Response", "Recovery", "Learning"]
+        text_alternative: "Five boxes in a loop: mitigation, preparedness, response, recovery and learning, which leads back to mitigation. In practice the activities overlap."
+      glossary: [mitigation, preparedness, response-term, recovery-term, eoc, declaration-term]
+      duration: "About 25 minutes"
+      audience: [students, volunteers, administrators]
+      not_certification: "Completing this course grants no certification and no authority to manage an emergency."
+    sources: [fema-nims, fema-openfema, cisa-ess-landscape, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES discipline:emergency-management", "TEACHES measure:declaration", "TEACHES regulation:stafford-act", "TEACHES service:emergency-planning"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: phases-of-work
+        title: "Phases that overlap"
+        body:
+          - "Emergency management is often taught as a cycle. Mitigation reduces the chance or effect of harm over the long term. Preparedness builds plans, skills and relationships. Response addresses immediate needs. Recovery restores and sometimes improves community functions."
+          - "Real work does not move neatly from one phase to the next. Recovery planning may begin while response continues, and repairs can include mitigation."
+          - "The cycle is most useful as a reminder that activity during an event is only part of the job. Much of an emergency manager's year goes to planning, training, exercises, grants and partnerships."
+        key_terms:
+          - {term: "Mitigation", definition: "Long-term action to reduce the chance or effect of harm."}
+          - {term: "Recovery", definition: "Work to restore services, housing, infrastructure and community life after an event."}
+        see_also: [/emergency-management, /preparedness, /recovery]
+      - slug: coordination-centers
+        title: "What an emergency operations center does"
+        body:
+          - "An emergency operations center, or EOC, is where representatives of different organizations coordinate information, resources and policy. It can be a dedicated room, a temporary space or a virtual arrangement."
+          - "An EOC generally supports work in the field instead of directing it. Incident command manages on-scene activity, while the EOC helps obtain resources, connect organizations and keep leaders informed."
+          - "Titles, activation rules and authority vary among states, localities, Tribes and territories. The local plan is the place to find out who holds each responsibility."
+        key_terms:
+          - {term: "EOC", definition: "Emergency operations center, a physical or virtual place for multi-agency coordination."}
+          - {term: "Situation report", definition: "A dated summary of what is known, unknown and under way."}
+        see_also: [/services/eoc-coordination, /archetypes, /tabletop]
+      - slug: understanding-declarations
+        title: "Understanding declarations"
+        body:
+          - "Under the Stafford Act, a governor or the chief executive of a federally recognized Tribe may ask the President for a major disaster or emergency declaration. State and local governments can also make declarations under their own laws, with different effects."
+          - "A federal declaration makes certain kinds of assistance possible. It does not mean that every program is available, that every applicant is eligible, or that the federal government takes command of local work."
+          - "Public datasets may list one declaration in many rows, one for each designated area. Count distinct declaration numbers when the question is how many declarations were made."
+        key_terms:
+          - {term: "Declaration", definition: "A formal legal finding that makes specified powers or assistance available."}
+          - {term: "Designated area", definition: "A county or other area named in a declaration for particular assistance."}
+        see_also: [/regulations, /data, /services/disaster-assistance-services]
+    quiz:
+      - q: "Three rows show the same declaration number for three counties. How many declarations are there?"
+        options:
+          - "3"
+          - "4"
+          - "0"
+          - "1"
+        answer: 3
+        explain: "The declaration number repeats, so the rows describe one declaration linked to three areas. Rows are not the unit the question asks about."
+      - q: "What does an EOC generally do?"
+        options:
+          - "Answers 911 calls for the whole state"
+          - "Coordinates information, resources and policy in support of field work"
+          - "Replaces incident command at the scene"
+          - "Approves federal disaster declarations"
+        answer: 1
+        explain: "The EOC supports. On-scene management stays with incident command, calls go to communications centers, and the President decides on federal declarations."
+      - q: "What does a federal major disaster declaration do?"
+        options:
+          - "Makes specified kinds of federal assistance possible"
+          - "Transfers command of local agencies to FEMA"
+          - "Guarantees payment to every applicant"
+          - "Measures the severity of an event"
+        answer: 0
+        explain: "A declaration opens the door to designated programs. Eligibility is still reviewed, local authority continues, and it is not a severity scale."
+      - q: "Repairs after a flood include raising equipment above the expected water level. Which phases does this touch?"
+        options:
+          - "Response only"
+          - "Preparedness only"
+          - "Recovery and mitigation"
+          - "None of the phases"
+        answer: 2
+        explain: "Repairing the damage is recovery, and reducing future harm is mitigation. The example shows why the phases overlap."
+      - q: "Who may request a federal major disaster declaration under the Stafford Act?"
+        options:
+          - "Any resident affected by the event"
+          - "The nearest FEMA employee"
+          - "Any fire chief"
+          - "A governor or the chief executive of a federally recognized Tribe"
+        answer: 3
+        explain: "The act assigns the request to those executives. Local officials supply information that supports it but do not submit it to the President directly."
+
+  - slug: nims-ics-concepts
+    name: "NIMS and ICS concepts"
+    category: Coordination
+    track: Coordination
+    level: intermediate
+    disciplines: [emergency-management, fire-rescue, law-enforcement, emergency-medical-services, public-works]
+    summary: "What the National Incident Management System is for, how the Incident Command System organizes work, and why shared terms do not create a single national command."
+    details:
+      objective: "Explain the purpose of NIMS, name the five major ICS functional areas and distinguish unified command from a single national command."
+      worked_example:
+        title: "Matching paperwork to function"
+        steps:
+          - "A fictional county plans a parade, which is a planned event with no emergency. Five pieces of paperwork are on the table."
+          - "The objectives for the day belong to Command. The list of assigned work belongs to Operations."
+          - "The written plan and status summary belong to Planning. The request for folding tables belongs to Logistics."
+          - "The record of staff hours and costs belongs to Finance and Administration."
+        result: "Five documents, five functional areas, and a clear owner for each."
+        caution: "In a small event one person may cover several functions. The structure expands or shrinks with the work and does not prescribe a staff size."
+      diagram:
+        title: "The five major functional areas"
+        nodes: ["Command", "Operations", "Planning", "Logistics", "Finance and Administration"]
+        text_alternative: "Command sits above four boxes labeled Operations, Planning, Logistics, and Finance and Administration. The boxes are functions that are staffed only as needed."
+      glossary: [nims, ics, incident-commander, unified-command, esf, plain-language]
+      duration: "About 30 minutes"
+      audience: [students, volunteers, administrators]
+      not_certification: "Completing this course is not a substitute for official NIMS or ICS training, and it grants no certification or operational authority."
+    sources: [fema-nims, applied-insight-editorial]
+    related: ["TEACHES regulation:nims-doctrine", "TEACHES regulation:ics-forms-guidance", "TEACHES service:eoc-coordination", "TEACHES capability:interoperability"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: purpose-of-nims
+        title: "What NIMS is for"
+        body:
+          - "The National Incident Management System, or NIMS, is a shared approach to managing incidents. It gives organizations common terms, structures and processes so that people who seldom work together can do so more easily."
+          - "The doctrine covers three broad areas: resource management, command and coordination, and communications and information management."
+          - "NIMS is a FEMA framework, not an organization that takes charge. Its legal effect on a particular agency depends on state or local law, policy and grant conditions. Certain federal preparedness grants, for example, connect funding to NIMS adoption."
+        key_terms:
+          - {term: "NIMS", definition: "National Incident Management System, a common framework for managing incidents across organizations."}
+          - {term: "Doctrine", definition: "An organization's stated principles and common way of working."}
+        see_also: [/regulations, /emergency-management, /organizations]
+      - slug: ics-as-structure
+        title: "ICS as an organizing structure"
+        body:
+          - "The Incident Command System, or ICS, is one part of NIMS. It describes how to organize on-scene management. Its major functional areas are Command, Operations, Planning, Logistics, and Finance and Administration."
+          - "The structure is modular. Functions are filled only when needed, and the person in charge keeps any function that has not been assigned."
+          - "Two principles explain much of the design. Unity of command means each person reports to one supervisor. Common terminology means that titles and resource names carry the same meaning for everyone involved."
+        key_terms:
+          - {term: "Modular organization", definition: "A structure that grows or shrinks to match the work."}
+          - {term: "Unity of command", definition: "The principle that each person reports to one designated supervisor."}
+        see_also: [/tabletop, /communications, /workforce]
+      - slug: shared-responsibility
+        title: "When several organizations share responsibility"
+        body:
+          - "Unified command is used when more than one organization has responsibility for an incident. Their representatives agree on a common set of objectives, and each keeps its own legal authority."
+          - "That is different from unity of command. One concerns how leaders act jointly. The other concerns how each worker is supervised."
+          - "Unified command is specific to an incident. There is no standing national commander over local services, and the use of NIMS does not create one."
+        key_terms:
+          - {term: "Unified command", definition: "Joint management by organizations that share responsibility for an incident, under common objectives."}
+          - {term: "Jurisdiction", definition: "The area or subject over which an organization has legal authority."}
+        see_also: [/services/mutual-aid-coordination, /cases, /graph]
+    quiz:
+      - q: "Which statement describes NIMS?"
+        options:
+          - "A federal agency that commands major incidents"
+          - "A software system for tracking vehicles"
+          - "A shared framework of terms, structures and processes"
+          - "A law that sets local staffing levels"
+        answer: 2
+        explain: "NIMS supplies common ways of working. It holds no command, is not software and does not prescribe how many people an agency employs."
+      - q: "In the parade example, who owns the request for folding tables?"
+        options:
+          - "Logistics"
+          - "Planning"
+          - "Finance and Administration"
+          - "Operations"
+        answer: 0
+        explain: "Logistics obtains and supports resources. Finance records the cost, and Planning notes the status, but neither obtains the tables."
+      - q: "What is the difference between unity of command and unified command?"
+        options:
+          - "They mean the same thing"
+          - "Unity of command applies only to volunteers"
+          - "Unified command means one agency takes over all others"
+          - "Unity of command is about one supervisor per person; unified command is about organizations setting joint objectives"
+        answer: 3
+        explain: "One describes supervision, the other shared leadership. In unified command each organization keeps its own authority, so nobody is taken over."
+      - q: "A planning function has not been assigned at a small event. Who holds it?"
+        options:
+          - "Nobody, so planning is skipped"
+          - "The person in charge of the incident or event"
+          - "The nearest federal office"
+          - "The Logistics section"
+        answer: 1
+        explain: "Under a modular structure, any function that is not assigned stays with the person in charge. It does not vanish or move elsewhere."
+      - q: "A fire department asks whether it is legally required to use NIMS. What is the best answer?"
+        options:
+          - "Yes, federal guidance is always law"
+          - "No, NIMS is never connected to any obligation"
+          - "It depends on state and local law, policy and any grant conditions it has accepted"
+          - "Only if it has more than one station"
+        answer: 2
+        explain: "The framework is not automatically a legal duty, but laws, policies and grant terms can make its use a requirement. The department has to check those instruments."
+
+  - slug: mutual-aid-accounting
+    name: "Mutual aid and resource accounting"
+    category: Coordination
+    track: Coordination
+    level: intermediate
+    disciplines: [emergency-management, public-works, fire-rescue]
+    summary: "How organizations help one another under agreements, and how to track requested, committed, delivered, accepted and issued supplies without counting anything twice."
+    details:
+      objective: "Follow a fictional supply request through each stage and calculate what is delivered, accepted, issued and on hand."
+      worked_example:
+        title: "100 kits from request to issue"
+        steps:
+          - "A fictional community requests 100 generic kits. Two partners commit 60 and 40, for 100 committed."
+          - "They deliver 55 and 35, which is 90 delivered. 100 - 90 = 10 undelivered."
+          - "Staff accept 87 and hold 3 for review. 87 + 3 = 90, so every delivered kit is accounted for."
+          - "Staff issue 70 of the accepted kits. 87 - 70 = 17 accepted kits on hand."
+          - "The 3 held kits later pass review and enter accepted stock. 17 + 3 = 20 on hand."
+          - "A duplicate delivery notice arrives. It is acknowledged and no quantity changes."
+        result: "100 requested, 100 committed, 90 delivered, 87 accepted, 70 issued, 17 on hand, then 20 on hand after release."
+        caution: "Do not add the stages together. They describe the same kits at different points, so 100 + 90 + 87 + 70 has no meaning."
+      diagram:
+        title: "Stages of a supply request"
+        nodes: ["Requested", "Committed", "Delivered", "Accepted", "Issued", "On hand"]
+        text_alternative: "Six stages in order: requested, committed, delivered, accepted, issued, and on hand. The same kits pass through the stages. Kits on hand are accepted kits that have not been issued."
+      glossary: [mutual-aid-agreement, emac-term, ledger, commitment-term, receipt-term, issue-term]
+      duration: "About 30 minutes"
+      audience: [students, volunteers, administrators, analysts]
+      not_certification: "Completing this course grants no certification and no authority to request, commit or release resources."
+    sources: [fema-nims, emac-site, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES capability:mutual-aid", "TEACHES regulation:emac", "TEACHES guidance:logistics-tracking", "TEACHES concept:resource-request-form"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: agreements-first
+        title: "Agreements come first"
+        body:
+          - "Mutual aid is help exchanged between organizations or jurisdictions. A written agreement usually covers who may ask, who may approve, how costs and liability are handled, and how help is ended."
+          - "Agreements exist at several levels. Neighboring departments may have a local agreement, and a state may run a statewide system. The Emergency Management Assistance Compact, or EMAC, supports help between states and is administered by the National Emergency Management Association."
+          - "An agreement creates a way to ask. It does not promise that a partner will have resources available, and partners may decline."
+        key_terms:
+          - {term: "EMAC", definition: "Emergency Management Assistance Compact, an agreement in law for help between member states."}
+          - {term: "Requesting party", definition: "The organization that asks for help and describes what it needs."}
+        see_also: [/services/mutual-aid-coordination, /regulations, /organizations]
+      - slug: five-different-words
+        title: "Request, commitment, delivery, acceptance, issue"
+        body:
+          - "A request states a need. A commitment is a partner's promise. A delivery is what physically arrives. Acceptance follows a check of quantity and condition. An issue hands an item to someone for use."
+          - "Percentages need a stated base. In the example, 90 of 100 requested kits were delivered, so delivery fulfillment is 90%. Accepted kits equal 87% of the request, and issued kits equal 70%."
+          - "The units must match. Boxes and individual kits cannot be added until a verified conversion is recorded."
+        key_terms:
+          - {term: "Commitment", definition: "A promise to provide a stated quantity, not proof that it arrived."}
+          - {term: "Acceptance", definition: "A recorded decision that delivered items match what is needed and can enter stock."}
+        see_also: [/follow-a-request, /logistics, /definitions]
+      - slug: keeping-the-ledger
+        title: "Keeping the ledger balanced"
+        body:
+          - "A ledger is a dated list of changes. Before any returns, a simple check should hold: accepted on hand plus issued plus awaiting review equals delivered. In the example, 17 + 70 + 3 = 90."
+          - "Give every delivery a unique identifier. If the same notice arrives twice, the identifier shows that it is a repeat, and the quantities stay as they are."
+          - "Correct mistakes with a new entry instead of erasing the old one. Anyone reviewing costs or learning from the event can then follow what was known at each point."
+        key_terms:
+          - {term: "Ledger", definition: "A dated, ordered list of entries that explains how a balance came about."}
+          - {term: "Reconciliation", definition: "Comparing records and explaining each difference between them."}
+        see_also: [/follow-a-request, /simulation, /recovery]
+    quiz:
+      - q: "87 kits are accepted and 70 are issued. How many accepted kits are on hand?"
+        options:
+          - "30"
+          - "17"
+          - "20"
+          - "13"
+        answer: 1
+        explain: "On hand means accepted but not yet issued: 87 - 70 = 17. The figure of 20 applies only after the 3 held kits are released."
+      - q: "The 3 kits under review are released into accepted stock. What changes?"
+        options:
+          - "Delivered rises to 93"
+          - "Requested falls to 97"
+          - "On hand rises to 20"
+          - "Issued rises to 73"
+        answer: 2
+        explain: "The kits had already been delivered, so that total stays at 90. Moving them from review to accepted stock takes on hand from 17 to 20."
+      - q: "A second copy of the same delivery notice arrives. What is the right action?"
+        options:
+          - "Acknowledge it and leave the quantities unchanged"
+          - "Add the quantity again"
+          - "Delete both notices"
+          - "Subtract the quantity as a return"
+        answer: 0
+        explain: "The identifier shows that this is a repeated message about one delivery. No goods moved, so no quantity should change."
+      - q: "Which check should balance before any returns?"
+        options:
+          - "Requested plus committed equals delivered"
+          - "Accepted plus issued equals requested"
+          - "Committed minus requested equals on hand"
+          - "On hand plus issued plus awaiting review equals delivered"
+        answer: 3
+        explain: "Each delivered kit is in exactly one of those three states: 17 + 70 + 3 = 90. The other sums mix stages that overlap."
+      - q: "What does a mutual aid agreement guarantee?"
+        options:
+          - "That partners will always have resources available"
+          - "A known way to ask for help and settled terms if help is given"
+          - "That help is always free"
+          - "That the partner takes command"
+        answer: 1
+        explain: "The agreement sets out process and terms. Availability, cost and command arrangements depend on the situation and on what the text says."
+
+  - slug: accessible-information
+    name: "Accessible public information"
+    category: Coordination
+    track: Coordination
+    level: beginner
+    disciplines: [emergency-management, public-works, law-enforcement]
+    summary: "How to plan public information that people with different needs, languages and technologies can use, and how to measure reach without overstating it."
+    details:
+      objective: "Identify common barriers in public information and calculate combined reach across two channels with overlap."
+      worked_example:
+        title: "Two channels and 1,000 residents"
+        steps:
+          - "A fictional community has 1,000 residents. One channel reaches 700 and a second reaches 450."
+          - "Records show that 250 residents received both."
+          - "Add the channels and subtract the overlap once: 700 + 450 - 250 = 900 reached."
+          - "Subtract from the community: 1,000 - 900 = 100 not reached."
+        result: "900 residents reached and 100 not reached."
+        caution: "Reach means a message was received. It does not show that anyone understood it, was able to act on it or was safer because of it."
+      diagram:
+        title: "Preparing an accessible notice"
+        nodes: ["Purpose and audience", "Plain-language draft", "Accessible formats", "Review with users", "Publication", "Correction and archive"]
+        text_alternative: "Six steps in order: define purpose and audience, write a plain-language draft, prepare accessible formats, review with users, publish, and then correct and archive as needed."
+      glossary: [plain-language, alt-text, reach-term, deduplication]
+      duration: "About 20 minutes"
+      audience: [students, volunteers, administrators]
+      not_certification: "Completing this course grants no certification and no authority to issue public alerts or official notices."
+    sources: [ada-gov, fema-nims, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES capability:accessible-public-information", "TEACHES service:public-information-services", "TEACHES regulation:ada-title-ii-web-rule", "TEACHES concept:public-notice"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: barriers-in-ordinary-notices
+        title: "Barriers in ordinary notices"
+        body:
+          - "A notice can be accurate and still fail part of its audience. A photograph of a printed flyer may be unreadable to a screen reader. A video without captions leaves out many people who are deaf or hard of hearing. A map that relies only on color excludes others."
+          - "Language is a barrier too. Specialist terms, long sentences and missing translations make information hard to use."
+          - "Common fixes are simple when planned early: real text, clear headings, descriptions for meaningful images, captions, enough contrast and more than one way to receive the message."
+        key_terms:
+          - {term: "Alternative text", definition: "A short written description that conveys the purpose of an image to people who cannot see it."}
+          - {term: "Plain language", definition: "Writing that the intended readers can find, understand and use."}
+        see_also: [/communications, /services/public-information-services]
+      - slug: duties-and-planning
+        title: "Duties and planning"
+        body:
+          - "In the United States, state and local governments have obligations under the Americans with Disabilities Act, including effective communication with people with disabilities. A federal rule under Title II also addresses web content and mobile applications. Check current official text for scope, exceptions and dates."
+          - "Legal minimums are a starting point. Testing with people who use assistive technology, and working with community organizations, reveals problems that a checklist may miss."
+          - "Assign the work before it is needed. Someone should own templates, captioning, translation, review and the correction of outdated pages."
+        key_terms:
+          - {term: "Effective communication", definition: "Communication with people with disabilities that is as effective as communication with others."}
+          - {term: "Assistive technology", definition: "Tools, such as screen readers, that help people with disabilities use information."}
+        see_also: [/regulations, /preparedness, /cases]
+      - slug: measuring-reach
+        title: "Measuring reach honestly"
+        body:
+          - "Reach counts the people who received a message through at least one channel. Adding channel totals overstates reach whenever some people use more than one."
+          - "The people who were not reached deserve attention. Ask whether they share something in common, such as a language, a disability or lack of internet access. An average can hide a group that every channel missed."
+          - "Keep reach separate from outcomes. Understanding can be studied through user testing or surveys, but a delivery log cannot show it."
+        key_terms:
+          - {term: "Reach", definition: "The number of distinct people who received a message through at least one channel."}
+          - {term: "Channel", definition: "A means of delivering information, such as a website, printed notice or radio announcement."}
+        see_also: [/simulation, /definitions, /methodology]
+    quiz:
+      - q: "One channel reaches 700 of 1,000 residents, another reaches 450, and 250 receive both. What is the reach?"
+        options:
+          - "1,150"
+          - "700"
+          - "950"
+          - "900"
+        answer: 3
+        explain: "700 + 450 counts 250 people twice. Subtracting them once gives 900. A result of 1,150 is impossible in a community of 1,000."
+      - q: "The delivery log shows 900 people reached. What can be concluded?"
+        options:
+          - "900 people received the message through at least one channel"
+          - "900 people understood the message"
+          - "900 people followed the advice"
+          - "900 people were kept safe"
+        answer: 0
+        explain: "A log records receipt. Understanding, action and safety each need different evidence."
+      - q: "A city posts a photograph of a printed notice with no other text. What is the main problem?"
+        options:
+          - "Photographs are not allowed on public websites"
+          - "The file will always be too large"
+          - "Screen reader users may be unable to read the content"
+          - "Printed notices are out of date"
+        answer: 2
+        explain: "Words inside an image are not readable text for many assistive tools. Publishing the same content as real text removes the barrier."
+      - q: "Why should reviewers look closely at the 100 residents not reached?"
+        options:
+          - "They can be removed from the total"
+          - "They may share a barrier that every channel missed"
+          - "They have chosen not to be informed"
+          - "They show that the message was wrong"
+        answer: 1
+        explain: "A high overall reach can hide a group left out by every channel. The log does not reveal motives, so assuming a choice would be unsupported."
+      - q: "When is the best time to assign captioning, translation and review?"
+        options:
+          - "After the first complaint"
+          - "Once a notice has expired"
+          - "Only when an audit is announced"
+          - "Before the information is needed"
+        answer: 3
+        explain: "Accessible formats take time and named owners. Planning them ahead means they can go out with the message instead of after it."

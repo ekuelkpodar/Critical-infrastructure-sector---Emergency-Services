@@ -1,0 +1,23 @@
+{
+ "dataset": "census-population",
+ "edition": "vintage-2025",
+ "publisher": null,
+ "license": null,
+ "urls": [
+  "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv"
+ ],
+ "locator": "POPESTIMATE columns",
+ "retrieved_at": "2026-12-23",
+ "released": "Vintage 2025",
+ "coverage": "United States, states, DC and Puerto Rico.",
+ "raw_checksums": {
+  "csv": "92188e29cb0a67dcf95afa7d6c47359409782f086478b70ea4128eb70e223ca9"
+ },
+ "content_checksum": "be0498694ab3c470fffc8e5d3a74137d79e2dec34f416d77fbb94fc1ce0291dd",
+ "transformation_version": "1.0.0",
+ "record_count": 318,
+ "quality_notes": [
+  "Used only as a denominator with a matching year and area."
+ ],
+ "adapter": "census-population"
+}

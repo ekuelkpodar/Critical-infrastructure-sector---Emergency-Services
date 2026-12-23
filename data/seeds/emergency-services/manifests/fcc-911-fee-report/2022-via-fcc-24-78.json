@@ -1,0 +1,24 @@
+{
+ "dataset": "fcc-911-fee-report",
+ "edition": "2022-via-fcc-24-78",
+ "publisher": null,
+ "license": null,
+ "urls": [
+  "https://docs.fcc.gov/public/attachments/FCC-24-78A1_Rcd.pdf"
+ ],
+ "locator": "Paragraph 8, footnotes 15, 113 and 572",
+ "retrieved_at": "2026-12-23",
+ "released": "2024-07",
+ "coverage": "Calendar year 2022, national totals of state filings.",
+ "raw_checksums": {
+  "pdf": "82a9c14c837767dd688426f6b715dc9ec54a0933c871371716a63b6247246bc0"
+ },
+ "content_checksum": "ffa14727ae77ef7480d4c8af0d2f47a93ffd05e71da71c2b19db135424d7bd23",
+ "transformation_version": "1.0.0",
+ "record_count": 5,
+ "quality_notes": [
+  "The fee report and the National 911 Annual Report sit on fcc.gov and 911.gov, which refused automated access (HTTP 403) on 2026-12-23. State tables are therefore not loaded.",
+  "Recovery: download the FCC fee report by hand, save it under data/raw/fcc, and add a Table 3 parser to this module."
+ ],
+ "adapter": "fcc911"
+}

@@ -1,0 +1,25 @@
+{
+ "dataset": "fema-declarations",
+ "edition": "2026-12-23",
+ "publisher": null,
+ "license": null,
+ "urls": [
+  "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries",
+  "https://www.fema.gov/api/open/v1/FemaWebDisasterSummaries"
+ ],
+ "locator": "femaDeclarationString (distinct key), declarationDate, totalObligatedAmountPa",
+ "retrieved_at": "2026-12-23",
+ "released": "continuous",
+ "coverage": "Calendar years 2005 onward; states, DC and five territories.",
+ "raw_checksums": {},
+ "content_checksum": "430f98429403d97e0a57b65aa96e318f5fe4c6ca6124740026889c260b519c71",
+ "transformation_version": "1.0.0",
+ "record_count": 6378,
+ "quality_notes": [
+  "70,702 rows reduced to 2,816 distinct declarations in scope.",
+  "1 rows for freely associated states were left out.",
+  "Calendar year 2026 is incomplete and is not loaded.",
+  "This product uses the FEMA OpenFEMA API but is not endorsed by FEMA."
+ ],
+ "adapter": "fema"
+}

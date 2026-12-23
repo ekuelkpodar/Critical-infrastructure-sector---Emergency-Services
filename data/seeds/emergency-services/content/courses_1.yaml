@@ -1,0 +1,408 @@
+table: learning_courses
+sources: []
+items:
+  - slug: sector-organization
+    name: "How the Emergency Services Sector is organized"
+    category: Foundations
+    track: Foundations
+    level: beginner
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "An introduction to what the word sector means, who coordinates at the federal level, and why most emergency services are organized and run locally."
+    details:
+      objective: "Explain what the Emergency Services Sector is, name the federal agency that coordinates sector-level work, and distinguish coordination from command."
+      worked_example:
+        title: "Sorting four statements about one fictional town"
+        steps:
+          - "A fictional town runs its own fire department, contracts with a nonprofit for ambulance service, and shares a 911 center with its county. Write down who provides each service."
+          - "Next to each provider, write the kind of organization it is: municipal department, nonprofit contractor, county center."
+          - "Add who sets the rules for each one. State law, local ordinance, a contract and an agreement between governments may all appear."
+          - "Finally, note where a federal agency appears. In this example it publishes guidance and offers grants, but directs none of the three providers."
+        result: "One town, three services, three kinds of organization and no single chain of command."
+        caution: "The town is invented. Arrangements in a real community may differ in every row, so check local sources before describing them."
+      diagram:
+        title: "From national coordination to local service"
+        nodes: ["Federal sector coordination", "State, Tribal and territorial governments", "Local governments and districts", "Service providers", "Residents"]
+        text_alternative: "Five boxes in a row. Federal sector coordination connects to state, Tribal and territorial governments, then to local governments and districts, then to service providers, then to residents. The links show guidance, funding and information, not orders."
+      glossary: [nims, interoperability, mutual-aid-agreement, combination-department]
+      duration: "About 20 minutes"
+      audience: [students, volunteers, administrators, analysts, defenders]
+      not_certification: "Completing this course grants no certification and no operational authority."
+    sources: [cisa-sectors, cisa-ess, cisa-ess-landscape, cisa-ess-srma, applied-insight-editorial]
+    related: ["TEACHES org:cisa", "TEACHES concept:local-government", "TEACHES regulation:homeland-security-act"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: what-a-sector-is
+        title: "What a sector is"
+        body:
+          - "Federal policy groups the nation's critical infrastructure into 16 sectors. A sector is a planning category: a way to bring together organizations that do related work, share similar risks and depend on one another. It is not an agency, and nobody is hired by it."
+          - "The Emergency Services Sector covers the people, organizations and systems that help communities prevent, prepare for, respond to and recover from emergencies. Its members are mostly public bodies, although nonprofit and private organizations also provide services in many places."
+          - "The category is useful because it draws attention to shared questions. How do agencies exchange information? What happens to records when a system is unavailable? Which other sectors, such as energy, water, communications and transportation, does everyday service rely on?"
+        key_terms:
+          - {term: "Critical infrastructure sector", definition: "A planning category for organizations and systems whose work is important to national security, the economy, or public health and safety."}
+          - {term: "Dependency", definition: "A relationship in which one service needs another in order to work as intended."}
+        see_also: [/overview, /ecosystem, /cross-sector]
+      - slug: coordination-is-not-command
+        title: "Coordination is not command"
+        body:
+          - "Each sector has a Sector Risk Management Agency. For emergency services it is the Cybersecurity and Infrastructure Security Agency, usually shortened to CISA. The role includes sharing information, supporting risk management and working with sector partners."
+          - "That role does not place local agencies under CISA's direction. A county sheriff, a city fire department and a volunteer rescue squad each answer to their own governing bodies under state, Tribal, territorial or local law."
+          - "Federal agencies influence local practice in other ways. They publish guidance, set conditions on grants, collect statistics and, in certain subject areas, issue binding rules. When reading about a federal document, ask which of these it is. Guidance and a legal requirement are not the same thing."
+        key_terms:
+          - {term: "Sector Risk Management Agency", definition: "The federal agency assigned to coordinate risk management work with a critical infrastructure sector."}
+          - {term: "Guidance", definition: "Advice an organization may choose to follow, unless a law, contract or grant condition makes it binding."}
+        see_also: [/organizations, /regulations]
+      - slug: why-structures-vary
+        title: "Why structures vary from place to place"
+        body:
+          - "Two neighboring communities can organize the same service in different ways. One may employ career staff, another may rely on volunteers, and a third may mix the two. Ambulance service may sit within a fire department, a hospital, a separate public agency or a contractor."
+          - "The differences reflect history, population, geography, tax base and state law. They are not a ranking. A structure that suits a dense city may make little sense for a rural district."
+          - "For anyone using data, variation has a practical consequence. Before comparing two places, find out which organizations are counted, what each is responsible for, and whether both use the same definitions."
+        key_terms:
+          - {term: "Special district", definition: "A local unit of government set up for a limited purpose, such as fire protection, with its own boundaries."}
+        see_also: [/archetypes, /compare, /organizations]
+    quiz:
+      - q: "What is the Emergency Services Sector?"
+        options:
+          - "A federal department that employs local responders"
+          - "A planning category for organizations that do related work"
+          - "A national command center for major incidents"
+          - "A membership association for fire and police chiefs"
+        answer: 1
+        explain: "A sector groups organizations with related work, risks and dependencies. It employs nobody and commands nobody, which rules out the department and command center options."
+      - q: "Which agency is the Sector Risk Management Agency for emergency services?"
+        options:
+          - "The U.S. Census Bureau"
+          - "The Federal Communications Commission"
+          - "The Bureau of Justice Statistics"
+          - "The Cybersecurity and Infrastructure Security Agency"
+        answer: 3
+        explain: "CISA holds the coordinating role for this sector. The other agencies publish data or regulate particular subjects that touch emergency services, but they do not hold the sector role."
+      - q: "A federal agency publishes voluntary guidance for fire departments. What follows?"
+        options:
+          - "Departments may use it, and should check whether a law, contract or grant condition separately requires it"
+          - "Every department must comply from the publication date"
+          - "It applies only to departments with career staff"
+          - "It replaces state law on the same subject"
+        answer: 0
+        explain: "Guidance is not automatically a legal requirement. It can become binding through another instrument, so the right step is to look for that instrument."
+      - q: "One county has a hospital-based ambulance service and the next has a fire-based one. What can you conclude?"
+        options:
+          - "The hospital-based service is more advanced"
+          - "One of the counties must be breaking a federal rule"
+          - "The two counties organize the service differently, and a comparison needs matching definitions"
+          - "The fire-based county has no trained medical personnel"
+        answer: 2
+        explain: "Organizational form varies legitimately and says nothing by itself about quality. The useful next step is checking what each service counts and covers."
+      - q: "In the worked example, why does the town have no single chain of command for all three services?"
+        options:
+          - "The town has not yet joined the sector"
+          - "The services are provided by different organizations under different rules"
+          - "Federal agencies removed the town's authority"
+          - "The three services never work together"
+        answer: 1
+        explain: "A municipal department, a nonprofit contractor and a county center each answer to a different body. They can still coordinate closely through agreements and shared practice."
+
+  - slug: five-disciplines
+    name: "Five disciplines, one connected system"
+    category: Foundations
+    track: Foundations
+    level: beginner
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "What law enforcement, fire and rescue, emergency medical services, emergency management and public works each contribute, and how one event can involve several of them."
+    details:
+      objective: "Describe the main contribution of each of the five disciplines and count discipline participation separately from incidents."
+      worked_example:
+        title: "One fallen tree, two disciplines"
+        steps:
+          - "In a fictional storm, three reports about a fallen tree arrive at minutes 0, 2 and 4. A reviewer links all three to one incident."
+          - "Fire and rescue records one participation. Public works also records one participation."
+          - "Public works creates a single task at minute 8 and completes it at minute 38."
+          - "Count each thing in its own unit: reports, incidents, participations, tasks."
+        result: "3 reports, 1 incident, 2 discipline participations and 1 task lasting 30 minutes."
+        caution: "Adding the participations to the incident count would produce 3 events where only 1 occurred. The scenario is synthetic."
+      diagram:
+        title: "Five disciplines around one incident"
+        nodes: ["Law enforcement", "Fire and rescue", "Emergency medical services", "Emergency management", "Public works", "Shared incident record"]
+        text_alternative: "Five boxes, one for each discipline, all connect to a sixth box labeled shared incident record. Not every discipline takes part in every incident."
+      glossary: [ecc, eoc, interoperability, event-id]
+      duration: "About 25 minutes"
+      audience: [students, volunteers, administrators, analysts]
+      not_certification: "Completing this course grants no certification and no authority to act for any discipline."
+    sources: [cisa-ess, cisa-ess-landscape, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES discipline:law-enforcement", "TEACHES discipline:emergency-management", "TEACHES measure:agency-participation"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: the-five-contributions
+        title: "What each discipline contributes"
+        body:
+          - "CISA describes the sector through five disciplines; its current sector page calls them subsectors. Law enforcement works on public safety, investigation and the enforcement of law. Fire and rescue covers fire protection, rescue and, in many places, prevention education."
+          - "Emergency medical services, or EMS, provide care outside the hospital and transport when needed. Emergency management brings organizations together before, during and after an event through planning, coordination and recovery work."
+          - "Public works maintains and restores roads, drainage, facilities and other systems that communities and responders use. It appears in the list because access, debris removal and working infrastructure affect everyone else's ability to deliver service."
+        key_terms:
+          - {term: "Discipline", definition: "One of the five main fields of work within the Emergency Services Sector."}
+          - {term: "EMS", definition: "Emergency medical services: organized medical care and transport that begins outside the hospital."}
+        see_also: [/law-enforcement, /fire-rescue, /emergency-medical-services, /emergency-management, /public-works]
+      - slug: shared-capabilities
+        title: "Capabilities that cross the lines"
+        body:
+          - "Some work does not belong to one discipline. 911 communications, mutual aid, logistics, training, accessible public information and responder wellbeing all serve several disciplines at once."
+          - "A 911 center, for example, may be run by a police department, a county, a regional authority or another body. The people who answer and dispatch calls support every field service, whichever organization employs them."
+          - "Thinking in capabilities helps avoid a common error: assuming that the organization chart shows everything needed to deliver a service."
+        key_terms:
+          - {term: "Capability", definition: "An organized ability to do something, such as coordinate logistics, that may be shared across disciplines."}
+        see_also: [/911, /communications, /logistics]
+      - slug: participation-and-incidents
+        title: "Counting who took part"
+        body:
+          - "When two disciplines work on one incident, each may create its own record. Those are two participations in one incident, not two incidents."
+          - "The distinction matters when annual reports are combined. Adding the totals of a fire department and a public works department can count the same event twice."
+          - "A shared event identifier, or a careful review that links records, lets analysts report both figures honestly: how many incidents occurred, and how many times each discipline took part."
+        key_terms:
+          - {term: "Agency participation", definition: "One organization's recorded involvement in one incident."}
+          - {term: "Event identifier", definition: "A stable label that lets separate records about the same event be linked."}
+        see_also: [/follow-an-incident, /incident-reporting, /definitions]
+    quiz:
+      - q: "Why does the sector include public works?"
+        options:
+          - "Public works crews hold the same legal powers as police"
+          - "Public works departments operate every 911 center"
+          - "Access, debris removal and working infrastructure affect how all other services are delivered"
+          - "Federal law requires public works to lead each response"
+        answer: 2
+        explain: "The reason is functional. Roads, drainage and facilities support everyone else. No legal power or leadership role is implied."
+      - q: "Fire and rescue and public works each record their work on one fallen tree. What is the correct count?"
+        options:
+          - "1 incident and 2 participations"
+          - "2 incidents and 2 participations"
+          - "2 incidents and 1 participation"
+          - "1 incident and 1 participation"
+        answer: 0
+        explain: "The event happened once, so there is one incident. Two disciplines took part, so there are two participations. The units stay separate."
+      - q: "Which statement about 911 communications is most accurate?"
+        options:
+          - "It is a sixth official discipline"
+          - "It belongs only to law enforcement"
+          - "It is part of public works"
+          - "It is a shared capability that supports several disciplines and is organized in different ways"
+        answer: 3
+        explain: "The five disciplines do not include communications as a separate field, yet every field service relies on it. Who runs the center varies by place."
+      - q: "What is the main contribution of emergency management?"
+        options:
+          - "Providing medical care outside the hospital"
+          - "Bringing organizations together for planning, coordination and recovery"
+          - "Investigating crimes"
+          - "Maintaining road surfaces"
+        answer: 1
+        explain: "Emergency management connects organizations before, during and after events. The other options describe EMS, law enforcement and public works."
+      - q: "An analyst adds the incident totals from two departments that often work together. What is the main risk?"
+        options:
+          - "The sum will always be too low"
+          - "The sum will reveal private information"
+          - "Events handled by both departments may be counted twice"
+          - "The two departments cannot legally share totals"
+        answer: 2
+        explain: "Each department counts the shared event once in its own total, so the sum counts it twice. Linking records by event is what fixes this."
+
+  - slug: volunteer-service
+    name: "Volunteer service and how it is counted"
+    category: Foundations
+    track: Foundations
+    level: beginner
+    disciplines: [fire-rescue, emergency-medical-services, emergency-management]
+    summary: "How volunteers fit into emergency services, what sound program administration involves, and why training participation has to be counted with care."
+    details:
+      objective: "Describe common volunteer arrangements and calculate how many people completed at least one training module, with and without overlap information."
+      worked_example:
+        title: "120 volunteers and two training modules"
+        steps:
+          - "A fictional roster lists 120 volunteers. 75 completed module A and 65 completed module B."
+          - "Records show that 40 people completed both, so they appear in each total."
+          - "Subtract the overlap once: 75 + 65 - 40 = 100 people completed at least one module."
+          - "Subtract from the roster: 120 - 100 = 20 people completed neither."
+          - "If the overlap were unknown, the smallest possible figure is 75, with everyone in B also in A. The largest is the roster size, 120, because 75 + 65 = 140 exceeds the number of people."
+        result: "100 completed at least one and 20 completed neither. Without overlap data, the honest answer is a range of 75 to 120."
+        caution: "Completion shows that a record of participation exists. It does not show that a person is qualified, available or cleared for any role."
+      diagram:
+        title: "From interest to recognized service"
+        nodes: ["Interest", "Application and screening", "Orientation", "Training record", "Assigned role", "Review and recognition"]
+        text_alternative: "Six steps from left to right: interest, application and screening, orientation, training record, assigned role, and review and recognition. Each step is run by the sponsoring organization."
+      glossary: [volunteer-staff, career-staff, combination-department, esar-vhp, deduplication]
+      duration: "About 25 minutes"
+      audience: [students, volunteers, administrators]
+      not_certification: "Completing this course grants no certification, does not enroll anyone as a volunteer and confers no operational authority."
+    sources: [cisa-ess-landscape, fema-nims, bls-qcew, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES capability:volunteer-management", "TEACHES measure:volunteer", "TEACHES guidance:volunteer-program-administration", "TEACHES archetype:volunteer-department"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: where-volunteers-serve
+        title: "Where volunteers serve"
+        body:
+          - "Volunteers serve in fire departments, rescue squads, ambulance services, emergency management programs and community organizations. Some departments are staffed entirely by volunteers. Others, called combination departments, use both career and volunteer staff."
+          - "Volunteer roles are not limited to field response. Administration, public education, logistics, fundraising and records work also keep an organization running."
+          - "Terms vary. Some volunteers receive a stipend, a per-call payment or a benefit, and the legal treatment of those payments depends on the rules that apply. Be careful about assuming that volunteer always means unpaid in exactly the same sense."
+        key_terms:
+          - {term: "Combination department", definition: "A department that relies on both career and volunteer staff."}
+          - {term: "Stipend", definition: "A limited payment to a volunteer, treated differently from wages under some rules."}
+        see_also: [/volunteering, /archetypes, /workforce]
+      - slug: running-a-program
+        title: "What a volunteer program needs"
+        body:
+          - "A sound program defines each role in writing, explains who supervises it, and keeps records of screening, training and assignments. Volunteers should know what they are, and are not, authorized to do."
+          - "Affiliation comes first. People who want to help during an emergency are most useful when they have already joined an organization that can verify, train and support them. The right first step is to contact a local organization during ordinary times."
+          - "Program records contain personal information. Collect what the program needs, limit who can see it, and keep it only as long as the retention schedule requires."
+        key_terms:
+          - {term: "Affiliation", definition: "A recognized relationship between a volunteer and a sponsoring organization."}
+          - {term: "Role description", definition: "A written statement of a position's purpose, duties, limits and supervision."}
+        see_also: [/volunteering, /privacy, /preparedness]
+      - slug: counting-volunteers
+        title: "Counting people, not course completions"
+        body:
+          - "Adding the completions of two courses counts anyone who took both twice. To report people, subtract the overlap or work from a list of unique individuals."
+          - "If only the two totals are available, report a range. A single number would claim knowledge the records do not contain."
+          - "Volunteers are also missing from many official employment figures. The Quarterly Census of Employment and Wages counts paid jobs covered by unemployment insurance, so a community served by volunteers can look as though it has few emergency workers."
+        key_terms:
+          - {term: "Overlap", definition: "People or records that belong to two groups at the same time."}
+          - {term: "Bounds", definition: "The smallest and largest values consistent with what is known."}
+        see_also: [/simulation, /workforce-trends, /definitions]
+    quiz:
+      - q: "75 volunteers completed module A, 65 completed module B, and 40 completed both. How many completed at least one?"
+        options:
+          - "140"
+          - "100"
+          - "40"
+          - "120"
+        answer: 1
+        explain: "75 + 65 counts the 40 overlapping people twice, so subtract them once: 140 - 40 = 100."
+      - q: "The roster has 120 volunteers and the overlap between modules is unknown. What should the report say about completing at least one?"
+        options:
+          - "Exactly 100"
+          - "Between 40 and 100"
+          - "Exactly 140"
+          - "Between 75 and 120"
+        answer: 3
+        explain: "At least the 75 people from the larger group completed one. The most possible is the whole roster of 120, since 140 completions cannot represent more people than exist."
+      - q: "What is a combination department?"
+        options:
+          - "One that uses both career and volunteer staff"
+          - "One that combines police and fire duties"
+          - "Two departments that share a building"
+          - "A department that serves two counties"
+        answer: 0
+        explain: "The term describes the staffing mix. Shared buildings, merged duties and wider service areas are separate arrangements."
+      - q: "Why might official job counts understate the emergency workforce in a rural county?"
+        options:
+          - "Rural counties are not allowed to report jobs"
+          - "Job counts include retired responders only"
+          - "Some job counts cover paid positions and leave out volunteers"
+          - "Volunteers are counted twice"
+        answer: 2
+        explain: "The Quarterly Census of Employment and Wages covers paid jobs under unemployment insurance. A volunteer workforce would largely fall outside it."
+      - q: "What is the most useful first step for someone who wants to volunteer?"
+        options:
+          - "Travel to the next large emergency and offer help"
+          - "Contact a local organization during ordinary times and complete its process"
+          - "Finish this course and use it as a credential"
+          - "Buy equipment and wait for a request"
+        answer: 1
+        explain: "Organizations need time to verify, train and support people. This course is not a credential, and arriving without affiliation leaves nobody responsible for that support."
+
+  - slug: public-works-role
+    name: "Public works in emergency services"
+    category: Foundations
+    track: Foundations
+    level: beginner
+    disciplines: [public-works, emergency-management]
+    summary: "How public works supports access, facilities, fleets and debris management, and how its task records differ from incident records."
+    details:
+      objective: "Explain why public works is a discipline of the sector and tell a task duration apart from the span of an incident record."
+      worked_example:
+        title: "A 30-minute task inside a 45-minute record"
+        steps:
+          - "In the fictional storm scenario, the first report arrives at minute 0."
+          - "Public works creates one task at minute 8 and completes it at minute 38. 38 - 8 = 30 task minutes."
+          - "The incident is closed administratively at minute 45. 45 - 0 = 45 minutes from first report to closure."
+          - "Label each figure with its start point, end point and unit."
+        result: "Task duration is 30 minutes and record span is 45 minutes. Both are correct because they measure different things."
+        caution: "Neither figure is a response time. The record holds no dispatch or arrival times, so no such measure can be calculated."
+      diagram:
+        title: "A public works task and its record"
+        nodes: ["Report received", "Task created", "Work completed", "Work reviewed", "Record closed"]
+        text_alternative: "Five steps in order: report received, task created, work completed, work reviewed, record closed. Work ends before the record does, because review and closure follow."
+      glossary: [public-assistance, force-account, debris-monitoring, mutual-aid-agreement]
+      duration: "About 20 minutes"
+      audience: [students, administrators, analysts]
+      not_certification: "Completing this course grants no certification and no authority to direct or perform public works tasks."
+    sources: [cisa-ess-landscape, fema-openfema, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES discipline:public-works", "TEACHES measure:task", "TEACHES service:access-restoration", "TEACHES service:debris-management"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: what-public-works-does
+        title: "What public works does"
+        body:
+          - "Public works departments look after things a community notices mainly when they stop working: roads, bridges, drainage, traffic control devices, public buildings and vehicle fleets. Some also run water, wastewater or solid waste services; in other places a separate utility does."
+          - "During and after an emergency, the same skills support access restoration, debris management and facility repairs. Fleet and facility staff keep vehicles, fuel and buildings available to other departments."
+          - "Much of this work is ordinary maintenance done well in advance. Clear asset records and routine inspection make later decisions easier."
+        key_terms:
+          - {term: "Access restoration", definition: "Coordinated work to make routes and facilities usable again."}
+          - {term: "Asset record", definition: "Information about a road, building, vehicle or other item, including its condition and upkeep."}
+        see_also: [/public-works, /services/access-restoration, /services/fleet-and-facility-support]
+      - slug: working-with-others
+        title: "Working with other disciplines"
+        body:
+          - "Public works often supports a decision made elsewhere. Another agency may be responsible for a scene while public works supplies equipment, barriers or specialist knowledge about a structure."
+          - "Some tasks need coordination outside government. Fallen lines belong to a utility, and private property raises legal questions. Local agreements and policies set out who may do what."
+          - "Neighboring departments may help one another through mutual aid. The agreement should cover how requests are made, who bears cost and risk, and what records are kept."
+        key_terms:
+          - {term: "Mutual aid", definition: "Help exchanged between organizations or jurisdictions under an agreement."}
+        see_also: [/services/mutual-aid-coordination, /cross-sector, /communications]
+      - slug: records-that-matter
+        title: "Records that matter later"
+        body:
+          - "A task record says what was done, by whom, when and with what resources. It supports maintenance planning, public questions and, after a declared disaster, possible requests for federal Public Assistance."
+          - "Force account is the term for work done with an organization's own staff and equipment. Because costs may be reviewed long afterward, labor, equipment and material records are easier to defend when made at the time."
+          - "Good records do not guarantee funding. Eligibility depends on the declaration, the program rules and the review of each project."
+        key_terms:
+          - {term: "Force account", definition: "Work done with an organization's own employees and equipment instead of a contractor."}
+          - {term: "Public Assistance", definition: "A FEMA grant program that can support eligible public bodies and certain nonprofits after a declaration."}
+        see_also: [/recovery, /funding, /services/debris-management]
+    quiz:
+      - q: "A task is created at minute 8 and completed at minute 38. What is the task duration?"
+        options:
+          - "45 minutes"
+          - "38 minutes"
+          - "8 minutes"
+          - "30 minutes"
+        answer: 3
+        explain: "Subtract the task's own start from its own end: 38 - 8 = 30. The 45-minute figure uses a different start and end."
+      - q: "Why does the incident record span 45 minutes when the task took 30?"
+        options:
+          - "The record runs from the first report to administrative closure"
+          - "The task was recorded incorrectly"
+          - "Two tasks were completed"
+          - "The clock was reset during the task"
+        answer: 0
+        explain: "The record opens before the task is created and closes after it is done. Different start and end points give different spans, with no error involved."
+      - q: "What does force account mean?"
+        options:
+          - "A bank account for emergency funds"
+          - "Work done under a private contract"
+          - "Work done with an organization's own staff and equipment"
+          - "A count of police officers assigned to a scene"
+        answer: 2
+        explain: "The term separates in-house work from contracted work, which matters because the cost records differ."
+      - q: "A department has complete labor and equipment records after a storm. What can it say about federal reimbursement?"
+        options:
+          - "Reimbursement is guaranteed"
+          - "Records support a request, but eligibility depends on the declaration, rules and review"
+          - "Records are not needed if photographs exist"
+          - "Only contractors can seek reimbursement"
+        answer: 1
+        explain: "Documentation is necessary support, not a promise of funding. Program rules and review decide the outcome."
+      - q: "Which claim can be supported by the scenario's records?"
+        options:
+          - "Crews arrived within 8 minutes"
+          - "The response met a national target"
+          - "The road was safe at minute 38"
+          - "The recorded task lasted 30 minutes"
+        answer: 3
+        explain: "The records hold creation, completion and closure times only. Nothing in them shows arrival, a target or a safety finding."

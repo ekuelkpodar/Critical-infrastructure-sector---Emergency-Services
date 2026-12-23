@@ -1,0 +1,114 @@
+table: simulation_models
+items:
+  - slug: reports-versus-incidents
+    name: Reports versus incidents
+    category: Records
+    summary: Replay a fictional event log and see how three reports become one incident, then two after a correction.
+    details:
+      question: How many incidents do three reports describe, and what changes when a link is corrected?
+      learning_goal: Tell reports, incidents, participations and tasks apart, and explain why 45 minutes is a record span.
+      assumptions: ["A fictional reviewer decides which reports belong together.", "State is computed from effective time, so arrival order does not matter.", "An open incident has no duration."]
+      how_to_read: Compare the reports line with the incidents line. The gap shows how many reports describe an event that was already recorded.
+      limits: The lab does not measure response time and does not represent a real community.
+      try_this: Choose the corrected version and check which counts move.
+    sources: [applied-insight-synthetic]
+    related: ["EXERCISES capability:911-emergency-communications", "RELATED_TO measure:report", "RELATED_TO measure:incident", "TEACHES course:incident-deduplication", "RELATED_TO guidance:report-to-incident-linking"]
+    last_verified: 2026-12-23
+  - slug: mutual-aid-ledger
+    name: Mutual-aid ledger
+    category: Logistics
+    summary: Follow fictional recovery kits from request to issue and check that every unit is accounted for once.
+    details:
+      question: Of the kits requested, how many arrived, passed review, were issued and remain?
+      learning_goal: Explain why commitments, deliveries and issues are stages of one flow and must not be added together.
+      assumptions: ["One category of generic kit, counted in one unit.", "Partners commit the full request.", "There are no returns."]
+      how_to_read: Each bar is a stage. On hand, issued and pending review together equal delivered.
+      limits: No supplier, location or real stock is represented.
+      try_this: Release the held kits, then send a delivery notice twice and see which numbers stay the same.
+    sources: [applied-insight-synthetic]
+    related: ["EXERCISES capability:mutual-aid", "RELATED_TO concept:supply-kit", "TEACHES course:mutual-aid-accounting", "RELATED_TO guidance:receiving-and-review"]
+    last_verified: 2026-12-23
+  - slug: documentation-backlog
+    name: After-action documentation backlog
+    category: Queues
+    summary: See how a backlog of administrative records grows or clears as processing capacity changes.
+    details:
+      question: How long does it take to clear a backlog after capacity increases?
+      learning_goal: Connect arrivals, capacity and backlog, and recognize when a queue will not clear.
+      assumptions: ["New records arrive before any are completed each day.", "Every record takes the same effort.", "Capacity that is not used is lost."]
+      how_to_read: The line shows open records at the end of each day. A band appears when daily variation is on.
+      limits: The queue holds paperwork, not calls or people. It is not a staffing recommendation.
+      try_this: Set later capacity equal to arrivals and read the explanation.
+    sources: [applied-insight-synthetic]
+    related: ["TEACHES course:queue-models", "RELATED_TO concept:documentation-activity", "RELATED_TO measure:administrative-closure"]
+    last_verified: 2026-12-23
+  - slug: training-participation
+    name: Training participation
+    category: Overlap
+    summary: Count volunteers who finished at least one of two modules, with and without knowing how many finished both.
+    details:
+      question: How many volunteers completed at least one module?
+      learning_goal: Subtract an overlap once, and report a range when the overlap is unknown.
+      assumptions: ["Completion records are accurate.", "The two modules are the only ones counted."]
+      how_to_read: The bars split volunteers into groups that do not overlap. With no recorded overlap, the lab shows the lowest and highest possible totals.
+      limits: Completing a module does not show skill, readiness or certification.
+      try_this: Turn off the recorded overlap and compare one number with a range.
+    sources: [applied-insight-synthetic]
+    related: ["EXERCISES capability:training-and-credentialing", "RELATED_TO measure:volunteer", "TEACHES course:volunteer-service"]
+    last_verified: 2026-12-23
+  - slug: accessible-public-information
+    name: Accessible public information
+    category: Overlap
+    summary: Estimate how many fictional residents could receive a message through at least one of two channels.
+    details:
+      question: How many residents are reached by at least one channel, and how many by none?
+      learning_goal: Count reach without double counting, and separate reach from understanding.
+      assumptions: ["Reach and overlap are known for each channel.", "Nobody is counted twice within a channel."]
+      how_to_read: The bars show residents reached by one channel, both or neither. They add up to all residents.
+      limits: The lab sends nothing. Reach does not show comprehension, accessibility of the format, or action.
+      try_this: Lower the overlap and see how the same two channels reach more people.
+    sources: [applied-insight-synthetic]
+    related: ["EXERCISES capability:accessible-public-information", "TEACHES course:accessible-information", "RELATED_TO concept:public-notice"]
+    last_verified: 2026-12-23
+  - slug: recovery-dependencies
+    name: Recovery project dependencies
+    category: Networks
+    summary: Schedule four fictional administrative tasks and find which ones decide the finish date.
+    details:
+      question: Which tasks decide when a recovery project finishes?
+      learning_goal: Tell elapsed days from task-days and find the longest chain of dependent tasks.
+      assumptions: ["The two middle tasks can run at the same time.", "Each task starts as soon as the tasks before it finish."]
+      how_to_read: Each bar shows when a task runs. The longest chain sets the finish date.
+      limits: Durations are invented. This is not a project plan for a real recovery.
+      try_this: Shorten the three-day task, then the five-day task, and compare the finish dates.
+    sources: [applied-insight-synthetic]
+    related: ["EXERCISES capability:disaster-recovery", "TEACHES course:recovery-measures", "RELATED_TO measure:recovery-milestone"]
+    last_verified: 2026-12-23
+  - slug: service-restoration
+    name: Service restoration
+    category: Continuity
+    summary: Compare two fictional restoration policies by the share of demand met over four days.
+    details:
+      question: How much demand was met over the whole period, not only on the last day?
+      learning_goal: Use total fulfillment and unmet unit-days instead of a final-day figure.
+      assumptions: ["Service units are abstract and interchangeable.", "Unmet demand does not carry over."]
+      how_to_read: Each bar is one day. The lower part was fulfilled and the upper part was not.
+      limits: No real service, place or asset is represented.
+      try_this: Compare a faster first two days with the baseline. The last day is identical, but the totals differ.
+    sources: [applied-insight-synthetic]
+    related: ["EXERCISES capability:continuity", "TEACHES course:recovery-measures", "RELATED_TO service:access-restoration"]
+    last_verified: 2026-12-23
+  - slug: synthetic-network-continuity
+    name: Synthetic network continuity
+    category: Networks
+    summary: Test how a second support link changes fulfillment when resources drop out at random in a small made-up network.
+    details:
+      question: How much does a second support link help when any resource can be unavailable?
+      learning_goal: Compare designs under the same random draws and read an average beside a low percentile.
+      assumptions: ["The network is random and unlabeled.", "Resources fail independently of each other.", "Both designs face the same random draws."]
+      how_to_read: The bars count trials by the share of demand met. Mass moving to the right means fewer shortfalls.
+      limits: The lab does not rank nodes, look for weak points or accept a real network.
+      try_this: Set availability to 1 and confirm that all demand is met.
+    sources: [applied-insight-synthetic]
+    related: ["TEACHES course:network-science-basics", "EXERCISES capability:continuity"]
+    last_verified: 2026-12-23

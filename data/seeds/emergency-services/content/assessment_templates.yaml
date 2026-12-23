@@ -1,0 +1,420 @@
+# Educational self-assessment. Unknown and not applicable answers are never scored as zero.
+table: assessment_templates
+sources: []
+items:
+- slug: emergency-services-maturity-v1
+  name: Emergency services information and continuity self-assessment
+  category: Self-assessment
+  summary: A voluntary learning exercise that helps an emergency services organization discuss how well its information, continuity
+    and recovery practices are established. Results support conversation and planning, not comparison or ranking.
+  details:
+    disclaimer: Educational self-assessment only. It is not an audit, legal advice, a compliance finding or a certification of readiness.
+      Do not enter agency identifiers, names, medical information, operational records, known weaknesses, or exact staffing or equipment
+      inventories. Scores are personal judgments and should not be used to rank agencies or people.
+    aggregation: Each domain score is the unweighted mean of its scored answers, from 0 to 5. Unknown, unanswered and not applicable
+      answers are excluded and are never treated as zero. Coverage is the number of scored answers divided by the number of applicable
+      answers; unknown and unanswered items remain applicable. A domain with no scored answers stays unscored. The overall score is
+      the unweighted mean of the scored domain means. Read every score together with its coverage.
+    scale:
+    - '0 :: Confirmed absence :: Someone checked and the practice does not exist. Choose unknown if nobody has checked.'
+    - '1 :: Initial :: The practice happens occasionally and depends on one person; for example, access is removed when somebody remembers.'
+    - '2 :: Developing :: A draft or partial process exists; for example, a checklist is used in one unit but not for volunteers.'
+    - '3 :: Defined :: The practice is approved, documented and known to the people responsible; for example, every unit uses the same
+      current checklist.'
+    - '4 :: Managed :: The practice is performed on schedule, with evidence and measures reviewed; for example, missed checklist steps
+      are reported and corrected.'
+    - '5 :: Continuously improving :: Results, exercises and feedback lead to verified changes; for example, the checklist was revised
+      after a review and the effect was checked.'
+    domains:
+    - key: governance
+      name: Governance
+      description: Who oversees information and service risk, and how decisions are recorded.
+      read_more: /cyber-defense/security-governance-charter
+      practices:
+      - key: governance-1-charter
+        text: Has the governing body or agency head approved a document stating who oversees information security?
+        evidence: An approved charter or policy with a date
+        responsible_role: Agency head or governing board
+        success_measure: The document is approved, current and known to those it names
+      - key: governance-2-oversight
+        text: Do leaders review information risks on a regular schedule and record their decisions?
+        evidence: Agendas or minutes showing review and decisions
+        responsible_role: Agency head or governing board
+        success_measure: Scheduled reviews take place and lead to recorded decisions
+      - key: governance-3-authority
+        text: Are the people who may accept risk, approve access and declare an incident identified by role, with alternates?
+        evidence: A responsibility table and delegation records
+        responsible_role: Administrative chief
+        success_measure: Every listed decision has a confirmed primary and alternate
+      - key: governance-4-risk
+        text: Is there a maintained risk list in which each entry has an owner, a decision and a review date?
+        evidence: A dated risk register, viewed under access controls
+        responsible_role: Risk owner or security lead
+        success_measure: Open entries have owners and unexpired review dates
+      - key: governance-5-obligations
+        text: Are legal, contract and grant duties distinguished from voluntary guidance?
+        evidence: An obligation inventory showing who confirmed each interpretation
+        responsible_role: Agency counsel or administrative chief
+        success_measure: Listed duties have a source, owner and confirmed interpretation
+    - key: service-inventory
+      name: Service inventory
+      description: Whether the agency can describe its services, records and what they depend on.
+      read_more: /cyber-defense/service-inventory
+      practices:
+      - key: service-inventory-1-services
+        text: Is there a current list of the services the agency provides, including those provided to partners?
+        evidence: An approved list with a revision date
+        responsible_role: Operations chief
+        success_measure: Service owners confirmed their entries within the review period
+      - key: service-inventory-2-owners
+        text: Does each important service have a named owner role that accepts responsibility for its information needs?
+        evidence: Owner confirmations
+        responsible_role: Operations chief
+        success_measure: No important service lacks an owner role
+      - key: service-inventory-3-records
+        text: Are the types of records linked to each service documented, with a custodian and sensitivity level?
+        evidence: A data inventory listing record types only
+        responsible_role: Records custodian
+        success_measure: Record types have a custodian, sensitivity level and retention rule
+      - key: service-inventory-4-dependencies
+        text: Have service owners reviewed what each important service needs from suppliers, utilities and partners?
+        evidence: Completed dependency worksheets
+        responsible_role: Continuity coordinator
+        success_measure: Important services have a reviewed worksheet
+      - key: service-inventory-5-assets
+        text: Is technology that supports services recorded with an owner and support status?
+        evidence: A sample check comparing the inventory with actual items
+        responsible_role: Information technology lead
+        success_measure: Sampled items match their inventory entries
+    - key: workforce-training
+      name: Workforce and training
+      description: How staff, volunteers and contractors learn their information duties.
+      read_more: /cyber-defense/role-based-training
+      practices:
+      - key: workforce-training-1-awareness
+        text: Do staff, volunteers and contractors with access receive information protection training suited to their work?
+        evidence: Course outline and summary completion records
+        responsible_role: Training officer
+        success_measure: Active members are current for the agency's chosen training period
+      - key: workforce-training-2-roles
+        text: Do people in roles with special access receive additional training before or soon after they begin?
+        evidence: A role-to-training matrix
+        responsible_role: Training officer
+        success_measure: Listed roles and alternates have current training
+      - key: workforce-training-3-reporting
+        text: Do members know how to report a mistake, lost device or suspicious message without fear of ridicule?
+        evidence: Reporting instructions and anonymous feedback
+        responsible_role: Security lead
+        success_measure: Members can name the reporting route when asked
+      - key: workforce-training-4-access
+        text: Is training available across shifts, in accessible formats and at times volunteers can attend?
+        evidence: Schedule and list of available formats
+        responsible_role: Training officer or volunteer coordinator
+        success_measure: Requests for accessible formats or alternate times are met and recorded
+    - key: identity
+      name: Identity and access
+      description: How access is granted, checked and removed.
+      read_more: /cyber-defense/identity-lifecycle
+      practices:
+      - key: identity-1-lifecycle
+        text: Is access created, changed and removed through a documented process that includes volunteers and contractors?
+        evidence: Sample requests and completed departure checklists
+        responsible_role: Identity administrator
+        success_measure: Sampled accounts match current people and duties
+      - key: identity-2-multifactor
+        text: Is multifactor sign-in used for remote, administrative and sensitive-record access, with exceptions documented?
+        evidence: A summary of coverage by system category and an exception list
+        responsible_role: Identity administrator
+        success_measure: Accounts in scope are covered or have an approved, unexpired exception
+      - key: identity-3-least
+        text: Are permissions based on defined roles and reviewed by service owners?
+        evidence: Role definitions and dated review records
+        responsible_role: Service owner
+        success_measure: Reviewed permissions match approved roles
+      - key: identity-4-privileged
+        text: Are administrative accounts reviewed by someone other than the person who holds them?
+        evidence: Signed review showing decisions
+        responsible_role: Security lead
+        success_measure: Reviews take place on schedule and unneeded access is removed
+      - key: identity-5-shared
+        text: Are shared accounts removed where possible and governed where they must remain?
+        evidence: A decision record for remaining shared accounts
+        responsible_role: Service owner
+        success_measure: No shared account remains without an approved reason and owner
+    - key: privacy
+      name: Privacy
+      description: How personal information is limited, shared and explained.
+      read_more: /cyber-defense/data-minimization
+      practices:
+      - key: privacy-1-purpose
+        text: Is there a stated purpose for the personal information collected on important forms and feeds?
+        evidence: Reviewed form or feed descriptions
+        responsible_role: Privacy lead
+        success_measure: Reviewed forms contain no field without a purpose or requirement
+      - key: privacy-2-sharing
+        text: Do routine disclosures and data exchanges have a documented basis, recipient and limits?
+        evidence: Agreements or written procedures
+        responsible_role: Records custodian
+        success_measure: Routine exchanges are linked to a current basis
+      - key: privacy-3-release
+        text: Are public reports and data checked for details that could identify a person in a small community?
+        evidence: A release checklist and second-review record
+        responsible_role: Public information officer with the privacy lead
+        success_measure: Releases have a completed check before publication
+      - key: privacy-4-concerns
+        text: Is there a clear process for privacy questions, mistaken disclosures and correction requests?
+        evidence: A written process and a summary log without personal details
+        responsible_role: Privacy lead
+        success_measure: Concerns receive a recorded response under the agency's process
+      - key: privacy-5-views
+        text: Are record views reviewed for a work-related reason where systems and law allow?
+        evidence: A review method and summary results
+        responsible_role: Privacy lead with the records custodian
+        success_measure: Planned reviews are completed and concerns are referred fairly
+    - key: records-integrity
+      name: Records integrity
+      description: Whether records are complete, traceable and kept for the right time.
+      read_more: /cyber-defense/records-integrity-checks
+      practices:
+      - key: records-integrity-1-criteria
+        text: Has the agency defined what makes each important record type complete?
+        evidence: Written completeness criteria
+        responsible_role: Records custodian
+        success_measure: Important record types have approved criteria
+      - key: records-integrity-2-samples
+        text: Are samples of records checked for completeness and traceability to their source?
+        evidence: A sample method and dated results
+        responsible_role: Quality coordinator
+        success_measure: Planned samples are completed and errors are followed up
+      - key: records-integrity-3-corrections
+        text: Do corrections preserve the earlier entry, the time and the person who made the change?
+        evidence: An example audit trail using fictional or redacted data
+        responsible_role: Records custodian
+        success_measure: Sampled corrections show a full history
+      - key: records-integrity-4-retention
+        text: Are retention, legal holds and disposal managed under an approved schedule?
+        evidence: Schedule, hold process and disposal approvals
+        responsible_role: Records custodian
+        success_measure: Disposal actions show an approval and a hold check
+      - key: records-integrity-5-transfers
+        text: Are totals and selected fields compared when records move between systems?
+        evidence: A reconciliation summary
+        responsible_role: Data steward
+        success_measure: Differences are explained or corrected before sign-off
+    - key: communications-accessibility
+      name: Communications and accessibility
+      description: Whether public information is accurate, accessible and available in more than one way.
+      read_more: /cyber-defense/accessible-communications-assurance
+      practices:
+      - key: communications-accessibility-1-templates
+        text: Are templates for service notices prepared in plain language and reviewed for accessibility?
+        evidence: Reviewed templates with dates
+        responsible_role: Public information officer
+        success_measure: Templates in use passed a trained person's review
+      - key: communications-accessibility-2-channels
+        text: Can important notices reach people through more than one channel, including a non-web option?
+        evidence: A communication plan and practice record
+        responsible_role: Public information officer
+        success_measure: A practice message reached each planned channel
+      - key: communications-accessibility-3-language
+        text: Are arrangements in place for interpreters, translation and requests for assistance?
+        evidence: Service arrangements and a request process
+        responsible_role: Accessibility coordinator
+        success_measure: Requests are met or the barrier is recorded and addressed
+      - key: communications-accessibility-4-publishing
+        text: Does the agency know which roles can publish on official channels, and is that access reviewed?
+        evidence: A channel list by role and review record
+        responsible_role: Web administrator
+        success_measure: Publishing access matches current roles
+      - key: communications-accessibility-5-corrections
+        text: Is there a way to correct a mistaken or outdated notice across all channels?
+        evidence: A correction procedure and practice example
+        responsible_role: Public information officer
+        success_measure: A practice correction reached all listed channels
+    - key: third-party-oversight
+      name: Third-party oversight
+      description: How supplier and host-agency responsibilities are chosen, written and checked.
+      read_more: /cyber-defense/supplier-assurance
+      practices:
+      - key: third-party-oversight-1-tiers
+        text: Are suppliers ranked by their effect on services and records?
+        evidence: A supplier list with tiers, viewed under access controls
+        responsible_role: Contract manager
+        success_measure: Important suppliers have a current tier and owner
+      - key: third-party-oversight-2-terms
+        text: Do agreements address security, notice of events, data return, accessibility and exit?
+        evidence: A contract review checklist
+        responsible_role: Procurement officer
+        success_measure: New and renewed agreements meet the checklist or have a recorded exception
+      - key: third-party-oversight-3-shared
+        text: Is the division of duties for hosted or shared services written down?
+        evidence: A responsibility matrix
+        responsible_role: Service owner
+        success_measure: Every listed task has a confirmed party
+      - key: third-party-oversight-4-review
+        text: Are important suppliers reviewed using current assurance information, with gaps recorded?
+        evidence: Dated review notes
+        responsible_role: Contract manager
+        success_measure: Planned reviews are completed and gaps have decisions
+      - key: third-party-oversight-5-contact
+        text: Has the path for receiving supplier notices been checked, including any host agency in between?
+        evidence: A contact check record
+        responsible_role: Contract manager
+        success_measure: The latest check reached the intended role
+    - key: maintenance
+      name: Maintenance
+      description: Whether technology and equipment are supported, updated and changed with care.
+      read_more: /cyber-defense/patch-and-maintenance
+      practices:
+      - key: maintenance-1-updates
+        text: Is there a planned process for software and equipment updates that involves operations staff?
+        evidence: A maintenance schedule and status summary
+        responsible_role: Information technology lead
+        success_measure: Planned updates are completed or have approved exceptions
+      - key: maintenance-2-support
+        text: Does the agency know which items are no longer supported and have a decision for each one?
+        evidence: An exception list, viewed under access controls
+        responsible_role: Information technology lead
+        success_measure: Unsupported items have an owner, interim measure and replacement decision
+      - key: maintenance-3-change
+        text: Are changes to important services assessed, approved, announced and checked afterward?
+        evidence: Sample change records
+        responsible_role: Service owner
+        success_measure: Sampled changes have approval and a follow-up check
+      - key: maintenance-4-baseline
+        text: Are devices prepared from an approved starting setup?
+        evidence: Sample comparison results
+        responsible_role: Information technology lead
+        success_measure: Sampled devices match the approved setup or an exception
+      - key: maintenance-5-devices
+        text: Are portable devices assigned, checked and retired through a documented process?
+        evidence: Assignment, spot-check and retirement records
+        responsible_role: Equipment custodian
+        success_measure: Scheduled checks account for assigned and pooled devices
+    - key: monitoring
+      name: Monitoring
+      description: How the agency notices system problems and unusual changes in records.
+      read_more: /cyber-defense/monitoring-coverage
+      practices:
+      - key: monitoring-1-coverage
+        text: Is it documented which important services are monitored, by which role and during which hours?
+        evidence: A coverage table, viewed under access controls
+        responsible_role: Security lead
+        success_measure: Important services have a named recipient or an accepted gap
+      - key: monitoring-2-logs
+        text: Do important systems keep protected activity logs for an agreed period?
+        evidence: A log source list and access review
+        responsible_role: Information technology lead
+        success_measure: Agreed logs are arriving and access is limited
+      - key: monitoring-3-review
+        text: Are unusual events recorded, assessed and given a decision?
+        evidence: A sample of closed entries without sensitive details
+        responsible_role: Security lead
+        success_measure: Sampled entries show a decision and reason
+      - key: monitoring-4-data
+        text: Are record totals and feeds checked for missing, late or duplicate data?
+        evidence: Monthly check results
+        responsible_role: Data steward
+        success_measure: Planned checks are completed and exceptions have an owner
+    - key: incident-coordination
+      name: Incident coordination
+      description: How the agency organizes people, decisions and messages during an information incident.
+      read_more: /cyber-defense/incident-governance
+      practices:
+      - key: incident-coordination-1-plan
+        text: Is there an approved plan for information incidents that connects technical work with service leadership?
+        evidence: An approved plan with a review date
+        responsible_role: Incident coordinator
+        success_measure: The plan is current and was used in a recent exercise or event
+      - key: incident-coordination-2-contacts
+        text: Is a current contact list available when normal systems are not?
+        evidence: A contact check record that does not list personal details
+        responsible_role: Incident coordinator
+        success_measure: Primary and alternate roles were confirmed in the latest check
+      - key: incident-coordination-3-decisions
+        text: Are incident decisions, times and reasons recorded?
+        evidence: A decision log from an exercise
+        responsible_role: Incident coordinator
+        success_measure: The log explains major decisions to someone who was absent
+      - key: incident-coordination-4-preservation
+        text: Do staff know who may authorize keeping logs and records after an incident?
+        evidence: A preservation procedure and training record
+        responsible_role: Records custodian with counsel
+        success_measure: Named roles can explain the authorization route
+      - key: incident-coordination-5-messages
+        text: Are roles set for informing staff, partners, officials and the public?
+        evidence: A communication plan and exercise notes
+        responsible_role: Public information officer
+        success_measure: Exercise participants received consistent, accessible updates
+    - key: continuity
+      name: Continuity
+      description: How essential services and records continue when usual resources are unavailable.
+      read_more: /cyber-defense/service-continuity-plan
+      practices:
+      - key: continuity-1-plan
+        text: Is there a current continuity plan approved by service owners?
+        evidence: Approval and revision dates
+        responsible_role: Continuity coordinator
+        success_measure: Every essential service has a section reviewed by its owner
+      - key: continuity-2-fallback
+        text: Are approved fallback forms available for records that must be kept during an outage?
+        evidence: Form index and supply check
+        responsible_role: Service owner
+        success_measure: Current forms are found where staff expect them
+      - key: continuity-3-practice
+        text: Have people on different shifts or crews practiced the fallback with fictional information?
+        evidence: Practice notes and attendance totals
+        responsible_role: Training officer
+        success_measure: Each planned shift or crew group has practiced
+      - key: continuity-4-alternates
+        text: Are alternates prepared for leadership and for knowledge held by one person?
+        evidence: Alternate assignments and handover notes
+        responsible_role: Agency head
+        success_measure: Alternates have confirmed and practiced their duties
+      - key: continuity-5-backup
+        text: Are backup scope and responsibility confirmed by service owners?
+        evidence: Approved backup scope and status summary
+        responsible_role: Information technology lead
+        success_measure: Important record types are included or a gap has been accepted
+    - key: recovery-exercises
+      name: Recovery and exercises
+      description: Whether recovery is planned, tested, verified and used to improve.
+      read_more: /cyber-defense/post-recovery-verification
+      practices:
+      - key: recovery-exercises-1-priorities
+        text: Have service owners agreed on an order for restoring services and recorded the reasons?
+        evidence: An approved priority list
+        responsible_role: Agency head
+        success_measure: Priorities are approved and reflect known dependencies
+      - key: recovery-exercises-2-restore
+        text: Has a sample restore been completed and accepted by someone who uses the records?
+        evidence: A signed restore test result
+        responsible_role: Information technology lead
+        success_measure: The records user confirmed that the sample was complete and readable
+      - key: recovery-exercises-3-reconcile
+        text: Is there a process for entering and matching temporary records after an outage?
+        evidence: A reconciliation procedure and practice result
+        responsible_role: Records custodian
+        success_measure: Practice totals matched or differences were explained
+      - key: recovery-exercises-4-verify
+        text: Do service owners complete agreed checks before declaring a service restored?
+        evidence: A completed acceptance checklist
+        responsible_role: Service owner
+        success_measure: The latest recovery or exercise has a recorded acceptance decision
+      - key: recovery-exercises-5-actions
+        text: Are exercise and incident findings tracked until someone verifies the change?
+        evidence: Corrective action list with verification notes
+        responsible_role: Improvement coordinator
+        success_measure: Actions are verified by their agreed date or formally revised
+  sources:
+  - nist-csf
+  - nist-sp800-34
+  - cisa-cpgs
+  - applied-insight-editorial
+  related:
+  - GOVERNED_BY regulation:nist-csf-2
+  - GOVERNED_BY regulation:nist-sp-800-34
+  - SUPPORTS capability:continuity
+  - RELATED_TO control:improvement-tracking
+  - RELATED_TO course:cyber-governance
+  last_verified: 2026-12-23

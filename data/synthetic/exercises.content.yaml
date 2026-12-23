@@ -1,0 +1,50 @@
+table: exercises
+items:
+  - slug: recovery-records-out-of-sync
+    name: The recovery records are out of sync
+    category: Tabletop
+    summary: A fictional discussion exercise about conflicting report counts, a repeated delivery notice and incomplete review evidence.
+    classification: synthetic
+    details:
+      version: "1.0.0"
+      notice: Fictional exercise. No real agency, person or event is described. Nothing you enter leaves this page unless you print or export it.
+      situation: "Two weeks after a storm in the invented community of Harrow Vale, three records disagree. A summary lists four incidents where the event log supports two. A delivery notice for 55 recovery kits appears twice. Three kits are marked as reviewed, but nobody can find the review note."
+      roles:
+        - {key: records-specialist, name: Records specialist, brief: "You keep the event log. You can append corrections but cannot delete entries."}
+        - {key: logistics-coordinator, name: Logistics coordinator, brief: "You keep the kit ledger. You know what was requested, but you did not receive the delivery."}
+        - {key: public-information-officer, name: Public information officer, brief: "You published the summary that says four incidents. People are quoting it."}
+        - {key: recovery-lead, name: Recovery lead, brief: "You decide what is signed off. You need evidence for each decision."}
+      exhibits:
+        - {key: summary-sheet, title: Situation summary, text: "Reports received: 3. Incidents: 4. Prepared by adding the counts from two unit summaries."}
+        - {key: event-log, title: Event log, text: "R1 and R2 link to I1. R3 linked to I1, then superseded by a link to I2."}
+        - {key: delivery-notices, title: Delivery notices, text: "Notice D1: 55 kits, day 3. Notice D1: 55 kits, day 3. The two copies are identical."}
+        - {key: review-list, title: Review list, text: "Three kits: status 'cleared'. Reviewer: blank. Date: blank."}
+      issues:
+        - key: incident-count
+          title: The summary says four incidents
+          exhibit: summary-sheet
+          actions:
+            - {key: trace, text: "Trace each incident in the summary to its record and append a correction to the summary.", quality: strong, feedback: "This finds the cause, which is that two unit summaries were added, and it leaves a trail."}
+            - {key: overwrite, text: "Change the four to a two in the published file.", quality: weak, feedback: "The number is right but readers cannot see that it changed or why."}
+            - {key: average, text: "Report three as a compromise.", quality: weak, feedback: "No record supports three incidents. A count is checked, not negotiated."}
+        - key: duplicate-delivery
+          title: The same delivery notice appears twice
+          exhibit: delivery-notices
+          actions:
+            - {key: acknowledge, text: "Acknowledge the second copy as a duplicate and check the quantity against the signed receiving count.", quality: strong, feedback: "Same ID and same content means one delivery. The receiving count is independent evidence."}
+            - {key: add, text: "Record both, for 110 kits received.", quality: weak, feedback: "Only 100 were requested and one shipment was made. This would create 55 kits that do not exist."}
+            - {key: remove, text: "Delete the second notice.", quality: partial, feedback: "The quantity stays right, but the history no longer shows that a duplicate arrived."}
+        - key: missing-review
+          title: Three kits were cleared without a review note
+          exhibit: review-list
+          actions:
+            - {key: reopen, text: "Return the three kits to pending review until a named role records a decision and date.", quality: strong, feedback: "The status now matches the evidence, and someone is responsible for the next step."}
+            - {key: accept, text: "Leave them cleared because they are probably fine.", quality: weak, feedback: "They may be fine, but the record claims a check that nobody can show."}
+            - {key: backdate, text: "Fill in a reviewer and date from memory.", quality: weak, feedback: "This makes the record look complete by inventing evidence."}
+      worksheet_fields: ["Observed issue", "Evidence", "Responsible role", "Due date", "Follow-up measure"]
+      scoring: Each worksheet row earns one point for every field that is filled in and one for an action that keeps the history. Time is never scored.
+      debrief: ["Which record did the group trust first, and why?", "Who could have noticed each problem earlier?", "What would show, a month from now, that the fix is working?"]
+      limits: This exercise covers records and coordination. It does not teach emergency response.
+    sources: [applied-insight-synthetic]
+    related: ["TEACHES course:after-action-learning", "EVIDENCED_BY case:duplicate-mutual-aid-requests", "RELATED_TO guidance:records-reconciliation-after-disruption", "RELATED_TO control:records-reconciliation", "EXERCISES capability:disaster-recovery"]
+    last_verified: 2026-12-23

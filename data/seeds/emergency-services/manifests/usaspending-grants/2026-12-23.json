@@ -1,0 +1,23 @@
+{
+ "dataset": "usaspending-grants",
+ "edition": "2026-12-23",
+ "publisher": null,
+ "license": null,
+ "urls": [
+  "https://api.usaspending.gov/api/v2/search/spending_by_geography/"
+ ],
+ "locator": "spending_by_geography, recipient_location, award types 02-05",
+ "retrieved_at": "2026-12-23",
+ "released": "continuous",
+ "coverage": "Federal fiscal years 2020-2025; states, DC and territories.",
+ "raw_checksums": {},
+ "content_checksum": "8618171dacc5d62773d12217b2cf7809a233a2b9ac479e9aa1e2a74678d4c4b4",
+ "transformation_version": "1.0.0",
+ "record_count": 1618,
+ "quality_notes": [
+  "Obligations are commitments, not outlays.",
+  "A state can pass funds on to local agencies, so recipient location is not the place of use.",
+  "Recipient names were not requested."
+ ],
+ "adapter": "usaspending"
+}

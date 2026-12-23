@@ -1,0 +1,401 @@
+table: disciplines
+items:
+  - slug: law-enforcement
+    name: Law Enforcement
+    category: Primary discipline
+    position: 1
+    summary: "Law enforcement agencies respond to public safety concerns, document incidents, support victims and answer to the communities that authorize them. This page explains how the work is organized and why its many counts are not interchangeable."
+    details:
+      mission: "Law enforcement serves public safety under authority granted by constitutions, statutes and local law. Much of the day-to-day work is service rather than arrest: answering requests for help, writing reports, managing traffic, connecting victims with support, working with schools and community groups, and assisting other responders at an incident. The agency also becomes the long-term steward of the records this work creates."
+      question: "What do law enforcement agencies contribute to emergency services, and what do their records actually count?"
+      role_map:
+        - "Sworn officers and deputies: hold legal authority to enforce the law, respond to requests for service and write the first account of what happened"
+        - "Communications staff: receive requests and coordinate assignments, either inside the agency or in a separate emergency communications center"
+        - "Records specialists: review, code, correct, release and retain reports under law and policy"
+        - "Victim advocates: help people understand processes, rights and available services; some work for the agency and others for a prosecutor or nonprofit"
+        - "Civilian professional staff: provide analysis, technology, evidence custody, finance, training administration and public information"
+        - "Supervisors and command staff: review work, set policy and answer to elected or appointed officials"
+        - "Oversight and accountability bodies: inspectors, auditors, civilian boards, courts and legislatures review conduct and policy where law provides for them"
+      organizational_models:
+        - "Municipal police department: usually created by a city or town and led by an appointed chief"
+        - "Sheriff's office: county-based, often led by an elected sheriff, and in many places also responsible for jails and court services"
+        - "State police, highway patrol or state investigative agency: powers and duties are set by each state"
+        - "Tribal law enforcement: operates under Tribal sovereignty, with jurisdiction shaped by treaties, federal law and agreements"
+        - "Territorial agency: serves a U.S. territory, sometimes combining state-type and local-type functions"
+        - "Special-jurisdiction agency: serves a defined place such as a campus, transit system, airport or park"
+        - "Federal agency: enforces particular federal laws; it does not command local departments"
+      lifecycle:
+        - "Request or observation: a person calls, visits or files online, or an officer notices something that needs attention"
+        - "Assignment: communications staff or a supervisor connects the matter with an available unit or another service"
+        - "Service: personnel address the matter within law and policy, and may refer it elsewhere"
+        - "Documentation: a report is written when law or policy calls for one; many calls end with only a brief dispatch record"
+        - "Review: a supervisor and records staff check completeness, coding and required follow-up"
+        - "Follow-up: investigation, victim assistance or a handoff to prosecutors, courts or community services"
+        - "Reporting and retention: aggregate data may go to state or federal programs, while the original is kept, released or disposed of under schedule"
+      counting_terms:
+        - "Call for service: a request or officer-started activity logged by dispatch. It is not proof that a crime occurred, and several calls can concern one event."
+        - "Report: a written record prepared by the agency. It is not a finding of guilt, and not every call produces one."
+        - "Incident: one occurrence as defined by the reporting system. It may contain several offenses, victims or calls."
+        - "Offense: an alleged violation counted under a program's classification rules. It is not an arrest or a conviction, and unreported offenses are missing."
+        - "Arrest: the taking of a person into custody or an equivalent recorded action. One person can be arrested several times, and one arrest can involve several offenses."
+        - "Clearance: a program's administrative category for closing an offense. It is not the same as conviction."
+        - "Agency: a legal organization. It is not a station, a precinct or a number of officers."
+        - "Sworn officer: a person with legal enforcement authority. The term excludes civilian staff, so it understates the total workforce."
+      workforce: "The workforce includes sworn personnel and a large range of civilian professionals. State boards commonly set entry training and certification for sworn positions, while agencies add local instruction and continuing education. Full-time, part-time, reserve and volunteer positions are defined differently from place to place, so a headcount should always state who is included. Wellbeing programs matter because repeated exposure to distressing events affects officers, call takers and records staff alike."
+      technology: "Agencies commonly depend on computer-aided dispatch, records management systems, radio, mobile data, digital evidence storage and connections to state and federal information systems. Access to criminal justice information carries security conditions. Technology choices also raise public questions about retention, disclosure, accuracy and fairness, which belong with accountable officials and the community as well as technical staff."
+      dependencies:
+        - "Emergency communications: most requests arrive through a 911 or nonemergency line"
+        - "Communications networks: voice, mobile data and record queries all need working connections"
+        - "Energy and facilities: stations, evidence storage and network equipment need reliable power"
+        - "Courts, prosecutors and corrections: outcomes after a report depend on separate institutions"
+        - "EMS, fire and public works: medical care, hazard control and road closures are often shared"
+        - "Transportation: vehicles, fuel and passable roads support nearly every field service"
+      continuity:
+        - "Identify which functions must continue, such as answering requests, protecting records and meeting court obligations"
+        - "Plan how reports will be captured on paper and reconciled when a records system is unavailable"
+        - "Agree in advance with neighboring agencies about shared facilities, coverage and authority"
+        - "Protect evidence and records integrity during relocation or an outage"
+      misconceptions:
+        - "More calls for service means more crime -> Calls include welfare checks, traffic matters, duplicate reports and officer-started activity. They describe demand on an agency, not offenses."
+        - "Reported offenses equal all offenses -> Many events are never reported, and agencies differ in participation and recording."
+        - "An arrest means someone was found guilty -> An arrest is an early legal step. Guilt is decided by a court."
+        - "Federal agencies direct local police -> Local, state, Tribal and territorial agencies hold their own authority. Cooperation usually rests on law, agreement or request."
+        - "Comparing two agencies' totals ranks their quality -> Population served, duties, reporting rules and participation can all differ."
+      scenario: "Fictional: a storm knocks down a traffic signal in the invented town of Alder Bend. Nine people call. Dispatch links the calls to one event, an officer documents a minor collision, and public works repairs the signal. The records show nine calls, one incident, one collision report, two participating agencies and no arrests. A student asked how much crime occurred cannot answer from the call count, and should not try."
+      boundaries: "This dashboard covers organization, records, accountability and coordination. It does not profile people, predict crime, map deployments, describe tactics or provide legal advice."
+      next_step: "Take the law enforcement records course, then read how records specialists protect the accuracy and lawful release of reports."
+    sources: [cisa-ess-landscape, cisa-ess-srma, bjs-csllea, fbi-ucr, applied-insight-editorial]
+    related:
+      - "PROVIDES service:community-policing-services"
+      - "PROVIDES service:police-records-services"
+      - "PROVIDES service:victim-support-services"
+      - "REQUIRES_CATEGORY role:law-enforcement-officer"
+      - "REQUIRES_CATEGORY role:records-specialist"
+      - "USES technology:records-management-systems"
+      - "GOVERNED_BY regulation:cjis-security-policy"
+      - "MEASURED_BY measure:report"
+      - "EVIDENCED_BY case:navy-yard-2013-aar"
+      - "RELATED_TO guidance:public-records-requests"
+      - "RELATED_TO course:law-enforcement-records"
+    last_verified: 2026-12-23
+
+  - slug: fire-rescue
+    name: Fire and Rescue Services
+    category: Primary discipline
+    position: 2
+    summary: "Fire and rescue organizations prevent fires, teach safety, inspect buildings, respond to fires and other emergencies, and often provide medical support. This page explains their career and volunteer models and why a department's activity count is not a count of fires."
+    details:
+      mission: "Fire and rescue services reduce the harm caused by fire and by many other emergencies. Prevention is as much a part of the mission as response: public education, code review and inspection aim to stop incidents before they start. Departments may also provide rescue, emergency medical support, hazardous materials programs and help after storms, depending on what the community has asked and funded them to do."
+      question: "What do fire and rescue organizations do beyond fighting fires, and how should their activity be counted?"
+      role_map:
+        - "Firefighters: provide fire response, assistance and prevention work within their training and local assignment"
+        - "Company and chief officers: supervise crews, manage programs and take part in incident management"
+        - "Fire inspectors and marshals: review plans, inspect occupancies and explain adopted fire codes"
+        - "Fire investigators: work to establish how a fire began, sometimes jointly with law enforcement"
+        - "Public educators: teach home, school and workplace fire safety"
+        - "EMS personnel: provide emergency medical service where the department holds that role"
+        - "Volunteer members: may respond, raise funds, maintain equipment or handle administration"
+        - "Health and safety officers: oversee injury prevention, exposure records and wellbeing programs"
+      organizational_models:
+        - "Career department: most or all operational members are paid employees"
+        - "Volunteer department: members are mostly unpaid or receive limited compensation, often through a municipal or nonprofit organization"
+        - "Combination department: career and volunteer members work within one organization"
+        - "Fire district: a special-purpose local government that may cross city or county lines and have its own revenue"
+        - "Fire-based EMS agency: a department that also provides medical response, transport or both"
+        - "Industrial, military, airport and wildland organizations: serve particular sites or lands under their own authorities"
+      lifecycle:
+        - "Risk reduction: education, code work and inspection address hazards before an incident"
+        - "Readiness: training, maintenance and planning keep people and equipment prepared"
+        - "Notification: an alarm, 911 call or neighboring agency's request starts the event"
+        - "Response: one or more organizations send resources under local policy and agreements"
+        - "Stabilization and handoff: responsibility may pass to investigators, building officials, utilities or relief organizations"
+        - "Reporting: the department completes an incident record; national reporting now uses the National Emergency Response Information System (NERIS)"
+        - "Recovery and learning: equipment is restored, health needs are addressed and findings feed prevention and training"
+      counting_terms:
+        - "Department: an organization with responsibility for service. It is not a building, and one department may run many stations."
+        - "Station: a facility. A closed or unstaffed station still exists as a building, so stations do not measure available service."
+        - "Personnel: people, who may be career, volunteer or both. Members of more than one department can be counted twice."
+        - "Incident: one event under the reporting standard. It may be a fire, a medical event, a false alarm or a service request."
+        - "Responding organization: an agency that took part. Three agencies at one fire create three participations, not three fires."
+        - "Run or unit response: movement of one crew or vehicle. Several can belong to one incident."
+        - "Fire: an incident classified as an actual fire. It is a subset of department activity."
+        - "National estimate: a calculated figure that adjusts for missing reports. It is not a tally of submitted records."
+      workforce: "Volunteer, combination and career organizations coexist, sometimes in the same county. Volunteers commonly meet training expectations set by a state, an insurer or the department itself, so unpaid does not mean untrained. Recruiting, retaining and scheduling volunteers is real administrative work. Health programs address injury, toxic exposure, fatigue, cardiovascular risk and mental health, and they depend on good exposure and training records."
+      technology: "Common systems include dispatch, station alerting, radio, geographic information, inspection and permit records, equipment maintenance logs and incident reporting software. The national move from the National Fire Incident Reporting System (NFIRS) to NERIS changes data definitions as well as software. Trends that cross the transition need care, because a change in the numbers may reflect the system rather than the hazard."
+      dependencies:
+        - "Water systems: public supply, private sources and hydrant maintenance usually involve another organization"
+        - "Emergency communications: alarms and calls must reach the correct department"
+        - "Energy utilities: crews rely on utility personnel to make gas and electric service safe"
+        - "Transportation: open roads and bridges allow apparatus to travel"
+        - "Public works: snow removal, barricades, heavy equipment and fuel may come from municipal crews"
+        - "Hospitals and EMS partners: people needing care pass into the health system"
+      continuity:
+        - "Know which stations and services rely on the same power, network or fuel source"
+        - "Keep mutual-aid agreements, contact lists and funding terms current"
+        - "Plan for reduced volunteer availability when members and their families are also affected by a disaster"
+        - "Keep a paper method for incident documentation and enter the records later with clear dates"
+      misconceptions:
+        - "A department's annual activity equals its fires -> Activity also includes medical assistance, alarms, rescues, public service and mutual aid. Use a fire-specific measure for fires."
+        - "Adding neighboring departments' totals gives the number of incidents -> Shared incidents would be counted more than once unless records are linked."
+        - "Volunteer departments are informal -> Many are legally organized agencies with training, governance and reporting duties."
+        - "Fire codes are the same everywhere -> Model codes gain force when a jurisdiction adopts them, often with changes."
+        - "No report means no fires -> Participation in reporting varies, and missing records are not zeros."
+      scenario: "Fictional: three departments in the invented Pine Hollow valley respond to a barn fire. Each completes its own participation record. A regional newsletter adds them and announces three barn fires. A reviewer links the records by location, date and shared event number, then corrects the text: one fire, one incident, three responding organizations. The correction does not reduce credit for anyone's work."
+      boundaries: "This dashboard explains purpose, organization, health and safety administration and reporting. It does not teach firefighting, rescue methods, fire investigation technique or code compliance for a particular building."
+      next_step: "Compare the incident and agency participation definitions, then study the change from NFIRS to NERIS."
+    sources: [cisa-ess-landscape, usfa-statistics, usfa-nfirs-sunset, usfa-neris, applied-insight-editorial]
+    related:
+      - "PROVIDES service:fire-response-services"
+      - "PROVIDES service:fire-prevention-education"
+      - "PROVIDES service:rescue-services"
+      - "REQUIRES_CATEGORY role:firefighter"
+      - "REQUIRES_CATEGORY equipment:protective-equipment"
+      - "FUNDED_BY concept:assistance-to-firefighters-grants"
+      - "MEASURED_BY measure:agency-participation"
+      - "GOVERNED_BY regulation:nfpa-standards-family"
+      - "USES archetype:fire-station"
+      - "EVIDENCED_BY case:camp-fire-2018-review"
+      - "RELATED_TO guidance:nfirs-to-neris-transition"
+      - "RELATED_TO course:fire-rescue-reporting"
+    last_verified: 2026-12-23
+
+  - slug: emergency-medical-services
+    name: Emergency Medical Services
+    category: Primary discipline
+    position: 3
+    summary: "Emergency medical services (EMS) bring trained clinicians to people who need urgent care and connect them with the wider health system. This page explains the many ways EMS is organized and why activations, patients and transports are three different counts."
+    details:
+      mission: "EMS joins public safety with health care. An EMS system links the request for help, the clinicians who respond, medical oversight by a physician, transport when it is part of the service, and transfer of responsibility to a receiving facility. Some organizations also support planned events, public education and community health programs. States generally license clinicians and services, so the shape of the system varies across the country."
+      question: "Who provides emergency medical services, and what is being counted when an EMS number appears?"
+      role_map:
+        - "Emergency medical responders and technicians: licensed or certified clinicians who work at defined levels of practice"
+        - "Paramedics: clinicians with a broader authorized scope and longer education"
+        - "Medical director: a physician who provides medical oversight and approves clinical policy for the service"
+        - "Emergency dispatchers: coordinate the request and keep the event record connected to responding units"
+        - "Supervisors and quality staff: review documentation, credentials, safety and service performance"
+        - "Billing, privacy and data staff: manage claims, protected information and required submissions"
+        - "Receiving facility staff: accept responsibility at the transfer of care"
+      organizational_models:
+        - "Public third-service agency: a government EMS department separate from fire and police"
+        - "Fire-based service: a fire department provides medical response, transport or both"
+        - "Hospital-based service: a hospital or health system operates the EMS organization"
+        - "Private company: provides service under contract, license or local franchise"
+        - "Nonprofit or volunteer ambulance organization: community governed, with paid staff, volunteers or a mixture"
+        - "Tribal service: operated by a Tribe, through a Tribal organization or with federal health partners"
+        - "Layered system: different organizations handle first response and transport for the same event"
+      lifecycle:
+        - "Request: someone asks for medical help through 911, another agency or a facility"
+        - "Activation: an EMS unit is assigned and a service record begins"
+        - "Response: the unit travels, unless the assignment is canceled"
+        - "Encounter: clinicians meet a person who qualifies as a patient under the service's rules"
+        - "Disposition: the contact ends without transport, passes to another unit, or continues to a destination"
+        - "Transfer of care: responsibility and relevant information pass to another qualified clinician or facility"
+        - "Record completion: the patient care report is finished, reviewed and, where applicable, submitted to the state"
+        - "Improvement: supervisors and medical oversight use reviewed records for education and quality"
+      counting_terms:
+        - "Service organization: a licensed or authorized provider. It is not one ambulance, station or event."
+        - "Clinician: a credentialed person. One person may work for several services, so licenses do not equal jobs or people on duty."
+        - "Activation: one EMS unit being called into service. Two units sent to one event can create two activations, and neither proves a patient was found."
+        - "Response: a unit's movement or attendance for an assignment. A canceled response can still appear in the record."
+        - "Patient encounter: contact between EMS personnel and one patient under a stated rule. One activation may involve none, one or several."
+        - "Transport: movement of a patient by an EMS vehicle to a destination. Not every encounter ends in one."
+        - "Transfer of care: the handoff of responsibility to another clinician or facility. It is not a transport and says nothing about outcome."
+        - "Patient: an individual person. National activation reports do not give a count of unique people."
+      workforce: "EMS includes full-time, part-time and volunteer clinicians, dispatchers, supervisors, educators and support staff. National education standards and a national certification process inform many state requirements, but permission to practice comes from the state or another legal authority and from local medical oversight. Employment data can miss volunteers and may place fire-based or hospital-based clinicians under another industry, so workforce totals need a careful label."
+      technology: "Electronic patient care reporting records each activation in structured form. The National EMS Information System (NEMSIS) defines a common data standard, and state systems collect records from local services. Dispatch data, scheduling, inventory, radio and hospital information exchange may connect to that record. The value of each connection must be weighed against privacy, correct matching and the burden placed on clinicians."
+      dependencies:
+        - "Hospitals and other destinations: available receiving facilities affect how EMS units return to service"
+        - "Emergency communications: accurate location and event linking support every assignment"
+        - "Medical suppliers and pharmacies: services need dependable, traceable supply"
+        - "Transportation, vehicle maintenance and fuel: a service cannot move without them"
+        - "Payers and local funding: reimbursement often follows transports, while readiness costs exist all the time"
+        - "Water, energy and communications: bases, refrigeration, charging and records rely on them"
+      continuity:
+        - "Decide how records will be created and later reconciled if electronic reporting stops"
+        - "Maintain agreements with other services for shared coverage and administrative support"
+        - "Identify alternate sources and storage for essential supplies"
+        - "Preserve medical oversight, credential records and privacy duties when working from another site"
+      misconceptions:
+        - "Activations equal patients -> An activation is one unit's service record. It may involve no patient, and several can describe the same event."
+        - "Every ambulance service belongs to a fire department -> Fire-based service is one model among public, private, hospital-based, nonprofit, volunteer and Tribal models."
+        - "EMS always ends in a trip to a hospital -> Some assignments are canceled, some involve no patient and some encounters end without transport."
+        - "A national reporting system contains every EMS event -> It contains records submitted by participating services under its rules."
+        - "HIPAA covers every person and organization at an emergency -> It applies to covered entities and their business associates. State law and other duties may cover others."
+      scenario: "Fictional: in the invented city of Marrow Falls, two EMS units are assigned to a minor bus collision. One is canceled before arriving. The other meets two people, and one is transported. The teaching log shows one incident, two activations, two patient encounters, one transport and one transfer of care. Writing five patients by adding the figures would be wrong at every step."
+      boundaries: "This dashboard uses aggregate and fictional counts only. It gives no medical, triage or treatment advice, never asks for patient information and does not rate providers. A person who needs urgent help should contact local emergency services."
+      next_step: "Work through the EMS measures course and compare the activation, encounter and transport definitions side by side."
+    sources: [nhtsa-ems, nemsis, cisa-ess-landscape, hhs-hipaa, applied-insight-editorial]
+    related:
+      - "PROVIDES service:ems-response-services"
+      - "PROVIDES service:ems-transport-services"
+      - "PROVIDES service:community-paramedicine"
+      - "REQUIRES_CATEGORY role:paramedic"
+      - "REQUIRES_CATEGORY role:emergency-medical-technician"
+      - "USES technology:electronic-patient-care-reporting"
+      - "MEASURED_BY measure:ems-activation"
+      - "MEASURED_BY measure:patient-encounter"
+      - "GOVERNED_BY regulation:hipaa-privacy-rule"
+      - "EVIDENCED_BY case:boston-marathon-2013-aar"
+      - "RELATED_TO guidance:privacy-by-role"
+      - "RELATED_TO course:ems-measures"
+    last_verified: 2026-12-23
+
+  - slug: emergency-management
+    name: Emergency Management
+    category: Primary discipline
+    position: 4
+    summary: "Emergency management brings organizations together before, during and after disruptive events. It plans, coordinates, informs and supports recovery, usually without commanding the agencies it brings to the table."
+    details:
+      mission: "Emergency management helps a community prepare for hazards, reduce long-term risk, coordinate support during an incident and recover afterward. Its main product is coordination: shared plans, a common picture of needs, connected resources, understandable public information and lessons that lead to change. Programs exist at local, state, Tribal, territorial and federal levels, and most incidents remain locally managed."
+      question: "How do many independent organizations plan, coordinate and recover together, and what do disaster terms really mean?"
+      role_map:
+        - "Emergency manager: maintains the program, plans, partnerships and exercise cycle, and advises senior officials"
+        - "Elected and appointed officials: hold legal authority, set policy and make declarations where law allows"
+        - "Emergency operations center staff: gather information, coordinate resource requests and support policy decisions"
+        - "Incident command personnel: manage activities at the incident, usually from the responding agencies"
+        - "Public information officers: coordinate accurate, accessible messages across organizations"
+        - "Logistics and finance staff: track requests, costs, agreements and documentation"
+        - "Recovery and mitigation specialists: guide assistance programs, rebuilding choices and long-term risk reduction"
+        - "Community, nonprofit and private partners: contribute local knowledge, services and resources"
+      organizational_models:
+        - "Stand-alone local or county emergency management office"
+        - "Program placed within a fire, law enforcement, public safety or executive office"
+        - "Part-time or shared local coordinator serving one or more small communities"
+        - "State or territorial agency that supports localities and connects them with federal programs"
+        - "Tribal emergency management program working government to government with federal and state partners"
+        - "Federal coordination through FEMA and other departments, normally supporting rather than replacing other governments"
+        - "University, hospital, utility or business program that plans with public agencies"
+      lifecycle:
+        - "Mitigation: reduce the likelihood or consequences of future harm"
+        - "Preparedness: assess risk, write plans, train, exercise and build relationships"
+        - "Activation and coordination: open the level of support that conditions call for and share a common picture"
+        - "Response support: connect requests, resources, policy decisions and public information"
+        - "Recovery: assess damage, restore services, administer assistance and rebuild"
+        - "Learning: record findings in an after-action report and assign corrective work"
+        - "Demobilization and records: close coordination, reconcile costs and retain documentation"
+      counting_terms:
+        - "Incident: an occurrence that needs action to protect life, property or the environment. It may never receive a declaration."
+        - "Declaration: a legal action by an authorized official. It is not an event, and one event can lead to several declarations for different states or programs."
+        - "Declared area: the places named in a declaration. It does not show that everyone there suffered damage."
+        - "Population of a declared area: residents of those places. It is not the number of people affected or assisted."
+        - "Assistance recipient: a person, household, government or organization approved under stated program rules. An applicant is not always a recipient."
+        - "Obligation: a legal commitment of funds. It is not the total damage and may not have been paid."
+        - "Outlay: money actually paid. It often follows an obligation by a long period."
+        - "Activation: a coordination center moving to a stated operating level. It is not proof of an incident's severity."
+      workforce: "A program may consist of one part-time coordinator or a large professional staff. During an incident it grows by drawing trained people from other departments, partner organizations and mutual aid. Skills include planning, facilitation, public administration, geographic information, logistics, finance and accessible communication. The people who can staff a center for a long event should be planned for, since their usual jobs continue as well."
+      technology: "Programs use situation-reporting tools, geographic information systems, notification platforms, resource tracking, virtual meeting services and damage assessment records. Technology supports the common picture but does not settle disagreements about authority or priorities. Every product should show its time, source and uncertainty, and staff should be able to continue with simple shared forms when a platform is unavailable."
+      dependencies:
+        - "Participating agencies: information and resources belong to their own organizations"
+        - "Communications and information technology: coordination across sites needs dependable networks"
+        - "Energy, water and transportation providers: their restoration timing shapes recovery decisions"
+        - "Weather, geological and public health information from expert agencies"
+        - "Finance and procurement offices: assistance and purchasing require proper records"
+        - "Nonprofit, faith and business partners: many recovery needs fall outside a government program"
+      continuity:
+        - "Maintain orders of succession and delegations of authority so decisions can continue"
+        - "Identify an alternate or virtual coordination option and test access to it"
+        - "Keep essential plans, contacts and forms available without the main network"
+        - "Protect cost and damage records from the first day, because recovery programs may rely on them years later"
+      misconceptions:
+        - "The emergency operations center commands the scene -> A center normally supports and coordinates. Incident command directs work at the incident, under the authority of its agency or jurisdiction."
+        - "NIMS and ICS are the same thing -> The National Incident Management System (NIMS) is the broader framework for resource management, command and coordination, and communications and information. The Incident Command System (ICS) is one structure within it."
+        - "A federal declaration puts FEMA in charge -> A declaration makes certain federal support available. State, local, Tribal and territorial authority continues."
+        - "Counting declarations counts disasters -> Declarations are administrative records. Many incidents have none and some have several."
+        - "Everyone in a declared county received help -> Programs have eligibility rules, and some declarations fund governments rather than households."
+      scenario: "Fictional: a flood affects three counties in the invented state of West Laurel. One storm leads to three county declarations and one state request. The coordination center tracks 40 resource requests, while a recovery office later approves only some household applications. A clear briefing lists one incident, three county declarations, 40 requests and a separate, dated count of approved applicants. It never presents the counties' whole population as people assisted."
+      boundaries: "This dashboard explains structures, terms and program relationships. It does not provide live warnings, activate plans, determine eligibility for assistance or represent FEMA policy. FEMA publications remain the authority for NIMS."
+      next_step: "Read the NIMS and ICS concepts course, then follow a request through the mutual-aid coordination page."
+    sources: [fema-nims, cisa-ess-landscape, fema-openfema, applied-insight-editorial]
+    related:
+      - "PROVIDES service:emergency-planning"
+      - "PROVIDES service:eoc-coordination"
+      - "PROVIDES service:disaster-assistance-services"
+      - "REQUIRES_CATEGORY role:emergency-manager"
+      - "USES technology:alerting-and-notification-systems"
+      - "GOVERNED_BY regulation:nims-doctrine"
+      - "GOVERNED_BY regulation:stafford-act"
+      - "FUNDED_BY concept:emergency-management-performance-grants"
+      - "MEASURED_BY measure:declaration"
+      - "EVIDENCED_BY case:hurricane-katrina-coordination"
+      - "RELATED_TO guidance:preparedness-planning"
+      - "RELATED_TO course:emergency-management-basics"
+    last_verified: 2026-12-23
+
+  - slug: public-works
+    name: Public Works
+    category: Primary discipline
+    position: 5
+    summary: "Public works crews keep roads, public property, sanitation and municipal equipment working, and those same skills become emergency services when an incident disrupts a community. This page explains where the routine job ends, where an emergency assignment begins and which utilities belong to other sectors."
+    details:
+      mission: "Public works supports emergency response by restoring access, managing debris, maintaining public property, protecting sanitation, supplying heavy equipment and keeping municipal fleets running. The work often starts before other responders can travel and continues long after public attention has moved on. It also supplies engineering knowledge, asset records and practical connections with utilities and contractors."
+      question: "How do everyday municipal services become emergency support, and where does public works meet other sectors?"
+      role_map:
+        - "Crew members and equipment operators: maintain roads and property, clear access and support debris work within their training"
+        - "Engineers and inspectors: assess public infrastructure and advise on safe reopening and repair"
+        - "Fleet and fuel staff: maintain vehicles, generators and shared equipment for several departments"
+        - "Sanitation and solid waste staff: keep collection and disposal arrangements working"
+        - "Asset and work-order staff: connect locations, materials, labor and equipment with each task"
+        - "Contract managers: oversee vendors, quantities, documentation and quality"
+        - "Department leadership: sets priorities and represents public works in the coordination center"
+      organizational_models:
+        - "Municipal or county department with several divisions under one director"
+        - "Separate street, solid waste, engineering, facilities or fleet departments that cooperate during an event"
+        - "State transportation agency responsible for state roads and certain regional functions"
+        - "Special district or public authority responsible for one service such as drainage"
+        - "Tribal or territorial public works program with its own assets and agreements"
+        - "Contracted service in which a private firm performs work while the public body keeps oversight"
+      lifecycle:
+        - "Routine stewardship: maintain assets, inventories, contracts and equipment"
+        - "Preparedness: review priority facilities, agreements, supplies and documentation methods"
+        - "Emergency assignment: a jurisdiction gives crews a defined mission connected to an incident"
+        - "Assessment and access: qualified staff identify damage and coordinate which routes and sites can be used"
+        - "Restoration and debris work: tasks proceed with utility, environmental and property coordination"
+        - "Documentation: labor, equipment, materials, location and authority are recorded for each task"
+        - "Return to routine work: assignments close, assets are inspected and lasting repairs enter normal programs"
+      counting_terms:
+        - "Task or work order: one assigned piece of work. It is not an incident, and one incident can produce hundreds."
+        - "Routine work: planned or customary municipal service. It does not become emergency work merely because a storm happened that week."
+        - "Emergency assignment: work authorized in support of an incident. It may use the same crew and vehicle as a routine job."
+        - "Crew: a working group. It is not a fixed number of people."
+        - "Equipment hours: time a machine was used under stated rules. This is not labor hours or work completed."
+        - "Debris quantity: a measured or estimated volume or weight. The unit and method matter, and it does not measure total damage."
+        - "Service restored: a defined service meeting a stated condition. A road open to one lane may not be a finished repair."
+        - "Utility outage: loss of a service often run by another organization. It is not a public works failure or necessarily a public works task."
+      workforce: "The workforce includes equipment operators, mechanics, laborers, engineers, inspectors, planners, solid waste staff, administrators and contractors. Many people hold steady municipal jobs and receive emergency assignments only at certain times, so counting them all as full-time emergency personnel would mislead. Training and safety programs need to cover changed conditions, traffic exposure, fatigue, contaminated material and working beside unfamiliar organizations."
+      technology: "Asset inventories, work-order systems, geographic information, fleet records, vehicle location, weather services and cost tracking support public works. A shared asset identifier can connect an inspection, a repair, a photo and a cost. Detailed infrastructure records may be sensitive, so public maps should be generalized and access should follow a genuine work need."
+      dependencies:
+        - "Energy Sector: electric and gas providers control their own systems and advise when work near them can proceed"
+        - "Water and Wastewater Systems Sector: a public works department may operate these services locally, but the sector has its own federal lead and rules"
+        - "Transportation Systems Sector: roads, bridges, transit and freight affect access and share owners with public works"
+        - "Fuel, parts and materials suppliers: heavy equipment and repairs depend on them"
+        - "Emergency communications and coordination centers: crews need confirmed assignments and status information"
+        - "Environmental and property authorities: disposal and work on private land may require permission"
+      continuity:
+        - "Rank public works services by the functions that depend on them, including access to hospitals and stations"
+        - "Know which vehicles, fuel points and buildings are shared by several departments"
+        - "Prepare agreements for replacement equipment, contractors and mutual aid before they are needed"
+        - "Keep printable asset lists and work forms, then reconcile them into the main system"
+      misconceptions:
+        - "Public works is only construction -> It also includes sanitation, fleet service, property care, inspection, planning and restoration support."
+        - "Every utility is part of the Emergency Services Sector -> Energy, water, communications and transportation have their own sectors. Public works coordinates with them, even when one local government runs several services."
+        - "All municipal work after a storm is emergency work -> The authority, purpose and records of each task determine how it is classified."
+        - "Opening a road means repairs are complete -> Temporary access and permanent restoration are separate milestones."
+        - "Public works arrives after responders -> Crews may be needed early because other services depend on safe access and working equipment."
+      scenario: "Fictional: after an ice storm in the invented borough of Tern Harbor, one crew clears a school entrance as routine winter service. Another receives an incident assignment to open an access road, but waits for the electric utility to confirm that lines are safe. The log shows two crews, one emergency task, one routine task and one utility dependency. Power restoration is recorded by the utility and not claimed as a public works result."
+      boundaries: "This dashboard covers organization, coordination and records. It does not provide engineering, equipment operation, demolition or utility procedures, reveal sensitive asset locations, or decide whether a cost is eligible for assistance."
+      next_step: "Take the public works role course, then compare debris management with access restoration."
+    sources: [cisa-ess-landscape, cisa-ess-srma, cisa-sectors, applied-insight-editorial]
+    related:
+      - "PROVIDES service:debris-management"
+      - "PROVIDES service:access-restoration"
+      - "PROVIDES service:fleet-and-facility-support"
+      - "REQUIRES_CATEGORY role:public-works-crew-member"
+      - "REQUIRES_CATEGORY equipment:heavy-equipment"
+      - "USES technology:geographic-information-systems"
+      - "USES archetype:public-works-yard"
+      - "MEASURED_BY measure:task"
+      - "GOVERNED_BY regulation:public-assistance-policy-guide"
+      - "EVIDENCED_BY case:i35w-bridge-2007"
+      - "RELATED_TO guidance:damage-documentation"
+      - "RELATED_TO course:public-works-role"
+    last_verified: 2026-12-23

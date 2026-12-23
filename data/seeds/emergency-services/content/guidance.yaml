@@ -1,0 +1,1819 @@
+table: guidance_topics
+sources:
+  - slug: asprtracie-esar-vhp
+    name: ESAR-VHP resource record
+    publisher: U.S. Department of Health and Human Services, ASPR TRACIE
+    url: https://asprtracie.hhs.gov/technical-resources/resource/8105/emncy-system-for-advance-registration-of-volunteer-health-professionals-esar-vhp
+    license: U.S. Government work
+    access_method: web
+    notes: Description of state-based volunteer health professional registries.
+  - slug: cfr-2-200-1
+    name: 2 CFR 200.1, Definitions
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/2/200.1
+    license: Government text; publisher terms apply to the site
+    access_method: web
+    notes: Federal regulation text as republished by LII; check the official eCFR for current wording.
+  - slug: cfr-2-200-313
+    name: 2 CFR 200.313, Equipment
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/2/200.313
+    license: Government text; publisher terms apply to the site
+    access_method: web
+    notes: Federal regulation text as republished by LII; check the official eCFR for current wording.
+  - slug: cfr-2-200-320
+    name: 2 CFR 200.320, Procurement methods
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/2/200.320
+    license: Government text; publisher terms apply to the site
+    access_method: web
+    notes: Federal regulation text as republished by LII; check the official eCFR for current wording.
+  - slug: cfr-2-200-332
+    name: 2 CFR 200.332, Requirements for pass-through entities
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/2/200.332
+    license: Government text; publisher terms apply to the site
+    access_method: web
+    notes: Federal regulation text as republished by LII; check the official eCFR for current wording.
+  - slug: cfr-28-20-3
+    name: 28 CFR 20.3, Definitions
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/28/20.3
+    license: Government text; publisher terms apply to the site
+    access_method: web
+    notes: Criminal history record information definitions. Federal regulation text as republished by LII; check
+      the official eCFR for current wording.
+  - slug: cfr-45-160-103
+    name: 45 CFR 160.103, Definitions
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/45/160.103
+    license: Government text; publisher terms apply to the site
+    access_method: web
+    notes: HIPAA definitions, including protected health information. Federal regulation text as republished by
+      LII; check the official eCFR for current wording.
+  - slug: digital-gov-plain-language
+    name: Plain language guide series
+    publisher: U.S. General Services Administration, Digital.gov
+    url: https://digital.gov/guides/plain-language
+    license: U.S. Government work
+    access_method: web
+    notes: Plain language principles and testing.
+  - slug: fema-continuity
+    name: Continuity Resource Toolkit
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/national-preparedness/continuity
+    license: U.S. Government work
+    access_method: web
+    notes: Continuity concepts, planning resources and training.
+  - slug: fema-hseep
+    name: Homeland Security Exercise and Evaluation Program
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/national-preparedness/exercises/hseep
+    license: U.S. Government work
+    access_method: web
+    notes: Exercise program management, design, conduct, evaluation and improvement planning.
+  - slug: fema-ndrf
+    name: National Disaster Recovery Framework
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/national-preparedness/frameworks/recovery
+    license: U.S. Government work
+    access_method: web
+    notes: Recovery coordination concepts.
+  - slug: fema-nims-components
+    name: 'NIMS Components: Guidance and Tools'
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/nims/components
+    license: U.S. Government work
+    access_method: web
+    notes: Incident Command System, emergency operations centers and resource typing.
+  - slug: fema-pa-process
+    name: 'Public Assistance Program: Process'
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/assistance/public/process
+    license: U.S. Government work
+    access_method: web
+    notes: Impact reporting, damage documentation, project obligation, monitoring and closeout.
+  - slug: fema-pa-program
+    name: Assistance for Governments and Private Non-Profits (Public Assistance)
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/assistance/public
+    license: U.S. Government work
+    access_method: web
+    notes: Program overview, applicants and types of work.
+  - slug: fema-planning-frameworks
+    name: National Planning Frameworks
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/national-preparedness/frameworks
+    license: U.S. Government work
+    access_method: web
+    notes: One framework for each of the five preparedness mission areas.
+  - slug: foia-gov-faq
+    name: 'Freedom of Information Act: Frequently Asked Questions'
+    publisher: U.S. Department of Justice
+    url: https://www.foia.gov/faq.html
+    license: U.S. Government work
+    access_method: web
+    notes: Federal FOIA. State and local agencies follow state public records laws.
+  - slug: gfoa-full-cost
+    name: Measuring the Full Cost of Government Service
+    publisher: Government Finance Officers Association
+    url: https://www.gfoa.org/materials/measuring-the-full-cost-of-government-service
+    license: Publisher terms
+    access_method: web
+    notes: Professional best practice. Direct and indirect costs and allocation principles.
+  - slug: gfoa-indirect-cost
+    name: Indirect Cost Allocation
+    publisher: Government Finance Officers Association
+    url: https://www.gfoa.org/materials/indirect-cost-allocation
+    license: Publisher terms
+    access_method: web
+    notes: Professional best practice on allocating shared costs.
+  - slug: nara-essential-records
+    name: Essential Records
+    publisher: National Archives and Records Administration
+    url: https://www.archives.gov/records-mgmt/essential-records
+    license: U.S. Government work
+    access_method: web
+    notes: Federal essential records program guidance.
+  - slug: nemsis-about
+    name: What is NEMSIS
+    publisher: NEMSIS Technical Assistance Center
+    url: https://nemsis.org/what-is-nemsis/
+    license: Public page; cite NEMSIS TAC
+    access_method: web
+    notes: Purpose of the EMS data standard and national database.
+  - slug: niosh-fatigue
+    name: About Fatigue and Work
+    publisher: National Institute for Occupational Safety and Health
+    url: https://www.cdc.gov/niosh/fatigue/about/index.html
+    license: U.S. Government work
+    access_method: web
+    notes: Sources and effects of workplace fatigue and shared responsibility for managing it.
+  - slug: nist-privacy-framework
+    name: Privacy Framework
+    publisher: National Institute of Standards and Technology
+    url: https://www.nist.gov/privacy-framework
+    license: U.S. Government work
+    access_method: web
+    notes: Voluntary tool for managing privacy risk.
+  - slug: nvfc-resources
+    name: Portal Resources
+    publisher: National Volunteer Fire Council
+    url: https://www.nvfc.org/portal-resources/
+    license: Publisher terms
+    access_method: web
+    notes: Recruitment, retention, survey and family support resources.
+  - slug: osha-safety-programs
+    name: Recommended Practices for Safety and Health Programs
+    publisher: Occupational Safety and Health Administration
+    url: https://www.osha.gov/safety-management
+    license: U.S. Government work
+    access_method: web
+    notes: Recommended practices, not a regulation. Seven core elements.
+  - slug: usfa-health-safety
+    name: Emergency Responder Health, Safety and Wellness
+    publisher: U.S. Fire Administration
+    url: https://www.usfa.fema.gov/a-z/health-safety-wellness/
+    license: U.S. Government work
+    access_method: web
+    notes: Responder safety program and behavioral health resources.
+items:
+  - slug: fatigue-management-principles
+    name: Fatigue management principles
+    category: Responder safety and wellbeing
+    module: responder-safety
+    disciplines: &id001
+      - law-enforcement
+      - fire-rescue
+      - emergency-medical-services
+      - emergency-management
+      - public-works
+    summary: 'Fatigue is a workplace hazard that an organization can plan for, not a personal failing. This topic
+      covers the policy side: who owns the risk, what gets reviewed and what gets recorded.'
+    details:
+      question: How can an agency govern fatigue without relying on individuals to push through or speak up alone?
+      overview: Emergency services run around the clock, so night work, extended hours, stress and heat are common.
+        NIOSH links these conditions to slower reactions, reduced attention and impaired judgment, and says employers
+        and workers should reduce the risk together. A governance approach treats scheduling, overtime, secondary
+        duties and recovery time as decisions with an accountable owner. Volunteers need separate attention because
+        their other jobs may not be visible to the agency.
+      principles:
+        - Treat fatigue as an organizational risk with a named owner.
+        - Look at total demand, including overtime, court, training and outside work where policy allows.
+        - Make it safe to report fatigue without automatic discipline.
+        - Review schedule changes for fatigue effects before adopting them.
+      roles:
+        - 'Agency leadership: sets policy and accepts or reduces residual risk'
+        - 'Supervisors: apply the policy and escalate concerns'
+        - 'Worker and volunteer representatives: test whether the policy works in practice'
+      checklist:
+        - Is there a written fatigue policy covering career, part-time and volunteer personnel?
+        - Does overtime approval consider recent hours?
+        - Can a person report fatigue through more than one route?
+        - Are near misses reviewed for fatigue as a possible factor?
+      records:
+        - Schedules and overtime approvals
+        - Policy exceptions and reasons
+        - De-identified safety reports
+      measures:
+        - Share of schedule changes reviewed before adoption
+        - Number of policy exceptions, by reason
+      limits: This page sets no shift length, rest period or medical advice. Labor agreements, state law and occupational
+        health professionals govern those decisions.
+      next_step: Compare the current scheduling policy with the checklist and list the questions nobody owns.
+    sources:
+      - applied-insight-editorial
+      - niosh-fatigue
+      - usfa-health-safety
+    related:
+      - SUPPORTS capability:responder-wellbeing
+      - RELATED_TO guidance:injury-prevention-programs
+      - RELATED_TO org:dol-osha
+    last_verified: 2026-12-23
+  - slug: mental-health-support-programs
+    name: Mental health support programs
+    category: Responder safety and wellbeing
+    module: responder-safety
+    disciplines: *id001
+    summary: Responders can face repeated stress and distressing events. This topic explains how an agency organizes,
+      funds and protects access to support, not how care is delivered.
+    details:
+      question: What makes a support program trusted, reachable and accountable?
+      overview: 'Support often comes from several places: an employee assistance program, peer supporters, chaplains,
+        health coverage and community providers. The U.S. Fire Administration publishes material on behavioral health
+        in the fire service that identifies barriers to care and the need for support systems. Governance decides
+        who may use each option, whether families and volunteers are included, what stays confidential and how quality
+        is checked. A program people do not trust may go unused even when it is well funded.'
+      principles:
+        - Offer more than one route to help, including one outside the chain of command.
+        - Explain confidentiality and its legal limits in plain language before someone needs it.
+        - Include volunteers, dispatchers, records staff and public works crews.
+        - Separate support from discipline and fitness-for-duty processes.
+      roles:
+        - 'Program coordinator: keeps routes current and publicized'
+        - 'Leadership: funds the program and models its use'
+        - 'Licensed professionals: provide clinical services under their own standards'
+      checklist:
+        - Are contact routes tested and available on every shift?
+        - Do agreements state what is reported to the agency?
+        - Are peer supporters selected, trained and supported?
+        - Is the program reviewed at least once a budget cycle?
+      records:
+        - Provider agreements
+        - Aggregate use counts that cannot identify anyone
+        - Training records for peer supporters
+      measures:
+        - Share of personnel with access, including volunteers
+        - Awareness of the program in anonymous surveys
+      limits: This page gives no clinical guidance. Low use does not prove low need, and small counts should not
+        be published because they may identify people. Anyone in the United States in crisis can call or text 988.
+      next_step: Ask whether a volunteer on a night shift could find and use each support route today.
+    sources:
+      - applied-insight-editorial
+      - usfa-health-safety
+      - niosh-responders
+    related:
+      - SUPPORTS capability:responder-wellbeing
+      - RELATED_TO guidance:fatigue-management-principles
+      - RELATED_TO course:responder-wellbeing-basics
+    last_verified: 2026-12-23
+  - slug: injury-prevention-programs
+    name: Injury prevention programs
+    category: Responder safety and wellbeing
+    module: responder-safety
+    disciplines: *id001
+    summary: An injury prevention program finds hazards, reduces them and checks whether the changes worked. It
+      turns individual incidents into organizational learning.
+    details:
+      question: How does an agency move from recording injuries to preventing them?
+      overview: 'OSHA publishes recommended practices for safety and health programs built on seven elements, among
+        them management leadership, worker participation, hazard identification, hazard control, training and program
+        evaluation. These are recommendations, not a regulation. Coverage of public employees varies: some states
+        run OSHA-approved plans that cover state and local workers, and others do not. An agency can use the same
+        structure whatever its legal coverage.'
+      principles:
+        - Prefer changes to equipment, design or process over reminders to be careful.
+        - Involve the people who do the work.
+        - Study near misses as well as injuries.
+        - Check that a control is still working after it is introduced.
+      roles:
+        - 'Leadership: provides time, money and authority'
+        - 'Safety officer or committee: maintains the hazard list and action log'
+        - 'Supervisors: correct hazards and confirm completion'
+      checklist:
+        - Is every reported hazard assigned to a person with a due date?
+        - Are volunteers and contractors in scope?
+        - Do managers review trends as well as single cases?
+        - Are completed actions verified by someone else?
+      records:
+        - Hazard reports and action log
+        - Injury and near-miss records with restricted health details
+        - Training and inspection records
+      measures:
+        - Hazard corrections verified by their due date
+        - Near-miss reports received, read as a reporting signal
+      limits: More reports may mean better reporting and not more danger. Injury rates need a compatible count of
+        hours worked. This page does not cover treatment or operational technique.
+      next_step: Pick one closed hazard and look for evidence that the fix is still in place.
+    sources:
+      - applied-insight-editorial
+      - osha-safety-programs
+      - osha-emergency
+    related:
+      - SUPPORTS capability:responder-wellbeing
+      - GOVERNED_BY regulation:osha-state-plan-coverage
+      - RELATED_TO guidance:equipment-stewardship
+    last_verified: 2026-12-23
+  - slug: equipment-stewardship
+    name: Equipment stewardship
+    category: Responder safety and wellbeing
+    module: responder-safety
+    disciplines: *id001
+    summary: Stewardship means knowing what equipment exists, who is responsible for it, whether it is fit for use
+      and when it should be retired.
+    details:
+      question: Can the agency show that an item was inspected, maintained and withdrawn at the right time?
+      overview: 'Stewardship links safety, budgets and records. Each item moves through selection, receipt, assignment,
+        inspection, repair and disposal, and each step should leave a record. Equipment bought with federal awards
+        can carry extra duties: 2 CFR 200.313 covers use, property records, periodic physical inventory, maintenance
+        and disposition for recipients to which it applies. Manufacturer instructions, adopted standards and state
+        rules add further requirements.'
+      principles:
+        - Give each item a unique identifier and an accountable custodian.
+        - Keep items awaiting inspection separate from items ready for service.
+        - Plan replacement before failure forces it.
+        - Record the funding source, since it may restrict use or disposal.
+      roles:
+        - 'Custodian: holds and reports on assigned items'
+        - 'Qualified inspector: records condition'
+        - 'Finance staff: track grant conditions and disposal'
+      checklist:
+        - Does the inventory match a sample of what is on the shelf?
+        - Are out-of-service items clearly marked?
+        - Are inspection intervals taken from a named source?
+        - Is disposal documented and approved?
+      records:
+        - Inventory with funding source
+        - Inspection and repair history
+        - Disposal approvals
+      measures:
+        - Items inspected on schedule as a share of items due
+        - Inventory differences found in physical checks
+      limits: This page gives no inspection criteria or service-life limits. Follow the manufacturer, the adopted
+        standard and qualified personnel. Real inventories should not be published.
+      next_step: Trace one item from purchase record to current status and note any missing step.
+    sources:
+      - applied-insight-editorial
+      - cfr-2-200-313
+      - osha-emergency
+    related:
+      - RELATED_TO equipment:protective-equipment
+      - GOVERNED_BY regulation:osha-ppe-standard
+      - GOVERNED_BY regulation:uniform-guidance-2-cfr-200
+      - RELATED_TO control:device-stewardship
+    last_verified: 2026-12-23
+  - slug: training-governance
+    name: Training governance
+    category: Responder safety and wellbeing
+    module: responder-safety
+    disciplines: *id001
+    summary: Training governance decides which training is required, who may teach it, how completion is proved
+      and when it must be refreshed.
+    details:
+      question: How does an agency know that people are trained for the role they are assigned today?
+      overview: 'Requirements arrive from several sources: state licensing, grant conditions, adopted standards
+        and local policy. FEMA states that jurisdictions must adopt the National Incident Management System to receive
+        federal preparedness grants, and training is part of putting it into practice. Governance keeps these sources
+        in one place, ties each to a role and separates attendance from demonstrated competence. It also protects
+        learning time from being the first thing cut.'
+      principles:
+        - Tie each requirement to a role and a source.
+        - Record attendance, assessment and authorization as different things.
+        - Make training accessible to volunteers, part-time staff and people with disabilities.
+        - Retire courses that no longer match practice.
+      roles:
+        - 'Training manager: maintains the requirement list'
+        - 'Subject specialists: review content'
+        - 'Records staff: protect the evidence of completion'
+      checklist:
+        - Does each requirement name its source and refresh interval?
+        - Can the agency produce proof for a sample of people?
+        - Is there a plan if the training system is unavailable?
+        - Are instructor qualifications current?
+      records:
+        - Role and requirement matrix
+        - Completion and assessment records
+        - Course versions and approval dates
+      measures:
+        - People current in required training, by role
+        - Records verified in periodic samples
+      limits: Completion counts do not show competence or readiness. State licensing bodies and adopting authorities
+        decide what is legally required.
+      next_step: List one role's requirements and mark whether each comes from law, a grant, a standard or local
+        policy.
+    sources:
+      - applied-insight-editorial
+      - fema-nims
+    related:
+      - SUPPORTS capability:training-and-credentialing
+      - RELATED_TO control:role-based-training
+      - RELATED_TO case:lost-training-archive
+      - GOVERNED_BY regulation:nims-doctrine
+    last_verified: 2026-12-23
+  - slug: organizational-learning
+    name: Organizational learning
+    category: Responder safety and wellbeing
+    module: responder-safety
+    disciplines: *id001
+    summary: Organizational learning means a lesson changes a policy, course, tool or budget. Without that change,
+      a lesson is only an observation.
+    details:
+      question: What happens to a good observation after the meeting ends?
+      overview: 'Agencies collect lessons from incidents, exercises, near misses, audits and community feedback.
+        HSEEP, the federal exercise and evaluation program, connects evaluation to an after-action report and improvement
+        plan, then to tracked corrective actions. The same path works outside exercises. The hard part is ownership:
+        an action with no owner, resources or closing evidence tends to reappear in the next report.'
+      principles:
+        - Describe conditions and decisions before judging people.
+        - Write actions that someone can finish and someone else can verify.
+        - Share lessons with partner agencies where law and policy allow.
+        - Look for repeated findings across reports.
+      roles:
+        - 'Leadership: accepts or declines each recommendation and says why'
+        - 'Action owner: delivers the change'
+        - 'Independent reviewer: confirms the evidence'
+      checklist:
+        - Does each action have an owner, date and closing evidence?
+        - Are declined recommendations recorded with reasons?
+        - Were volunteers, dispatchers and partners asked for their view?
+        - Has training been updated to match?
+      records:
+        - After-action reports
+        - Corrective action register
+        - Evidence of completion
+      measures:
+        - Corrective actions verified complete
+        - Findings that recur within a set review period
+      limits: A closed action shows that a change was made, not that outcomes improved. Some reviews are restricted
+        by law, labor agreements or active investigations.
+      next_step: Choose a past report and trace one recommendation to proof of change.
+    sources:
+      - applied-insight-editorial
+      - fema-hseep
+    related:
+      - USES concept:after-action-report
+      - RELATED_TO control:after-action-corrective-actions
+      - RELATED_TO course:after-action-learning
+    last_verified: 2026-12-23
+  - slug: accessible-workplaces
+    name: Accessible workplaces
+    category: Responder safety and wellbeing
+    module: responder-safety
+    disciplines: *id001
+    summary: Emergency service organizations employ and rely on people with a wide range of disabilities. Accessible
+      workplaces, tools and training let them contribute and keep contributing.
+    details:
+      question: Which barriers in our buildings, software, training and hiring could be removed before someone has
+        to ask?
+      overview: Accessibility covers physical space, software, documents, communication and the process for requesting
+        an accommodation. The ADA applies to state and local governments and to many private employers, with details
+        that depend on the employer and the job. Many roles in this sector are based in communications centers,
+        planning, finance, logistics, records and maintenance, and assumptions about who can do them often go untested.
+        An injury can also change what a current employee needs.
+      principles:
+        - Buy accessible software and check it before signing.
+        - Write job requirements around essential tasks.
+        - Keep medical information separate and restricted.
+        - Offer the same training quality in accessible formats.
+      roles:
+        - 'Human resources: runs a clear, timely accommodation process'
+        - 'Technology and facilities staff: remove shared barriers'
+        - 'Supervisors: carry out agreed adjustments and protect privacy'
+      checklist:
+        - Can staff complete core software tasks by keyboard and screen reader?
+        - Do meetings and courses offer captions and accessible files?
+        - Is the accommodation route easy to find?
+        - Do emergency plans for the building include employees with disabilities?
+      records:
+        - Accommodation decisions, held confidentially
+        - Accessibility test results
+        - Procurement requirements
+      measures:
+        - Known barriers resolved by their due date
+        - Training materials checked for accessibility
+      limits: This is general education, not legal advice. Duties depend on the employer, funding and state law.
+      next_step: Ask one team to complete a common software task without a mouse and record what blocks them.
+    sources:
+      - applied-insight-editorial
+      - ada-gov
+    related:
+      - GOVERNED_BY regulation:section-504
+      - RELATED_TO capability:responder-wellbeing
+      - RELATED_TO control:accessible-communications-assurance
+    last_verified: 2026-12-23
+  - slug: facility-access-governance
+    name: Facility access governance
+    category: Facility governance
+    module: facility-safety
+    disciplines: *id001
+    summary: Access governance decides who may enter which type of space, who approves it and how permission ends.
+      It is a management process, separate from any lock or product.
+    details:
+      question: Who approved this person's access, for what purpose, and when does it end?
+      overview: Emergency service buildings mix public areas, workspaces, records rooms and equipment storage. Employees,
+        volunteers, contractors, visitors and partner agencies all have legitimate reasons to enter some of them.
+        Governance sets categories of space, matches them to roles and requires periodic review. It also balances
+        security with public service and disability access, since people may need to come in to request records,
+        report concerns or attend meetings.
+      principles:
+        - Grant access by role and purpose, not by habit.
+        - End access promptly when a role ends.
+        - Keep public services reachable and accessible.
+        - Plan for partner agencies that share space.
+      roles:
+        - 'Facility owner: approves the policy'
+        - 'Role sponsor: confirms continuing need'
+        - 'Administrator: carries out approved changes'
+      checklist:
+        - Is there a current list of roles and the types of space they need?
+        - Are departures and role changes reported to the administrator?
+        - Are access lists reviewed on a schedule?
+        - Are visitor arrangements accessible and respectful of privacy?
+      records:
+        - Approval and removal records
+        - Periodic review results
+        - Agreements with co-located partners
+      measures:
+        - Access removed within the agency's own target after departure
+        - Access rights confirmed at the latest review
+      limits: This page stays at policy level. It describes no security design, device, layout or weakness, and
+        real access records should not be shared publicly.
+      next_step: Compare one team's access list with its current membership.
+    sources:
+      - applied-insight-editorial
+      - nist-sp800-53
+    related:
+      - RELATED_TO control:identity-lifecycle
+      - RELATED_TO control:least-privilege
+      - RELATED_TO archetype:emergency-operations-center
+    last_verified: 2026-12-23
+  - slug: facility-maintenance-assurance
+    name: Facility maintenance assurance
+    category: Facility governance
+    module: facility-safety
+    disciplines: *id001
+    summary: Maintenance assurance is the evidence that building systems are inspected, repaired and funded on a
+      planned cycle.
+    details:
+      question: How does leadership know that important building systems will be cared for before they fail?
+      overview: The Emergency Services Sector Landscape describes aging infrastructure as a shared concern for the
+        sector. At building level, the governance question is whether someone holds a list of systems, a schedule,
+        a budget and a view of what has been put off. Many agencies depend on another department, a landlord or
+        a contractor for this work, so responsibility can fall between organizations.
+      principles:
+        - Name one accountable owner for each building system.
+        - Record deferred work openly with its reason.
+        - Coordinate maintenance with the people who depend on the space.
+        - Use qualified and licensed people where the law requires them.
+      roles:
+        - 'Facility owner: funds and prioritizes work'
+        - 'Maintenance provider: performs and documents it'
+        - 'Service managers: describe the effect of downtime'
+      checklist:
+        - Is there a current list of systems and responsible parties?
+        - Are inspections required by code scheduled and recorded?
+        - Does the budget show deferred work?
+        - Is planned downtime agreed with affected services?
+      records:
+        - Inspection certificates
+        - Work orders with completion evidence
+        - Deferred maintenance list
+      measures:
+        - Planned maintenance completed on schedule
+        - Age of open work orders, by category
+      limits: This page offers no engineering or life-safety advice. Building and fire codes are adopted locally,
+        and qualified inspectors decide compliance. Do not publish specific building weaknesses.
+      next_step: Ask who would receive the first call if a leased building's heating failed, then check that the
+        agreement says the same.
+    sources:
+      - applied-insight-editorial
+      - cisa-ess-landscape
+    related:
+      - RELATED_TO service:fleet-and-facility-support
+      - RELATED_TO equipment:backup-power
+      - RELATED_TO archetype:fire-station
+    last_verified: 2026-12-23
+  - slug: continuity-planning-cycle
+    name: Continuity planning cycle
+    category: Continuity
+    module: continuity
+    disciplines: *id001
+    summary: Continuity planning keeps an organization's most important work going when people, buildings, systems
+      or suppliers are unavailable.
+    details:
+      question: How does a continuity plan stay useful after the binder is finished?
+      overview: FEMA describes continuity as sustaining essential functions across a wide range of emergencies and
+        disruptions. For an emergency service, that includes unglamorous work such as payroll, purchasing and records.
+        The cycle starts by naming essential functions, then their dependencies, options, responsibilities, training
+        and tests. Each test or real disruption should send changes back to the start. Federal continuity directives
+        bind federal executive agencies. State, local, Tribal and territorial requirements come from their own laws,
+        policies and grant terms.
+      principles:
+        - Plan around loss of a function, not one imagined disaster.
+        - Record who may make decisions if a leader is unavailable.
+        - Include suppliers and partner agencies.
+        - Keep the plan short enough to use.
+      roles:
+        - 'Continuity coordinator: maintains the cycle'
+        - 'Function owners: define needs and options'
+        - 'Leadership: approves priorities and accepts gaps'
+      checklist:
+        - Is the plan dated, approved and reachable when systems are down?
+        - Do contacts and successors match current staff?
+        - Have dependencies been confirmed with their providers?
+        - Were findings from the last test closed?
+      records:
+        - Approved plan and version history
+        - Orders of succession and delegations
+        - Test results and corrective actions
+      measures:
+        - Functions with a reviewed plan
+        - Corrective actions verified after tests
+      limits: Having a plan does not prove that it will work. This page does not describe real agency gaps, sites
+        or recovery arrangements.
+      next_step: Check the date of the last plan review and what changed as a result.
+    sources:
+      - applied-insight-editorial
+      - fema-continuity
+      - nist-sp800-34
+    related:
+      - SUPPORTS capability:continuity
+      - GOVERNED_BY regulation:cora-continuity-guidance
+      - RELATED_TO guidance:essential-functions
+      - RELATED_TO control:service-continuity-plan
+    last_verified: 2026-12-23
+  - slug: essential-functions
+    name: Essential functions
+    category: Continuity
+    module: continuity
+    disciplines: *id001
+    summary: Essential functions are the activities an organization must keep going or restart quickly. Naming them
+      forces a choice about what can wait.
+    details:
+      question: If only part of the organization could work this week, which part would it be?
+      overview: A function is an activity with a result, such as accepting requests for help, paying staff or releasing
+        public information. It is not a building, a department or a piece of software. Describing functions this
+        way lets planners consider several means of delivery. Each function should have an owner, a tolerable interruption,
+        the records and people it needs, and the other organizations it relies on. If every function is rated top
+        priority, the list gives no help when resources are short.
+      principles:
+        - Describe outcomes, not tools.
+        - Consider legal duties and public harm when setting priority.
+        - Note how priority changes with time of year or length of disruption.
+        - Include support work that other functions depend on.
+      roles:
+        - 'Function owner: describes need and minimum service'
+        - 'Planner: compares functions consistently'
+        - 'Leadership: settles competing priorities'
+      checklist:
+        - Can each function be stated in one sentence?
+        - Is the tolerable interruption supported by a reason?
+        - Are essential records identified?
+        - Do partner agencies agree with the assumptions made about them?
+      records:
+        - Function register
+        - Reasons for priority decisions
+        - Essential records list
+      measures:
+        - Functions with confirmed owners and dependencies
+        - Functions reviewed in the past cycle
+      limits: Priorities are local decisions. The Atlas does not rank real services or suggest recovery times.
+      next_step: Write three functions as outcomes and check whether any of them names a system instead.
+    sources:
+      - applied-insight-editorial
+      - fema-continuity
+      - nara-essential-records
+    related:
+      - SUPPORTS capability:continuity
+      - RELATED_TO control:recovery-prioritization
+      - RELATED_TO control:service-inventory
+      - RELATED_TO guidance:continuity-planning-cycle
+    last_verified: 2026-12-23
+  - slug: alternate-work-arrangements
+    name: Alternate work arrangements
+    category: Continuity
+    module: continuity
+    disciplines: *id001
+    summary: Alternate arrangements let people keep essential work going from another place, with other tools or
+      through another organization.
+    details:
+      question: What has to be true for this work to happen somewhere else?
+      overview: Options include remote work, a shared office, a partner agency performing the function, or a temporary
+        paper process. Each has conditions. Remote work needs approved devices, privacy and accessible tools. A
+        partner arrangement needs an agreement that covers authority, cost, records and an end date. Paper processes
+        need a plan to move information back into the main system afterward. Some work, such as staffing a vehicle,
+        cannot be done remotely, so staff should not assume that options are equal across roles.
+      principles:
+        - Match the arrangement to the function, not to seniority.
+        - Agree terms with partners in advance.
+        - Carry privacy and records duties into the new setting.
+        - Include accessibility and accommodation needs from the start.
+      roles:
+        - 'Function owner: decides whether the arrangement is adequate'
+        - 'Technology and records staff: support tools and evidence'
+        - 'Partner organization: confirms what it can offer'
+      checklist:
+        - Is there a written agreement for each shared option?
+        - Have staff tried the arrangement?
+        - Are accommodations preserved?
+        - Is there a clear process for returning to normal work?
+      records:
+        - Agreements and approvals
+        - Device and access assignments
+        - Records created during the arrangement
+      measures:
+        - Functions with a tested alternate option
+        - Issues found and closed after trial use
+      limits: This page names no alternate sites or technical configurations. Labor agreements, privacy rules and
+        records law may limit choices.
+      next_step: For one function, write what would stop it from being done elsewhere tomorrow.
+    sources:
+      - applied-insight-editorial
+      - fema-continuity
+    related:
+      - SUPPORTS capability:continuity
+      - RELATED_TO control:manual-fallback-procedures
+      - RELATED_TO guidance:records-reconciliation-after-disruption
+    last_verified: 2026-12-23
+  - slug: continuity-testing
+    name: Continuity testing
+    category: Continuity
+    module: continuity
+    disciplines: *id001
+    summary: Testing shows whether continuity arrangements work for the people who must use them. It replaces assumption
+      with evidence.
+    details:
+      question: What did the last test prove, and what did it leave untested?
+      overview: Tests range from checking a contact list to discussing a scenario to carrying out part of a function
+        by other means. NIST contingency planning guidance pairs testing with training and exercises for information
+        systems, and HSEEP offers a common method for planning and evaluating exercises. A useful test states its
+        objective first, protects live service and ends with owned corrective actions. A test that finds nothing
+        may have been too easy.
+      principles:
+        - Start small and add difficulty over time.
+        - Set objectives and success criteria before the test.
+        - Protect real operations and real personal information.
+        - Record what was not tested.
+      roles:
+        - 'Test lead: designs and controls the activity'
+        - 'Function owner: judges whether the result is adequate'
+        - 'Evaluator: records observations without assigning blame'
+      checklist:
+        - Are live services protected from the test?
+        - Did people who would do the work take part?
+        - Were accessible communications tried?
+        - Does each finding have an owner?
+      records:
+        - Test plan and objectives
+        - Observations and results
+        - Corrective action log
+      measures:
+        - Planned tests completed
+        - Findings verified closed
+        - Functions not tested within the review cycle
+      limits: Success in one test covers only the conditions tested. The Atlas offers fictional scenarios only and
+        does not support testing of live emergency systems.
+      next_step: Write one objective for a contact-list check, including what would count as failure.
+    sources:
+      - applied-insight-editorial
+      - nist-sp800-34
+      - fema-hseep
+    related:
+      - SUPPORTS capability:continuity
+      - RELATED_TO control:exercise-program
+      - RELATED_TO control:restore-testing
+      - RELATED_TO guidance:exercise-design
+    last_verified: 2026-12-23
+  - slug: preparedness-planning
+    name: Preparedness planning
+    category: Preparedness
+    module: preparedness
+    disciplines: *id001
+    summary: Preparedness planning brings organizations together to agree on risks, roles and resources before an
+      incident. The relationships formed can matter as much as the document.
+    details:
+      question: Who needs to agree on what before a difficult day arrives?
+      overview: 'FEMA''s National Planning Frameworks organize preparedness around five mission areas: prevention,
+        protection, mitigation, response and recovery. Local planning gives those broad ideas specific owners. It
+        draws on hazard information, community knowledge, laws, agreements and resource limits. A plan should make
+        assumptions visible, for example that a partner will be available, so they can be checked. Federal frameworks
+        are guidance, while state law or grant terms may create planning duties.'
+      principles:
+        - Plan with the whole community, including people with disabilities and people who use languages other than
+          English.
+        - Write assumptions down and test them.
+        - Use shared terms across agencies.
+        - Connect plans to budgets and training.
+      roles:
+        - 'Emergency management staff: convene partners and keep the plan'
+        - 'Partner agencies: commit to roles they can fill'
+        - 'Elected or appointed leaders: approve and fund it'
+      checklist:
+        - Do partners recognize the roles assigned to them?
+        - Are accessible communication needs built in?
+        - Is each assumption owned by someone?
+        - Does the plan say how it will be reviewed?
+      records:
+        - Plan versions and approvals
+        - Partner agreements
+        - Record of community input
+      measures:
+        - Partners that confirmed their role this cycle
+        - Planning assumptions checked
+      limits: A plan is not a measure of readiness. This page contains no response procedures or assessment of any
+        real community.
+      next_step: List five assumptions in a plan and identify who could confirm each one.
+    sources:
+      - applied-insight-editorial
+      - fema-planning-frameworks
+      - fema-nims
+    related:
+      - RELATED_TO service:emergency-planning
+      - GOVERNED_BY regulation:nims-doctrine
+      - RELATED_TO guidance:community-engagement
+      - RELATED_TO discipline:emergency-management
+    last_verified: 2026-12-23
+  - slug: exercise-design
+    name: Exercise design
+    category: Preparedness
+    module: preparedness
+    disciplines: *id001
+    summary: An exercise is a planned activity for practicing decisions and checking plans. Good design begins with
+      the question to be answered, not with the scenario.
+    details:
+      question: What do we want to learn, and what evidence would show it?
+      overview: The Homeland Security Exercise and Evaluation Program, or HSEEP, provides a common federal method
+        covering program management, design and development, conduct, evaluation and improvement planning. Exercises
+        can be discussion-based, such as a tabletop, or operations-based, where people act out parts of a plan.
+        Discussion exercises suit new plans and policy questions, and cost less. HSEEP is a voluntary doctrine for
+        most organizations, although a grant notice can ask for its use.
+      principles:
+        - Limit each exercise to a few clear objectives.
+        - Choose the simplest format that meets the objective.
+        - Label exercise messages so nobody mistakes them for real events.
+        - Make participation accessible.
+      roles:
+        - 'Exercise lead: manages scope and safety'
+        - 'Facilitator: guides discussion fairly'
+        - 'Evaluators: record observations against objectives'
+      checklist:
+        - Does every scenario detail serve an objective?
+        - Are real operations protected?
+        - Do evaluators know what to look for?
+        - Is time reserved for feedback and improvement planning?
+      records:
+        - Objectives and participant list
+        - Evaluation notes
+        - After-action report and improvement plan
+      measures:
+        - Objectives with enough evidence to evaluate
+        - Improvement actions verified
+      limits: Taking part does not certify a person or an agency. Atlas scenarios are fictional and must not be
+        combined with real sensitive details.
+      next_step: Turn one vague aim, such as 'test communication', into an objective that an evaluator could observe.
+    sources:
+      - applied-insight-editorial
+      - fema-hseep
+    related:
+      - RELATED_TO control:exercise-program
+      - RELATED_TO org:fema
+      - RELATED_TO guidance:organizational-learning
+      - USES concept:after-action-report
+    last_verified: 2026-12-23
+  - slug: community-engagement
+    name: Community engagement
+    category: Preparedness
+    module: preparedness
+    disciplines: *id001
+    summary: Community engagement is a two-way relationship between emergency services and the people they serve.
+      It is broader than sending out information.
+    details:
+      question: Whose knowledge is missing from our plans and materials?
+      overview: Residents, disability organizations, tenants, schools, faith groups, businesses and Tribal governments
+        know things that agency data does not show. Engagement can improve plans, public education, volunteer programs
+        and trust. It works better when participants can see how their input was used. State and local governments
+        also have ADA duties to communicate effectively with people with disabilities, so accessible formats and
+        meeting places belong in the plan from the start.
+      principles:
+        - Say what can change and what cannot.
+        - Go to places and organizations people already use.
+        - Offer accessible formats and language support without making people repeat requests.
+        - Report back on decisions.
+      roles:
+        - 'Engagement lead: keeps relationships and commitments'
+        - 'Community partners: advise and challenge'
+        - 'Program staff: act on input or explain why not'
+      checklist:
+        - Are meeting times, places and formats accessible?
+        - Are people paid or recognized for substantial advice where rules allow?
+        - Is personal information kept to a minimum?
+        - Was the outcome shared with participants?
+      records:
+        - Record of input, without unnecessary personal details
+        - Decisions made in response
+        - Accessibility requests and how they were met
+      measures:
+        - Commitments reported back to participants
+        - Range of organizations involved, not only attendance
+      limits: Attendance does not show agreement or representation. Relations with Tribal governments are government
+        to government and may require formal consultation.
+      next_step: Look at the last public meeting and ask who could not reasonably have attended.
+    sources:
+      - applied-insight-editorial
+      - ada-gov
+      - digital-gov-plain-language
+    related:
+      - SUPPORTS capability:accessible-public-information
+      - RELATED_TO service:fire-prevention-education
+      - RELATED_TO service:community-policing-services
+      - RELATED_TO concept:tribal-nation
+    last_verified: 2026-12-23
+  - slug: recovery-coordination
+    name: Recovery coordination
+    category: Recovery
+    module: recovery
+    disciplines:
+      - emergency-management
+      - public-works
+    summary: Recovery coordination aligns many organizations that restore services, homes, records and local economies
+      after a disaster. It may continue long after the response has ended.
+    details:
+      question: Who keeps recovery work connected once the emergency operations center has closed?
+      overview: The National Disaster Recovery Framework describes recovery as restoring and revitalizing community
+        systems, including health, social, economic and environmental ones. It notes that response and rebuilding
+        often overlap. Local, state, Tribal and territorial governments usually lead for their communities, with
+        nonprofits, utilities, insurers and federal programs contributing. Coordination means shared priorities,
+        visible responsibilities and a common picture of what remains unfinished. It does not give one body command
+        over the rest.
+      principles:
+        - Begin recovery planning before a disaster.
+        - Track needs that fall between programs.
+        - Include people who have moved away temporarily.
+        - Keep decisions and reasons open to the public.
+      roles:
+        - 'Recovery lead: convenes partners and tracks milestones'
+        - 'Program owners: deliver funded work'
+        - 'Community organizations: raise unmet needs'
+      checklist:
+        - Is there a named lead with authority to convene?
+        - Are milestones defined the same way by all partners?
+        - Are accessible updates published regularly?
+        - Do funding deadlines have owners?
+      records:
+        - Milestone register
+        - Meeting decisions
+        - Funding and agreement files
+      measures:
+        - Milestones verified complete against an agreed definition
+        - Open needs by age and category
+      limits: Money obligated is not work finished, and a finished building is not a recovered community. This page
+        does not decide eligibility for assistance.
+      next_step: Define one milestone so that two different agencies would count it the same way.
+    sources:
+      - applied-insight-editorial
+      - fema-ndrf
+      - fema-pa-program
+    related:
+      - SUPPORTS capability:disaster-recovery
+      - MEASURED_BY measure:recovery-milestone
+      - RELATED_TO course:recovery-measures
+      - RELATED_TO concept:recovery-activity
+    last_verified: 2026-12-23
+  - slug: damage-documentation
+    name: Damage documentation
+    category: Recovery
+    module: recovery
+    disciplines:
+      - emergency-management
+      - public-works
+    summary: Damage documentation records what was damaged, where, by what event and who is responsible for it.
+      It supports repair decisions, insurance and requests for assistance.
+    details:
+      question: Could someone who was not there understand the damage and the work from the file alone?
+      overview: Good files connect a location, a cause, a description, a responsible owner and a cost. FEMA's Public
+        Assistance process asks applicants to identify impacts, supports site inspection and reviews documentation,
+        including checks for duplicate benefits, before funds are obligated. Eligible work must relate to the declared
+        incident, lie within the designated area and be the applicant's legal responsibility. Local files also serve
+        insurance claims, budgets and future mitigation planning.
+      principles:
+        - Separate new damage from earlier condition.
+        - Record facts at the time and label estimates as estimates.
+        - Link photos, labor, equipment and invoices to one damage record.
+        - Protect personal information in images and forms.
+      roles:
+        - 'Assessor: records observations'
+        - 'Asset owner: confirms responsibility and prior condition'
+        - 'Finance staff: connect costs to eligible work'
+      checklist:
+        - Does each record have a unique identifier, date and location?
+        - Is ownership confirmed?
+        - Are insurance proceeds noted?
+        - Can totals be traced to source documents?
+      records:
+        - Damage descriptions and photos
+        - Maintenance records from before the event
+        - Labor, equipment and contract records
+      measures:
+        - Damage records with complete required fields
+        - Costs linked to a source document
+      limits: An early damage estimate is not a final cost or an award. Program rules change, so check current FEMA
+        policy and the recipient's instructions. This page gives no structural safety guidance.
+      next_step: Take one sample record and see whether each cost can be traced to a specific damaged item.
+    sources:
+      - applied-insight-editorial
+      - fema-pa-process
+      - fema-pa-program
+    related:
+      - GOVERNED_BY regulation:public-assistance-policy-guide
+      - FUNDED_BY concept:public-assistance-program
+      - RELATED_TO service:debris-management
+      - RELATED_TO service:disaster-assistance-services
+    last_verified: 2026-12-23
+  - slug: records-reconciliation-after-disruption
+    name: Records reconciliation after disruption
+    category: Recovery
+    module: recovery
+    disciplines: *id001
+    summary: Reconciliation compares records made during an outage with the main system, so that nothing is lost,
+      duplicated or silently changed.
+    details:
+      question: After normal service returns, how do we know the record is complete?
+      overview: When a system is unavailable, people keep working with paper, spreadsheets or partner systems. Those
+        temporary records then have to be merged. Clocks may differ, identifiers may be missing and the same event
+        may have been written down twice. Reconciliation sets out which source wins in a conflict, preserves the
+        originals and marks what was entered later. Closing the technical outage does not finish this work.
+      principles:
+        - Preserve originals before correcting anything.
+        - Mark late entries and give the reason.
+        - Resolve conflicts using written rules.
+        - Have someone other than the person entering data check a sample.
+      roles:
+        - 'Records owner: sets rules and signs off'
+        - 'Service staff: explain unclear entries'
+        - 'Technology staff: supply logs and restore times'
+      checklist:
+        - Are the start and end of the gap agreed?
+        - Has every temporary source been collected?
+        - Were possible duplicates reviewed by a person?
+        - Are unresolved items listed and owned?
+      records:
+        - Original temporary records
+        - Change log with reasons
+        - Sign-off and unresolved items list
+      measures:
+        - Records reconciled as a share of temporary records collected
+        - Duplicates found and resolved
+        - Items still open
+      limits: A matching total does not prove that individual records match. Retention, evidence and privacy rules
+        may restrict changes, so seek legal and records advice.
+      next_step: Draft a one-page rule for which timestamp to trust when two sources disagree.
+    sources:
+      - applied-insight-editorial
+      - nist-sp800-34
+    related:
+      - RELATED_TO control:records-reconciliation
+      - RELATED_TO case:records-service-interruption
+      - RELATED_TO concept:reconciliation-activity
+      - RELATED_TO control:post-recovery-verification
+    last_verified: 2026-12-23
+  - slug: privacy-by-role
+    name: Privacy by role
+    category: Privacy and records
+    module: privacy
+    disciplines: *id001
+    summary: Different people need different parts of a record. Privacy by role gives each job the information it
+      needs and no more.
+    details:
+      question: What does this role need to know to do this task?
+      overview: One event can create a call record, a patient care record, an incident report and a billing file,
+        each under different rules. HIPAA covers protected health information held by covered entities and their
+        business associates. That includes many EMS providers but not every responder or agency. Criminal history
+        information has its own federal rules, and state law adds more. Because the law differs by organization,
+        role definitions should start from purpose and then add the rules that apply. The NIST Privacy Framework
+        is a voluntary tool for organizing this work.
+      principles:
+        - Start from the task, then choose the data.
+        - Check which law covers the organization before assuming one does.
+        - Use summary data when names are not needed.
+        - Review access when jobs change.
+      roles:
+        - 'Privacy or records officer: interprets rules and approves exceptions'
+        - 'System owner: builds the approved roles'
+        - 'Staff: use information only for its purpose'
+      checklist:
+        - Is each role's access tied to a stated purpose?
+        - Are partner agencies covered by an agreement?
+        - Is unusual access reviewed?
+        - Do staff know how to ask when unsure?
+      records:
+        - Role and data matrix
+        - Sharing agreements
+        - Access reviews and exceptions
+      measures:
+        - Roles reviewed this cycle
+        - Exceptions open past their end date
+      limits: This is general education, not legal advice. Emergencies do not switch off privacy law, though specific
+        rules may allow specific disclosures.
+      next_step: Choose one report and remove any field that its readers do not use.
+    sources:
+      - applied-insight-editorial
+      - cfr-45-160-103
+      - cfr-28-20-3
+      - nist-privacy-framework
+    related:
+      - GOVERNED_BY regulation:hipaa-privacy-rule
+      - GOVERNED_BY regulation:cjis-security-policy
+      - RELATED_TO control:least-privilege
+      - RELATED_TO course:privacy-foundations
+    last_verified: 2026-12-23
+  - slug: public-records-requests
+    name: Public records requests
+    category: Privacy and records
+    module: privacy
+    disciplines: *id001
+    summary: Public records laws let people see how government works. Handling requests well means being timely,
+      fair and careful with protected details.
+    details:
+      question: How can an agency be open and still protect people named in its records?
+      overview: The federal Freedom of Information Act applies to federal executive agencies. State and local agencies
+        answer to their own state's public records laws, which differ on deadlines, fees and exemptions. Emergency
+        records are often sought by residents, reporters, insurers and researchers, and may mix releasable facts
+        with health, juvenile, investigative or security information. A consistent process usually separates these
+        parts instead of refusing the whole record.
+      principles:
+        - Apply the same rules whoever is asking.
+        - Cite the legal reason for each withheld part.
+        - Search every place where records may be held, including contractors.
+        - Keep the original unchanged and release a copy.
+      roles:
+        - 'Records custodian: logs, searches and responds'
+        - 'Legal adviser: confirms exemptions'
+        - 'Program staff: locate records and explain them'
+      checklist:
+        - Is the request route easy to find and accessible?
+        - Are deadlines tracked from the date the law uses?
+        - Was a second person asked to check redactions?
+        - Are common records published proactively?
+      records:
+        - Request log
+        - Search notes
+        - Released copy and reasons for withholding
+      measures:
+        - Requests answered within the applicable legal period
+        - Requests open, by age
+      limits: Request counts do not measure openness. Exemptions and deadlines vary by jurisdiction, so consult
+        current state law and counsel.
+      next_step: Find your state's public records statute and note its deadline and appeal route.
+    sources:
+      - applied-insight-editorial
+      - foia-gov-faq
+    related:
+      - GOVERNED_BY regulation:state-public-records-laws
+      - GOVERNED_BY regulation:freedom-of-information-act
+      - RELATED_TO role:records-specialist
+      - RELATED_TO service:police-records-services
+    last_verified: 2026-12-23
+  - slug: sensitive-information-handling
+    name: Sensitive information handling
+    category: Privacy and records
+    module: privacy
+    disciplines: *id001
+    summary: Sensitive information could harm a person, an investigation or a service if it is misused. Handling
+      rules follow it from creation to disposal.
+    details:
+      question: Would a new employee know how to treat this document?
+      overview: 'Categories commonly include health details, criminal justice information, juvenile records, personnel
+        files and building or system details. Each may come with its own rule. A short classification scheme helps
+        staff act consistently: what the category is, who may see it, how it may be shared and when it must be destroyed.
+        Over-labeling causes problems too, because it slows legitimate sharing and teaches people to ignore labels.'
+      principles:
+        - Collect less, so there is less to protect.
+        - Label by category and reason, not by caution alone.
+        - Share through approved channels under an agreement.
+        - Dispose of records on schedule, with proof.
+      roles:
+        - 'Data owner: assigns the category'
+        - 'Records officer: applies the retention schedule'
+        - 'All staff: follow handling rules and report mistakes early'
+      checklist:
+        - Can staff name the categories they handle?
+        - Are printed copies covered as well as files?
+        - Do contractors follow the same rules?
+        - Is there a no-delay route for reporting a mistake?
+      records:
+        - Data inventory
+        - Sharing agreements
+        - Disposal certificates
+      measures:
+        - Data sets with an assigned owner and category
+        - Overdue disposals
+      limits: This page does not decide the legal status of any document. It avoids listing real examples of sensitive
+        operational detail. Never enter sensitive information in the Atlas.
+      next_step: Choose a shared folder and check whether each file has an owner and a disposal date.
+    sources:
+      - applied-insight-editorial
+      - cfr-28-20-3
+      - cfr-45-160-103
+      - nist-privacy-framework
+    related:
+      - RELATED_TO control:data-minimization
+      - RELATED_TO control:data-inventory
+      - RELATED_TO control:retention-and-disposal
+      - GOVERNED_BY regulation:cjis-security-policy
+    last_verified: 2026-12-23
+  - slug: grant-lifecycle
+    name: Grant lifecycle
+    category: Funding and cost
+    module: funding
+    disciplines: *id001
+    summary: A grant is a set of obligations as well as money. The lifecycle runs from deciding whether to apply
+      through award, spending, reporting and closeout.
+    details:
+      question: Can we meet the conditions, and what happens when the funding ends?
+      overview: Federal awards to state and local governments and nonprofits are generally subject to the Uniform
+        Guidance in 2 CFR Part 200, along with program rules and the notice of funding. The amount announced, the
+        amount obligated and the amount paid out are different figures recorded at different times. A state may
+        receive an award and pass part of it to local subrecipients, whose activity it must monitor. Staffing, maintenance
+        and software costs often outlast the award.
+      principles:
+        - Apply for needs already in a plan.
+        - Read the conditions before accepting.
+        - Keep evidence as work happens, not at the end.
+        - Plan early for costs that continue.
+      roles:
+        - 'Program lead: delivers the funded work'
+        - 'Finance staff: control and report spending'
+        - 'Governing body: accepts conditions and future costs'
+      checklist:
+        - Is any required local match confirmed?
+        - Are procurement rules understood?
+        - Do reports have owners and dates?
+        - Is there a closeout checklist?
+      records:
+        - Application, award and amendments
+        - Expenditure and procurement evidence
+        - Performance and closeout reports
+      measures:
+        - Reports submitted on time
+        - Award spent compared with the period elapsed
+      limits: Award totals do not show need, capacity or results. Program rules change each year, so use the current
+        funding notice.
+      next_step: For one award, write down the amount obligated, the amount paid and the date each figure was taken.
+    sources:
+      - applied-insight-editorial
+      - cfr-2-200-1
+      - cfr-2-200-332
+      - usaspending
+    related:
+      - GOVERNED_BY regulation:uniform-guidance-2-cfr-200
+      - MEASURED_BY measure:obligation
+      - MEASURED_BY measure:outlay
+      - RELATED_TO course:workforce-and-funding
+    last_verified: 2026-12-23
+  - slug: operating-and-capital-budgets
+    name: Operating and capital budgets
+    category: Funding and cost
+    module: funding
+    disciplines: *id001
+    summary: Operating budgets pay for running services this year. Capital budgets pay for assets that last, such
+      as buildings and large vehicles. Decisions in one affect the other.
+    details:
+      question: What will it cost to run what we are about to buy?
+      overview: 'Wages and benefits, fuel, training and maintenance usually sit in the operating budget. Construction
+        and major equipment usually sit in the capital budget, often paid for by bonds, reserves or grants. Each
+        government sets its own threshold and definitions. Census Bureau finance statistics also separate types
+        of spending, but their categories may not match a local budget book. Comparing two agencies therefore needs
+        a check of scope: one may show benefits or building costs in another department.'
+      principles:
+        - Show the operating effect of each capital request.
+        - State the fiscal year and whether figures are budgeted or actual.
+        - Keep one-time money away from ongoing costs where possible.
+        - Explain shared costs held elsewhere.
+      roles:
+        - 'Department head: explains service needs'
+        - 'Budget office: applies consistent definitions'
+        - 'Governing body: decides and is accountable'
+      checklist:
+        - Does every capital request list yearly running costs?
+        - Is the funding source allowed for this use?
+        - Are deferred replacements visible?
+        - Are transfers counted only once?
+      records:
+        - Adopted and amended budgets
+        - Capital plan
+        - Year-end actual spending
+      measures:
+        - Actual compared with budgeted spending
+        - Planned replacements funded on schedule
+      limits: Spending per resident does not measure quality, need or readiness. Volunteer time and support from
+        other departments may be absent from the figures.
+      next_step: Find one capital item in a public budget and look for its running costs.
+    sources:
+      - applied-insight-editorial
+      - census-govfin
+      - gfoa-full-cost
+    related:
+      - RELATED_TO guidance:fleet-lifecycle-costs
+      - RELATED_TO guidance:shared-services-costing
+      - RELATED_TO org:census-bureau
+      - RELATED_TO course:workforce-and-funding
+    last_verified: 2026-12-23
+  - slug: shared-services-costing
+    name: Shared services costing
+    category: Funding and cost
+    module: funding
+    disciplines: *id001
+    summary: When several agencies share a support service, a unit cost helps them talk about price and use. The
+      figure means little without its scope, period and method.
+    details:
+      question: What is included in the cost of one completed support transaction?
+      overview: 'Fictional example: a shared records and purchasing office serves four invented agencies. In fiscal
+        year July 1 to June 30 it cost $600,000 and completed 12,000 support transactions. $600,000 divided by 12,000
+        equals $50 per completed transaction. The $600,000 covers staff pay and benefits of $420,000, software and
+        supplies of $90,000, training of $15,000 and an overhead share of $75,000. Overhead means shared costs such
+        as finance, legal and building space, here allocated by staff count. A different method would change the
+        answer. The Government Finance Officers Association advises allocating shared costs systematically and disclosing
+        the method.'
+      principles:
+        - Use the same period for cost and count.
+        - Count completed transactions, and state how open and reopened ones are treated.
+        - Publish the overhead method with the figure.
+        - Include capital costs or say they are left out.
+      roles:
+        - 'Service manager: defines and counts transactions'
+        - 'Finance staff: assemble costs'
+        - 'Participating agencies: agree the allocation'
+      checklist:
+        - Do cost and count cover the same service?
+        - Is a completed transaction defined?
+        - Is overhead shown separately?
+        - Are one-time costs identified?
+      records:
+        - Cost schedule
+        - Transaction count and definition
+        - Allocation method
+      measures:
+        - 'Average cost per completed transaction: $50 in this example'
+        - 'Overhead share: $75,000 of $600,000, or 12.5%'
+      limits: The $50 is an average, not the cost of adding or removing one transaction. It excludes capital costs,
+        volunteer time and costs left with each agency. It says nothing about quality, and transactions of different
+        difficulty should not be compared.
+      next_step: Recalculate with overhead removed ($525,000 / 12,000 = $43.75) and explain why both figures can
+        be correct.
+    sources:
+      - applied-insight-editorial
+      - applied-insight-synthetic
+      - gfoa-full-cost
+      - gfoa-indirect-cost
+    related:
+      - RELATED_TO archetype:shared-services-authority
+      - MEASURED_BY measure:service-completion
+      - RELATED_TO guidance:operating-and-capital-budgets
+      - RELATED_TO technology:shared-cloud-services
+    last_verified: 2026-12-23
+  - slug: procurement-basics
+    name: Procurement basics
+    category: Funding and cost
+    module: funding
+    disciplines: *id001
+    summary: Procurement turns a need into a purchase that is fair, documented and usable. Clear requirements protect
+      both the public and the people who will rely on the item.
+    details:
+      question: Can we explain why we bought this, from this supplier, at this price?
+      overview: State and local law sets most purchasing rules. When federal award money is used, 2 CFR Part 200
+        also describes procurement methods, which range from informal methods for smaller purchases to formal competition,
+        with limited grounds for buying without competition. An urgent situation may allow different steps, but
+        it does not remove the duty to document. Cooperative contracts can save effort if their terms and original
+        competition suit the buyer's rules.
+      principles:
+        - Describe the need and outcome before naming a product.
+        - Ask about accessibility, privacy, security, training and exit costs early.
+        - Keep evaluators free of conflicts of interest.
+        - Record reasons, especially for exceptions.
+      roles:
+        - 'Requester: defines the need'
+        - 'Buyer: runs a fair process'
+        - 'Contract manager: checks delivery and performance'
+      checklist:
+        - Were requirements reviewed by the people who will use the item?
+        - Is the method allowed for this amount and funding source?
+        - Are data ownership and exit terms clear?
+        - Has someone been assigned to manage the contract?
+      records:
+        - Requirement and quotes or bids
+        - Evaluation and award reasons
+        - Contract, changes and acceptance
+      measures:
+        - Purchases made competitively, by value and count
+        - Contracts with an assigned manager
+      limits: Thresholds change and are not listed here. This is not legal advice, and the Atlas does not recommend
+        suppliers.
+      next_step: Rewrite one product-based request as a statement of need.
+    sources:
+      - applied-insight-editorial
+      - cfr-2-200-320
+    related:
+      - GOVERNED_BY regulation:uniform-guidance-2-cfr-200
+      - RELATED_TO control:secure-procurement
+      - RELATED_TO control:supplier-assurance
+      - RELATED_TO guidance:receiving-and-review
+    last_verified: 2026-12-23
+  - slug: fleet-lifecycle-costs
+    name: Fleet lifecycle costs
+    category: Funding and cost
+    module: funding
+    disciplines: *id001
+    summary: The purchase price is only one part of what a vehicle costs. Lifecycle costing adds fuel, maintenance,
+      outfitting, downtime and disposal over the years it is kept.
+    details:
+      question: When does keeping a vehicle cost more than replacing it?
+      overview: Emergency fleets include patrol cars, ambulances, fire apparatus and heavy public works equipment,
+        all with different duty patterns. A lifecycle view groups costs into acquisition, outfitting, operation,
+        maintenance, downtime and resale value. It helps an agency spread replacement over several budgets and avoid
+        many vehicles reaching the end of service together. Vehicles bought with grants may have use and disposal
+        conditions attached.
+      principles:
+        - Compare vehicles that do similar work.
+        - Track use in both miles and engine hours where relevant.
+        - State the discount rate and inflation assumptions, or say none were used.
+        - Include outfitting and training in the replacement cost.
+      roles:
+        - 'Fleet manager: keeps cost and condition data'
+        - 'Service users: describe duty needs'
+        - 'Finance staff: plan funding'
+      checklist:
+        - Are costs recorded against each vehicle?
+        - Is downtime recorded with a reason?
+        - Does the replacement plan cover several years?
+        - Are grant conditions noted?
+      records:
+        - Vehicle register
+        - Maintenance and fuel records
+        - Replacement plan and disposal records
+      measures:
+        - Cost per mile or hour for similar vehicles
+        - Planned compared with unplanned maintenance
+      limits: Average cost does not show whether a particular vehicle is safe. This page prescribes no replacement
+        age. Manufacturers, adopted standards and qualified mechanics guide those decisions.
+      next_step: Take one vehicle and list every budget line that pays for it.
+    sources:
+      - applied-insight-editorial
+      - cfr-2-200-313
+      - gfoa-full-cost
+    related:
+      - RELATED_TO equipment:response-vehicles
+      - RELATED_TO equipment:heavy-equipment
+      - RELATED_TO service:fleet-and-facility-support
+      - RELATED_TO guidance:operating-and-capital-budgets
+    last_verified: 2026-12-23
+  - slug: volunteer-program-administration
+    name: Volunteer program administration
+    category: Volunteering
+    module: volunteering
+    disciplines: *id001
+    summary: Volunteers provide important emergency services in many communities. Good administration gives them
+      clear roles, training, protection and a way to be heard.
+    details:
+      question: Does each volunteer know their role, who supports them and what protects them?
+      overview: Volunteer firefighters, search teams, health professionals, auxiliaries and disaster organizations
+        work under different arrangements. Administration covers screening suited to the role, orientation, supervision,
+        expenses, insurance, records and respectful departure. Health professionals can register in advance through
+        state-based ESAR-VHP systems, which check identity and credentials before an emergency. Liability protection
+        and workers' compensation vary by state and by role, so an agency should confirm these before assigning
+        work.
+      principles:
+        - Write a role description for every volunteer role.
+        - Match screening to the role and apply it evenly.
+        - Offer the same safety standard as for paid staff in the same work.
+        - Plan ahead for people who offer help on the day.
+      roles:
+        - 'Volunteer coordinator: manages the full cycle'
+        - 'Supervisors: assign and support volunteers'
+        - 'Legal and risk staff: confirm coverage'
+      checklist:
+        - Is insurance and liability coverage confirmed in writing?
+        - Are credentials checked and dated?
+        - Are roles open to people with disabilities?
+        - Can volunteers raise concerns outside their direct supervisor?
+      records:
+        - Role descriptions and agreements
+        - Training and credential records
+        - Hours served and expenses
+      measures:
+        - Active volunteers, using a stated definition of active
+        - Volunteers current in role training
+      limits: Registered, active and available volunteers are three different counts. Wage and job statistics leave
+        volunteers out. This page is not legal advice.
+      next_step: Write down your definition of an active volunteer and test it against five records.
+    sources:
+      - applied-insight-editorial
+      - asprtracie-esar-vhp
+      - nvfc-resources
+    related:
+      - SUPPORTS capability:volunteer-management
+      - MEASURED_BY measure:volunteer
+      - RELATED_TO archetype:volunteer-department
+      - RELATED_TO course:volunteer-service
+    last_verified: 2026-12-23
+  - slug: volunteer-recruitment-retention
+    name: Volunteer recruitment and retention
+    category: Volunteering
+    module: volunteering
+    disciplines:
+      - fire-rescue
+      - emergency-medical-services
+      - emergency-management
+    summary: Finding volunteers is only half the work. Keeping them depends on training demands, leadership, family
+      life and whether their time is respected.
+    details:
+      question: Why do people join, why do they stay and why do they leave?
+      overview: The National Volunteer Fire Council advises departments to find out why members stay and leave,
+        using stay and exit surveys, and offers material for families as well as members. Recruitment messages work
+        best when they describe the real commitment. They should also show non-operational roles such as administration,
+        fundraising and public education, which widen the pool. If training is scheduled only at times that shift
+        workers or parents cannot attend, the organization may lose capable people without knowing it.
+      principles:
+        - Be honest about time, training and costs.
+        - Reach groups that are missing from current membership.
+        - Offer more than one way to contribute.
+        - Act on exit feedback and tell members what changed.
+      roles:
+        - 'Recruitment lead: plans outreach and follows up inquiries'
+        - 'Mentors: support new members'
+        - 'Leaders: address reasons for leaving'
+      checklist:
+        - Does every inquiry receive a reply?
+        - Is there a named contact during the first months?
+        - Are training times and materials accessible?
+        - Are exit reasons reviewed together, without names?
+      records:
+        - Inquiries and outcomes
+        - Mentor assignments
+        - Combined survey results
+      measures:
+        - New members still active after one year
+        - Inquiries that become members
+        - Reasons for leaving, grouped
+      limits: Small departments should avoid publishing results that identify individuals. Rates from a handful
+        of people can swing widely. Survey answers reflect those who replied.
+      next_step: Contact three recent inquirers and ask what happened after they first got in touch.
+    sources:
+      - applied-insight-editorial
+      - nvfc-resources
+    related:
+      - SUPPORTS capability:volunteer-management
+      - RELATED_TO org:nvfc
+      - FUNDED_BY concept:safer-grants
+      - RELATED_TO guidance:volunteer-program-administration
+    last_verified: 2026-12-23
+  - slug: logistics-tracking
+    name: Logistics tracking
+    category: Logistics
+    module: logistics
+    disciplines: *id001
+    summary: Logistics tracking follows a request from the moment it is made until the item is used, returned or
+      closed. It keeps partners from ordering twice or losing track.
+    details:
+      question: Where is each request now, and who has to act next?
+      overview: A request passes through stages such as submitted, approved, sourced, shipped, received, assigned
+        and returned. Trouble starts when partners use the same word for different stages, or when a request sent
+        by two routes becomes two orders. The National Incident Management System promotes common terms and resource
+        typing, which means describing resources by capability so that jurisdictions can ask for the same thing.
+        A shared request number and a single current status prevent many errors.
+      principles:
+        - Give each request one identifier that partners keep.
+        - Define each status in writing.
+        - Record substitutions and partial deliveries.
+        - Close requests deliberately.
+      roles:
+        - 'Requester: describes the need, not only the item'
+        - 'Logistics coordinator: owns status and follow-up'
+        - 'Finance staff: link requests to cost and agreements'
+      checklist:
+        - Are quantity and unit of measure clear?
+        - Is there a check for duplicate requests?
+        - Is the person who confirms receipt named?
+        - Are returns and losses recorded?
+      records:
+        - Request and approval
+        - Shipping and receipt records
+        - Status history with times
+      measures:
+        - Open requests by status and age
+        - Duplicate requests found before ordering
+      limits: Items ordered are not items received or used. This page shows no real inventory, location, route or
+        movement information.
+      next_step: Ask two partner agencies to define 'filled' and compare their answers.
+    sources:
+      - applied-insight-editorial
+      - fema-nims
+      - fema-nims-components
+    related:
+      - SUPPORTS capability:logistics
+      - USES concept:resource-request-form
+      - RELATED_TO case:duplicate-mutual-aid-requests
+      - RELATED_TO role:logistics-coordinator
+    last_verified: 2026-12-23
+  - slug: receiving-and-review
+    name: Receiving and review
+    category: Logistics
+    module: logistics
+    disciplines: *id001
+    summary: Receiving is the point where an order becomes a verified resource. A careful check catches shortages,
+      damage and mistakes before anyone depends on the item.
+    details:
+      question: What exactly arrived, in what condition, and who confirmed it?
+      overview: The receiver compares the delivery with the order and records quantity, condition, date and any
+        difference. Some goods need a second review by a qualified person before use, for example protective equipment
+        or regulated medical supplies. Finance staff usually compare order, receipt and invoice before paying, a
+        practice often called a three-way match. During a large incident these steps may be simplified, but the
+        record still matters for payment, reimbursement and safety.
+      principles:
+        - Separate ordering, receiving and paying where staffing allows.
+        - Record differences at once.
+        - Hold questionable items apart until they are reviewed.
+        - Accept donated goods through the same record.
+      roles:
+        - 'Receiver: counts and records'
+        - 'Qualified reviewer: accepts or rejects specialized items'
+        - 'Finance staff: match documents before payment'
+      checklist:
+        - Does the delivery match the order in item, unit and quantity?
+        - Is damage or substitution recorded?
+        - Are items labeled with their status?
+        - Has the requester been told?
+      records:
+        - Order and delivery note
+        - Receipt and inspection record
+        - Difference and return log
+      measures:
+        - Deliveries recorded on the day of arrival
+        - Differences resolved, by age
+      limits: Acceptance does not certify that an item is safe for a particular use. Specialized inspection, storage
+        and medical supply rules sit with qualified personnel and regulators.
+      next_step: Follow one invoice back to its receipt and original request.
+    sources:
+      - applied-insight-editorial
+      - cfr-2-200-313
+    related:
+      - SUPPORTS capability:logistics
+      - RELATED_TO archetype:logistics-warehouse
+      - RELATED_TO equipment:support-supplies
+      - RELATED_TO guidance:logistics-tracking
+    last_verified: 2026-12-23
+  - slug: report-to-incident-linking
+    name: Report-to-incident linking
+    category: Incident reporting
+    module: incident-reporting
+    disciplines: *id001
+    summary: Several people may report the same event, and several agencies may respond. Linking joins those records
+      to one incident while keeping each original.
+    details:
+      question: Are we counting events, or counting the times someone told us about them?
+      overview: Suppose, in a fictional case, seven people call about one fallen tree, two agencies respond and
+        a road crew finishes the work. That is seven reports, one incident, and more than one agency participation.
+        Linking uses time, place, description and human review to connect them. Automatic matching helps, but it
+        can join separate events or split one event in two. Each link should therefore show how it was made and
+        be reversible.
+      principles:
+        - Keep the original report when linking.
+        - Record the reason and method for each link.
+        - Allow a link to be undone, with history.
+        - State which unit a published count uses.
+      roles:
+        - 'Call-taking and dispatch staff: suggest links'
+        - 'Records staff: review and correct them'
+        - 'Analysts: publish counts with definitions'
+      checklist:
+        - Does each record have its own stable identifier?
+        - Can a reviewer see why records were linked?
+        - Are partner agency identifiers kept?
+        - Is uncertainty shown instead of hidden?
+      records:
+        - Report and incident identifiers
+        - Link history
+        - Matching rules and version
+      measures:
+        - Reports per incident, stated with its definition
+        - Links changed on review
+      limits: Practice varies by agency and system. Fewer incidents than reports does not mean false reports. Linked
+        data can also make people easier to identify, so review privacy before release.
+      next_step: Count the seven-caller example three ways and label each total.
+    sources:
+      - applied-insight-editorial
+      - applied-insight-synthetic
+      - nemsis
+    related:
+      - MEASURED_BY measure:report
+      - MEASURED_BY measure:incident
+      - MEASURED_BY measure:agency-participation
+      - RELATED_TO course:incident-deduplication
+    last_verified: 2026-12-23
+  - slug: reporting-coverage
+    name: Reporting coverage
+    category: Incident reporting
+    module: incident-reporting
+    disciplines: *id001
+    summary: Coverage describes which agencies, places and periods are in a data set. A rise in reports can come
+      from more agencies reporting, with no change in events.
+    details:
+      question: Who is missing from this number?
+      overview: Many national systems rely on submissions from agencies or states. NEMSIS, for example, holds EMS
+        activation records submitted through states and territories, not a count of every patient. Suppose reports
+        rise from 100 to 130 while reporting agencies grow from 10 to 15. The totals alone cannot show that demand
+        rose by 30%. A fair comparison uses the same agencies in both periods, called a comparable panel, or explains
+        why one is not possible.
+      principles:
+        - Publish the number of reporting agencies beside the total.
+        - Separate zero, missing and suppressed values.
+        - Compare like with like across years.
+        - Say what the full universe would be.
+      roles:
+        - 'Submitting agency: reports completely and on time'
+        - 'State or program office: checks submissions'
+        - 'Analyst: describes gaps to readers'
+      checklist:
+        - Is the reporting population stated?
+        - Did rules, software or participation change?
+        - Are partial years marked?
+        - Does the chart carry a coverage note?
+      records:
+        - List of participating entities by period
+        - Submission and correction dates
+        - Method notes
+      measures:
+        - Reporting entities as a share of eligible entities, when known
+        - Months submitted per entity
+      limits: Coverage is not quality. A complete submission may still contain errors, and an agency missing from
+        the data may be providing full service. Do not rank agencies by report counts.
+      next_step: Take one published trend and look for the number of agencies behind each year.
+    sources:
+      - applied-insight-editorial
+      - nemsis
+      - nemsis-about
+      - usfa-statistics
+    related:
+      - RELATED_TO course:ems-measures
+      - RELATED_TO course:geographic-coverage
+      - RELATED_TO org:nemsis-tac
+      - RELATED_TO control:data-quality-monitoring
+    last_verified: 2026-12-23
+  - slug: nfirs-to-neris-transition
+    name: NFIRS to NERIS transition
+    category: Incident reporting
+    module: incident-reporting
+    disciplines:
+      - fire-rescue
+    summary: Fire departments have moved from NFIRS, the long-running national fire reporting system, to its successor,
+      NERIS. The change affects records, training and how trends can be read.
+    details:
+      question: What must be kept, retrained and explained when a national reporting system changes?
+      overview: The U.S. Fire Administration states that NFIRS dates from 1975. Incidents from 2025 could be submitted
+        to either system. Incidents from 2026 are reported only in NERIS, and NFIRS was scheduled to become unavailable
+        in February 2026. USFA told departments to check their record retention policy and to export records if
+        eNFIRS was the only place they were kept. NERIS supports fire-based, all-hazards reporting, so its categories
+        do not match older data field for field.
+      principles:
+        - Keep a local system of record that meets retention rules.
+        - Document how old categories relate to new ones.
+        - Mark the change on every trend chart.
+        - Avoid counting one incident in both systems.
+      roles:
+        - 'Fire department: keeps local records and trains staff'
+        - 'State program: supports submissions and local rules'
+        - 'Analysts: explain the break in the series'
+      checklist:
+        - Are older records stored, readable and backed up?
+        - Do staff know the new definitions?
+        - Do vendor agreements cover the new system?
+        - Are 2025 figures labeled as a mixed year?
+      records:
+        - Exported historical records
+        - Crosswalk with version and date
+        - Training completion
+      measures:
+        - Incidents submitted compared with local records
+        - Records returned for correction
+      limits: As of December 23, 2026, the Atlas had found no public statistical release from NERIS. Check USFA
+        for current instructions. State reporting duties may differ.
+      next_step: Write a one-sentence chart note explaining the 2025 to 2026 change.
+    sources:
+      - applied-insight-editorial
+      - usfa-nfirs-sunset
+      - usfa-neris
+    related:
+      - RELATED_TO course:fire-reporting-transition
+      - RELATED_TO org:usfa
+      - RELATED_TO technology:records-management-systems
+      - RELATED_TO control:records-integrity-checks
+    last_verified: 2026-12-23

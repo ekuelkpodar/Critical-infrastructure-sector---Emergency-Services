@@ -1,0 +1,582 @@
+table: capabilities
+items:
+  - slug: 911-emergency-communications
+    name: 911 and emergency communications
+    category: Communications
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "Emergency communications connects a person asking for help with the organizations able to respond. It joins trained people, telephone and data networks, location information, dispatch software and event records."
+    details:
+      question: "What happens between a request for help and a coordinated assignment, and what do PSAP, ECC, CAD, NG911 and GIS mean?"
+      purpose: "The capability receives requests, identifies where help is needed, records what is known and connects the event with the right organizations. It also keeps the record that later allows agencies to link calls, units and incidents without counting them twice."
+      how_it_works:
+        - "Networks deliver a voice call, text or other supported request to an answering point chosen mainly by location"
+        - "A call taker gathers information and creates or updates an event under local policy"
+        - "Computer-aided dispatch (CAD) helps staff compare the request with existing events, available resources and response agreements"
+        - "A dispatcher coordinates with field units, or the request is transferred to another center that does"
+        - "Geographic information systems (GIS) relate addresses, coordinates and jurisdiction boundaries so the event is connected to a place"
+        - "Status changes, notes and transfers form an event record for later review"
+      who_takes_part:
+        - "Emergency call takers and dispatchers, who may be the same people or separate teams"
+        - "Center managers, trainers, quality reviewers and technical staff"
+        - "State, regional, Tribal and local 911 authorities"
+        - "Telecommunications providers and NG911 service providers"
+        - "Law enforcement, fire, EMS, public works and emergency management agencies"
+        - "The public, including people who communicate by text, relay or in languages other than English"
+      key_terms:
+        - "PSAP (public safety answering point): a facility designated to receive 911 requests and route them to emergency services. The term emphasizes the answering function."
+        - "ECC (emergency communications center): a broader name for a facility that receives and processes requests and may also dispatch, transfer and coordinate. Many places use it for the same building once called a PSAP, although laws may define the terms differently."
+        - "Primary and secondary PSAP: the center that first receives a 911 request, and one that receives it by transfer"
+        - "CAD (computer-aided dispatch): software for creating events, viewing resource status and recording dispatch activity. It assists staff and does not replace their judgment."
+        - "NG911 (Next Generation 911): a move from older telephone-based systems to standards-based Internet Protocol networks that can carry location data, text and other information"
+        - "GIS (geographic information system): tools and data that connect records with places. In NG911, maintained geographic data can help determine where a request is routed."
+        - "Event: a dispatch record. Several callers may be linked to one event."
+      coordination: "A center often serves many agencies with different policies. A governing board, agreement or parent agency sets shared rules for transfers, addressing, data ownership, funding and complaints. Neighboring centers plan together because a caller near a boundary, or an outage, may lead a request to another location."
+      records_and_measures: "Useful records include the received request, linked event, transfers, status changes and closure. Calls, events, incidents and unit assignments must be reported separately. A lower number of calls may reflect a network problem or different counting rules instead of lower need."
+      accessibility_and_equity: "Direct access should be planned for people who are deaf, hard of hearing or have speech disabilities, and for people who use other languages. Text service, relay calls, interpretation and staff training are complementary. Availability of particular text or data features varies by area, so public information should be specific and current."
+      continuity: "Centers plan for lost networks, facilities, data or staff through agreements, alternate sites, manual records and tested transfer arrangements. After service returns, paper notes must be matched with electronic events so that nothing is lost or duplicated."
+      common_misunderstandings:
+        - "PSAP and ECC always describe different buildings. Often they are two names, stressing different functions, for the same center."
+        - "NG911 is a new telephone number or app. The public still contacts 911; the underlying network and data change."
+        - "The center always knows a caller's exact location. Location information has uncertainty and depends on device, network and data."
+        - "A 911 center belongs to police. It may be independent, regional, or part of several kinds of government agency."
+      boundaries: "This is a conceptual explanation. It does not accept emergency requests, show service boundaries, publish system settings or tell a center how to process a call."
+    sources: [fcc-ng911-order, crs-ng911, safecom, applied-insight-editorial]
+    related:
+      - "PROVIDES service:911-call-taking"
+      - "PROVIDES service:emergency-dispatch-coordination"
+      - "REQUIRES_CATEGORY role:emergency-call-taker"
+      - "USES technology:next-generation-911"
+      - "USES technology:computer-aided-dispatch"
+      - "GOVERNED_BY regulation:ng911-fcc-order"
+      - "FUNDED_BY concept:state-911-fees"
+      - "EVIDENCED_BY case:western-washington-911-outage-2014"
+    last_verified: 2026-12-23
+
+  - slug: accessible-public-information
+    name: Accessible public information
+    category: Public information
+    disciplines: [emergency-management, law-enforcement, fire-rescue, emergency-medical-services, public-works]
+    summary: "Public information helps people understand what is happening, what services exist and what remains uncertain. It is accessible only when people with different disabilities, languages, devices and levels of internet access can use it."
+    details:
+      question: "How do agencies make emergency information understandable and usable for the whole community?"
+      purpose: "Accurate, usable information supports personal decisions, reduces rumors and explains public services. Accessibility built in from the start gives people the same message at the same time, instead of offering a delayed substitute."
+      how_it_works:
+        - "Agencies agree who may approve messages and how corrections will be made"
+        - "Subject experts confirm the facts, while communication staff put them into plain language"
+        - "The message is prepared in several forms, such as readable web text, captioned video, sign language interpretation, audio and translation"
+        - "Partners share one consistent message through channels already trusted by different communities"
+        - "Staff check that pages, forms, images and documents work with assistive technology"
+        - "Questions and accessibility complaints feed back into the next update"
+      who_takes_part:
+        - "Public information officers and approving officials"
+        - "Web, graphics, translation and interpretation staff or vendors"
+        - "Disability organizations and people with lived experience of access barriers"
+        - "Community media, libraries, schools, faith groups and local nonprofits"
+        - "Alerting authorities, where a message will also be sent as an official alert"
+      key_terms:
+        - "Effective communication: communication with people with disabilities that is as clear and useful as communication with others"
+        - "Plain language: wording and structure that intended readers can understand and use on first reading"
+        - "Alternative text: a text equivalent that explains the purpose of an image"
+        - "Joint information system: a structure for coordinating public information across organizations"
+        - "Accessible document: a file with real text, headings, reading order and other features that assistive tools can use"
+      coordination: "Several agencies may speak about one incident, each within its own responsibility. A joint information arrangement helps them compare facts and schedule updates without taking away an agency's authority. Every page or statement should name its owner and time of review."
+      records_and_measures: "Keep approved text, translations, corrections, publication times and accessibility checks as public business records. Website visits and message counts show distribution, not understanding. User testing, repeated questions and barrier reports provide better evidence of usefulness."
+      accessibility_and_equity: "Title II of the Americans with Disabilities Act covers state and local governments, while Section 508 applies to federal agencies' electronic information. Funding conditions and state law may add duties. Beyond legal minimums, agencies should consider low bandwidth, shared devices, reading level and communities with good reason to distrust official channels."
+      continuity: "Plan a simple page, off-site publishing access, ready-to-edit accessible templates and nondigital channels. Interpretation and translation support also need backup arrangements, since they are often needed most when demand rises everywhere."
+      common_misunderstandings:
+        - "Automatic captions or translation finish the job. A qualified review is still needed because names, places and technical terms are easily changed."
+        - "Posting a graphic is enough. Text inside an image may be invisible to a screen reader and hard to enlarge."
+        - "Accessibility slows the first message. Prepared templates and clear text make it part of normal publishing."
+      boundaries: "This page explains communication practice. It is not a live warning service, legal opinion or certification that any product meets an accessibility standard."
+    sources: [ada-gov, fema-nims, applied-insight-editorial]
+    related:
+      - "PROVIDES service:public-information-services"
+      - "REQUIRES_CATEGORY role:public-information-officer"
+      - "GOVERNED_BY regulation:ada-title-ii-web-rule"
+      - "GOVERNED_BY regulation:section-508"
+      - "MITIGATED_BY control:accessible-communications-assurance"
+      - "EVIDENCED_BY case:inaccessible-information-page"
+      - "RELATED_TO course:accessible-information"
+    last_verified: 2026-12-23
+
+  - slug: search-and-rescue
+    name: Search and rescue
+    category: Specialized response
+    disciplines: [fire-rescue, law-enforcement, emergency-medical-services, emergency-management]
+    summary: "Search and rescue brings specially prepared people together to locate and assist those who are missing, stranded or trapped. Responsibility, funding and training differ by setting and by state."
+    details:
+      question: "Who is responsible for search and rescue, and how are such varied teams organized and accounted for?"
+      purpose: "The capability exists because some events need skills, equipment and coordination that an ordinary response organization may not maintain alone. It covers many settings, including land, water, damaged buildings and disasters, each with a different community of practice."
+      how_it_works:
+        - "State or local law identifies the authority that can request or oversee a search"
+        - "Agencies maintain agreements describing which teams may be asked to help and under whose authority they work"
+        - "Teams document qualifications, health and equipment records before they are considered available"
+        - "During an event, one management structure keeps assignments, participants and information connected"
+        - "At closure, the requesting authority accounts for people, equipment, records and family communication responsibilities"
+        - "Reviewers identify changes for agreements, training, support and wellbeing"
+      who_takes_part:
+        - "Sheriffs, state agencies, fire departments, park agencies and other legally responsible bodies"
+        - "Volunteer search organizations and specialty teams"
+        - "Federal partners in particular settings, including maritime and aviation responsibilities or national disaster teams"
+        - "EMS organizations and emergency managers"
+        - "Family liaison, records and logistics staff"
+      key_terms:
+        - "Authority having jurisdiction: the organization with legal responsibility for the matter"
+        - "Search: organized work to locate a person or determine where they are not"
+        - "Rescue: organized work to bring a person from a dangerous or confined situation to safety"
+        - "Urban search and rescue: a specialized capability associated with damaged or collapsed structures"
+        - "Resource typing: describing a team or resource in common categories so a requester understands the capability offered"
+      coordination: "A small rural county, a coastal area and a large disaster can each call on different partners. Advance discussion should cover supervision, volunteer status, insurance, costs, communications and transfer of medical responsibility. An organization with a rescue name does not gain independent authority to enter an incident."
+      records_and_measures: "Record the requesting authority, participating organizations, personnel accountability, assigned tasks, handoffs and administrative closure. Count one search separately from the teams, volunteers and tasks within it. Privacy limits should shape any public statement about the person or family."
+      accessibility_and_equity: "Families need clear updates in a form and language they can use. Missing-person records should note communication or support needs respectfully and only as needed. Support should not depend on a family's income, immigration status, housing or public attention."
+      continuity: "A specialized team may be unavailable, tired or affected by the same disaster. Governance should identify alternate partners, maintain contact records and avoid assuming that every listed volunteer can serve at once."
+      common_misunderstandings:
+        - "Search and rescue is one national organization. It is a varied collection of legal authorities, teams and partnerships."
+        - "Anyone who wants to help should go to the area. Unaffiliated arrivals can create risk and accountability problems; interested people should join a recognized organization beforehand."
+        - "All rescue service is performed by firefighters. Law enforcement, park, maritime, volunteer and other bodies may lead or participate."
+      boundaries: "This page explains authority, organization, training administration and records. It contains no search methods, rescue techniques, equipment instructions or advice for entering a hazardous area."
+    sources: [cisa-ess-landscape, fema-nims, applied-insight-editorial]
+    related:
+      - "PROVIDES service:rescue-services"
+      - "REQUIRES_CATEGORY role:rescue-volunteer"
+      - "COORDINATES_WITH capability:mutual-aid"
+      - "GOVERNED_BY regulation:nims-doctrine"
+      - "SUPPORTS concept:service-delivery"
+      - "EVIDENCED_BY case:joplin-tornado-2011"
+      - "RELATED_TO guidance:volunteer-program-administration"
+    last_verified: 2026-12-23
+
+  - slug: hazardous-materials-governance
+    name: Hazardous materials response governance
+    category: Specialized response
+    disciplines: [fire-rescue, law-enforcement, emergency-medical-services, emergency-management, public-works]
+    summary: "Hazardous materials governance defines who plans, trains, authorizes and records work when a dangerous substance threatens people or the environment. Good governance recognizes that most responders are not specialists."
+    details:
+      question: "How do communities divide responsibility for hazardous materials incidents before one occurs?"
+      purpose: "Substances may be released in transport, at a fixed facility or during another disaster. Governance connects facility information, community planning, worker protection, specialist teams, environmental agencies and property owners so that authority and limits are understood."
+      how_it_works:
+        - "Facilities and carriers meet reporting, documentation and notification duties that apply to them"
+        - "Local and state planning bodies use available information to discuss community risk and preparedness"
+        - "Agencies define which duties each employee may perform and match training to those duties"
+        - "Specialist teams, environmental authorities and contractors are identified through programs or agreements"
+        - "Incident records preserve decisions, notifications, participating agencies and transfer of cleanup responsibility"
+        - "Health, equipment and program findings return to managers for correction"
+      who_takes_part:
+        - "Fire departments and regional hazardous materials teams"
+        - "Facility operators, carriers, shippers and cleanup contractors"
+        - "Local emergency planning committees and state emergency response bodies"
+        - "Environmental, transportation, public health and worker safety agencies"
+        - "Public works, EMS, law enforcement and hospitals"
+      key_terms:
+        - "Hazardous material: a substance regulated or recognized because it can harm people, property or the environment; exact definitions depend on the law"
+        - "Responsible party: a person or organization that may bear legal responsibility for a release or cleanup"
+        - "HAZWOPER: the OSHA standard for hazardous waste operations and emergency response, which includes training provisions for covered employers"
+        - "Technical specialist: a person who supplies particular expertise to incident leaders"
+        - "Exposure record: documentation relating a worker to a possible or measured exposure"
+      coordination: "Several authorities may act at the same time for worker safety, transportation, environmental protection and local public safety. Written plans should name points of transfer and avoid treating a specialist team as the owner of every decision. Community members should have a clear way to receive later environmental and health information from the proper agencies."
+      records_and_measures: "Useful records include notifications, substance identification sources, agency participation, exposure documentation, costs and corrective actions. An incident count does not show quantity, harm or cause. Later laboratory results or official findings may change an early classification."
+      accessibility_and_equity: "Some communities live near more facilities or transport corridors and may already carry other health burdens. Planning meetings and records should be accessible, translated where needed and candid about uncertainty. Residents' observations can improve planning without being treated as laboratory evidence."
+      continuity: "Specialist capacity is limited and may serve a wide region. Programs should review alternate teams, equipment service arrangements, technical contacts and access to records when a facility or network is affected."
+      common_misunderstandings:
+        - "Every firefighter is a hazardous materials specialist. Training and permitted duties are divided by role."
+        - "A label or placard answers every question. It is one information source and may be missing, wrong or incomplete."
+        - "The response ends when the first agencies leave. Environmental review, cleanup, claims and health follow-up may continue under other authorities."
+      boundaries: "This page is limited to governance and records. It gives no identification, protective equipment selection, decontamination, monitoring, control or medical instructions."
+    sources: [cisa-ess-landscape, osha-emergency, fema-nims, applied-insight-editorial]
+    related:
+      - "SUPPORTS concept:hazardous-materials-event"
+      - "COORDINATES_WITH discipline:fire-rescue"
+      - "REQUIRES_CATEGORY equipment:protective-equipment"
+      - "GOVERNED_BY regulation:osha-state-plan-coverage"
+      - "EVIDENCED_BY case:east-palestine-derailment-ntsb"
+      - "RELATED_TO guidance:training-governance"
+    last_verified: 2026-12-23
+
+  - slug: volunteer-management
+    name: Volunteer management
+    category: People and organization
+    disciplines: [fire-rescue, emergency-medical-services, emergency-management, law-enforcement]
+    summary: "Volunteer management gives people a clear role, suitable preparation, supervision and recognition for service. It turns goodwill into dependable support without treating volunteers as free, unlimited labor."
+    details:
+      question: "What must an organization provide so that volunteers can serve safely and well?"
+      purpose: "Volunteers may respond to incidents, serve in shelters, maintain equipment, teach, raise funds or handle administration. A managed program makes responsibilities, eligibility, training, supervision and support clear to everyone."
+      how_it_works:
+        - "The organization defines a real need and writes a role description, including physical, training and time expectations"
+        - "Applicants are screened fairly in proportion to the duties and applicable law"
+        - "Accepted members receive orientation, policies, equipment where relevant and a named supervisor"
+        - "Training and participation records show what each person is authorized to do"
+        - "Leaders check workload, wellbeing, conflict and barriers to continued service"
+        - "Departing members return property, complete records and have a chance to explain what should improve"
+      who_takes_part:
+        - "Active, reserve, junior, retired and administrative volunteers, as local rules permit"
+        - "Volunteer coordinators and unit leaders"
+        - "Municipal officials, nonprofit boards and emergency managers"
+        - "Community organizations that have members before a disaster begins"
+        - "Risk, legal, insurance, finance and human resources advisers"
+      key_terms:
+        - "Affiliated volunteer: a person already connected with an organization that provides direction and records"
+        - "Spontaneous volunteer: a person who offers help during an event without a prior role in the responding organization"
+        - "Combination organization: one that includes both career and volunteer members"
+        - "Stipend: limited payment whose employment, tax and benefit meaning depends on law and facts"
+        - "Active member: a status defined by the organization; it does not reveal current availability"
+      coordination: "Emergency managers and voluntary organizations should agree where offers of help will be received and who can assign them. In combination departments, leaders need consistent authority and respectful communication between paid and unpaid members. Mutual-aid agreements should address volunteer status, liability and coverage."
+      records_and_measures: "Separate registered, active, trained, available and participating volunteers. Report people and service hours as different measures. Two organizations may both list one person, and employment surveys often omit unpaid service altogether."
+      accessibility_and_equity: "Programs can offer nonphysical roles, flexible participation, accessible materials and transparent selection. Costs for clothing, travel or childcare may exclude willing people. Cultural and language knowledge should be respected as a skill, without expecting volunteers to replace qualified interpreters."
+      continuity: "Volunteers have jobs, families and homes that may be affected by the same event. Plans should use realistic availability, develop several leaders and provide a way to pause service without shame."
+      common_misunderstandings:
+        - "Volunteer service costs nothing. Recruitment, equipment, insurance, training and supervision require funds and staff time."
+        - "Volunteer means untrained. Roles may carry the same state or agency training expectations as comparable paid roles."
+        - "A large roster proves readiness. Current skills, support and availability matter more than names on a list."
+      boundaries: "The page does not deploy volunteers, accept registrations or determine a person's employment, tax, insurance or licensing status."
+    sources: [cisa-ess-landscape, fema-nims, bls-qcew, applied-insight-editorial]
+    related:
+      - "REQUIRES_CATEGORY role:rescue-volunteer"
+      - "USES archetype:volunteer-department"
+      - "MEASURED_BY measure:volunteer"
+      - "FUNDED_BY concept:safer-grants"
+      - "RELATED_TO guidance:volunteer-recruitment-retention"
+      - "COORDINATES_WITH org:nvfc"
+      - "RELATED_TO course:volunteer-service"
+    last_verified: 2026-12-23
+
+  - slug: mutual-aid
+    name: Mutual aid
+    category: Coordination
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "Mutual aid lets one organization request help from another under agreed conditions. It adds capacity while preserving questions of authority, cost, liability and accountability for each participant."
+    details:
+      question: "How can independent jurisdictions lend one another help without losing track of authority, people or cost?"
+      purpose: "Few communities can own every resource for every event. Agreements made in advance let organizations share people, equipment and specialist skills, and they reduce confusion about supervision, reimbursement and legal protection."
+      how_it_works:
+        - "Governments or organizations approve an agreement, compact or other legal arrangement"
+        - "A requesting organization describes the capability needed, purpose, duration and point of contact"
+        - "A potential provider reviews availability and its duties at home, then accepts, modifies or declines"
+        - "Both parties record the terms, resource, supervision, arrival and changes"
+        - "The resource completes its assignment and is released through a documented process"
+        - "Partners reconcile costs, damage, participation and lessons"
+      who_takes_part:
+        - "Requesting and assisting agencies"
+        - "Local, regional, state and Tribal coordinators"
+        - "Legal, finance, risk and logistics staff"
+        - "Sending personnel and their supervisors"
+        - "State emergency management agencies using the Emergency Management Assistance Compact"
+      key_terms:
+        - "Mutual-aid agreement: written terms under which parties may provide help"
+        - "Automatic aid: help arranged in advance for defined situations without a separate leadership request each time; local terminology varies"
+        - "EMAC (Emergency Management Assistance Compact): the interstate compact through which states share resources"
+        - "Resource typing: common categories that describe capability, so a request is more precise than a job title"
+        - "Release: the documented end of an assignment to the receiving organization"
+      coordination: "The requester needs one tracked request even if it is discussed by several offices. An assisting agency usually keeps employment and administrative relationships with its people while assignments are managed in the receiving structure under the agreed terms. Tribal governments may use their own agreements and should not be treated as subdivisions of a state."
+      records_and_measures: "Give each request and fulfilled resource its own identifier. Count requests, offers, accepted assignments, people and incidents separately. Provider and recipient records should agree, but both may report participation in the same incident."
+      accessibility_and_equity: "Small agencies may lack the staff to complete complex requests or carry costs while awaiting payment. Shared templates and administrative help can make participation fairer. Resource sharing should also consider the coverage left behind in the assisting community."
+      continuity: "A major event can affect all nearby partners. Programs compare local, regional and interstate options, review agreements and keep offline contact and request records. Having an agreement is not a guarantee that help will be available."
+      common_misunderstandings:
+        - "Mutual aid must be provided whenever requested. Many agreements allow the provider to decline when it lacks capacity."
+        - "The assisting agency takes charge. Its people normally support the receiving authority within the agreement."
+        - "EMAC covers every neighboring-town arrangement. EMAC operates between states; local and private arrangements use other instruments."
+      boundaries: "This is an educational description of agreements and accounting. It does not make requests, publish available resources or interpret an agency's contract."
+    sources: [emac-site, fema-nims, applied-insight-editorial]
+    related:
+      - "PROVIDES service:mutual-aid-coordination"
+      - "GOVERNED_BY regulation:emac"
+      - "MEASURED_BY measure:agency-participation"
+      - "COORDINATES_WITH org:emac-nema"
+      - "DOCUMENTS concept:resource-request-form"
+      - "EVIDENCED_BY case:duplicate-mutual-aid-requests"
+      - "RELATED_TO course:mutual-aid-accounting"
+    last_verified: 2026-12-23
+
+  - slug: responder-wellbeing
+    name: Responder wellbeing
+    category: People and organization
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "Responder wellbeing covers the organizational conditions that protect physical health, mental health and a sustainable working life. It treats support as part of the design of the job, not as a private burden."
+    details:
+      question: "What can an organization do to protect the people who protect the community?"
+      purpose: "Emergency work may bring trauma, injury, exposure, long periods awake, public criticism and separation from family. A wellbeing program reduces avoidable harm and makes confidential help easier to reach before, during and after difficult work."
+      how_it_works:
+        - "Leaders and worker representatives examine injuries, workload, schedules, exposures and reported barriers"
+        - "Hazards are addressed at their source where possible through staffing, equipment, facilities and work design"
+        - "People can choose among peer support, qualified clinical care, employee assistance and other options"
+        - "Supervisors learn to notice job-related concerns and make appropriate referrals without diagnosing"
+        - "Return-to-work and accommodation processes protect privacy and allow realistic recovery"
+        - "Aggregate review checks whether support is known, trusted and used"
+      who_takes_part:
+        - "Paid staff and volunteers from every discipline, including call takers, records staff and public works crews"
+        - "Supervisors, senior leaders, unions and member associations"
+        - "Occupational health and qualified behavioral health professionals"
+        - "Peer supporters, chaplains and family liaisons, each within a defined role"
+        - "Safety, human resources, privacy and benefits staff"
+      key_terms:
+        - "Occupational stress: strain connected with demands and conditions of work"
+        - "Moral injury: a term used for distress connected with events that conflict with deeply held values; it is not itself a universal diagnosis"
+        - "Peer support: structured support from trained colleagues, distinct from clinical treatment"
+        - "Fatigue: reduced capacity associated with factors such as insufficient rest, workload and time of day"
+        - "Psychological safety: a shared belief that people can raise concerns without humiliation or retaliation"
+      coordination: "Mutual-aid personnel and contractors need to know who provides support while away and after they return. Families may also need understandable information about programs. Investigations, discipline and support should be separated as clearly as law and policy allow."
+      records_and_measures: "Track training, injuries, exposure reports, program access and corrective work with strict limits on personal details. Low use may mean low awareness, fear or poor access instead of low need. Small groups should not be shown in a way that makes individuals identifiable."
+      accessibility_and_equity: "Support should suit volunteers, night workers, rural staff and people with disabilities. It should respect culture, language and gender without making assumptions. Insurance costs, public visibility in a small town and fear of losing a license can all block access."
+      continuity: "Large events are followed by a long recovery for staff. Plans should provide relief, supervision and follow-up over time, and should recognize that managers and support providers can be affected too."
+      common_misunderstandings:
+        - "Resilience training alone solves the problem. Individual skills cannot make up for a persistently harmful work design."
+        - "Only field responders experience trauma. Call takers, records reviewers and others may be repeatedly exposed to distressing material."
+        - "Asking for help proves someone cannot do the job. Seeking support and fitness for duty are different questions requiring fair processes."
+      boundaries: "This page explains programs, not individual health care. It cannot diagnose, treat or assess fitness for duty. Anyone in immediate danger should contact local emergency help or an appropriate crisis service."
+    sources: [niosh-responders, osha-emergency, cisa-ess-landscape, applied-insight-editorial]
+    related:
+      - "SUPPORTS role:emergency-dispatcher"
+      - "SUPPORTS role:firefighter"
+      - "RELATED_TO guidance:mental-health-support-programs"
+      - "RELATED_TO guidance:fatigue-management-principles"
+      - "GOVERNED_BY regulation:osha-state-plan-coverage"
+      - "COORDINATES_WITH org:dol-osha"
+      - "RELATED_TO course:responder-wellbeing-basics"
+    last_verified: 2026-12-23
+
+  - slug: training-and-credentialing
+    name: Training and credentialing
+    category: People and organization
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "Training develops knowledge and skill, while credentialing verifies that a person meets stated requirements. Keeping those ideas separate helps organizations assign work fairly and share resources with confidence."
+    details:
+      question: "How does an organization know that a person is prepared and authorized for a particular role?"
+      purpose: "The capability links the duties of a role with education, practice, assessment, legal permission and current records. It supports safe work at home and helps a receiving organization understand people who arrive through mutual aid."
+      how_it_works:
+        - "The organization describes the duties and the authority that controls each qualification"
+        - "Courses and supervised practice are matched to those duties"
+        - "Qualified evaluators assess performance using a stated standard"
+        - "A state, certifying body or agency issues the credential within its authority"
+        - "The employer or sponsoring organization decides whether to authorize the person for local work"
+        - "Expiration, refresher work, corrections and new requirements are tracked"
+        - "Exercise and incident findings are used to improve the curriculum"
+      who_takes_part:
+        - "Learners, instructors, evaluators and training coordinators"
+        - "State licensing boards and professional certification bodies"
+        - "Agency leaders, medical directors and human resources staff"
+        - "Academies, colleges, regional centers and professional associations"
+        - "Emergency management staff who maintain resource and qualification information"
+      key_terms:
+        - "Certificate of completion: evidence that a course was completed; it may not show competence"
+        - "Certification: a finding by a certifying organization that stated requirements were met"
+        - "License: legal permission granted by a government authority"
+        - "Credentialing: verifying identity, qualifications and current status for a purpose"
+        - "Position qualification: evidence that someone meets criteria for a defined incident role"
+        - "Reciprocity: a process by which one authority recognizes some or all of a credential issued elsewhere"
+      coordination: "Requirements come from different places for each discipline and state. Mutual-aid partners should agree what evidence they will accept, how it will be checked and who authorizes assignment. FEMA provides common qualification guidance, but it does not issue every emergency services license."
+      records_and_measures: "A useful record shows the course version, date, instructor, assessment, credential issuer and expiration. Attendance, completion, credential status and demonstrated performance are separate measures. Records need backup because losing them can affect both service and people's careers."
+      accessibility_and_equity: "Training should provide accessible materials, reasonable accommodations and schedules that part-time staff and volunteers can use. Distance, travel cost and lost wages may exclude capable people. Assessment should measure the actual requirement, not an unrelated advantage."
+      continuity: "Keep verified copies of qualification records and more than one way to deliver essential learning. When a disruption delays renewal, only the responsible authority can grant an extension or exception."
+      common_misunderstandings:
+        - "A course certificate and a license are equivalent. One may support the other, but only an authorized body grants legal permission."
+        - "Completing this atlas's courses creates a credential. They are educational and carry no professional status."
+        - "More training hours always mean greater competence. Relevance, practice and fair assessment also matter."
+      boundaries: "This page does not certify learners, verify a person's license or teach operational skills. Requirements must be checked with the relevant authority."
+    sources: [fema-nims, nhtsa-ems, safecom, applied-insight-editorial]
+    related:
+      - "USES archetype:training-center"
+      - "SUPPORTS role:paramedic"
+      - "RELATED_TO guidance:training-governance"
+      - "EVIDENCED_BY case:lost-training-archive"
+      - "MITIGATED_BY control:role-based-training"
+      - "COORDINATES_WITH capability:mutual-aid"
+      - "RELATED_TO guidance:exercise-design"
+    last_verified: 2026-12-23
+
+  - slug: logistics
+    name: Logistics
+    category: Support
+    disciplines: [emergency-management, fire-rescue, emergency-medical-services, law-enforcement, public-works]
+    summary: "Logistics gets suitable people, equipment, supplies and support services to the right place with a reliable record. It covers need, source, movement, receipt, use, return and replacement."
+    details:
+      question: "How do organizations know what is needed, what is available and what was actually received?"
+      purpose: "Logistics connects a stated need with a usable resource. It prevents a purchase, shipment or arrival from being mistaken for finished support, and it keeps ownership, condition and cost visible."
+      how_it_works:
+        - "A requester describes the needed outcome, quantity, location, time period and special handling"
+        - "Staff compare existing stock, partners, suppliers and rental or service options"
+        - "An authorized person approves the source and records its terms"
+        - "Transport and storage are arranged with the receiver"
+        - "The receiver checks identity, quantity and condition, then records exceptions"
+        - "Items are issued, tracked, returned, repaired, replaced or properly disposed of"
+        - "Finance and program staff reconcile the record with invoices and assistance requirements"
+      who_takes_part:
+        - "Logistics coordinators, warehouse staff and unit supply personnel"
+        - "Procurement, finance and legal staff"
+        - "Transporters, manufacturers, distributors and service vendors"
+        - "Requesting agencies and receiving locations"
+        - "Emergency operations center staff and donation organizations"
+      key_terms:
+        - "Requirement: the capability or result needed, before a brand or supplier is selected"
+        - "Resource: a person, team, item, facility or service available for an assignment"
+        - "Consumable: an item used up in service, unlike durable equipment expected to return"
+        - "Chain of custody: a record of who controlled an item during transfers; particular uses have stricter legal rules"
+        - "Demobilization: organized release and return of resources"
+        - "Backorder: an accepted order that a supplier cannot yet fill"
+      coordination: "Several agencies may ask for the same item through different channels. A shared request identifier and agreed priority process help reveal duplicates. Donated goods also need a receiving plan, since unwanted items can use the space and labor needed for essential support."
+      records_and_measures: "Separate requested, approved, ordered, shipped, received and usable quantities. Record dates and responsible roles at every change. Inventory totals should say whether items are damaged, expired, assigned or already promised to another request."
+      accessibility_and_equity: "Requests should cover accessible supplies and services, language needs, infant needs and reliable help for people with disabilities. Smaller organizations may need assistance with forms or deposits. A first-submitted-first-served rule may favor those with the most administrative staff."
+      continuity: "Know which suppliers depend on the same factory, route or fuel source. Contracts, substitutions and local storage can add options, but each has cost, shelf-life and quality limits. Paper receiving records should be ready for a network outage."
+      common_misunderstandings:
+        - "Logistics is only transportation. It begins with a well-described need and ends with return, disposal or financial closeout."
+        - "An order means the need is met. It is met only when a suitable item reaches its receiver and can be used."
+        - "Large stockpiles remove supply risk. Stock can expire, become obsolete or sit too far from the need."
+      boundaries: "This page explains resource administration. It is not a purchasing authority, live inventory or recommendation for a supplier, product or stock level."
+    sources: [fema-nims, cisa-ess-landscape, applied-insight-editorial]
+    related:
+      - "REQUIRES_CATEGORY role:logistics-coordinator"
+      - "USES archetype:logistics-warehouse"
+      - "SUPPORTS concept:supply-kit"
+      - "DOCUMENTS concept:resource-request-form"
+      - "GOVERNED_BY regulation:uniform-guidance-2-cfr-200"
+      - "RELATED_TO guidance:logistics-tracking"
+      - "EVIDENCED_BY case:hurricane-maria-fema-aar"
+    last_verified: 2026-12-23
+
+  - slug: continuity
+    name: Continuity
+    category: Resilience
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "Continuity planning helps an organization keep its most important functions going when people, facilities, technology or partners are unavailable. It starts with service to the public, not with a list of computers."
+    details:
+      question: "Which functions must continue, what do they depend on, and how will people keep doing them during disruption?"
+      purpose: "The capability protects essential functions through leadership, prepared alternatives, usable records and practice. It complements incident response: an agency may be helping a community while its own building or staff are affected."
+      how_it_works:
+        - "Leaders identify essential functions and the consequences of interruption"
+        - "Teams map the people, places, information, suppliers and utilities each function needs"
+        - "Succession and delegation documents explain who may act"
+        - "Alternate locations, remote arrangements, manual methods and partner support are considered"
+        - "Vital records and backup methods are protected and checked"
+        - "Exercises reveal gaps, owners correct them and plans are reviewed"
+        - "Reconstitution returns work and records to a stable long-term arrangement"
+      who_takes_part:
+        - "Senior officials and program owners"
+        - "Continuity, emergency management, technology, facilities and records staff"
+        - "Human resources, legal, finance and communications staff"
+        - "Partner agencies, host sites and suppliers"
+        - "Employees and volunteers who know how the work is actually done"
+      key_terms:
+        - "Essential function: work an organization has determined it must continue or resume quickly"
+        - "Order of succession: a list of positions that may assume leadership under stated conditions"
+        - "Delegation of authority: a legal or administrative transfer of defined decision-making power"
+        - "Vital or essential record: information needed for continued work or to protect rights and interests"
+        - "Reconstitution: the organized return to normal or a new permanent arrangement"
+        - "Contingency plan: often a plan for a particular system or event; terms vary between organizations"
+      coordination: "One agency's alternate may be another's primary site. Partners should compare assumptions, shared vendors and timing instead of listing each other without discussion. Governments, courts, utilities and contractors may have different duties, so agreements must state real authority and limits."
+      records_and_measures: "Maintain plan versions, exercise dates, unresolved gaps, contact checks, restore tests and correction owners. The existence of a signed plan is an activity measure. Evidence that people performed an essential function during a test is a stronger measure of preparedness."
+      accessibility_and_equity: "Alternate sites, remote tools, manual forms and staff notices must be accessible. Service choices should consider people without internet, private transport or flexible work. Employees should be able to disclose accommodation needs without having them exposed widely in the plan."
+      continuity: "A continuity plan needs its own continuity. Keep copies available offline, prepare several people to use it and avoid making one planning specialist the only person who understands it."
+      common_misunderstandings:
+        - "Backup copies equal continuity. Restored data helps only if people have authority, space, tools and instructions to resume the function."
+        - "Every activity is essential. Without choices, scarce attention is spread too thin."
+        - "Continuity and disaster recovery are identical. Continuity keeps functions operating; recovery restores and rebuilds what was damaged. The work overlaps."
+      boundaries: "This page offers planning concepts and no approved agency plan. Federal guidance applies to federal organizations in particular ways and may be voluntary for others unless law, policy or a funding condition says otherwise."
+    sources: [cisa-ess-srma, nist-sp800-34, nist-csf, applied-insight-editorial]
+    related:
+      - "GOVERNED_BY regulation:cora-continuity-guidance"
+      - "REQUIRES_CATEGORY equipment:backup-power"
+      - "MITIGATED_BY control:service-continuity-plan"
+      - "MITIGATED_BY control:manual-fallback-procedures"
+      - "RELATED_TO guidance:essential-functions"
+      - "EVIDENCED_BY case:records-service-interruption"
+      - "RELATED_TO course:continuity-basics"
+    last_verified: 2026-12-23
+
+  - slug: disaster-recovery
+    name: Disaster recovery
+    category: Resilience
+    disciplines: [emergency-management, public-works, fire-rescue, law-enforcement, emergency-medical-services]
+    summary: "Disaster recovery restores homes, services, infrastructure and community life after harm. It overlaps with response, may take years and requires choices about fairness, funding and future risk."
+    details:
+      question: "How does a community move from immediate disruption toward lasting recovery, and how can progress be described honestly?"
+      purpose: "Recovery connects damage information, community priorities, assistance, repair, health, housing and economic support. It also gives a community a chance to reduce future risk instead of recreating the same conditions."
+      how_it_works:
+        - "Local leaders and residents identify damage, disrupted services and unequal effects"
+        - "Agencies separate urgent temporary work from permanent restoration"
+        - "Officials consider local, state, Tribal, territorial, federal, insurance and nonprofit resources"
+        - "Applicants document need, authority, cost and other program requirements"
+        - "A recovery group coordinates projects and makes decisions visible to the public"
+        - "Milestones, complaints and unmet needs are reviewed over a long period"
+        - "Lessons inform land use, mitigation, contracts, staffing and preparedness"
+      who_takes_part:
+        - "Affected residents, tenants, owners, businesses and community groups"
+        - "Local, state, Tribal, territorial and federal agencies"
+        - "Public works, housing, health, planning, finance and emergency management staff"
+        - "Utilities, schools, hospitals, insurers and private companies"
+        - "Voluntary and long-term recovery organizations"
+      key_terms:
+        - "Damage assessment: organized collection of information about physical or economic damage; it is not final approval of aid"
+        - "Public Assistance: FEMA's program providing grants to eligible governments and certain nonprofits"
+        - "Individual assistance: a group of programs or support directed toward people and households under stated rules"
+        - "Mitigation: work intended to reduce future harm"
+        - "Unmet need: a need remaining after available assistance and other resources are considered"
+        - "Milestone: a defined checkpoint with evidence; it is not a promise that every person has recovered"
+      coordination: "A federal disaster declaration may open some programs, but local, state, Tribal and territorial governments continue to make many decisions. Utilities and private owners control much of the infrastructure. A coordinating group should show responsibilities clearly and give residents a route for questions and appeals."
+      records_and_measures: "Compare applications, approvals, obligations, payments, completed projects and restored services without treating them as one measure. Record the area, date, population and responsible organization. An average can hide neighborhoods, tenants or small businesses that remain without service."
+      accessibility_and_equity: "Forms, meetings, temporary services and rebuilt places must be usable by people with disabilities and available in needed languages. Eligibility based on ownership documents, internet access or upfront payment can leave people behind. Aggregate progress should be examined for unequal gaps without exposing households."
+      continuity: "Recovery work outlasts contracts, elected terms and the staff who began it. Maintain cost files, decision histories, backup administrators and handover documents. Another disaster may occur before the first set of projects closes."
+      common_misunderstandings:
+        - "Recovery starts after response ends. Early records and choices shape recovery from the beginning."
+        - "Funding awarded means rebuilding is done. Money may be obligated long before it is spent or a service is restored."
+        - "Recovery means returning to exactly what existed before. Communities may choose safer, more accessible or different arrangements."
+      boundaries: "This page does not decide eligibility, calculate losses, submit an application or provide legal or insurance advice. Applicants need current program information from the responsible organization."
+    sources: [fema-openfema, fema-nims, usaspending, applied-insight-editorial]
+    related:
+      - "PROVIDES service:disaster-assistance-services"
+      - "FUNDED_BY concept:public-assistance-program"
+      - "GOVERNED_BY regulation:stafford-act"
+      - "MEASURED_BY measure:recovery-milestone"
+      - "MEASURED_BY measure:obligation"
+      - "EVIDENCED_BY case:hurricane-sandy-fema-aar"
+      - "RELATED_TO guidance:recovery-coordination"
+      - "RELATED_TO course:recovery-measures"
+    last_verified: 2026-12-23
+
+  - slug: interoperability
+    name: Interoperability
+    category: Communications
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "Interoperability is the ability of different organizations to exchange voice and data and make sense of what they receive. Connected equipment helps, but shared authority, language, training and trust make the exchange useful."
+    details:
+      question: "What allows separate agencies to communicate and use shared information across radio, data and cloud services?"
+      purpose: "Incidents cross agency lines while systems are often bought separately. Interoperability lets authorized partners exchange what they need, when they need it, without forcing every organization to become one agency or use one product."
+      how_it_works:
+        - "Partners identify a shared purpose and the information or conversation it requires"
+        - "Governance sets membership, authority, funding, plain language and rules for changes"
+        - "Radio interoperability connects voice users through shared systems, compatible standards, gateways or agreed devices"
+        - "Data interoperability uses common definitions, identifiers and formats so that an event or location keeps its meaning between systems"
+        - "Shared cloud services host common applications or exchange points while each participant keeps defined responsibilities"
+        - "Training and exercises show whether people understand the connection as well as whether a signal passes"
+        - "Partners review errors, security, cost and changing needs"
+      who_takes_part:
+        - "Statewide and regional interoperability coordinators and governing bodies"
+        - "Dispatch centers and all five emergency services disciplines"
+        - "Radio, network, records, geographic information and cloud teams"
+        - "Broadband, telecommunications and software providers"
+        - "Privacy, security, procurement and records officers"
+      key_terms:
+        - "Radio interoperability: authorized voice communication across organizations or systems"
+        - "Data interoperability: exchange of information that the receiver can correctly interpret and use"
+        - "Shared cloud service: an online service used by several organizations under defined access and responsibility"
+        - "Data standard: agreed names, meanings and formats for information"
+        - "Identifier: a value that helps two systems recognize the same event, asset or request"
+        - "Gateway: a connection that translates or passes communication between separate systems"
+        - "Operability: whether an organization's own system works; interoperability cannot replace it"
+      coordination: "SAFECOM's work presents governance, procedures, technology, training and use as connected parts of progress. States may maintain communications plans, while regions and Tribal governments create arrangements suited to their needs. A shared cloud contract should not blur who owns the data, answers a records request, reports a security problem or pays when a partner leaves."
+      records_and_measures: "Keep agreements, participant lists, data dictionaries, exercise results, change decisions and access reviews. Counting connected agencies does not show that messages were understood. Test whether a purposeful exchange preserved meaning, time, source and identity from sender to receiver."
+      accessibility_and_equity: "Rural, Tribal, volunteer and smaller agencies may face higher costs or weaker coverage. Governance should give them a meaningful vote, not only an invitation to buy a chosen product. User interfaces and training also need to work for staff with disabilities."
+      continuity: "Several agencies on one platform can share a single point of failure. Partners should understand common dependencies, retain a simpler communication method, plan data export and practice reconciliation after separation from a radio, network or cloud service."
+      common_misunderstandings:
+        - "Buying the same radio solves interoperability. Agreements, compatible systems, training and permission are also needed."
+        - "Moving records into one cloud makes them consistent. Different definitions and duplicate records can move with them."
+        - "More sharing is always better. Exchange should be necessary, lawful, understandable and limited to an agreed purpose."
+      boundaries: "The page is intentionally conceptual. It contains no radio frequencies, talk-group plans, network diagrams, access settings or procurement recommendation, and it does not map real system coverage."
+    sources: [safecom, fcc-ng911-order, nist-csf, applied-insight-editorial]
+    related:
+      - "USES technology:radio-interoperability"
+      - "USES technology:shared-cloud-services"
+      - "REQUIRES_CATEGORY equipment:portable-communications-equipment"
+      - "MITIGATED_BY control:cloud-shared-responsibility"
+      - "COORDINATES_WITH org:firstnet-authority"
+      - "SUPPORTS capability:mutual-aid"
+      - "EVIDENCED_BY case:september-11-commission-communications"
+      - "RELATED_TO guidance:shared-services-costing"
+    last_verified: 2026-12-23

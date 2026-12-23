@@ -1,0 +1,410 @@
+table: learning_courses
+sources: []
+items:
+  - slug: privacy-foundations
+    name: "Privacy foundations for emergency services"
+    category: Protection
+    track: Protection
+    level: beginner
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management]
+    summary: "What personal information emergency services hold, which kinds of rules may apply, and how role-based access and careful publication protect people."
+    details:
+      objective: "Identify which rules may apply to a record, apply need-to-know access, and spot when a small number could identify someone."
+      worked_example:
+        title: "Protecting a small number in a table"
+        steps:
+          - "A fictional report shows a total of 50 records across three areas. Area A has 30 and Area B has 18. Area C is withheld because it is small."
+          - "A reader subtracts: 50 - 30 - 18 = 2. The withheld value has been revealed."
+          - "The publisher revises the table. It combines B and C into one group of 20, so that no individual small value can be worked out."
+          - "The publisher also checks earlier editions and downloads, because an older file could reveal the same number."
+        result: "The revised table shows A with 30 and B and C together with 20. The total of 50 is still correct."
+        caution: "There is no universal safe size for a published number. Thresholds come from law, policy and judgment about the setting."
+      diagram:
+        title: "Questions to ask about a record"
+        nodes: ["Purpose", "Minimum needed", "Who may see it", "Sharing and release", "Retention", "Disposal"]
+        text_alternative: "Six questions in order: what the record is for, the minimum information needed, who may see it, how it may be shared or released, how long it is kept, and how it is disposed of."
+      glossary: [phi-term, cjis-term, redaction, public-record, records-retention-term, suppression-term]
+      duration: "About 25 minutes"
+      audience: [students, volunteers, administrators, analysts, defenders]
+      not_certification: "Completing this course grants no certification, is not legal advice and gives no authority to access or release records."
+    sources: [hhs-hipaa, nist-sp800-53, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES guidance:privacy-by-role", "TEACHES regulation:hipaa-privacy-rule", "TEACHES control:data-minimization", "TEACHES guidance:sensitive-information-handling"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: information-services-hold
+        title: "What information services hold"
+        body:
+          - "Emergency services meet people on difficult days. Records may include addresses, health details, statements, images and information about children or victims. Staff and volunteer files hold personal information too."
+          - "A sound starting point is to collect only what the purpose requires. Information that was never collected cannot be lost, misused or released by mistake."
+          - "Removing a name is not always enough. A date, a small place and an unusual event may identify a person to anyone who knows the community."
+        key_terms:
+          - {term: "Data minimization", definition: "Collecting and keeping only the information needed for a stated purpose."}
+          - {term: "Re-identification", definition: "Working out who a record is about after names have been removed."}
+        see_also: [/privacy, /incident-reporting]
+      - slug: which-rules-apply
+        title: "Which rules may apply"
+        body:
+          - "No single privacy law covers every emergency service record. The HIPAA Privacy Rule applies to covered entities, such as many health care providers and health plans, and to their business associates. Whether a particular EMS provider or fire department is covered depends on what it does."
+          - "Criminal justice information from FBI systems is subject to the CJIS Security Policy. State public records laws may require release of some records and forbid release of parts of others. Contracts and grant terms can add duties."
+          - "When rules seem to conflict, staff should ask the organization's records, privacy or legal contact. Guessing in either direction, by refusing everything or releasing everything, can break a duty."
+        key_terms:
+          - {term: "Protected health information", definition: "Individually identifiable health information held or sent by an organization that HIPAA covers, with some exceptions."}
+          - {term: "Covered entity", definition: "A health plan, health care clearinghouse or health care provider that falls under HIPAA rules."}
+        see_also: [/regulations, /privacy, /definitions]
+      - slug: role-based-access
+        title: "Access, sharing and release"
+        body:
+          - "Role-based access gives people the information their duties require. A fleet manager and a records specialist need different things, and seniority alone is not a reason to see a sensitive file."
+          - "Sharing between agencies should have a stated purpose, a legal basis and a record. A note of what was shared and with whom allows mistakes to be corrected."
+          - "Public release calls for redaction and a second look. For statistics, check whether a withheld value can be worked out from totals or from an older edition."
+        key_terms:
+          - {term: "Role-based access", definition: "Permission to see or change information according to a person's duties."}
+          - {term: "Suppression", definition: "Withholding a published value to protect people or avoid an unreliable figure."}
+        see_also: [/privacy, /methodology, /cyber-defense]
+    quiz:
+      - q: "A table shows a total of 50, with A at 30, B at 18 and C withheld. What is the problem?"
+        options:
+          - "The total is wrong"
+          - "C can be worked out by subtraction"
+          - "B should also be zero"
+          - "Withheld values must always be printed"
+        answer: 1
+        explain: "50 - 30 - 18 = 2, so the withheld figure is revealed. Combining groups or withholding more is needed to protect it."
+      - q: "Does HIPAA apply to every fire department record?"
+        options:
+          - "Yes, because fire departments are public bodies"
+          - "Yes, for any record with a name in it"
+          - "No, it never applies to fire departments"
+          - "Not automatically; it depends on whether the organization or function is covered"
+        answer: 3
+        explain: "HIPAA follows covered entities and their business associates. Some departments or parts of them may be covered through the care they provide, so the facts matter."
+      - q: "A senior manager asks to see a sensitive file out of interest. What principle applies?"
+        options:
+          - "Access should follow duties, not rank or curiosity"
+          - "Senior staff may see everything"
+          - "The file should be made public to be fair"
+          - "The file should be deleted"
+        answer: 0
+        explain: "Role-based access depends on a need tied to the work. Seniority by itself does not create that need."
+      - q: "Names are removed from a report about an unusual event in a small town. Is it now anonymous?"
+        options:
+          - "Yes, names are the only identifiers"
+          - "Yes, if the report is short"
+          - "Not necessarily, because the remaining details may identify someone"
+          - "Yes, if it was published online"
+        answer: 2
+        explain: "Date, place and circumstances can identify a person to neighbors. Removing names is one step, not the whole check."
+      - q: "Two rules seem to conflict over releasing a record. What is the best step?"
+        options:
+          - "Release it to avoid delay"
+          - "Refuse without giving a reason"
+          - "Ask a colleague to decide informally"
+          - "Refer it to the records, privacy or legal contact and document the decision"
+        answer: 3
+        explain: "Automatic release and automatic refusal can each breach a duty. The responsible contact can apply the law, and a record explains the outcome."
+
+  - slug: cyber-governance
+    name: "Cyber governance for service leaders"
+    category: Protection
+    track: Protection
+    level: intermediate
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "How leaders set responsibilities, know what they depend on, and check evidence that protective practices are working, using the NIST Cybersecurity Framework 2.0."
+    details:
+      objective: "Name the six functions of the NIST Cybersecurity Framework 2.0 and separate a stated policy from evidence that it is followed."
+      worked_example:
+        title: "Reviewing evidence for one control"
+        steps:
+          - "A fictional agency's policy says that backups of records are tested. A reviewer asks for evidence covering the last four quarters."
+          - "The agency provides three dated test reports. Two show that a sample was restored and checked. One shows only that a backup job finished."
+          - "The reviewer records four expected tests, two verified, one not verified as a restore test and one missing."
+          - "An owner and a due date are assigned for the gap, and the item goes on the improvement list."
+        result: "The policy exists, and the evidence supports 2 of 4 expected tests."
+        caution: "A result like this guides improvement. It is not a grade of the agency, and real findings should be shared only with those who need them."
+      diagram:
+        title: "The six functions"
+        nodes: ["Govern", "Identify", "Protect", "Detect", "Respond", "Recover"]
+        text_alternative: "Six functions: Govern, Identify, Protect, Detect, Respond and Recover. Govern informs the other five, and the work is continuous, not a one-time sequence."
+      glossary: [least-privilege-term, mfa-term, backup-term, essential-function]
+      duration: "About 30 minutes"
+      audience: [students, administrators, defenders]
+      not_certification: "Completing this course grants no certification, compliance status or authority to test any system."
+    sources: [nist-csf, cisa-cpgs, nist-sp800-53, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES regulation:nist-csf-2", "TEACHES control:security-governance-charter", "TEACHES control:risk-register", "TEACHES control:restore-testing"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: leadership-responsibility
+        title: "A leadership responsibility"
+        body:
+          - "Emergency services rely on digital systems for communications, records, scheduling and public information. Decisions about risk in those systems belong with leaders as well as technical staff."
+          - "The NIST Cybersecurity Framework 2.0 groups outcomes under six functions: Govern, Identify, Protect, Detect, Respond and Recover. Govern covers context, roles, policy, oversight and supply chain risk."
+          - "The framework is voluntary in general. A law, contract or grant may refer to it, so an organization should check its own obligations. The framework describes outcomes and leaves the methods to each organization."
+        key_terms:
+          - {term: "Cybersecurity Framework", definition: "A voluntary NIST framework that organizes cybersecurity outcomes for any kind of organization."}
+          - {term: "Governance", definition: "How an organization sets direction, assigns responsibility and checks results."}
+        see_also: [/cyber-defense, /regulations, /assessment]
+      - slug: know-what-you-depend-on
+        title: "Know what you depend on"
+        body:
+          - "Protection starts with an inventory of services, the systems and information behind them, and the suppliers involved. For each item, name an owner."
+          - "A risk register lists what could go wrong, how serious it would be, what is being done and who is responsible. Review it on a schedule and after significant change."
+          - "Shared services need clear boundaries. A cloud supplier may protect the platform while the agency remains responsible for user accounts, settings and the information it stores. Write the division down."
+        key_terms:
+          - {term: "Risk register", definition: "A maintained list of risks with their owners, treatment and review dates."}
+          - {term: "Shared responsibility", definition: "A division of security duties between a supplier and its customer."}
+        see_also: [/technology, /cyber-defense, /continuity]
+      - slug: evidence-over-assertion
+        title: "Evidence over assertion"
+        body:
+          - "A policy states an intention. Evidence shows what happened: dated access reviews, training records, restore test results and closed improvement items."
+          - "Good measures use a clear numerator and denominator. Accounts reviewed out of accounts due for review is more useful than a statement that access is well managed."
+          - "Foundational practices, such as least privilege, multifactor authentication, tested backups and staff awareness, appear in widely used federal guidance. Leaders do not have to run the tools. They should ask for proof that each practice has an owner and works."
+        key_terms:
+          - {term: "Least privilege", definition: "Giving each person or system only the access its work requires."}
+          - {term: "Multifactor authentication", definition: "Confirming identity with two or more different kinds of proof."}
+        see_also: [/assessment, /cyber-defense, /tabletop]
+    quiz:
+      - q: "Which function was given its own place in the framework to cover roles, policy and oversight?"
+        options:
+          - "Detect"
+          - "Recover"
+          - "Govern"
+          - "Protect"
+        answer: 2
+        explain: "Govern holds the leadership outcomes and informs the other five functions. Detect, Recover and Protect describe more specific groups of outcomes."
+      - q: "An agency says its backups are tested. Which item is the strongest evidence?"
+        options:
+          - "A dated report showing a sample was restored and checked"
+          - "A policy that says backups are tested"
+          - "An invoice for backup software"
+          - "A message that the backup job finished"
+        answer: 0
+        explain: "Only the restore report shows that information could be recovered. A policy, a purchase and a finished job do not demonstrate a working restore."
+      - q: "A records system moves to a cloud supplier. Who is responsible for security?"
+        options:
+          - "The supplier alone"
+          - "Nobody, because the system is off site"
+          - "The agency alone"
+          - "Both, with a written division of duties"
+        answer: 3
+        explain: "Suppliers and customers each hold part of the responsibility. Without a written division, accounts, settings or data may be left without an owner."
+      - q: "Is the NIST Cybersecurity Framework a legal requirement for a local agency?"
+        options:
+          - "Yes, for every agency"
+          - "It is generally voluntary, unless a law, contract or grant makes it a requirement"
+          - "Only for agencies with volunteers"
+          - "Only after an incident"
+        answer: 1
+        explain: "NIST publishes it for voluntary use. A separate instrument may refer to it, which is why each agency should check its own obligations."
+      - q: "Which measure is most useful to a governing board?"
+        options:
+          - "Access is managed very well"
+          - "The team is working hard on access"
+          - "Accounts reviewed out of accounts due for review this quarter"
+          - "The number of employees in the agency"
+        answer: 2
+        explain: "It has a numerator, a denominator and a period, so progress can be followed. The first two are opinions and the last is about something else."
+
+  - slug: responder-wellbeing-basics
+    name: "Responder wellbeing basics"
+    category: Protection
+    track: Protection
+    level: beginner
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "How organizations can support the health of responders through program design, workload awareness, confidential support and learning from reports."
+    details:
+      objective: "Describe the parts of an organizational wellbeing program and read participation figures without exposing or judging individuals."
+      worked_example:
+        title: "Reading program participation"
+        steps:
+          - "A fictional organization has 120 volunteers. 75 attended a wellbeing briefing and 65 attended a session on support options. 40 attended both."
+          - "Subtract the overlap: 75 + 65 - 40 = 100 attended at least one, and 120 - 100 = 20 attended neither."
+          - "The coordinator reports group totals only and asks whether the sessions were held at times everyone could attend."
+          - "Nobody is asked to explain, in public or to a supervisor, why they did or did not attend."
+        result: "100 of 120 attended at least one session. The 20 who attended neither prompt a question about access, not about individuals."
+        caution: "Attendance does not measure health, need or benefit. Use of confidential support should never be reported in a way that could identify a person."
+      diagram:
+        title: "Parts of a wellbeing program"
+        nodes: ["Leadership commitment", "Work design", "Education", "Confidential support", "Feedback and improvement"]
+        text_alternative: "Five connected parts: leadership commitment, work design, education, confidential support, and feedback and improvement, which leads back to leadership commitment."
+      glossary: [peer-support, fatigue-term, phi-term, volunteer-staff]
+      duration: "About 20 minutes"
+      audience: [students, volunteers, administrators]
+      not_certification: "Completing this course grants no certification, is not medical or counseling advice and does not qualify anyone to provide peer support."
+    sources: [niosh-responders, osha-emergency, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES capability:responder-wellbeing", "TEACHES guidance:fatigue-management-principles", "TEACHES guidance:mental-health-support-programs", "TEACHES guidance:injury-prevention-programs"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: an-organizational-matter
+        title: "Wellbeing as an organizational matter"
+        body:
+          - "Emergency work can involve long hours, physical strain, exposure to hazards and distressing events. Call-takers, records staff and public works crews may be affected as well as field responders."
+          - "Support works best when it does not depend only on individuals asking for help. Organizations shape schedules, staffing arrangements, equipment, supervision and culture, and all of these affect health."
+          - "Legal duties differ. Federal OSHA covers most private employers, while state and local government workers are covered in states with an OSHA-approved plan that includes them. The position of volunteers varies. Check which rules apply."
+        key_terms:
+          - {term: "Work design", definition: "How schedules, tasks, equipment and supervision are arranged."}
+          - {term: "State plan", definition: "A state-run workplace safety program approved by OSHA."}
+        see_also: [/responder-safety, /workforce, /regulations]
+      - slug: elements-of-a-program
+        title: "What a program can include"
+        body:
+          - "Programs often combine several elements: fatigue management policies, injury prevention, education, employee assistance, access to qualified mental health professionals and trained peer support."
+          - "Peer support means that trained colleagues listen and help people find resources. It does not replace professional care, and its limits on confidentiality should be explained at the start."
+          - "Offer support in ways that people on different shifts, volunteers and people with disabilities can use. A service offered only during office hours reaches only some of the workforce."
+        key_terms:
+          - {term: "Peer support", definition: "Help from a trained colleague who listens and connects people with resources."}
+          - {term: "Fatigue", definition: "Reduced ability to function caused by insufficient rest, long hours or demanding work."}
+        see_also: [/responder-safety, /volunteering]
+      - slug: learning-and-privacy
+        title: "Learning while protecting privacy"
+        body:
+          - "Reports of injuries, near misses and hazards help an organization improve. People are more willing to report when the response is fair and focuses on conditions instead of blame."
+          - "Keep health information separate from ordinary personnel decisions, limit access and publish only group results. In a small unit even a total can point to a person."
+          - "Choose measures with care. A rise in reports may show greater trust in the process, so it should not be read automatically as a decline in safety."
+        key_terms:
+          - {term: "Near miss", definition: "An event that could have caused harm but did not."}
+          - {term: "Confidentiality", definition: "Limits on who may learn information, including any stated exceptions."}
+        see_also: [/privacy, /responder-safety, /facility-safety]
+    quiz:
+      - q: "What is the role of peer support?"
+        options:
+          - "To diagnose health conditions"
+          - "To replace professional care"
+          - "To report colleagues to management"
+          - "To listen and help people find resources"
+        answer: 3
+        explain: "Peer supporters are trained colleagues with defined limits. Diagnosis and care belong to qualified professionals, and reporting on people would undermine trust."
+      - q: "Near-miss reports rise after a new reporting process begins. What is the best reading?"
+        options:
+          - "More investigation is needed, since greater willingness to report could explain the rise"
+          - "Safety has definitely declined"
+          - "The new process should be stopped"
+          - "Staff are reporting falsely"
+        answer: 0
+        explain: "The process changed at the same time as the count. More trust, more events or both could be the cause, and the number alone cannot say which."
+      - q: "100 of 120 volunteers attended at least one session. What question about the other 20 is appropriate?"
+        options:
+          - "Which of them has a health problem?"
+          - "Should they be removed from the roster?"
+          - "Were the sessions held at times and in formats they could use?"
+          - "Why do they not care about wellbeing?"
+        answer: 2
+        explain: "The figure can point to an access problem the organization can fix. It holds no information about health or attitudes, and seeking it would invade privacy."
+      - q: "Why is wellbeing described as an organizational matter?"
+        options:
+          - "Individuals have no role in it"
+          - "Schedules, equipment, supervision and culture shape health at work"
+          - "Only leaders experience stress"
+          - "The law forbids individuals from asking for help"
+        answer: 1
+        explain: "Many influences on health are set by the organization. Individual choices still matter, but they cannot correct a harmful schedule or poor equipment."
+      - q: "A five-person unit wants to publish how many members used confidential counseling. What is the concern?"
+        options:
+          - "The number would be too large to print"
+          - "Counseling use is always public"
+          - "The figure must be converted to a percentage"
+          - "Even a total could identify someone in such a small group"
+        answer: 3
+        explain: "In a group of five, colleagues could easily guess who is meant. A percentage does not help, because the group size is known."
+
+  - slug: continuity-basics
+    name: "Continuity basics"
+    category: Protection
+    track: Protection
+    level: intermediate
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "How organizations keep essential functions going during a disruption, how recovery objectives are set, and how to measure service delivered while restoring it."
+    details:
+      objective: "Identify essential functions, distinguish recovery time from recovery point objectives, and calculate aggregate fulfillment over a disruption."
+      worked_example:
+        title: "Four days of service restoration"
+        steps:
+          - "A fictional office needs to deliver 100 abstract service units each day for four days. Total demand is 400."
+          - "It delivers 60, 80, 90 and 100. The total delivered is 330."
+          - "Divide: 330 / 400 = 82.5% aggregate fulfillment."
+          - "Add the daily shortfalls: 40 + 20 + 10 + 0 = 70 unmet unit-days."
+        result: "82.5% fulfillment, with 70 unmet unit-days."
+        caution: "Reaching 100 on day four does not erase the earlier shortfall. The units are abstract and do not describe any real service."
+      diagram:
+        title: "The continuity cycle"
+        nodes: ["Essential functions", "Dependencies", "Strategies", "Plan and training", "Exercise", "Improvement"]
+        text_alternative: "Six steps in a loop: identify essential functions, map dependencies, choose strategies, write the plan and train people, exercise it, and improve, which leads back to the start."
+      glossary: [coop, essential-function, rto-term, rpo-term, backup-term, redundancy]
+      duration: "About 30 minutes"
+      audience: [students, administrators, defenders]
+      not_certification: "Completing this course grants no certification and no authority to activate or approve a continuity plan."
+    sources: [nist-sp800-34, nist-csf, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES capability:continuity", "TEACHES guidance:essential-functions", "TEACHES control:service-continuity-plan", "TEACHES regulation:cora-continuity-guidance"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: functions-before-systems
+        title: "Start with functions, not systems"
+        body:
+          - "Continuity planning asks how an organization will keep doing its most important work when something it relies on is not available. The cause may be a storm, a power failure, a staff shortage or a computer outage."
+          - "Begin with essential functions, the activities that cannot stop or can pause only briefly. Then list what each one needs: people, places, information, equipment, suppliers and communications."
+          - "Starting from systems tends to produce a list of technology. Starting from functions shows that some work can continue on paper, while other work depends on a single person's knowledge."
+        key_terms:
+          - {term: "Essential function", definition: "An activity that must continue, or resume quickly, during a disruption."}
+          - {term: "Continuity of operations", definition: "Planning and capability to carry on essential functions through a disruption."}
+        see_also: [/continuity, /cross-sector, /technology]
+      - slug: time-and-data-objectives
+        title: "Time and data objectives"
+        body:
+          - "A recovery time objective, or RTO, states how long a system or resource may be unavailable before the effect becomes unacceptable. A recovery point objective, or RPO, states how much recent data loss can be accepted, expressed as a span of time."
+          - "The two answer different questions. One is about waiting and the other about missing information. A nightly backup, for example, cannot meet an objective of losing no more than one hour of records."
+          - "Objectives are decisions by the organization, based on effect and cost. They are goals to test against, not promises that recovery will happen on time."
+        key_terms:
+          - {term: "RTO", definition: "Recovery time objective, the target limit on how long something may be unavailable."}
+          - {term: "RPO", definition: "Recovery point objective, the target limit on data loss, measured in time."}
+        see_also: [/continuity, /cyber-defense, /definitions]
+      - slug: test-and-verify
+        title: "Test, restore and verify"
+        body:
+          - "A plan that has never been exercised is a set of assumptions. A discussion-based exercise can reveal missing contacts, unclear authority and forgotten dependencies at modest cost."
+          - "Restoring a system is not the last step. Records made by hand during the outage must be entered, compared and checked. Someone should confirm that the information is complete before normal reports resume."
+          - "Measure the whole period. Aggregate fulfillment and unmet units show the effect on service, while the date of full restoration shows only when it ended."
+        key_terms:
+          - {term: "Manual fallback", definition: "An agreed way to carry on work without the usual system."}
+          - {term: "Restoration verification", definition: "Checking that systems and records are complete and correct after recovery."}
+        see_also: [/simulation, /tabletop, /cases]
+    quiz:
+      - q: "Demand is 100 units a day for four days, and 60, 80, 90 and 100 are delivered. What is aggregate fulfillment?"
+        options:
+          - "100%"
+          - "82.5%"
+          - "70%"
+          - "90%"
+        answer: 1
+        explain: "Total delivered is 330 and total demand is 400, so 330 / 400 = 82.5%. The 70 in this example is the number of unmet unit-days, not a percentage."
+      - q: "What does a recovery point objective describe?"
+        options:
+          - "How long a system may be down"
+          - "How many people must be on duty"
+          - "Where the backup site is"
+          - "How much recent data loss is acceptable, measured in time"
+        answer: 3
+        explain: "The point refers to the moment in time to which data can be recovered. The acceptable length of an outage is the recovery time objective."
+      - q: "Backups run once a night. An organization can accept losing at most one hour of records. What follows?"
+        options:
+          - "The backup schedule cannot meet the objective"
+          - "The objective is met every night"
+          - "The recovery time is one hour"
+          - "No backup is needed"
+        answer: 0
+        explain: "A failure late in the day could lose many hours of records, far more than one. Either the schedule or the objective has to change."
+      - q: "Why start continuity planning with functions instead of systems?"
+        options:
+          - "Systems are never important"
+          - "Functions are easier to buy"
+          - "It shows which work matters and everything it depends on, including people"
+          - "The law forbids listing systems"
+        answer: 2
+        explain: "A system list misses people, places, suppliers and paper processes. Working from functions brings those dependencies into view."
+      - q: "A records system is back online after an outage. What should happen before normal reporting resumes?"
+        options:
+          - "Nothing, because the system is running"
+          - "Delete the records made by hand"
+          - "Announce that no data was lost"
+          - "Enter, compare and verify the records created during the outage"
+        answer: 3
+        explain: "A running system may still have gaps or duplicates. Reconciling manual records comes before any claim about completeness."

@@ -1,0 +1,410 @@
+table: learning_courses
+sources: []
+items:
+  - slug: 911-terminology
+    name: "The language of 911"
+    category: Service journeys
+    track: Service journeys
+    level: beginner
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services]
+    summary: "Plain explanations of calls, reports, events, dispatch and Next Generation 911, so that readers can tell what a 911 figure is really counting."
+    details:
+      objective: "Use the terms call, report, incident and response correctly, and explain why a 911 call total is not a total of emergencies."
+      worked_example:
+        title: "Three reports about one tree"
+        steps:
+          - "In a fictional storm, reports R1, R2 and R3 arrive at minutes 0, 2 and 4."
+          - "A reviewer reads the details and links all three to incident I1."
+          - "Count the reports: 3. Count the incidents: 1."
+          - "Report R2 is then received again by the system, unchanged. Its identifier already exists, so nothing is added."
+        result: "3 reports and 1 incident, both before and after the repeated message."
+        caution: "The link was made by a person using details in the scenario. Similar timing alone does not prove that two reports describe the same event."
+      diagram:
+        title: "From a request for help to a record"
+        nodes: ["Request received", "Information gathered", "Event record created", "Service notified", "Record closed"]
+        text_alternative: "Five steps in order: a request is received, information is gathered, an event record is created, a service is notified, and the record is closed. Several requests can lead to one event record."
+      glossary: [psap, ecc, telecommunicator, cad, ng911, e911]
+      duration: "About 20 minutes"
+      audience: [students, volunteers, administrators, analysts]
+      not_certification: "Completing this course grants no certification and no authority to answer, process or dispatch calls."
+    sources: [fcc-ng911-order, crs-ng911, safecom, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES capability:911-emergency-communications", "TEACHES measure:call", "TEACHES measure:report", "TEACHES technology:next-generation-911"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: people-and-places
+        title: "People and places"
+        body:
+          - "A public safety answering point, or PSAP, is a place where 911 calls are answered. Emergency communications center, or ECC, is a broader and increasingly common name. Some documents use the two almost interchangeably, so check how each defines them."
+          - "The people who do this work are often called telecommunicators. Depending on the center, one person may both take calls and coordinate field units, or the duties may be split between call-takers and dispatchers."
+          - "Centers are run by many kinds of organization, including cities, counties, sheriff's offices and regional authorities. Their service boundaries do not always match city or county lines."
+        key_terms:
+          - {term: "PSAP", definition: "Public safety answering point, a facility where 911 calls are answered."}
+          - {term: "Telecommunicator", definition: "A trained professional who receives requests for help, coordinates services, or both."}
+        see_also: [/911, /services/911-call-taking, /archetypes]
+      - slug: calls-reports-and-incidents
+        title: "Calls, reports and incidents"
+        body:
+          - "A call is one contact with the center. A report is information about something that happened. An incident is the event itself as defined by the record system. One incident may bring many calls, and a call may turn out not to involve an emergency."
+          - "Computer-aided dispatch, or CAD, is software that supports the creation and tracking of event records. Different centers set up their categories and rules differently, so their totals may not be comparable."
+          - "When you see a large 911 figure, ask what was counted. Calls, texts, unintentional contacts, transferred calls and outgoing calls may or may not be included."
+        key_terms:
+          - {term: "CAD", definition: "Computer-aided dispatch, software used to record events and support coordination of services."}
+          - {term: "Transferred call", definition: "A call passed from one center to another, which both may count."}
+        see_also: [/definitions, /follow-an-incident, /technology]
+      - slug: enhanced-and-next-generation
+        title: "Enhanced and Next Generation 911"
+        body:
+          - "Enhanced 911, or E911, refers to systems that supply a callback number and location information along with a call. Next Generation 911, or NG911, moves the underlying network to Internet Protocol, which can carry voice, text and other data."
+          - "NG911 is a transition, not a single switch. Networks, equipment, data, funding, governance and training may move at different speeds, and states and localities organize the work in their own ways."
+          - "New ways to send information also create new duties. Centers need policies for storing records, protecting privacy, responding to records requests and serving people with disabilities."
+        key_terms:
+          - {term: "NG911", definition: "Next Generation 911, a 911 system built on Internet Protocol networks."}
+          - {term: "E911", definition: "Enhanced 911, which supplies callback and location information with a call."}
+        see_also: [/technology, /privacy, /funding]
+    quiz:
+      - q: "Reports R1, R2 and R3 are all linked to incident I1. Which count is right?"
+        options:
+          - "3 reports, 3 incidents"
+          - "1 report, 3 incidents"
+          - "3 reports, 1 incident"
+          - "1 report, 1 incident"
+        answer: 2
+        explain: "Linking connects reports to the event they describe without deleting them. All three reports remain, and they share one incident."
+      - q: "The system receives an unchanged copy of R2. What should happen to the report count?"
+        options:
+          - "It stays at 3"
+          - "It rises to 4"
+          - "It falls to 2"
+          - "It resets to 0"
+        answer: 0
+        explain: "The copy carries an identifier already in the record, so it is the same report. Counting it again would inflate the total."
+      - q: "What does computer-aided dispatch software do?"
+        options:
+          - "It replaces the people who answer calls"
+          - "It counts every resident in a service area"
+          - "It provides federal funding to centers"
+          - "It supports recording events and coordinating services"
+        answer: 3
+        explain: "CAD is a record and coordination tool used by people. It neither replaces them nor provides population data or funding."
+      - q: "Which description of NG911 is most accurate?"
+        options:
+          - "A new telephone number that replaces 911"
+          - "A gradual move of 911 systems to Internet Protocol networks"
+          - "A single federal call center"
+          - "A smartphone application for residents"
+        answer: 1
+        explain: "NG911 changes the network and data behind the same 911 number. The transition proceeds at different speeds and stays organized by states and localities."
+      - q: "Center A reports more calls than Center B. What should you check first?"
+        options:
+          - "Which center has the newer building"
+          - "Whether Center B is underperforming"
+          - "What each center includes in its definition of a call"
+          - "Whether Center A serves more hospitals"
+        answer: 2
+        explain: "Transfers, texts, outgoing and unintentional calls may be included by one center and not the other. A difference in totals means little until the definitions match."
+
+  - slug: fire-rescue-reporting
+    name: "How fire and rescue reporting works"
+    category: Service journeys
+    track: Service journeys
+    level: intermediate
+    disciplines: [fire-rescue]
+    summary: "How a fire department's incident record becomes part of national information, and why a national estimate differs from a count of submitted records."
+    details:
+      objective: "Trace an incident record from department to national system and combine completion rates using their numerators and denominators."
+      worked_example:
+        title: "Combining two completion rates"
+        steps:
+          - "Fictional Department A completed 90 of 100 records, which is 90%. Department B completed 5 of 10, which is 50%."
+          - "Averaging the two percentages gives 70%, which treats B's 10 records as if they weighed as much as A's 100."
+          - "Add the counts instead: 90 + 5 = 95 completed, and 100 + 10 = 110 records."
+          - "Divide: 95 / 110 = 86.36%."
+        result: "The combined completion rate is 86.36%, not 70%."
+        caution: "Completion tells you that required fields were filled in. It does not show that the entries are accurate."
+      diagram:
+        title: "From incident to national estimate"
+        nodes: ["Incident", "Department record", "Quality review", "National system", "Published estimate"]
+        text_alternative: "Five steps in order: an incident leads to a department record, which goes through quality review, enters a national system, and may contribute to a published estimate. Some incidents never reach the last steps."
+      glossary: [nfirs-term, neris-term, estimate, coverage-term, denominator]
+      duration: "About 30 minutes"
+      audience: [students, administrators, analysts]
+      not_certification: "Completing this course grants no certification and no authority to submit or approve fire incident records."
+    sources: [usfa-statistics, usfa-nfirs-sunset, usfa-neris, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES discipline:fire-rescue", "TEACHES concept:incident-record", "TEACHES guidance:reporting-coverage", "TEACHES measure:incident"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: life-of-a-record
+        title: "The life of a fire record"
+        body:
+          - "After an incident, a member of the department documents what kind of event it was, when and where it occurred, and what service was provided. A supervisor or records specialist may review the entry before it is submitted."
+          - "Fire departments handle far more than fires. Medical calls, rescues, hazardous conditions, public assistance and false alarms may all produce records. A department's total incidents should never be described as its total fires."
+          - "Local records also serve local needs: budget discussions, prevention programs, public records requests and organizational learning."
+        key_terms:
+          - {term: "Incident record", definition: "Structured documentation of one event under a system's definitions."}
+          - {term: "Quality review", definition: "A check for missing, inconsistent or implausible entries."}
+        see_also: [/incident-reporting, /services/fire-response-services, /fire-rescue]
+      - slug: national-systems
+        title: "National systems"
+        body:
+          - "For decades the National Fire Incident Reporting System, or NFIRS, gathered records nationally. It has been retired. Its successor is the National Emergency Response Information System, or NERIS."
+          - "The changeover affects how data should be read. Calendar year 2025 was a hybrid year in which both systems were involved. Incidents that occurred in calendar year 2026 are reported only in NERIS."
+          - "The two systems differ in structure and categories. A change between years may reflect the switch and not a change in the number of fires."
+        key_terms:
+          - {term: "NFIRS", definition: "National Fire Incident Reporting System, the retired national system."}
+          - {term: "NERIS", definition: "National Emergency Response Information System, the successor to NFIRS."}
+        see_also: [/methodology, /data, /technology]
+      - slug: records-and-estimates
+        title: "Records, estimates and rates"
+        body:
+          - "The U.S. Fire Administration publishes national estimates of reported fires. An estimate uses statistical methods to describe a wider group than the records alone. It is not a count of submitted forms."
+          - "Coverage describes which departments, periods and incidents are present in the data. When coverage rises, record totals can rise too, even if nothing changed in the community."
+          - "When combining rates from several departments, go back to the counts. Add the numerators, add the denominators and divide once."
+        key_terms:
+          - {term: "Estimate", definition: "A calculated value for a wider group, based on partial or sampled information and stated methods."}
+          - {term: "Coverage", definition: "The share or range of a group that is present in a dataset."}
+        see_also: [/methodology, /definitions, /compare]
+    quiz:
+      - q: "Department A completed 90 of 100 records and Department B completed 5 of 10. What is the combined rate?"
+        options:
+          - "70%"
+          - "86.36%"
+          - "90%"
+          - "50%"
+        answer: 1
+        explain: "Add the counts and divide once: 95 / 110 = 86.36%. The 70% figure averages two percentages that rest on very different numbers of records."
+      - q: "What is a national fire estimate?"
+        options:
+          - "An exact count of every fire"
+          - "The number of forms submitted in a year"
+          - "A target set for fire departments"
+          - "A calculated figure for a wider group than the records alone"
+        answer: 3
+        explain: "Estimates use stated methods to go beyond the submitted records. That is why an estimate and a record count can differ without either being wrong."
+      - q: "An incident occurs in March 2026. Which national system takes the report?"
+        options:
+          - "NERIS only"
+          - "NFIRS only"
+          - "Both systems equally"
+          - "Neither, because reporting has ended"
+        answer: 0
+        explain: "NFIRS has been retired, and calendar year 2026 incidents are reported only in NERIS. The hybrid year was 2025."
+      - q: "A department recorded 1,000 incidents. A headline says it fought 1,000 fires. What is wrong?"
+        options:
+          - "The headline should use an estimate"
+          - "The number should be divided by population"
+          - "Incidents include medical calls, rescues, false alarms and other events"
+          - "Departments may not publish incident totals"
+        answer: 2
+        explain: "Fire is only one incident type. The headline replaces a broad unit with a narrower one, so the claim is unsupported."
+      - q: "A department's records are 95% complete. What does that show?"
+        options:
+          - "95% of entries are accurate"
+          - "95% of required entries or records meet the completeness rule"
+          - "95% of incidents were handled well"
+          - "95% of residents were served"
+        answer: 1
+        explain: "Completeness concerns whether information is present. Accuracy, service quality and population reach need separate evidence."
+
+  - slug: ems-measures
+    name: "Making sense of EMS measures"
+    category: Service journeys
+    track: Service journeys
+    level: intermediate
+    disciplines: [emergency-medical-services, fire-rescue]
+    summary: "The difference between EMS activations, patient encounters and transports, and why national EMS totals do not count people."
+    details:
+      objective: "Distinguish activations, encounters, transports and people, and calculate an event rate without implying unique patients."
+      worked_example:
+        title: "A rate of 20 per 1,000"
+        steps:
+          - "A fictional area has 2,400 reported events in one year and 120,000 residents in the same area and period."
+          - "Divide events by residents: 2,400 / 120,000 = 0.02."
+          - "Multiply by 1,000 to make the figure easier to read: 20 events per 1,000 residents."
+          - "Write the sentence with its unit, area and year, and name the source of both figures."
+        result: "20 reported events per 1,000 residents."
+        caution: "This does not mean that 20 of every 1,000 residents used the service. One person may account for several events, and visitors may appear in the events but not in the population."
+      diagram:
+        title: "Four different counts"
+        nodes: ["Activation", "Patient encounter", "Transport", "Person"]
+        text_alternative: "Four boxes in order: activation, patient encounter, transport, person. Each is a separate unit. An activation may involve no encounter, an encounter may involve no transport, and one person may appear in several records."
+      glossary: [activation, patient-encounter-term, transport-term, epcr, nemsis-term, denominator]
+      duration: "About 25 minutes"
+      audience: [students, administrators, analysts]
+      not_certification: "Completing this course grants no certification, clinical qualification or operational authority."
+    sources: [nemsis, nhtsa-ems, census-popest, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES measure:ems-activation", "TEACHES measure:patient-encounter", "TEACHES measure:transport", "TEACHES org:nemsis-tac"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: activation-encounter-transport
+        title: "Activation, encounter, transport"
+        body:
+          - "An activation is recorded when an EMS unit is asked to respond. It is a unit of activity. The request may be canceled, or the crew may find nobody who needs care."
+          - "A patient encounter is recorded when a crew makes contact with a patient under the system's definition. A transport is recorded when a patient is taken somewhere by the service."
+          - "None of these is a count of people. If two units are sent to one event, two activations may exist for one patient. A person who needs help twice in a year may appear in two encounters."
+        key_terms:
+          - {term: "Activation", definition: "A recorded request for an EMS unit to respond."}
+          - {term: "Transport", definition: "A recorded instance of an EMS service carrying a patient to a destination."}
+        see_also: [/emergency-medical-services, /definitions, /services/ems-transport-services]
+      - slug: where-the-data-comes-from
+        title: "Where the data comes from"
+        body:
+          - "Crews document their work in an electronic patient care report, or ePCR. A national data standard maintained through the National EMS Information System, or NEMSIS, gives common names and formats to many of the fields."
+          - "States collect records from agencies and may send a defined set to the national database. The published monthly reports count activation records submitted by participating agencies. They are not a census of EMS use."
+          - "Participation can change over time. If more agencies submit records this year, the total can rise without any rise in need."
+        key_terms:
+          - {term: "ePCR", definition: "Electronic patient care report, the record a crew completes about an EMS response."}
+          - {term: "NEMSIS", definition: "National EMS Information System, which maintains the national EMS data standard and database."}
+        see_also: [/technology, /incident-reporting, /data]
+      - slug: rates-and-privacy
+        title: "Rates and privacy"
+        body:
+          - "A rate divides a count by a population or another base, called the denominator. The count and the denominator should cover the same place and the same period."
+          - "Small numbers need care. In a small community, a detailed table can point to an individual even without a name. Publishers may withhold small cells, a practice called suppression. A withheld value is not zero."
+          - "EMS records can contain health information. Public reports should use aggregates, and access to individual records should follow the law and policies that apply."
+        key_terms:
+          - {term: "Denominator", definition: "The number below the line in a rate, showing the base being compared against."}
+          - {term: "Suppression", definition: "Withholding a value, often because it is small enough to identify someone or be unreliable."}
+        see_also: [/privacy, /methodology, /compare]
+    quiz:
+      - q: "2,400 reported events occurred among 120,000 residents. What is the rate per 1,000?"
+        options:
+          - "2"
+          - "50"
+          - "200"
+          - "20"
+        answer: 3
+        explain: "2,400 / 120,000 = 0.02, and 0.02 x 1,000 = 20. The result of 50 comes from dividing residents by events, which reverses the rate."
+      - q: "Two units are sent to one event involving one patient. Which outcome is possible?"
+        options:
+          - "Two activations for one patient"
+          - "Two patients, because there were two units"
+          - "No record, because the units duplicate each other"
+          - "One activation, because only one patient was present"
+        answer: 0
+        explain: "Activations follow units being asked to respond, not patients. Two units can therefore produce two activations for one person."
+      - q: "What do NEMSIS monthly activity reports count?"
+        options:
+          - "Unique patients treated nationwide"
+          - "Ambulances in service"
+          - "Activation records submitted by participating agencies"
+          - "Hospital admissions"
+        answer: 2
+        explain: "The unit is a submitted activation record. It depends on participation and does not identify unique people."
+      - q: "A table shows a suppressed value for a small county. How should you treat it?"
+        options:
+          - "Enter zero"
+          - "Keep it as withheld and do not try to work it out"
+          - "Copy the value from the nearest county"
+          - "Subtract the other counties from the state total to recover it"
+        answer: 1
+        explain: "Suppressed means a value exists but is withheld. Zero would be false, and subtracting to recover it defeats the protection."
+      - q: "A report says 20 events per 1,000 residents. Which statement is supported?"
+        options:
+          - "20 in 1,000 residents were patients"
+          - "2% of residents were transported"
+          - "The service is well prepared"
+          - "Reported events equaled 20 for each 1,000 residents in the same area and period"
+        answer: 3
+        explain: "The rate relates events to population size. Repeat users, visitors, transports and preparedness are not described by it."
+
+  - slug: law-enforcement-records
+    name: "Law enforcement records in context"
+    category: Service journeys
+    track: Service journeys
+    level: intermediate
+    disciplines: [law-enforcement]
+    summary: "The main kinds of law enforcement records, what crime statistics do and do not describe, and how corrections, access and privacy are handled."
+    details:
+      objective: "Distinguish calls for service, incident reports and reported offenses, and explain how a record is corrected without erasing its history."
+      worked_example:
+        title: "Correcting a link without deleting it"
+        steps:
+          - "In the fictional scenario, reports R1, R2 and R3 were all linked to incident I1. Later review shows that R3 describes a separate event."
+          - "Instead of overwriting the old link, the reviewer adds a new entry that supersedes it and links R3 to incident I2."
+          - "Recount: 3 reports, and now 2 incidents."
+          - "I1 is closed. I2 is open, so its closure time is unknown and stays blank."
+        result: "3 reports, 2 incidents, 1 closed and 1 open. The earlier version of the record is still visible."
+        caution: "An open incident has no closure duration. Filling in zero or today's date would invent a fact."
+      diagram:
+        title: "A correction that keeps its history"
+        nodes: ["Original link", "Review", "Superseding entry", "Current view", "Preserved history"]
+        text_alternative: "Five steps in order: the original link is reviewed, a superseding entry is added, the current view changes, and the original remains in preserved history."
+      glossary: [public-record, redaction, cjis-term, records-retention-term, supersession]
+      duration: "About 25 minutes"
+      audience: [students, administrators, analysts]
+      not_certification: "Completing this course grants no certification, no records access and no law enforcement authority."
+    sources: [bjs-csllea, fbi-ucr, nist-sp800-53, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES service:police-records-services", "TEACHES technology:records-management-systems", "TEACHES regulation:cjis-security-policy", "TEACHES regulation:state-public-records-laws"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: kinds-of-records
+        title: "Kinds of records"
+        body:
+          - "A call for service is a request or activity logged by a communications center or agency. An incident report is a fuller account written when policy calls for one. Many calls do not lead to a report."
+          - "Other records cover property, victim support referrals, training and administration. Each has its own purpose, access rules and retention period."
+          - "Records specialists review entries, process requests, protect restricted information and dispose of records when the schedule allows. Their work affects both public trust and the quality of statistics."
+        key_terms:
+          - {term: "Call for service", definition: "A logged request or activity, which may or may not lead to a written report."}
+          - {term: "Records management system", definition: "Software for storing, finding, protecting and retaining agency records."}
+        see_also: [/law-enforcement, /services/police-records-services, /incident-reporting]
+      - slug: what-crime-statistics-describe
+        title: "What crime statistics describe"
+        body:
+          - "The FBI's Uniform Crime Reporting Program compiles offenses reported by participating agencies. An offense that nobody reported does not appear, and participation can change from year to year."
+          - "Reported offenses do not measure emergency workload. Officers also spend time on traffic, community contact, assistance to other services, court appearances and administration."
+          - "Agency counts have boundaries too. The Bureau of Justice Statistics census for 2018 covers state and local agencies with at least one full-time-equivalent sworn officer. Always read who is in the group before quoting a total."
+        key_terms:
+          - {term: "Reported offense", definition: "An offense known to and recorded by a participating agency."}
+          - {term: "Sworn officer", definition: "An employee with legal authority to enforce the law, as defined by the applicable state."}
+        see_also: [/methodology, /definitions, /workforce-trends]
+      - slug: access-and-correction
+        title: "Access, privacy and correction"
+        body:
+          - "Many government records are open to the public on request, but exemptions protect certain information. State law usually governs state and local agencies, while the federal Freedom of Information Act applies to federal agencies."
+          - "Redaction removes protected information from a copy before release. Criminal justice information obtained through FBI systems also carries security requirements for the agencies and contractors that handle it."
+          - "Corrections should be visible. A superseding entry states what changed, when and why, while the earlier version is kept. Silent editing makes it hard to explain why last month's figure and this month's figure differ."
+        key_terms:
+          - {term: "Redaction", definition: "Removing protected information from a copy of a record before it is shared."}
+          - {term: "Supersession", definition: "Replacing an earlier entry with a later one while keeping both and the link between them."}
+        see_also: [/privacy, /regulations, /follow-an-incident]
+    quiz:
+      - q: "R3 is found to describe a separate event. What is the correct count after the correction?"
+        options:
+          - "3 reports and 2 incidents"
+          - "2 reports and 2 incidents"
+          - "4 reports and 2 incidents"
+          - "3 reports and 1 incident"
+        answer: 0
+        explain: "Changing a link does not create or remove a report, so there are still 3. R3 now points to I2, which makes 2 incidents."
+      - q: "Incident I2 is still open. What should its closure duration show?"
+        options:
+          - "0 minutes"
+          - "45 minutes, copied from I1"
+          - "Unknown or not yet available"
+          - "The average of all closed incidents"
+        answer: 2
+        explain: "No closure has happened, so no duration exists. Zero, a copied value and an average would each present an invented fact."
+      - q: "Why are reported offenses a poor measure of an agency's workload?"
+        options:
+          - "They are always overstated"
+          - "They leave out much of what officers do and depend on reporting"
+          - "They include only federal crimes"
+          - "They are secret"
+        answer: 1
+        explain: "Traffic, assistance, court and administrative work are not offenses, and unreported events are missing. The figure answers a different question."
+      - q: "Which law usually governs a request for a city police department's records?"
+        options:
+          - "The federal Freedom of Information Act"
+          - "The HIPAA Privacy Rule"
+          - "The Stafford Act"
+          - "The state's public records law"
+        answer: 3
+        explain: "The federal act covers federal agencies. State and local agencies are generally covered by state public records law, with its own exemptions."
+      - q: "Why keep the earlier version when a record is corrected?"
+        options:
+          - "So that both versions can be added to the total"
+          - "Because storage is free"
+          - "So that readers can see what changed and why published figures differ"
+          - "Because corrections are not allowed"
+        answer: 2
+        explain: "Preserved history explains differences and supports accountability. Only the current version counts, so nothing is added twice."

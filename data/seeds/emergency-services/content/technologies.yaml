@@ -1,0 +1,479 @@
+table: technologies
+sources:
+  - {slug: nara-records, name: Federal Records Management, publisher: National Archives and Records Administration, url: "https://www.archives.gov/records-mgmt", license: U.S. Government work, access_method: web, notes: "Records management guidance for federal agencies. State and local agencies follow their own records laws."}
+items:
+  - slug: computer-aided-dispatch
+    name: Computer-aided dispatch (CAD)
+    category: Communications and dispatch
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, public-works, emergency-management]
+    summary: "Computer-aided dispatch is the software a communications center uses to create events, see resource status and record assignments. It supports trained staff and leaves a timeline other systems may rely on."
+    details:
+      purpose: "Keep the request, place, resources and actions for an event in one working record."
+      technical_description: "A CAD application combines an event database with address data, unit status, agency rules and a time log. It may suggest options from local policy, while a person remains responsible for the decision."
+      alternate_terms: ["CAD (not computer-aided design)", "Dispatch system", "Event management system"]
+      discipline_relationships: "One center may dispatch police, fire and EMS from a single CAD, or pass an event to another center's system. Public works may receive only selected notifications."
+      organizational_context: "A city, county, regional authority or consortium may own the system. Participating agencies still need a voice in codes, data quality and retention."
+      inputs: ["Information from a caller, alarm or partner", "Verified location data", "Unit and personnel status", "Locally approved response policies"]
+      outputs: ["Event number and timeline", "Assignments and status history", "Extracts for records and performance review"]
+      units:
+        - "CAD event: one system record; not always one real-world incident"
+        - "Unit assignment: one resource linked to an event; not a separate incident"
+        - "Status change: a time-stamped entry; not independent proof of what occurred in the field"
+      workforce_categories: ["Call takers", "Dispatchers", "CAD administrators", "Address data staff", "Agency liaisons"]
+      governance: "A user group or governing board should approve shared codes, permissions, policy changes and data requests. Each agency's authority must remain visible."
+      lifecycle:
+        - "Define: agencies agree on functions and vocabulary"
+        - "Configure and test: staff check workflows with fictional records"
+        - "Operate: users create and update events"
+        - "Maintain: owners approve data, policy and software changes"
+        - "Reconcile: outage records and duplicates are corrected"
+        - "Transition: history is migrated or preserved before retirement"
+      associated_technologies: ["Telephone and NG911 systems", "Mobile data", "GIS", "Records management", "Station alerting"]
+      interoperability: "CAD-to-CAD exchange can reduce repeated entry between centers. It needs mapped event types, shared identifiers and agreement about which record controls each field."
+      privacy: "Free-text notes may contain health, victim or household information. Access, public release and copied reports need separate review."
+      safety: "Clear displays, manageable alerts and trained staff help prevent technology from distracting people during demanding work."
+      resilience: "Centers keep a practiced manual method and later enter records with their original times and a mark showing late entry."
+      standards: ["NENA and APCO consensus standards, where adopted", "CJIS Security Policy when criminal justice information is involved", "Local records schedules"]
+      lessons:
+        - "A common platform still needs common definitions."
+        - "Time-stamp comparisons mean little until each clock and event is defined."
+      limits: "Does not show live events, dispatch rules, screen procedures or vendor rankings."
+      layers:
+        reporting: "Incoming information becomes an event with a source, time and place."
+        coordination: "Staff see related events and current resource status across participating agencies."
+        delivery: "Assignments and updates connect the center with field personnel."
+        documentation: "The timeline records changes for reports, audits and lawful requests."
+        learning: "Reviewers study duplicates, unclear codes and unusual gaps to improve the system."
+    sources: [safecom, fcc-ng911-order, applied-insight-editorial]
+    related:
+      - "SUPPORTS service:emergency-dispatch-coordination"
+      - "SUPPORTS role:emergency-dispatcher"
+      - "DOCUMENTS concept:dispatch-event-record"
+      - "COORDINATES_WITH technology:records-management-systems"
+      - "MITIGATED_BY control:manual-fallback-procedures"
+      - "MEASURED_BY measure:event"
+      - "EVIDENCED_BY case:navy-yard-2013-aar"
+    last_verified: 2026-12-23
+
+  - slug: next-generation-911
+    name: Next Generation 911 (NG911)
+    category: Communications and dispatch
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management]
+    summary: "Next Generation 911 replaces older telephone-based 911 infrastructure with Internet Protocol networks and standards. It can carry richer information, but benefits depend on readiness across providers, 911 authorities and centers."
+    details:
+      purpose: "Deliver 911 voice, text, location and other supported information through a modern, connected network."
+      technical_description: "NG911 uses Internet Protocol networks to transport a request and geographic data to help select its destination. An emergency services IP network, often called an ESInet, links participating functions. A center can use some NG911 parts before the whole transition is complete."
+      alternate_terms: ["NG911", "NG9-1-1", "IP-based 911"]
+      discipline_relationships: "The network serves people before a discipline is chosen. Fire, law enforcement and EMS then depend on accurate transfer and shared event information."
+      organizational_context: "State and local 911 authorities, originating service providers and technology suppliers have different duties. Funding and progress vary, so neighboring areas may be at different stages."
+      inputs: ["Requests from telephone and text providers", "Validated geographic data", "Standards-based network services", "Governance, funding and trained centers"]
+      outputs: ["A routed request", "Location and other permitted data", "Transfer and service records"]
+      units:
+        - "Request: one contact delivered; not necessarily one event"
+        - "Connected center: a site that meets a stated connection stage; not proof every feature is active"
+        - "Text session: a conversation; not a count of messages"
+      workforce_categories: ["911 authority managers", "Network specialists", "GIS analysts", "Call takers", "Accessibility and training staff"]
+      governance: "FCC rules place transition duties on certain service providers after valid requests from 911 authorities. State law, contracts and local governance determine much of the public side."
+      lifecycle:
+        - "Prepare: document governance, funding and existing dependencies"
+        - "Improve data: correct addresses and responsibility boundaries"
+        - "Connect: bring networks and providers into the agreed arrangement"
+        - "Validate: test calls, text, transfers and accessibility"
+        - "Adopt: train personnel and explain available features to the public"
+        - "Retire older service: remove legacy parts only after alternatives are accepted"
+      associated_technologies: ["ESInet", "Location services", "GIS", "CAD", "Text-to-911 and relay services"]
+      interoperability: "Shared standards aim to let information travel with a transferred request. Real compatibility must be shown between products, regions and versions."
+      privacy: "Images, location and additional data could expose people nearby as well as the caller. Agencies need rules before accepting a new type of information."
+      safety: "More media can increase distress and workload for call takers. Training, screening policy and support should advance with the technology."
+      resilience: "Flexible routing can offer alternatives, yet shared networks and data create new dependencies that require coordinated testing."
+      standards: ["NENA i3 architecture", "FCC 911 rules", "Applicable state 911 plans"]
+      lessons:
+        - "NG911 is a long program of organizational change, not one equipment purchase."
+        - "Accurate GIS data takes continuing work after launch."
+      limits: "No network design, boundary data, security detail or statement that a local center supports a feature."
+      layers:
+        reporting: "A person contacts 911 using a supported form of communication."
+        coordination: "Providers and authorities use agreed location data to choose a destination and preserve transfers."
+        delivery: "The request reaches a prepared center with the available information."
+        documentation: "Network and center records show delivery, transfer and service issues."
+        learning: "Tests and user feedback guide data repair, training and later features."
+    sources: [fcc-ng911-order, crs-ng911, applied-insight-editorial]
+    related:
+      - "SUPPORTS service:911-call-taking"
+      - "GOVERNED_BY regulation:ng911-fcc-order"
+      - "GOVERNED_BY regulation:kari-and-ray-baum"
+      - "USES technology:geographic-information-systems"
+      - "FUNDED_BY concept:state-911-fees"
+      - "COORDINATES_WITH org:nena"
+      - "EVIDENCED_BY case:centurylink-911-outage-2018"
+      - "RELATED_TO course:911-terminology"
+    last_verified: 2026-12-23
+
+  - slug: geographic-information-systems
+    name: Geographic information systems (GIS)
+    category: Data and mapping
+    disciplines: [emergency-management, fire-rescue, law-enforcement, emergency-medical-services, public-works]
+    summary: "A geographic information system connects information with places and lets people examine spatial relationships. It is the maintained data, tools and expertise behind a map, not merely the picture."
+    details:
+      purpose: "Help agencies answer where something is, what surrounds it and which organization has a stated responsibility."
+      technical_description: "GIS stores locations as points, lines, areas or images with descriptive fields. Software combines these layers when their coordinate systems, dates and meanings are compatible."
+      alternate_terms: ["Digital mapping", "Geospatial system", "Location data platform"]
+      discipline_relationships: "Dispatch uses address data, fire agencies map risk reduction, public works tracks assets, and emergency management combines damage and service information. Those purposes need different precision."
+      organizational_context: "A county GIS office may maintain a base map while cities, 911 authorities and utilities own particular layers. Clear stewardship prevents two offices from silently editing the same feature."
+      inputs: ["Addresses, roads and boundaries", "Aerial or satellite imagery", "Field observations", "Data owner and date"]
+      outputs: ["Maps and spatial summaries", "Validated location records", "Shared layers with metadata"]
+      units:
+        - "Feature: one mapped object; not necessarily one incident or building"
+        - "Layer: a collection of related features; not complete coverage"
+        - "Coordinate: a position under a reference system; precision does not prove accuracy"
+      workforce_categories: ["GIS analysts", "Address coordinators", "Field data collectors", "Data stewards", "Map users"]
+      governance: "Stewards approve edits, definitions, sharing and public detail. Boundary disputes are resolved by responsible governments, not by a mapping technician."
+      lifecycle:
+        - "Collect: record a feature with source and date"
+        - "Validate: compare address, position and attributes"
+        - "Integrate: align format and coordinate reference"
+        - "Publish: choose suitable scale, explanation and audience"
+        - "Maintain: process corrections and changed places"
+        - "Archive: preserve versions used for important decisions"
+      associated_technologies: ["NG911 location services", "CAD maps", "Mobile survey forms", "Remote sensing", "Asset systems"]
+      interoperability: "Useful sharing requires common feature names, identifiers, update times and coordinate references. A successful file import can still place data incorrectly."
+      privacy: "Combining harmless layers can reveal a home, health need or sensitive facility. Aggregation, delayed release and small-number protection may be necessary."
+      safety: "Map users need visible dates and uncertainty; an old closure or approximate damage point should not look current and exact."
+      resilience: "Prepared offline maps and exportable layers can support continued work, provided their age is unmistakable."
+      standards: ["Federal geospatial metadata standards, where applicable", "NENA NG911 GIS data model", "Open geospatial formats"]
+      lessons:
+        - "An empty area on a map may mean missing data instead of no activity."
+        - "Map color, labels and tables should not make readers depend on color alone."
+      limits: "Provides no live incident map, sensitive asset location or individual address analysis."
+      layers:
+        reporting: "Field staff and data owners submit a place, observation, source and date."
+        coordination: "Partners reconcile boundaries, names and responsibility for updates."
+        delivery: "A suitable map helps a user understand a location or service question."
+        documentation: "Metadata and versions explain how a layer was made and changed."
+        learning: "Corrections reveal weak address processes, coverage gaps and misleading designs."
+    sources: [fcc-ng911-order, census-popest, applied-insight-editorial]
+    related:
+      - "SUPPORTS technology:next-generation-911"
+      - "SUPPORTS service:access-restoration"
+      - "SUPPORTS service:eoc-coordination"
+      - "MITIGATED_BY control:data-quality-monitoring"
+      - "RELATED_TO course:geographic-coverage"
+      - "RELATED_TO guidance:sensitive-information-handling"
+    last_verified: 2026-12-23
+
+  - slug: radio-interoperability
+    name: Radio interoperability
+    category: Communications and dispatch
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, public-works, emergency-management]
+    summary: "Radio interoperability allows authorized people from different organizations to communicate by voice when their work requires it. The connection can come from a shared system, compatible standards or a managed bridge."
+    details:
+      purpose: "Support necessary conversation between organizations that normally use separate radio systems."
+      technical_description: "Land mobile radio sends voice between portable, vehicle and fixed equipment, sometimes through towers and network controllers. Interoperability may use a common regional system, standards-based access, a gateway joining audio, or loaned equipment."
+      alternate_terms: ["Cross-agency radio", "Shared voice communications", "LMR interoperability"]
+      discipline_relationships: "Fire, law enforcement, EMS and public works need not hear every conversation. Policies identify when shared voice contact helps and when separate channels of work reduce confusion."
+      organizational_context: "Large regional systems have governing boards and shared costs. Smaller agencies may be subscribers, partners or users only during mutual aid."
+      inputs: ["Agreements and licensed systems", "Compatible equipment or gateway", "Authorized users", "Plain language and practice"]
+      outputs: ["Shared voice communication", "Usage and fault information", "Exercise findings"]
+      units:
+        - "Radio: a device; not a trained user"
+        - "Agency connected: an organization with some access; not proof that all personnel can communicate"
+        - "Voice transmission: one communication; not acknowledgment or understanding"
+      workforce_categories: ["Radio managers", "Technicians", "Dispatchers", "Communications unit personnel", "Field users"]
+      governance: "FCC licensees remain responsible for authorized use. Regional agreements address membership, priorities, cost, naming, maintenance and removal of access."
+      lifecycle:
+        - "Understand: identify who needs to speak and why"
+        - "Agree: document authority, language and support"
+        - "Provide: establish the technical connection"
+        - "Practice: test equipment and human understanding together"
+        - "Use and monitor: record problems without unnecessary traffic"
+        - "Renew: revisit members, equipment age and changing standards"
+      associated_technologies: ["Project 25 systems", "Audio gateways", "Portable radio caches", "Satellite backhaul", "Public safety broadband"]
+      interoperability: "Compatibility claims should be tested among the actual organizations and product versions involved. A gateway joins audio but may not carry user identity or other features."
+      privacy: "Voice traffic can include personal details. Policy should discourage unnecessary identifiers and address recording, listening rights and release."
+      safety: "Too many users in one conversation can hide urgent information or increase workload; organization matters as much as connection."
+      resilience: "Towers, power, network links and shared controllers can fail together. Other voice methods and written messages should be practiced."
+      standards: ["Project 25 suite", "FCC radio service rules", "State communications interoperability plans"]
+      lessons:
+        - "Being able to transmit does not establish who should speak or what the message means."
+        - "Governance and training outlast any single radio model."
+      limits: "Never lists frequencies, talk groups, encryption, network settings or real coverage weaknesses."
+      layers:
+        reporting: "Users report a communication need, poor audio or an access problem."
+        coordination: "Agencies agree on participants, plain language and purpose before relying on shared voice."
+        delivery: "Authorized people exchange a message and confirm its meaning."
+        documentation: "Agreements, exercises and fault logs show how the arrangement is supported."
+        learning: "Joint review separates technical failures from language, policy and training problems."
+    sources: [safecom, cisa-ess-landscape, applied-insight-editorial]
+    related:
+      - "SUPPORTS capability:interoperability"
+      - "SUPPORTS capability:mutual-aid"
+      - "REQUIRES_CATEGORY equipment:portable-communications-equipment"
+      - "COORDINATES_WITH org:apco"
+      - "EVIDENCED_BY case:september-11-commission-communications"
+      - "GOVERNED_BY regulation:nims-doctrine"
+    last_verified: 2026-12-23
+
+  - slug: records-management-systems
+    name: Records management systems
+    category: Records and data
+    disciplines: [law-enforcement, fire-rescue, emergency-management, public-works]
+    summary: "A records management system (RMS) stores and connects the official reports, people, property and actions that an agency documents. It carries work beyond dispatch into review, reporting, release and retention."
+    details:
+      purpose: "Maintain a reliable institutional record after the immediate event has ended."
+      technical_description: "An RMS combines structured fields, narratives, attachments, workflow and an audit trail. Police and fire products often have different modules, while some agencies connect several smaller systems instead of using one suite."
+      alternate_terms: ["RMS", "Case records system", "Incident reporting system"]
+      discipline_relationships: "Law enforcement uses RMS for reports and case information; fire departments may manage incidents, inspections and permits. EMS clinical documentation normally belongs in a separate patient care system."
+      organizational_context: "The records office usually manages quality and lawful release, information technology supports the platform, and program supervisors approve their reports."
+      inputs: ["Dispatch event reference", "Authorized reports and evidence links", "Classification rules", "Corrections and court orders"]
+      outputs: ["Approved agency records", "Statistical submissions", "Authorized copies and audit history"]
+      units:
+        - "Record: one entry or file under system rules; not always one incident"
+        - "Supplement: added information; not a new report of another event"
+        - "Submission: data sent to a program; not proof of acceptance or complete coverage"
+      workforce_categories: ["Report authors", "Supervisors", "Records specialists", "Data analysts", "System administrators"]
+      governance: "Written rules define ownership, correction, access, disclosure, holds and disposition. State law often controls access to juvenile, victim and criminal history information."
+      lifecycle:
+        - "Create: an authorized author documents the matter"
+        - "Review: a supervisor checks content and assigns corrections"
+        - "Approve: the agency establishes the official version"
+        - "Exchange or report: permitted data moves to partners or programs"
+        - "Preserve: retention, legal holds and later supplements are managed"
+        - "Dispose or transfer: records leave under an approved schedule"
+      associated_technologies: ["CAD", "Digital evidence systems", "Identity management", "Reporting portals", "Document scanning"]
+      interoperability: "A shared incident number helps, yet source systems still need rules for corrections. Receiving partners should know whether they hold a copy, extract or authoritative record."
+      privacy: "Role-based access, disclosure review and visible audit trails help protect victims, witnesses, youth and employees."
+      safety: "Reviewers may read disturbing material repeatedly; workload and support belong in the operating model."
+      resilience: "During an outage, numbered paper forms can preserve order until staff enter and compare them with other records."
+      standards: ["CJIS Security Policy where applicable", "NERIS data requirements for participating fire departments", "State records law"]
+      lessons:
+        - "Migration can preserve every file while losing the links that gave it meaning."
+        - "Correction should add history instead of erasing the earlier version."
+      limits: "Contains no access to real records, search instructions, criminal intelligence or legal release advice."
+      layers:
+        reporting: "An author records facts, source, time and uncertainty in an official report."
+        coordination: "Linked references help authorized agencies understand related records."
+        delivery: "Correct information supports lawful follow-up, public service and required reporting."
+        documentation: "Approval, supplements, disclosures and retention remain traceable."
+        learning: "Common corrections reveal unclear forms, training needs and inconsistent codes."
+    sources: [fbi-ucr, usfa-neris, nist-csf, applied-insight-editorial]
+    related:
+      - "SUPPORTS service:police-records-services"
+      - "DOCUMENTS concept:incident-record"
+      - "REQUIRES_CATEGORY role:records-specialist"
+      - "GOVERNED_BY regulation:cjis-security-policy"
+      - "MITIGATED_BY control:records-integrity-checks"
+      - "EVIDENCED_BY case:records-service-interruption"
+      - "RELATED_TO course:law-enforcement-records"
+    last_verified: 2026-12-23
+
+  - slug: electronic-patient-care-reporting
+    name: Electronic patient care reporting (ePCR)
+    category: Records and data
+    disciplines: [emergency-medical-services, fire-rescue]
+    summary: "Electronic patient care reporting creates the structured record of an EMS activation and any patient contact. It supports continuity of information, oversight, billing and carefully defined national data."
+    details:
+      purpose: "Document EMS service in a form that authorized care, quality and reporting users can interpret."
+      technical_description: "An ePCR application captures times, service details, clinical documentation, signatures and disposition. Selected fields follow NEMSIS definitions so a local record can be exported to a state system."
+      alternate_terms: ["ePCR", "Electronic patient care record", "Run report (informal)"]
+      discipline_relationships: "EMS agencies and fire departments that provide EMS create these reports. Law enforcement and general fire staff should not receive clinical information merely because they attended the same event."
+      organizational_context: "The service controls local documentation, the medical director oversees relevant clinical policy, and a state office may receive required data. Hospitals and billing firms may have separate copies."
+      inputs: ["Dispatch reference and unit status", "Clinician documentation", "Approved data definitions", "Patient consent or legal authority where required"]
+      outputs: ["Completed care report", "State submission", "Aggregate quality information"]
+      units:
+        - "Report: usually one unit's record; not necessarily one unique patient"
+        - "NEMSIS activation: a submitted EMS response record; not a transport"
+        - "Data element: one defined field; not a fact that applies to every activation"
+      workforce_categories: ["EMS clinicians", "Quality reviewers", "Medical directors", "Privacy officers", "EMS data managers"]
+      governance: "State EMS rules, health privacy law, medical oversight and contracts shape collection and access. NEMSIS supplies a data standard but does not run each local system."
+      lifecycle:
+        - "Open: an assignment creates a service record"
+        - "Document: a clinician enters applicable information"
+        - "Complete: missing or conflicting entries are addressed"
+        - "Transfer: authorized recipients receive a suitable copy"
+        - "Submit: selected data goes to the state and may be shared nationally"
+        - "Review and retain: approved uses and record schedules continue"
+      associated_technologies: ["Tablets", "CAD interfaces", "Hospital information exchange", "Billing systems", "State EMS data repositories"]
+      interoperability: "A common standard gives fields a shared meaning, while accurate patient matching and hospital agreements remain separate challenges. A code from an older version may need mapping."
+      privacy: "The record contains protected health information for covered organizations. Role limits, minimum necessary use where applicable, and careful de-identification are essential."
+      safety: "Documentation design should reduce avoidable burden and distraction; patient care decisions stay with authorized clinicians."
+      resilience: "Services maintain an approved temporary form and a secure process for later entry, comparison and storage."
+      standards: ["NEMSIS data standard", "HIPAA Rules where applicable", "State EMS documentation law"]
+      lessons:
+        - "Structured data can still be incomplete or entered in the wrong field."
+        - "Counting reports as patients overstates or understates people depending on the event."
+      limits: "Accepts no patient data and gives no charting, clinical, billing or treatment instruction."
+      layers:
+        reporting: "Authorized clinicians enter information connected with a specific activation."
+        coordination: "Appropriate handoff information follows responsibility to the next care organization."
+        delivery: "The record supports continuity without becoming a source of new medical direction."
+        documentation: "Completion, amendments, submission and access are preserved."
+        learning: "Aggregate and protected quality review identifies education and data-definition needs."
+    sources: [nemsis, nhtsa-ems, hhs-hipaa, applied-insight-editorial]
+    related:
+      - "SUPPORTS discipline:emergency-medical-services"
+      - "DOCUMENTS concept:patient-care-record-aggregate"
+      - "COORDINATES_WITH org:nemsis-tac"
+      - "GOVERNED_BY regulation:hipaa-privacy-rule"
+      - "MITIGATED_BY control:least-privilege"
+      - "MEASURED_BY measure:ems-activation"
+      - "RELATED_TO course:ems-measures"
+    last_verified: 2026-12-23
+
+  - slug: alerting-and-notification-systems
+    name: Alerting and notification systems
+    category: Public information
+    disciplines: [emergency-management, law-enforcement, fire-rescue, public-works]
+    summary: "Alerting and notification systems send important messages to the public or a defined staff group. Public alerting and internal staff notification can use similar tools, but their authority, audience and consequences differ."
+    details:
+      purpose: "Deliver a clear message through suitable channels when people need timely information."
+      technical_description: "A message may travel through mobile alerts, broadcast, telephone, email, web, sirens or an internal application. The Common Alerting Protocol is a format that lets one official alert carry consistent information to several channels."
+      alternate_terms: ["Public warning", "Mass notification", "Emergency alerts", "Staff recall tools"]
+      discipline_relationships: "Emergency management may coordinate public alerts, law enforcement may own certain messages, and public works or utilities may confirm service facts. Every agency can use internal notification for its own staff."
+      organizational_context: "FEMA operates the Integrated Public Alert and Warning System, or IPAWS. Approved federal, state, local, Tribal and territorial authorities can use it under program terms; commercial subscription services are separate."
+      inputs: ["Authorized decision", "Verified event facts", "Audience, area and language needs", "Accessible message template"]
+      outputs: ["Published or transmitted message", "Update or cancellation", "Delivery and approval records"]
+      units:
+        - "Alert: one official message; not one event"
+        - "Delivery attempt: a system action; not receipt"
+        - "Opened message: a recorded interaction; not understanding or action"
+      workforce_categories: ["Alert originators", "Public information officers", "Approving officials", "Translators and accessibility reviewers", "System administrators"]
+      governance: "Policy names who may approve, issue, update and cancel. Contracts and lists for opt-in services also need ownership and privacy rules."
+      lifecycle:
+        - "Prepare: agree on authority, templates and accessible formats"
+        - "Confirm: establish facts, area and message owner"
+        - "Issue: use channels suited to purpose and audience"
+        - "Update: correct or replace changed information"
+        - "Close: cancel or explain the end of the message"
+        - "Review: compare delivery evidence with public feedback"
+      associated_technologies: ["IPAWS", "Wireless Emergency Alerts", "Emergency Alert System", "Opt-in messaging", "Agency websites"]
+      interoperability: "Common formats reduce retyping, but partners still need one authority for each message and a way to resolve contradictions."
+      privacy: "Contact lists, language choices and access needs should be collected only for the notification purpose and removed when no longer needed."
+      safety: "A false or vague message, or a late correction, can cause harm. Independent review should be proportionate and practiced in advance."
+      resilience: "Power, internet and mobile service may be unavailable to the audience as well as the sender, so several channels are useful."
+      standards: ["Common Alerting Protocol", "IPAWS program requirements", "FCC rules for participating alert systems"]
+      lessons:
+        - "Sending the same confusing sentence through more channels does not improve it."
+        - "An alert should be linked to later updates and closure."
+      limits: "This site is not an alerting service and does not offer activation steps or live warnings."
+      layers:
+        reporting: "A responsible source supplies verified facts and known uncertainty."
+        coordination: "Partners settle authority, area, wording and accessible forms."
+        delivery: "The audience receives a clear message through one or more usable channels."
+        documentation: "Approvals, versions, corrections and cancellation remain in the record."
+        learning: "Community feedback shows who missed or misunderstood the information."
+    sources: [fema-nims, ada-gov, applied-insight-editorial]
+    related:
+      - "SUPPORTS service:public-information-services"
+      - "SUPPORTS capability:accessible-public-information"
+      - "GOVERNED_BY regulation:cap-ipaws-policy"
+      - "DOCUMENTS concept:public-notice"
+      - "REQUIRES_CATEGORY role:public-information-officer"
+      - "MITIGATED_BY control:website-content-integrity"
+      - "EVIDENCED_BY case:camp-fire-2018-review"
+    last_verified: 2026-12-23
+
+  - slug: shared-cloud-services
+    name: Shared cloud services
+    category: Digital infrastructure
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "Shared cloud services let several organizations use an online application, storage area or computing platform. They can lower barriers to cooperation, but they do not transfer every responsibility to the provider."
+    details:
+      purpose: "Provide a maintained service that authorized partners can reach without each building the same system."
+      technical_description: "Computing resources are supplied over a network and adjusted through a service agreement. A partner may use a complete application, a managed platform or basic infrastructure, and duties change with that model."
+      alternate_terms: ["Hosted service", "Software as a service (one cloud model)", "Regional platform"]
+      discipline_relationships: "Dispatch, records, training and emergency management partners may share one platform while needing different access and retention rules."
+      organizational_context: "A lead agency, state contract or shared-services authority may buy the service. Members should know who can speak to the vendor and what happens if one member leaves."
+      inputs: ["Contract and participation agreement", "Approved users and data categories", "Network access", "Operating budget"]
+      outputs: ["Shared application access", "Service and audit records", "Exportable agency data"]
+      units:
+        - "User account: a login identity; not always one person"
+        - "Tenant: a logically separate customer area; not necessarily a separate physical system"
+        - "Subscription: a purchased term or amount; not successful adoption"
+      workforce_categories: ["Service owners", "Contract managers", "Cloud administrators", "Security and privacy staff", "Agency representatives"]
+      governance: "A responsibility matrix should cover identity, data, settings, notification, support, backup and disposal. Criminal justice or health information may impose further conditions."
+      lifecycle:
+        - "Assess: connect the service with a real need and data types"
+        - "Agree: document costs, roles, security and exit rights"
+        - "Migrate: test meaning, permissions and completeness"
+        - "Operate: review access, changes, bills and service performance"
+        - "Adapt: admit members or features through an agreed decision"
+        - "Exit: export usable data, close access and confirm disposition"
+      associated_technologies: ["Identity federation", "Cloud backup", "Application interfaces", "Network gateways", "Service monitoring"]
+      interoperability: "Shared hosting makes exchange possible but not automatic. Data needs common definitions, and partners need lawful reasons to see one another's records."
+      privacy: "Agreements should state ownership, secondary use, location requirements, deletion and handling of record requests in ordinary language."
+      safety: "Service owners identify what users will do if an unavailable or incorrect cloud record could affect safe work."
+      resilience: "Provider redundancy does not remove an agency's dependence on accounts, internet service and configuration. Export and restoration should be tested."
+      standards: ["NIST Cybersecurity Framework 2.0", "CJIS Security Policy where applicable", "HIPAA contract requirements where applicable"]
+      lessons:
+        - "A low entry price may hide migration, storage, support or exit cost."
+        - "One organization should coordinate a problem even when several organizations own the solution."
+      limits: "No architecture, provider comparison, security configuration or procurement recommendation."
+      layers:
+        reporting: "Members report access, data and service concerns through one known route."
+        coordination: "A governance group settles changes, priorities, membership and shared cost."
+        delivery: "Authorized users perform agreed work through a common service."
+        documentation: "Contracts, audit logs, decisions and data exports support accountability."
+        learning: "Periodic review asks whether the service still helps every member."
+    sources: [nist-csf, nist-sp800-53, cisa-cpgs, applied-insight-editorial]
+    related:
+      - "SUPPORTS capability:interoperability"
+      - "USES archetype:shared-services-authority"
+      - "GOVERNED_BY regulation:nist-csf-2"
+      - "MITIGATED_BY control:cloud-shared-responsibility"
+      - "MITIGATED_BY control:supplier-assurance"
+      - "RELATED_TO guidance:procurement-basics"
+      - "RELATED_TO course:cyber-governance"
+    last_verified: 2026-12-23
+
+  - slug: records-retention-systems
+    name: Records retention systems
+    category: Records and data
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "Records retention systems connect each kind of record with how long it must be kept, who controls it and how it leaves the organization. Keeping everything forever is not the same as responsible preservation."
+    details:
+      purpose: "Preserve needed evidence and rights while disposing of records that no longer have an approved reason to remain."
+      technical_description: "The system may be a dedicated platform or functions within email, storage and business applications. It applies record categories, start dates, retention periods, legal holds and a disposition log."
+      alternate_terms: ["Records lifecycle system", "Electronic archive", "Retention and disposition tool"]
+      discipline_relationships: "Police reports, EMS records, fire inspections, activation logs and public works cost files can follow different schedules even when they describe one incident."
+      organizational_context: "A records officer coordinates schedules, while program owners explain the work and technology staff implement controls. Archives may keep records with lasting public value."
+      inputs: ["Approved retention schedule", "Record type and event date", "Legal hold notice", "Owner and storage location"]
+      outputs: ["Preserved record", "Disposition approval", "Certificate or log of transfer or destruction"]
+      units:
+        - "Record series: a group managed by one rule; not a single file"
+        - "Retention period: time measured from a stated trigger; not simply file age"
+        - "Backup copy: a recovery resource; not automatically an official archive"
+      workforce_categories: ["Records officers", "Archivists", "Legal advisers", "Application owners", "Storage administrators"]
+      governance: "State and local agencies follow applicable state law and approved schedules. Federal agencies follow federal records law and National Archives requirements."
+      lifecycle:
+        - "Classify: connect content with a record series"
+        - "Set the trigger: identify when its retention period begins"
+        - "Protect: preserve access, integrity and context"
+        - "Hold when required: suspend ordinary disposal"
+        - "Review: confirm eligibility and any archive value"
+        - "Transfer or destroy: complete an approved action and record it"
+      associated_technologies: ["Document management", "Email archives", "File integrity checks", "Preservation formats", "Search and disclosure tools"]
+      interoperability: "Export should carry dates, identifiers, relationships and audit history as well as the file. Shared platforms need separate rules when member agencies fall under different laws."
+      privacy: "Keeping personal information too long increases possible harm, while early destruction may deny a person rights or evidence."
+      safety: "Exposure, training and equipment histories can matter years after service, so schedules should be reviewed with health and safety owners."
+      resilience: "Preservation requires readable formats, verified copies and a migration plan as software and storage age."
+      standards: ["Applicable state retention schedules", "Federal Records Act for federal agencies", "Agency legal-hold policy"]
+      lessons:
+        - "Search ability and legal authority to disclose are different questions."
+        - "A system purchase cannot decide a retention period without an approved rule."
+      limits: "Gives no universal retention period, legal-hold decision or destruction authorization."
+      layers:
+        reporting: "Programs identify new record types, owners and possible legal holds."
+        coordination: "Records, legal, privacy and technology staff agree on the governing rule."
+        delivery: "Authorized people can find and use a reliable record during its required life."
+        documentation: "Classification, holds, access, transfer and disposal leave evidence."
+        learning: "Exceptions and failed searches improve categories, schedules and staff guidance."
+    sources: [nara-records, nist-sp800-53, applied-insight-editorial]
+    related:
+      - "SUPPORTS service:police-records-services"
+      - "GOVERNED_BY regulation:state-public-records-laws"
+      - "GOVERNED_BY regulation:federal-records-act"
+      - "MITIGATED_BY control:retention-and-disposal"
+      - "EVIDENCED_BY case:lost-training-archive"
+      - "RELATED_TO guidance:public-records-requests"
+      - "COORDINATES_WITH technology:records-management-systems"
+    last_verified: 2026-12-23

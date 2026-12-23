@@ -1,0 +1,408 @@
+table: learning_courses
+sources: []
+items:
+  - slug: incident-deduplication
+    name: "From reports to incidents: deduplication and linking"
+    category: Data literacy
+    track: Data literacy
+    level: intermediate
+    disciplines: [fire-rescue, public-works, emergency-management]
+    summary: "How to handle repeated messages, multiple reports of one event and later corrections so that counts stay accurate and explainable."
+    details:
+      objective: "Tell a repeated message from a second report of the same event, and recalculate counts after a linking correction."
+      worked_example:
+        title: "Replay and correction in a fictional storm"
+        steps:
+          - "Reports R1, R2 and R3 arrive at minutes 0, 2 and 4 and are linked to I1. Counts: 3 reports, 1 incident, 2 discipline participations, 1 task."
+          - "The system receives R2 again, unchanged. The identifier matches and the content matches, so every count stays the same."
+          - "A reviewer finds that R3 describes a different event and adds a superseding link from R3 to I2."
+          - "Recount: 3 reports, 2 incidents. I1 closed at minute 45. I2 is open and has no closure duration."
+        result: "Before the correction, 3 reports and 1 incident. After it, 3 reports and 2 incidents, with both versions preserved."
+        caution: "The matching here is done by a fictional reviewer. Automatic matching in a real system would need testing, oversight and a way to undo errors."
+      diagram:
+        title: "What to do with an incoming report"
+        nodes: ["Report arrives", "Check identifier", "Compare content", "Review possible links", "Link or create incident", "Record any correction"]
+        text_alternative: "Six steps in order: a report arrives, its identifier is checked, content is compared, possible links are reviewed, the report is linked to an incident or a new incident is created, and any later correction is recorded as a new entry."
+      glossary: [deduplication, supersession, event-id, ledger]
+      duration: "About 30 minutes"
+      audience: [students, administrators, analysts]
+      not_certification: "Completing this course grants no certification and no authority to merge, alter or close real records."
+    sources: [nist-sp800-53, usfa-neris, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES measure:incident", "TEACHES measure:report", "TEACHES guidance:report-to-incident-linking", "TEACHES measure:administrative-closure"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: two-kinds-of-duplicate
+        title: "Two situations that look alike"
+        body:
+          - "Suppose the same report reaches a system twice. The second copy adds no information and should not change any count. This is a repeated message."
+          - "Now suppose two people report the same fallen tree. These are two real reports of one event. Both should be kept, because each may contain different details, and both should point to the same incident."
+          - "Treating the second situation like the first deletes evidence. Treating the first like the second inflates the totals. The fix for repeated messages is a stable identifier. The fix for multiple reports is a link."
+        key_terms:
+          - {term: "Deduplication", definition: "Recognizing repeated copies of the same record so that they are counted once."}
+          - {term: "Linking", definition: "Connecting separate records that describe the same event while keeping each one."}
+        see_also: [/follow-an-incident, /incident-reporting]
+      - slug: identifiers-and-time
+        title: "Identifiers and two kinds of time"
+        body:
+          - "An identifier should be unique, stable and never reused. If an incoming record carries a known identifier but different content, that is a conflict. The system should set it aside for review instead of choosing a version silently."
+          - "Records also need two times. Effective time says when something happened. Recorded time says when the system learned of it. A report made at minute 2 may be recorded after one made at minute 4."
+          - "Sorting only by recorded time can put events in the wrong order. Keeping both times lets a reader see what happened and what was known at each point."
+        key_terms:
+          - {term: "Effective time", definition: "When the described thing happened."}
+          - {term: "Recorded time", definition: "When the entry was made in the system."}
+        see_also: [/methodology, /technology, /definitions]
+      - slug: correcting-without-erasing
+        title: "Correcting without erasing"
+        body:
+          - "When a link is wrong, add an entry that replaces it and say why. The current view follows the newest valid entry. The history shows the older one."
+          - "Published counts may change as a result. A short note that three reports are now linked to two incidents, following review, is clearer than a new number with no explanation."
+          - "Leave unknown values unknown. An open incident has no closure time, so it should be left out of closure averages and counted separately as open."
+        key_terms:
+          - {term: "Superseding entry", definition: "A later entry that replaces an earlier one in the current view without deleting it."}
+          - {term: "Incomplete follow-up", definition: "Cases whose final outcome or time is not yet known."}
+        see_also: [/follow-an-incident, /tabletop]
+    quiz:
+      - q: "Two residents report the same fallen tree. How should the records be handled?"
+        options:
+          - "Keep both reports and link them to one incident"
+          - "Delete the second report"
+          - "Create two incidents and leave them"
+          - "Average the two reports"
+        answer: 0
+        explain: "Each report is genuine and may hold different details, so both stay. The event happened once, so they share one incident."
+      - q: "A message arrives with the identifier R2 but different content from the R2 on file. What is the best action?"
+        options:
+          - "Overwrite the stored version"
+          - "Ignore it because the identifier is known"
+          - "Set it aside for review as a conflict"
+          - "Rename it R4 and count it"
+        answer: 2
+        explain: "The same identifier with different content means something is wrong. Overwriting, ignoring or renaming would hide the conflict before anyone understands it."
+      - q: "After R3 is relinked to I2, how many reports and incidents are there?"
+        options:
+          - "2 reports, 2 incidents"
+          - "3 reports, 1 incident"
+          - "4 reports, 2 incidents"
+          - "3 reports, 2 incidents"
+        answer: 3
+        explain: "The correction changes where R3 points. It neither adds nor removes a report, so there are 3 reports and now 2 incidents."
+      - q: "Why store both effective time and recorded time?"
+        options:
+          - "To make records longer"
+          - "Because reports can be recorded in a different order from the events"
+          - "To calculate staff pay"
+          - "Because one of them is always wrong"
+        answer: 1
+        explain: "Late or out-of-order entries are normal. Two times let readers rebuild both what happened and when the system knew it."
+      - q: "An analyst calculates average closure time while one incident is still open. What should the analyst do?"
+        options:
+          - "Enter zero for the open incident"
+          - "Use today's date as its closure"
+          - "Leave it out of the average and report that one incident is open"
+          - "Delete the open incident"
+        answer: 2
+        explain: "No closure time exists yet. Zero or today's date would invent one, and deleting the record would hide unfinished work."
+
+  - slug: geographic-coverage
+    name: "Geography, coverage and fair comparison"
+    category: Data literacy
+    track: Data literacy
+    level: intermediate
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "How to read maps and regional figures: matching denominators, checking who reported, and knowing when a comparison should not be made."
+    details:
+      objective: "Calculate a rate with a matching denominator and recognize when a change in reporting coverage prevents a trend claim."
+      worked_example:
+        title: "A rise from 100 to 130 reports"
+        steps:
+          - "A fictional region recorded 100 reports in year one and 130 in year two."
+          - "In year one, 10 entities reported. In year two, 15 did."
+          - "The report count rose by 30%. The number of reporting entities rose by 50%."
+          - "Look for a comparable panel, meaning the entities that reported in both years, and compare only those. If no such list exists, stop there."
+        result: "The data supports this statement: 130 reports were received from 15 entities, compared with 100 from 10. It does not support a claim that demand rose 30%."
+        caution: "Dividing reports by entities does not solve the problem either, because the five new entities may be very different in size."
+      diagram:
+        title: "Checks before comparing places"
+        nodes: ["Same definition", "Same period", "Matching area", "Known coverage", "Compare or stop"]
+        text_alternative: "Five checks in order: same definition, same period, matching area, known coverage, and then a decision to compare or stop. Failing any check leads to stop and explain."
+      glossary: [coverage-term, denominator, suppression-term, gis, census-survey]
+      duration: "About 25 minutes"
+      audience: [students, administrators, analysts]
+      not_certification: "Completing this course grants no certification and no authority to rank or evaluate service providers."
+    sources: [census-popest, nemsis, bjs-csllea, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES guidance:reporting-coverage", "TEACHES technology:geographic-information-systems", "TEACHES org:census-bureau"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: boundaries-rarely-match
+        title: "Boundaries rarely match"
+        body:
+          - "Service areas, city limits, county lines and census areas are drawn for different purposes. A fire district may cover parts of two counties. A regional 911 center may serve several towns."
+          - "A rate is meaningful when the count and the population describe the same place. Dividing a district's incidents by a county's population gives a number, but not a useful one."
+          - "If matching figures are not available, move to a larger area where they are, such as the state, and say why."
+        key_terms:
+          - {term: "Geographic information system", definition: "Software for storing, analyzing and showing information tied to places."}
+          - {term: "Service area", definition: "The territory an organization is responsible for or agrees to serve."}
+        see_also: [/atlas, /technology, /data]
+      - slug: coverage-before-trends
+        title: "Coverage before trends"
+        body:
+          - "Coverage tells you who is in the data. Voluntary systems, new reporting rules and software changes can all alter it."
+          - "When coverage changes between years, part of any difference may come from who reported. A comparable panel limits the comparison to entities present in both periods. It gives up some data in return for a fairer comparison."
+          - "Be equally careful with places that show no data. An empty state on a map may mean no reports were submitted, values were withheld or the subject does not apply. None of these means zero."
+        key_terms:
+          - {term: "Comparable panel", definition: "The set of entities that reported in every period being compared."}
+          - {term: "Missing value", definition: "A value that is not available, which is different from a value of zero."}
+        see_also: [/methodology, /data, /compare]
+      - slug: reading-rates-and-maps
+        title: "Reading rates and maps"
+        body:
+          - "Maps of raw counts mostly show where people live. A rate adjusts for population. For example, 2,400 reported events among 120,000 residents is 20 per 1,000 residents."
+          - "Rates have limits. Commuters and visitors create demand but may not be in the resident count. In small populations, a few events can move the rate a great deal."
+          - "Neither counts nor rates show readiness or quality. A high rate of reported events may reflect need, easy access, good reporting or several of these together."
+        key_terms:
+          - {term: "Per-capita rate", definition: "A count divided by the population, often multiplied by 1,000 or 100,000 for easier reading."}
+        see_also: [/atlas, /definitions, /compare]
+    quiz:
+      - q: "Reports rose from 100 to 130 while reporting entities rose from 10 to 15. What can be claimed?"
+        options:
+          - "Demand rose by 30%"
+          - "More reports came from more entities, so the trend in demand is unclear"
+          - "Demand fell because reports per entity fell"
+          - "The new entities are performing better"
+        answer: 1
+        explain: "Coverage changed at the same time as the count. Without a comparable panel, the growth cannot be separated from the arrival of new reporters."
+      - q: "What is a comparable panel?"
+        options:
+          - "A committee that approves maps"
+          - "The five largest entities"
+          - "All entities that ever reported"
+          - "The entities that reported in every period being compared"
+        answer: 3
+        explain: "Restricting the comparison to the same entities removes the effect of others joining or leaving."
+      - q: "A fire district covers half a county. Which population should be used for its incident rate?"
+        options:
+          - "The population of the district itself"
+          - "The whole county's population"
+          - "The state's population"
+          - "The number of firefighters"
+        answer: 0
+        explain: "The numerator and the denominator should describe the same area. County population would include many people the district does not serve."
+      - q: "A state appears blank on a map. What does that show?"
+        options:
+          - "Nothing happened there"
+          - "The state refused to report"
+          - "No value is displayed, and the legend or notes must explain why"
+          - "The state has the lowest rate"
+        answer: 2
+        explain: "Blank can mean not reported, withheld or not applicable. Zero and refusal are specific claims that need their own evidence."
+      - q: "Region X has 20 reported events per 1,000 residents and Region Y has 15. Which conclusion is justified?"
+        options:
+          - "Region Y is better prepared"
+          - "Region X provides worse service"
+          - "Region X residents are less careful"
+          - "Region X has a higher reported rate, if definitions, period and coverage match"
+        answer: 3
+        explain: "The figures compare reported events relative to population, under stated conditions. They hold no information about preparedness, quality or behavior."
+
+  - slug: workforce-and-funding
+    name: "Reading workforce and funding figures"
+    category: Data literacy
+    track: Data literacy
+    level: intermediate
+    disciplines: [law-enforcement, fire-rescue, emergency-medical-services, emergency-management, public-works]
+    summary: "How jobs, people, volunteers and full-time equivalents differ, and why a grant obligation is not the same as money spent."
+    details:
+      objective: "Choose the right workforce unit, separate obligations from outlays, and calculate a unit cost with its limits stated."
+      worked_example:
+        title: "What $50 per transaction includes"
+        steps:
+          - "A fictional support program has an annual cost of $600,000 and completes 12,000 support transactions in the same fiscal year."
+          - "Divide: 600,000 / 12,000 = $50 per completed transaction."
+          - "List what the cost includes, such as salaries, software and a share of building overhead, and state how the overhead was allocated."
+          - "List what is left out, such as donated volunteer time or equipment bought in an earlier year."
+        result: "$50 per completed transaction, for that fiscal year and that list of included costs."
+        caution: "Another program could report a lower figure simply by leaving out overhead. Unit cost says nothing about quality or need."
+      diagram:
+        title: "How grant money moves"
+        nodes: ["Appropriation", "Award", "Obligation", "Subaward", "Outlay"]
+        text_alternative: "Five stages in order: appropriation, award, obligation, subaward where one is made, and outlay. They describe the same money at different points and should not be added together."
+      glossary: [fte-term, career-staff, volunteer-staff, obligation-term, outlay-term, subaward]
+      duration: "About 30 minutes"
+      audience: [students, administrators, analysts]
+      not_certification: "Completing this course grants no certification and no authority to commit funds or set staffing."
+    sources: [census-apes, bls-qcew, census-govfin, usaspending, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES measure:full-time-equivalent", "TEACHES measure:obligation", "TEACHES measure:outlay", "TEACHES guidance:grant-lifecycle"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: people-jobs-and-fte
+        title: "People, jobs and full-time equivalents"
+        body:
+          - "A headcount counts people. A job count counts positions, so one person with two jobs may appear twice. A full-time equivalent, or FTE, converts hours into full-time units, so two half-time workers may equal one FTE."
+          - "These units answer different questions. Headcount is useful for training and communication. FTE is useful for budgeting. Neither shows how many people are on duty at a given moment."
+          - "Volunteers need their own line. Converting volunteer hours to FTE is possible, but it can hide how many people are involved and how much their availability varies."
+        key_terms:
+          - {term: "FTE", definition: "Full-time equivalent, a unit that expresses hours worked as a number of full-time positions."}
+          - {term: "Headcount", definition: "The number of individual people."}
+        see_also: [/workforce, /workforce-trends, /definitions]
+      - slug: what-each-source-covers
+        title: "What each source covers"
+        body:
+          - "The Census Bureau's Annual Survey of Public Employment & Payroll describes government employees by function, with March as its reference month. It will not show workers at a private ambulance company as government staff."
+          - "The Bureau of Labor Statistics' Quarterly Census of Employment and Wages counts paid jobs covered by unemployment insurance, public and private. It leaves out volunteers and most self-employed people."
+          - "Because the groups and units differ, the two should not be added. When they are placed side by side, state what each one includes."
+        key_terms:
+          - {term: "Reference period", definition: "The date or span of time a figure describes."}
+          - {term: "Universe", definition: "The full group that a data source aims to describe."}
+        see_also: [/data, /methodology, /workforce-trends]
+      - slug: following-the-money
+        title: "Following the money"
+        body:
+          - "An obligation is a legal commitment to pay. An outlay is money actually paid out. An award may be obligated in one year and paid out over several, so the two rarely match in a single year."
+          - "A state may receive a grant and pass part of it to local agencies as subawards. If the prime award and the subawards are added, the same dollars are counted twice."
+          - "Operating budgets cover recurring costs such as pay and fuel. Capital budgets cover long-lived items such as buildings and vehicles. A single year with a large vehicle purchase says little about ordinary running costs."
+        key_terms:
+          - {term: "Obligation", definition: "A binding commitment of funds that will lead to payment now or later."}
+          - {term: "Outlay", definition: "A payment that has actually been made."}
+        see_also: [/funding, /public-spending, /definitions]
+    quiz:
+      - q: "Two employees each work half time. How are they usually counted?"
+        options:
+          - "1 person and 2 FTE"
+          - "2 people and 2 FTE"
+          - "2 people and 1 FTE"
+          - "1 person and 1 FTE"
+        answer: 2
+        explain: "Headcount follows people, so 2. FTE follows hours, and two halves make one full-time unit."
+      - q: "A $600,000 program completes 12,000 transactions. What is the unit cost, and what must go with it?"
+        options:
+          - "$50, with the included costs, fiscal period and limits"
+          - "$50, with no further detail"
+          - "$20, with the name of the vendor"
+          - "$500, with a quality score"
+        answer: 0
+        explain: "600,000 / 12,000 = 50. Without the list of included costs and the period, nobody can tell whether another program's figure is comparable."
+      - q: "What is the difference between an obligation and an outlay?"
+        options:
+          - "An obligation is a loan and an outlay is a gift"
+          - "An obligation commits funds and an outlay pays them"
+          - "They are two names for the same amount"
+          - "An outlay always comes first"
+        answer: 1
+        explain: "Commitment comes before payment, often by months or years. That gap is why annual totals for the two differ."
+      - q: "A state receives a grant and passes some of it to cities. An analyst adds the grant and the subawards. What happens?"
+        options:
+          - "The total is correct"
+          - "The total is too low"
+          - "The total becomes an outlay"
+          - "Some dollars are counted twice"
+        answer: 3
+        explain: "The subawards are paid from the original grant. Adding both treats the same money as two separate amounts."
+      - q: "Which group is generally missing from the Quarterly Census of Employment and Wages?"
+        options:
+          - "Paid private ambulance staff"
+          - "Paid government staff"
+          - "Unpaid volunteers"
+          - "Full-time workers"
+        answer: 2
+        explain: "The source covers paid jobs under unemployment insurance. Volunteer service without covered pay is outside it, which matters in communities that rely on volunteers."
+
+  - slug: fire-reporting-transition
+    name: "The fire reporting transition"
+    category: Data literacy
+    track: Data literacy
+    level: advanced
+    disciplines: [fire-rescue]
+    summary: "What changed when NERIS replaced NFIRS, why 2025 needs special handling, and how to describe a break in a data series."
+    details:
+      objective: "Decide which system applies to a given incident year and explain why figures from the two systems should not be joined without a documented crosswalk."
+      worked_example:
+        title: "Labeling a three-year chart"
+        steps:
+          - "A fictional analyst wants to chart incidents that occurred in 2024, 2025 and 2026."
+          - "2024 comes before the hybrid year, so its records belong to the NFIRS period. 2025 is labeled hybrid. 2026 is NERIS only."
+          - "The analyst checks whether each category in one system has a match in the other. Some categories match one to one, some split into several and some have no match."
+          - "Without a published and tested crosswalk, the analyst draws a visible break between the periods and does not calculate a percentage change across it."
+        result: "Three labeled years, a visible break, and a note explaining the change of system."
+        caution: "Matching names are not proof of matching definitions. No NERIS public statistical release had been found when this course was last checked."
+      diagram:
+        title: "Two systems and a hybrid year"
+        nodes: ["NFIRS period", "2025 hybrid year", "2026 onward, NERIS only", "Documented break in series"]
+        text_alternative: "Four boxes in order: the NFIRS period, the 2025 hybrid year, 2026 onward with NERIS only, and a documented break in the data series that readers can see."
+      glossary: [nfirs-term, neris-term, crosswalk, estimate, coverage-term]
+      duration: "About 30 minutes"
+      audience: [administrators, analysts]
+      not_certification: "Completing this course grants no certification and no authority to certify or convert official fire data."
+    sources: [usfa-nfirs-sunset, usfa-neris, usfa-statistics, applied-insight-editorial, applied-insight-synthetic]
+    related: ["TEACHES guidance:nfirs-to-neris-transition", "TEACHES org:usfa", "TEACHES concept:incident-record"]
+    last_verified: 2026-12-23
+    modules:
+      - slug: what-changed
+        title: "What changed"
+        body:
+          - "NFIRS, the National Fire Incident Reporting System, served as the national system for fire department incident records for many years. It has been retired and replaced by NERIS, the National Emergency Response Information System."
+          - "The key to choosing a system is the date the incident occurred. For calendar year 2026 incidents, NERIS is the only national system. Calendar year 2025 was a hybrid year, so records for that year need extra care."
+          - "Older NFIRS data still has value for studying the past. Retirement means that the system no longer takes in new incidents, not that its history became wrong."
+        key_terms:
+          - {term: "Hybrid year", definition: "A year in which records from the old and new systems both exist."}
+          - {term: "Incident year", definition: "The calendar year in which an event happened, which may differ from the year it was entered."}
+        see_also: [/incident-reporting, /fire-rescue, /technology]
+      - slug: breaks-and-crosswalks
+        title: "Breaks and crosswalks"
+        body:
+          - "A break in series occurs when definitions, methods or coverage change enough that figures before and after are not directly comparable. The honest response is to show it."
+          - "A crosswalk maps categories in one system to categories in another. A good one says where matches are exact, where one category becomes several and where nothing matches."
+          - "Even a careful crosswalk does not fix coverage. If different departments report in each period, the totals describe different groups."
+        key_terms:
+          - {term: "Break in series", definition: "A point where a change of method or definition limits comparison over time."}
+          - {term: "Crosswalk", definition: "A documented mapping between categories in two systems."}
+        see_also: [/methodology, /compare, /definitions]
+      - slug: communicating-the-change
+        title: "Explaining it to others"
+        body:
+          - "Decision-makers may ask why a familiar chart has stopped or changed. A short, plain note works well: the national system changed, the categories are different, and a direct percentage comparison would mislead."
+          - "Local departments can still study their own records if they document how their categories were set up before and after the move."
+          - "Keep the name of the source, its edition and the retrieval date with every figure. When a new official release appears, readers can see which statement needs updating."
+        key_terms:
+          - {term: "Source edition", definition: "The particular version of a dataset or publication used."}
+        see_also: [/data, /research, /methodology]
+    quiz:
+      - q: "Which system receives reports of incidents that occurred in calendar year 2026?"
+        options:
+          - "NFIRS only"
+          - "NERIS only"
+          - "Either one, as the department prefers"
+          - "A combined NFIRS and NERIS form"
+        answer: 1
+        explain: "The hybrid period applied to 2025. NFIRS has been retired, and incidents from calendar year 2026 are reported in NERIS only."
+      - q: "How should calendar year 2025 be labeled in a chart?"
+        options:
+          - "As an ordinary NFIRS year"
+          - "As an ordinary NERIS year"
+          - "As missing"
+          - "As a hybrid year, with a note"
+        answer: 3
+        explain: "Both systems were involved in 2025. Assigning it to one would hide a condition readers need to know about."
+      - q: "A category has the same name in both systems. What should an analyst do?"
+        options:
+          - "Compare the written definitions before treating them as equal"
+          - "Join them, because the names match"
+          - "Drop the category from all years"
+          - "Average the two values"
+        answer: 0
+        explain: "Names can stay the same while the rules for using them change. Only the definitions can show whether the categories match."
+      - q: "What can a crosswalk not fix on its own?"
+        options:
+          - "Categories with different names"
+          - "One category that splits into two"
+          - "Different departments reporting in each period"
+          - "Codes written in different formats"
+        answer: 2
+        explain: "A crosswalk maps categories. It cannot supply records from departments that did not report, so coverage remains a separate problem."
+      - q: "What is the best way to show a break in series?"
+        options:
+          - "Connect the lines and mention it if asked"
+          - "Mark the break on the chart and explain it in plain words"
+          - "Delete all earlier data"
+          - "Scale the new figures until they match the old ones"
+        answer: 1
+        explain: "A visible break lets readers use both periods without drawing a false trend. Scaling without evidence would invent agreement, and deletion would lose valid history."

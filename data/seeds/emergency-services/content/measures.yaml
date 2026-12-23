@@ -1,0 +1,539 @@
+table: measure_definitions
+sources:
+  - slug: census-aspep-about
+    name: About the Annual Survey of Public Employment & Payroll
+    publisher: U.S. Census Bureau
+    url: https://www.census.gov/programs-surveys/apes/about.html
+    license: U.S. Government work
+    access_method: web
+    notes: Census and sample years, reference month and function categories.
+  - slug: cfr-2-200-1
+    name: 2 CFR 200.1, Definitions
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/2/200.1
+    license: Government text; publisher terms apply to the site
+    access_method: web
+    notes: Federal regulation text as republished by LII; check the official eCFR for current wording.
+  - slug: cfr-47-9-3
+    name: 47 CFR 9.3, Definitions
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/47/9.3
+    license: Government text; publisher terms apply to the site
+    access_method: web
+    notes: Federal Communications Commission 911 definitions. Federal regulation text as republished by LII; check
+      the official eCFR for current wording.
+  - slug: fema-how-declared
+    name: How a Disaster Gets Declared
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/disaster/how-declared
+    license: U.S. Government work
+    access_method: web
+    notes: Emergency and major disaster declarations, who requests them and assistance types.
+  - slug: fema-ndrf
+    name: National Disaster Recovery Framework
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/emergency-managers/national-preparedness/frameworks/recovery
+    license: U.S. Government work
+    access_method: web
+    notes: Recovery coordination concepts.
+  - slug: fema-pa-process
+    name: 'Public Assistance Program: Process'
+    publisher: Federal Emergency Management Agency
+    url: https://www.fema.gov/assistance/public/process
+    license: U.S. Government work
+    access_method: web
+    notes: Impact reporting, damage documentation, project obligation, monitoring and closeout.
+  - slug: nemsis-about
+    name: What is NEMSIS
+    publisher: NEMSIS Technical Assistance Center
+    url: https://nemsis.org/what-is-nemsis/
+    license: Public page; cite NEMSIS TAC
+    access_method: web
+    notes: Purpose of the EMS data standard and national database.
+  - slug: nvfc-resources
+    name: Portal Resources
+    publisher: National Volunteer Fire Council
+    url: https://www.nvfc.org/portal-resources/
+    license: Publisher terms
+    access_method: web
+    notes: Recruitment, retention, survey and family support resources.
+items:
+  - slug: report
+    name: Report
+    category: Activity counts
+    summary: A report is one notice or record saying that something may have happened. Several reports can describe
+      the same incident.
+    details:
+      definition: A notice, complaint or submitted record received by an agency or a reporting system.
+      counts: One received or submitted report, under the rules of the named system.
+      does_not_mean: It is not one incident, one person or one confirmed event. More reports may reflect better
+        access to reporting or more agencies taking part.
+      clock_or_basis: Date received or date submitted. These can differ, so state which is used.
+      compatible_with:
+        - Population of the same area and period, as a rate per 1,000 residents
+        - Number of reporting agencies, to show coverage
+        - Incidents, only as a labeled ratio of reports per incident
+      typical_source: Agency records systems and national reporting programs.
+    sources:
+      - applied-insight-editorial
+      - usfa-statistics
+      - fbi-ucr
+    related:
+      - RELATED_TO guidance:report-to-incident-linking
+      - RELATED_TO measure:incident
+      - RELATED_TO course:incident-deduplication
+    last_verified: 2026-12-23
+  - slug: call
+    name: Call
+    category: Activity counts
+    summary: A call is one contact with an emergency communications center, by voice or by another supported channel
+      such as text.
+    details:
+      definition: A single inbound contact offered to or answered by a 911 or non-emergency line. Centers differ
+        on whether abandoned, transferred and administrative calls are included.
+      counts: One contact, as defined by the center or program that reports it.
+      does_not_mean: It is not one emergency, one dispatch or one caller. One event can produce many calls, and
+        one call can be transferred and counted by two centers.
+      clock_or_basis: Time the contact arrived or was answered, taken from the call-handling system.
+      compatible_with:
+        - Other call counts with the same inclusion rules
+        - Population of the center's service area for the same period
+      typical_source: Call-handling system summaries and state 911 fee reports.
+    sources:
+      - applied-insight-editorial
+      - fcc-ng911-order
+      - 911-gov
+    related:
+      - RELATED_TO service:911-call-taking
+      - RELATED_TO concept:call-intake
+      - RELATED_TO course:911-terminology
+    last_verified: 2026-12-23
+  - slug: event
+    name: Event
+    category: Activity counts
+    summary: An event is an entry a system creates when something needs tracking. The word has different meanings
+      in different systems.
+    details:
+      definition: A record in a dispatch, EMS or other system that groups activity around one need or occurrence,
+        including planned and self-initiated work in some systems.
+      counts: One event record under the named system's rules.
+      does_not_mean: It is not always a confirmed emergency or a unique incident. An EMS 'event' in one data set
+        may equal an activation, while a dispatch event may cover several units.
+      clock_or_basis: Event creation time in the originating system.
+      compatible_with:
+        - Events from the same system and definition version
+        - Resident population, when geography and period match
+      typical_source: Computer-aided dispatch systems and program data sets.
+    sources:
+      - applied-insight-editorial
+      - nemsis
+    related:
+      - RELATED_TO concept:dispatch-event-record
+      - RELATED_TO measure:incident
+      - RELATED_TO technology:computer-aided-dispatch
+    last_verified: 2026-12-23
+  - slug: incident
+    name: Incident
+    category: Activity counts
+    summary: An incident is one occurrence that needs attention, after duplicate reports have been linked together.
+    details:
+      definition: An occurrence, natural or human-caused, that requires a response or record, identified once whatever
+        the number of reports or responding agencies.
+      counts: One distinct occurrence under a stated linking rule.
+      does_not_mean: It is not a count of calls, people affected or responding units. It also does not show severity.
+      clock_or_basis: Incident start time or first report time. State which one.
+      compatible_with:
+        - Reports per incident, with the linking rule
+        - Population of the same area and period
+        - Incidents in the same reporting system and version
+      typical_source: Incident reporting systems such as NFIRS for past years and NERIS for fire-based incidents
+        from 2026.
+    sources:
+      - applied-insight-editorial
+      - fema-nims
+      - usfa-nfirs-sunset
+    related:
+      - RELATED_TO concept:incident-record
+      - RELATED_TO guidance:report-to-incident-linking
+      - RELATED_TO guidance:nfirs-to-neris-transition
+    last_verified: 2026-12-23
+  - slug: response
+    name: Response
+    category: Activity counts
+    summary: A response is the commitment of a unit or team to an incident. One incident can have several responses.
+    details:
+      definition: An assignment of a unit, crew or team to an incident. Systems differ on whether canceled assignments
+        are counted.
+      counts: One unit or team assignment, under the source's rule.
+      does_not_mean: It is not one incident, one arrival or one person helped. A response can be canceled before
+        arrival.
+      clock_or_basis: Assignment time, or arrival time if the source counts arrivals only.
+      compatible_with:
+        - Incidents in the same system, as responses per incident
+        - Responses counted under the same cancellation rule
+      typical_source: Dispatch and incident reporting systems.
+    sources:
+      - applied-insight-editorial
+      - fema-nims
+    related:
+      - RELATED_TO measure:agency-participation
+      - RELATED_TO concept:service-delivery
+      - RELATED_TO service:fire-response-services
+    last_verified: 2026-12-23
+  - slug: agency-participation
+    name: Agency participation
+    category: Activity counts
+    summary: Agency participation counts how many separate agencies took part in an incident. It shows shared work
+      that incident totals hide.
+    details:
+      definition: The involvement of one agency in one incident, in any recognized role.
+      counts: One pairing of an agency with an incident. Three agencies at one incident make three participations.
+      does_not_mean: It is not a count of incidents, vehicles or people. Adding participations across agencies overstates
+        the number of incidents.
+      clock_or_basis: The incident period. Role and time joined should be recorded separately.
+      compatible_with:
+        - Incidents over the same period, as agencies per incident
+        - Participations defined with the same role rules
+      typical_source: Linked incident records and mutual aid documentation.
+    sources:
+      - applied-insight-editorial
+      - fema-nims
+    related:
+      - RELATED_TO capability:mutual-aid
+      - RELATED_TO service:mutual-aid-coordination
+      - RELATED_TO course:mutual-aid-accounting
+    last_verified: 2026-12-23
+  - slug: personnel
+    name: Personnel
+    category: People and staffing
+    summary: Personnel is a headcount of people who hold a position with an organization on a stated date.
+    details:
+      definition: People employed or appointed by an organization, whether full time or part time. Sources state
+        whether volunteers, contractors and civilians are included.
+      counts: One person holding a position, or one paid job in job-based sources.
+      does_not_mean: It is not full-time equivalents, people on duty or people qualified for a task. A person with
+        two jobs may be counted twice in job-based data.
+      clock_or_basis: A reference date or pay period, such as the March reference month in Census Bureau employment
+        data.
+      compatible_with:
+        - Population of the served area on a similar date
+        - Personnel counts with the same inclusion rules
+      typical_source: Census Bureau, Bureau of Labor Statistics and Bureau of Justice Statistics publications.
+    sources:
+      - applied-insight-editorial
+      - census-aspep-about
+      - bls-qcew
+      - bjs-csllea
+    related:
+      - RELATED_TO measure:full-time-equivalent
+      - RELATED_TO org:bls
+      - RELATED_TO org:census-bureau
+    last_verified: 2026-12-23
+  - slug: volunteer
+    name: Volunteer
+    category: People and staffing
+    summary: A volunteer count shows people who serve without a regular wage. Definitions of who is active vary
+      widely.
+    details:
+      definition: A person who gives service to an organization without a regular wage. Some receive expenses, stipends
+        or per-call payments, depending on law and policy.
+      counts: One person on the roster under a stated definition, such as active in the past 12 months.
+      does_not_mean: It is not availability, hours served or a missing paid job. A person who serves with two organizations
+        can appear twice.
+      clock_or_basis: A roster date, or a period of activity.
+      compatible_with:
+        - Volunteer counts with the same activity rule
+        - Volunteer hours, shown separately
+      typical_source: Organization rosters and surveys. Wage-based employment data leave volunteers out.
+    sources:
+      - applied-insight-editorial
+      - bls-qcew
+      - nvfc-resources
+    related:
+      - RELATED_TO capability:volunteer-management
+      - RELATED_TO role:rescue-volunteer
+      - RELATED_TO guidance:volunteer-program-administration
+    last_verified: 2026-12-23
+  - slug: full-time-equivalent
+    name: Full-time equivalent (FTE)
+    category: People and staffing
+    summary: FTE turns a mix of full-time and part-time work into one comparable figure.
+    details:
+      definition: A workload figure based on hours or on a formula. The Bureau of Justice Statistics law enforcement
+        census, for example, uses full-time sworn officers plus half the number of part-time officers.
+      counts: The equivalent of one full-time position under the source's formula.
+      does_not_mean: It is not a number of people. Ten FTE could be ten people or many more, and it does not show
+        who is on duty.
+      clock_or_basis: The pay period or reference date, together with the formula used.
+      compatible_with:
+        - Other FTE figures using the same formula
+        - Payroll for the same workers and period
+      typical_source: Census Bureau employment tables, Bureau of Justice Statistics publications and agency budgets.
+    sources:
+      - applied-insight-editorial
+      - bjs-csllea
+      - census-aspep-about
+    related:
+      - RELATED_TO measure:personnel
+      - RELATED_TO course:workforce-and-funding
+      - RELATED_TO org:bjs
+    last_verified: 2026-12-23
+  - slug: ems-activation
+    name: EMS activation
+    category: Activity counts
+    summary: An EMS activation is a record that an EMS unit was asked to respond. It is the basic unit in national
+      EMS data.
+    details:
+      definition: A request that leads an EMS unit to be assigned, documented under the NEMSIS standard, whether
+        or not a patient is found or transported.
+      counts: One activation record submitted for one responding unit.
+      does_not_mean: It is not one patient, one transport or one incident. Two units sent to one person can create
+        two activations.
+      clock_or_basis: The dispatch or notification time recorded for the unit.
+      compatible_with:
+        - Activations under compatible versions of the standard
+        - Participating agencies, to show coverage
+      typical_source: NEMSIS monthly activity reports and state EMS data systems.
+    sources:
+      - applied-insight-editorial
+      - nemsis
+      - nemsis-about
+    related:
+      - RELATED_TO service:ems-response-services
+      - RELATED_TO measure:patient-encounter
+      - RELATED_TO org:nemsis-tac
+      - RELATED_TO course:ems-measures
+    last_verified: 2026-12-23
+  - slug: patient-encounter
+    name: Patient encounter
+    category: Activity counts
+    summary: A patient encounter is contact between EMS personnel and one patient during one activation.
+    details:
+      definition: A documented contact in which EMS personnel met and evaluated a patient, as defined by the source.
+      counts: One patient contact in one EMS record.
+      does_not_mean: It is not a unique person over time, an activation or a transport. The same person can have
+        several encounters in a year or be recorded by two units.
+      clock_or_basis: The time of patient contact, where recorded.
+      compatible_with:
+        - Transports from the same records, as a share of encounters
+        - Encounters with the same inclusion rules
+      typical_source: Electronic patient care reporting systems, shown only as privacy-reviewed totals.
+    sources:
+      - applied-insight-editorial
+      - nemsis-about
+    related:
+      - RELATED_TO technology:electronic-patient-care-reporting
+      - RELATED_TO measure:transport
+      - RELATED_TO measure:ems-activation
+    last_verified: 2026-12-23
+  - slug: transport
+    name: Transport
+    category: Activity counts
+    summary: A transport is one patient carried by EMS to a destination. It is counted on the EMS side, before hospital
+      care begins.
+    details:
+      definition: The movement of one patient by an EMS unit from a scene or facility to a destination. Emergency
+        and scheduled interfacility transports should be shown separately.
+      counts: One patient carried on one trip leg, under the source's rule.
+      does_not_mean: It is not a hospital visit, an admission or a measure of severity. A transfer between vehicles
+        can create two records.
+      clock_or_basis: Departure and arrival times recorded by the EMS unit.
+      compatible_with:
+        - Encounters or activations from the same records
+        - Transports of the same type
+      typical_source: EMS records and billing summaries.
+    sources:
+      - applied-insight-editorial
+      - nemsis-about
+    related:
+      - RELATED_TO service:ems-transport-services
+      - RELATED_TO role:paramedic
+      - RELATED_TO measure:patient-encounter
+    last_verified: 2026-12-23
+  - slug: declaration
+    name: Declaration
+    category: Disaster and funding
+    summary: A declaration is a formal decision that an emergency or major disaster exists under a stated legal
+      authority.
+    details:
+      definition: In federal data, a presidential emergency or major disaster declaration made under the Stafford
+        Act, normally after a request from a governor or Tribal chief executive. States, Tribes and local governments
+        also make their own.
+      counts: One distinct declaration number. Several counties under one declaration remain one declaration.
+      does_not_mean: It is not a count of disasters, damage or need. Three county rows for one declaration give
+        one declaration and three geographic associations.
+      clock_or_basis: The declaration date, which differs from the incident period.
+      compatible_with:
+        - Declarations of the same type and authority
+        - Distinct declarations per state and year
+      typical_source: OpenFEMA disaster declaration data.
+    sources:
+      - applied-insight-editorial
+      - fema-openfema
+      - fema-how-declared
+    related:
+      - GOVERNED_BY regulation:stafford-act
+      - RELATED_TO org:fema
+      - RELATED_TO course:recovery-measures
+    last_verified: 2026-12-23
+  - slug: obligation
+    name: Obligation
+    category: Disaster and funding
+    summary: An obligation is a legal commitment to pay. It is recorded before most of the money moves.
+    details:
+      definition: An order, contract, award or similar commitment that will require payment. For recipients of federal
+        awards, 2 CFR 200.1 defines financial obligations.
+      counts: U.S. dollars committed, net of later reductions if the source reports it that way.
+      does_not_mean: It is not cash spent, work completed or money received by a local agency. It can later be reduced.
+      clock_or_basis: The date the commitment was recorded, usually grouped by federal fiscal year, October to September.
+      compatible_with:
+        - Obligations from the same program and fiscal-year basis
+        - Outlays, side by side and never added together
+      typical_source: USAspending.gov and OpenFEMA.
+    sources:
+      - applied-insight-editorial
+      - usaspending
+      - cfr-2-200-1
+    related:
+      - RELATED_TO measure:outlay
+      - RELATED_TO guidance:grant-lifecycle
+      - GOVERNED_BY regulation:uniform-guidance-2-cfr-200
+    last_verified: 2026-12-23
+  - slug: outlay
+    name: Outlay
+    category: Disaster and funding
+    summary: An outlay is money actually paid out. It follows an obligation, sometimes years later.
+    details:
+      definition: A payment that settles all or part of an obligation.
+      counts: U.S. dollars paid in the stated period.
+      does_not_mean: It is not the full award, the value of work done or proof of a result. Payments this year may
+        settle commitments from earlier years.
+      clock_or_basis: The payment date or reporting period.
+      compatible_with:
+        - Outlays from the same accounts and fiscal-year basis
+        - Obligations for the same awards, as a share paid to date
+      typical_source: USAspending.gov and agency financial reports.
+    sources:
+      - applied-insight-editorial
+      - usaspending
+    related:
+      - RELATED_TO measure:obligation
+      - RELATED_TO concept:public-assistance-program
+      - RELATED_TO guidance:grant-lifecycle
+    last_verified: 2026-12-23
+  - slug: task
+    name: Task
+    category: Work and time
+    summary: A task is one defined piece of work assigned to a person or team. It is useful for tracking and poor
+      for comparing organizations.
+    details:
+      definition: A unit of work with an owner, a status and a completion rule.
+      counts: One task record with a unique identifier.
+      does_not_mean: It is not a measure of effort or value. Splitting one job into five tasks raises the count
+        without adding work.
+      clock_or_basis: The time created, assigned or completed. Name the one used.
+      compatible_with:
+        - Completed tasks as a share of tasks due, using one list
+        - Tasks of the same type and size
+      typical_source: Work management, emergency operations center and public works systems.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO concept:coordination-activity
+      - RELATED_TO measure:service-completion
+      - RELATED_TO guidance:logistics-tracking
+    last_verified: 2026-12-23
+  - slug: recovery-milestone
+    name: Recovery milestone
+    category: Disaster and funding
+    summary: A recovery milestone marks a defined point in restoring a service, place or program.
+    details:
+      definition: An agreed condition that can be checked, such as a road reopened to all traffic or a project formally
+        closed.
+      counts: One milestone verified against its written definition.
+      does_not_mean: It is not full recovery, resident satisfaction or total spending. Milestones differ in size
+        and should not be averaged as equals.
+      clock_or_basis: The date verified, not the planned date.
+      compatible_with:
+        - Planned milestones from the same register
+        - The same milestone type across places, with definitions shown
+      typical_source: Recovery plans, project systems and grant closeout records.
+    sources:
+      - applied-insight-editorial
+      - fema-ndrf
+      - fema-pa-process
+    related:
+      - RELATED_TO capability:disaster-recovery
+      - RELATED_TO guidance:recovery-coordination
+      - RELATED_TO course:recovery-measures
+    last_verified: 2026-12-23
+  - slug: time-of-receipt
+    name: Time of receipt
+    category: Work and time
+    summary: Time of receipt is when an agency first received a report or request. It is a starting point, and not
+      the start of the event.
+    details:
+      definition: The recorded time at which a contact, request or item first reached the receiving organization.
+      counts: One timestamp for one record.
+      does_not_mean: It is not the time the event began, the call was answered, a unit was assigned or help arrived.
+        Each of those is a separate field.
+      clock_or_basis: The receiving system's clock. State the time zone, and check clock agreement before comparing
+        systems.
+      compatible_with:
+        - Later times from the same or a synchronized clock for the same record
+      typical_source: Call-handling, dispatch, records and logistics systems.
+    sources:
+      - applied-insight-editorial
+      - cfr-47-9-3
+    related:
+      - RELATED_TO concept:call-intake
+      - RELATED_TO measure:service-completion
+      - RELATED_TO guidance:receiving-and-review
+    last_verified: 2026-12-23
+  - slug: service-completion
+    name: Service completion
+    category: Work and time
+    summary: Service completion is when the work requested was finished. Paperwork may still be open.
+    details:
+      definition: The time or count at which the agreed service ended under a written rule, such as a unit becoming
+        available or a support request being fulfilled.
+      counts: One completed service record, or its completion time.
+      does_not_mean: It is not administrative closure, patient outcome or satisfaction. It does not include records
+        still being processed.
+      clock_or_basis: The service system's completion field.
+      compatible_with:
+        - Receipt or assignment times for the same records
+        - 'Completed and total records from one group: 90 of 100 and 5 of 10 combine to 95 of 110, or 86.36%'
+      typical_source: Dispatch, work order and service desk systems.
+    sources:
+      - applied-insight-editorial
+      - applied-insight-synthetic
+    related:
+      - RELATED_TO measure:administrative-closure
+      - RELATED_TO guidance:shared-services-costing
+      - RELATED_TO concept:service-delivery
+    last_verified: 2026-12-23
+  - slug: administrative-closure
+    name: Administrative closure
+    category: Work and time
+    summary: Administrative closure is when the record is finished and approved. It often comes well after the service
+      itself ended.
+    details:
+      definition: The time at which documentation, review and any payment steps are complete and the record is formally
+        closed.
+      counts: One closed record, or its closing time.
+      does_not_mean: It is not the end of the event or the service. A late closure may reflect review steps and
+        not slow help.
+      clock_or_basis: The records or grants system's closing field.
+      compatible_with:
+        - Service completion for the same record, to show documentation time
+        - Closures under the same review rules
+      typical_source: Records management, finance and grant systems.
+    sources:
+      - applied-insight-editorial
+      - fema-pa-process
+    related:
+      - RELATED_TO concept:documentation-activity
+      - RELATED_TO measure:service-completion
+      - RELATED_TO technology:records-management-systems
+    last_verified: 2026-12-23
