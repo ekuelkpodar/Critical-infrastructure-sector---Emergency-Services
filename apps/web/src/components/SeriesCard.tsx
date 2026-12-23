@@ -1,6 +1,7 @@
 import { Badge, Card, CardTitle, formatValue, suppressionLabel } from "@atlas/ui";
 import { apiOrNull } from "@/lib/api";
 import { LineChart, BarChart } from "./charts";
+import { EvidenceDrawer } from "./EvidenceDrawer";
 import Link from "./Link";
 
 type Point = { period: string; value: number | null; suppression_status: string; quality_flag: string | null; partial: boolean; note: string | null };
@@ -32,7 +33,7 @@ export async function SeriesCard({ metric, entities, region = "US", title, note,
   const common = { title: `${name}, ${scope}`, unit: m.unit, source: src, height, description: m.definition };
   return (
     <Card>
-      <CardTitle sub={`${scope} · ${periods[0]}${periods.length > 1 ? ` to ${periods[periods.length - 1]}` : ""} · ${m.unit}`} action={<Link className="link text-sm" href={`/statistics?metric=${metric}`}>Explore</Link>}>{name}</CardTitle>
+      <CardTitle sub={`${scope} · ${periods[0]}${periods.length > 1 ? ` to ${periods[periods.length - 1]}` : ""} · ${m.unit}`} action={<span className="flex items-center gap-3">{p && <EvidenceDrawer name={name} scope={scope} coverage={a.coverage} p={p} entity={all.length === 1 ? a.entity : undefined} region={region} />}<Link className="link text-sm" href={`/statistics?metric=${metric}`}>Explore</Link></span>}>{name}</CardTitle>
       {periods.length > 2
         ? <LineChart {...common} zeroBased markX={a.break ? [{ x: a.break.at, label: a.break.label }] : undefined} series={all.map((s, i) => ({ name: s.entity.label, slot: i, data: s.points.filter((x) => !x.partial).map((x) => [x.period, x.value] as [string, number | null]) }))} />
         : <BarChart {...common} horizontal labels height={Math.max(150, all.length * 44 + 50)} categories={all.map((s) => s.entity.label)} series={periods.map((per, i) => ({ name: per, slot: i, data: all.map((s) => s.points.find((x) => x.period === per)?.value ?? null) }))} />}

@@ -92,7 +92,8 @@ def provenance(o: m.StatisticalObservation) -> dict[str, Any]:
         "dataset": {"slug": ds.slug, "name": ds.name, "methodology": ds.methodology, "limitations": ds.limitations, "coverage": ds.coverage,
                     "update_frequency": ds.update_frequency},
         "version": {"id": v.id, "label": v.version_label, "retrieved_at": v.retrieved_at.isoformat(), "released": v.release_date,
-                    "last_verified": v.verified_at.isoformat() if v.verified_at else None, "locator": (v.manifest or {}).get("locator")},
+                    "last_verified": v.verified_at.isoformat() if v.verified_at else None, "locator": (v.manifest or {}).get("locator"),
+                    "source_url": v.source_url, "checksum": v.checksum, "transformation_version": v.transformation_version, "row_count": v.row_count, "review_state": v.review_state},
     }
 
 

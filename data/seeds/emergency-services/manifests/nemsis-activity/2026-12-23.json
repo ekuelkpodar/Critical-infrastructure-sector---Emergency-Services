@@ -1,8 +1,8 @@
 {
  "dataset": "nemsis-activity",
  "edition": "2026-12-23",
- "publisher": null,
- "license": null,
+ "publisher": "NEMSIS Technical Assistance Center",
+ "license": "Public reports; cite NEMSIS TAC",
  "urls": [
   "https://nemsis.org/wp-content/uploads/2024/04/NEMSIS-Monthly-Report-December-2023.pdf",
   "https://nemsis.org/wp-content/uploads/2025/01/NEMSIS-Activity-Report-December-2024.pdf",
@@ -11,6 +11,7 @@
  ],
  "locator": "Page 1 headline figures",
  "retrieved_at": "2026-12-23",
+ "retrieved_time": null,
  "released": "monthly",
  "coverage": "States, territories and agencies that submitted to NEMSIS v3.",
  "raw_checksums": {

@@ -5,6 +5,7 @@ ENV UV_COMPILE_BYTECODE=1 UV_LINK_MODE=copy PATH="/app/.venv/bin:$PATH" PYTHONUN
 COPY pyproject.toml uv.lock alembic.ini ./
 COPY apps/api apps/api
 COPY packages/sector-core packages/sector-core
+COPY packages/sector-emergency-services packages/sector-emergency-services
 COPY services services
 RUN uv sync --frozen --no-dev
 COPY database database

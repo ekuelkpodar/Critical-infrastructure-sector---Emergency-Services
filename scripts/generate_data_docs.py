@@ -16,20 +16,33 @@ cell = lambda v: str(v if v not in (None, "") else "—").replace("|", "\\|").re
 
 
 def sources_doc(s) -> str:
-    out = ["# Data sources", "", "_Generated from the source registry by `scripts/generate_data_docs.py`; edit `data/seeds/sources.yaml`, not this file._", "",
-           "Every statistic and every content record in the Atlas cites one or more of the sources below. A source being listed does **not** mean all of its data is loaded: "
-           "the **Datasets** table shows exactly what is in the database, and the status column is the truth about coverage.", "", "## Datasets", "",
-           "| Dataset | Source | Status | Version (retrieved) | Rows | Update frequency | Coverage | Limitations |", "|---|---|---|---|---|---|---|---|"]
+    out = ["# Data sources", "", "_Generated from the database by `scripts/generate_data_docs.py`. Edit the seeds, not this file._", "",
+           "The first table lists the statistics that are loaded. The second lists every source cited by a statistic or a record. A source can be cited without any of its data being loaded.", "",
+           "How each adapter was checked is in [METHODOLOGY.md](METHODOLOGY.md#how-sources-were-checked). Gaps are at the end of this file.", "", "## Datasets", "",
+           "| Dataset | Source | Edition | Retrieved | Rows | Data years | Coverage | Limits |", "|---|---|---|---|---|---|---|---|"]
     for d in s.scalars(select(m.Dataset).order_by(m.Dataset.name)):
         v = s.scalar(select(m.DatasetVersion).where(m.DatasetVersion.dataset_id == d.id, m.DatasetVersion.status == "published").order_by(m.DatasetVersion.retrieved_at.desc()))
         src = s.get(m.Source, d.source_id)
-        out.append(f"| **{cell(d.name)}** (`{d.slug}`) | {cell(src.name if src else None)} | {'Loaded' if v else '**Not loaded**'} | {cell(v.version_label if v else None)} | "
-                   f"{cell(f'{v.row_count:,}' if v else None)} | {cell(d.update_frequency)} | {cell(d.coverage)} | {cell(d.limitations)} |")
-    out += ["", "## How to refresh a dataset", "", "```bash", "uv run atlas ingest <cbp|bls|faostat|tri|pubchem|openalex|trade>   # download, validate, store as a new version (status: validated)",
-            "uv run atlas review list                                           # see the review queue", "uv run atlas review approve <id>                                   # publish (administrator action; also available at /admin)", "```", "",
-            "`trade` needs a free Census API key in `ATLAS_CENSUS_API_KEY`. Snapshots are written to `data/seeds/snapshots/<dataset>/<date>.json` so a clone can be seeded without network access. "
-            "Raw downloads go to `data/raw/` (git-ignored). Facility-level source files (EPA TRI) are aggregated in memory to state and national totals; facility rows are never stored.", "",
-            "## Source registry", "", "| Source | Publisher | Licence or terms | Access | Used for |", "|---|---|---|---|---|"]
+        if not v:
+            out.append(f"| **{cell(d.name)}** (`{d.slug}`) | {cell(src.name if src else None)} | Not loaded | | | | {cell(d.coverage)} | {cell(d.limitations)} |")
+            continue
+        lo, hi = s.execute(select(func.min(m.StatisticalObservation.period), func.max(m.StatisticalObservation.period)).where(m.StatisticalObservation.dataset_version_id == v.id)).one()
+        rows = v.row_count or 0
+        out.append(f"| **{cell(d.name)}** (`{d.slug}`) | {cell(src.name if src else None)} | {cell(v.version_label)} | {v.retrieved_at} | {rows:,} | {cell(lo if lo == hi else f'{lo} to {hi}') if lo else 'n/a'} | {cell(d.coverage)} | {cell(d.limitations)} |")
+    out += ["", "## How to refresh a dataset", "", "```bash", "uv run atlas ingest --help                 # list the adapters",
+            "uv run atlas ingest fema --dry-run         # fetch, validate and show what changed; write nothing",
+            "uv run atlas ingest fema                   # store a new edition and queue it for review",
+            "uv run atlas review list", "uv run atlas review approve <id>           # publish it (also at /admin)", "```", "",
+            "Each edition has a manifest in `data/seeds/emergency-services/manifests/<dataset>/` with its publisher, address, locator, retrieval time, coverage, terms, checksum, transformation version, row count and quality notes. "
+            "The values are in `snapshots/<dataset>/`, so a clone works without a network. Raw downloads go to `data/raw/`, which Git ignores.", "",
+            "## Known gaps", "",
+            "- **State 911 tables.** fcc.gov and 911.gov refused automated access. National figures restated in FCC 24-78 are loaded instead.",
+            "- **NERIS totals.** No public national release was found, so no NERIS value is loaded.",
+            "- **Wages.** bls.gov refused automated access to the occupational wage files. QCEW annual average pay by industry is loaded; wages by occupation are not.",
+            "- **Crime reporting summaries.** cde.ucr.cjis.gov is cited as a starting point, and no offense count is loaded.",
+            "- **Volunteers.** Published employment figures leave out volunteer firefighters. No national staffing figure for emergency management was found.",
+            "- **Sites that refused access** were left alone. Their pages are cited for the reader, and records that rely on them say how they were checked.", "",
+            "## Source registry", "", "| Source | Publisher | Terms | Access | Notes |", "|---|---|---|---|---|"]
     for x in s.scalars(select(m.Source).order_by(m.Source.publisher, m.Source.name)):
         out.append(f"| [{cell(x.name)}]({x.url}) | {cell(x.publisher)} | {cell(x.license)} | {cell(x.access_method)} | {cell(x.notes)} |" if x.url else
                    f"| {cell(x.name)} | {cell(x.publisher)} | {cell(x.license)} | {cell(x.access_method)} | {cell(x.notes)} |")
@@ -45,11 +58,11 @@ def dictionary_doc(s) -> str:
         n = s.scalar(select(func.count()).select_from(m.StatisticalObservation).where(m.StatisticalObservation.metric_id == x.id))
         out.append(f"| **{cell(x.name)}** (`{x.slug}`) | {cell(x.unit)} | {cell(x.domain)} | {cell(x.definition)} | {cell(x.limitations)} | {n:,} |" if n else
                    f"| **{cell(x.name)}** (`{x.slug}`) | {cell(x.unit)} | {cell(x.domain)} | {cell(x.definition)} | {cell(x.limitations)} | none — shown as unavailable |")
-    out += ["", "## Controlled vocabularies", "", "- **Publication status**: draft → validated → reviewed → approved → published → archived (no step can be skipped; only an administrator publishes).",
+    out += ["", "## Controlled vocabularies", "", "- **Publication status**: draft → validated → reviewed → approved → published → archived (no step can be skipped; only an administrator publishes). Seeded records carry `review_state: unreviewed` and are served as a labelled local preview.",
             "- **Classification**: public_educational, public_statistical, synthetic (public); private_organizational, restricted, rejected (never public).",
-            "- **Suppression status**: none, suppressed_by_source, suppressed_by_platform (fewer than 3 reporting units), not_available.",
-            "- **Geography level**: nation, region, state. Nothing finer is accepted by the loader.",
-            "- **Verification status**: verified, unverified (fresh ingests until reviewed), plus evidence labels on graph edges and incident lessons.", "", "## Tables", ""]
+            "- **Suppression status**: none, suppressed_by_source, suppressed_by_platform (fewer than 3 reporting units), not_available, not_applicable, unreliable.",
+            "- **Geography level**: nation, region, state, territory. Nothing finer is accepted by the loader.",
+            "- **Verification status**: verified, unverified (fresh ingests until reviewed).", "", "## Tables", ""]
     for t in m.Base.metadata.sorted_tables:
         doc = next((mp.class_.__doc__ for mp in m.Base.registry.mappers if mp.local_table is t and mp.class_.__doc__), None)
         rows = s.scalar(select(func.count()).select_from(t))
@@ -59,7 +72,7 @@ def dictionary_doc(s) -> str:
             key = "PK" if c.primary_key else ", ".join(f"FK → {fk.target_fullname}" for fk in c.foreign_keys)
             out.append(f"| {c.name} | {typ} | {'yes' if c.nullable else 'no'} | {key} |")
         out.append("")
-    out += ["## Views", "", "Four read-only SQL views give analysts a flat, public-only picture: see `database/schemas/schema.postgresql.sql` for their definitions.", ""]
+    out += ["## Views", "", "Read-only SQL views give analysts a flat picture of public records only. They are defined at the end of `packages/sector-core/sector_core/models.py`.", ""]
     return "\n".join(out)
 
 

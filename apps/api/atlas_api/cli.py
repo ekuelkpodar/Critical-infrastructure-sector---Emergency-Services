@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+from datetime import UTC, datetime
 from pathlib import Path
 
 import typer
@@ -84,6 +85,7 @@ def ingest(adapter: str = typer.Argument(..., help=" | ".join(ADAPTERS)),
     if dry_run:
         typer.echo("Dry run: nothing was written.")
         return
+    snap.retrieved_time = datetime.now(UTC).isoformat(timespec="seconds")
     path = snap.write()
     typer.echo(f"Snapshot written: {path.relative_to(REPO_ROOT)} ({len(snap.records)} observations)")
     if load and snap.records:

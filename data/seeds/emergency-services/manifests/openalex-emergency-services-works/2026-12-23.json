@@ -1,13 +1,14 @@
 {
  "dataset": "openalex-emergency-services-works",
  "edition": "2026-12-23",
- "publisher": null,
- "license": null,
+ "publisher": "OurResearch",
+ "license": "CC0",
  "urls": [
   "https://api.openalex.org/works"
  ],
  "locator": null,
  "retrieved_at": "2026-12-23",
+ "retrieved_time": null,
  "released": null,
  "coverage": null,
  "raw_checksums": {},

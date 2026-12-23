@@ -1,5 +1,5 @@
 "use client";
-import { useId, useState } from "react";
+import { useId, useState, type ReactNode } from "react";
 import { ChevronDown, CircleCheck, CircleHelp } from "lucide-react";
 import type { Kpi, Observation } from "@atlas/types";
 import { cx, formatPeriod, formatValue, suppressionLabel, unitLabel } from "./format";
@@ -33,7 +33,7 @@ export function ProvenanceDetails({ o }: { o: Observation }) {
   );
 }
 
-export function StatCard({ kpi, className }: { kpi: Kpi; className?: string }) {
+export function StatCard({ kpi, className, evidence }: { kpi: Kpi; className?: string; evidence?: ReactNode }) {
   const o = kpi.observation;
   const [open, setOpen] = useState(false);
   const id = useId();
@@ -56,9 +56,9 @@ export function StatCard({ kpi, className }: { kpi: Kpi; className?: string }) {
           ? <Badge tone="positive"><CircleCheck size={12} aria-hidden />Matches source file</Badge>
           : <Badge tone="caution"><CircleHelp size={12} aria-hidden />Not checked</Badge>}
         {o.quality_flag && <Badge title={o.quality_flag}>{o.quality_flag.length > 26 ? "Source flag" : o.quality_flag}</Badge>}
-        <button type="button" className="no-print ml-auto inline-flex items-center gap-1 rounded text-xs font-medium text-accent" aria-expanded={open} aria-controls={`${id}-d`} onClick={() => setOpen((v) => !v)}>
+        {evidence ?? <button type="button" className="no-print ml-auto inline-flex items-center gap-1 rounded text-xs font-medium text-accent" aria-expanded={open} aria-controls={`${id}-d`} onClick={() => setOpen((v) => !v)}>
           Definition and source<ChevronDown size={14} aria-hidden className={cx("transition-transform", open && "rotate-180")} />
-        </button>
+        </button>}
       </div>
       {open && <div id={`${id}-d`} className="mt-3 border-t border-line pt-3"><ProvenanceDetails o={o} /></div>}
     </article>

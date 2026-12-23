@@ -1,14 +1,15 @@
 {
  "dataset": "fema-declarations",
  "edition": "2026-12-23",
- "publisher": null,
- "license": null,
+ "publisher": "Federal Emergency Management Agency",
+ "license": "OpenFEMA terms; U.S. Government data",
  "urls": [
   "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries",
   "https://www.fema.gov/api/open/v1/FemaWebDisasterSummaries"
  ],
  "locator": "femaDeclarationString (distinct key), declarationDate, totalObligatedAmountPa",
  "retrieved_at": "2026-12-23",
+ "retrieved_time": null,
  "released": "continuous",
  "coverage": "Calendar years 2005 onward; states, DC and five territories.",
  "raw_checksums": {},

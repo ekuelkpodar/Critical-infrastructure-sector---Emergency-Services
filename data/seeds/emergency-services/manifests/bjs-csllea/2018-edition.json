@@ -1,13 +1,14 @@
 {
  "dataset": "bjs-csllea",
  "edition": "2018-edition",
- "publisher": null,
- "license": null,
+ "publisher": "Bureau of Justice Statistics",
+ "license": "U.S. Government work",
  "urls": [
   "https://bjs.ojp.gov/document/csllea18st.pdf"
  ],
  "locator": "Table 3; employment totals for 1996 and 2008",
  "retrieved_at": "2026-12-23",
+ "retrieved_time": null,
  "released": "2022-10",
  "coverage": "50 states and DC.",
  "raw_checksums": {

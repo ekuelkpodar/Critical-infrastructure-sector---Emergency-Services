@@ -11,7 +11,7 @@ from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
-from sector_core.settings import get_settings
+from sector_core.settings import Settings, get_settings
 
 from .deps import limiter, request_budget
 from .routers import content, graph, interactive, private, statistics
@@ -37,8 +37,15 @@ def configure_logging() -> logging.Logger:
     return log
 
 
+def check_production(s: Settings) -> None:
+    """Stop a production start that would run with the published default secret or send the session cookie in the clear."""
+    if s.environment == "production" and (s.session_secret == "dev-only-change-me" or not s.cookie_secure):
+        raise RuntimeError("Set ATLAS_SESSION_SECRET to a long random value and ATLAS_COOKIE_SECURE=true before running with ATLAS_ENVIRONMENT=production.")
+
+
 log = configure_logging()
 settings = get_settings()
+check_production(settings)
 
 app = FastAPI(
     title="Emergency Services Intelligence Atlas API",

@@ -119,7 +119,7 @@ def test_snapshot_files_match_their_checksums_and_have_a_manifest():
         snap = core.Snapshot.read(p)
         man = json.loads(snap.manifest_path().read_text())
         assert man["content_checksum"] == snap.content_checksum(), p.name
-        assert man["urls"] and man["retrieved_at"] and man["record_count"], p.name
+        assert man["urls"] and man["retrieved_at"] and man["record_count"] and man["publisher"] and man["license"], p.name
 
 
 def _edition(label, rows):

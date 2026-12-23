@@ -1,13 +1,14 @@
 {
  "dataset": "usaspending-grants",
  "edition": "2026-12-23",
- "publisher": null,
- "license": null,
+ "publisher": "U.S. Department of the Treasury, Bureau of the Fiscal Service",
+ "license": "U.S. Government work",
  "urls": [
   "https://api.usaspending.gov/api/v2/search/spending_by_geography/"
  ],
  "locator": "spending_by_geography, recipient_location, award types 02-05",
  "retrieved_at": "2026-12-23",
+ "retrieved_time": null,
  "released": "continuous",
  "coverage": "Federal fiscal years 2020-2025; states, DC and territories.",
  "raw_checksums": {},

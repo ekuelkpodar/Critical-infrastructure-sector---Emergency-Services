@@ -1,8 +1,8 @@
 {
  "dataset": "bls-qcew",
  "edition": "2016-2025",
- "publisher": null,
- "license": null,
+ "publisher": "Bureau of Labor Statistics",
+ "license": "U.S. Government work",
  "urls": [
   "https://data.bls.gov/cew/data/api/2016/a/industry/922120.csv",
   "https://data.bls.gov/cew/data/api/2017/a/industry/922120.csv",
@@ -37,6 +37,7 @@
  ],
  "locator": "Annual averages by industry, ownership codes 3 and 5",
  "retrieved_at": "2026-12-23",
+ "retrieved_time": null,
  "released": "Annual averages through 2025",
  "coverage": "United States, states, DC, Puerto Rico and U.S. Virgin Islands where published.",
  "raw_checksums": {

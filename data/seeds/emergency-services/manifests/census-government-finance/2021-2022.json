@@ -1,14 +1,15 @@
 {
  "dataset": "census-government-finance",
  "edition": "2021-2022",
- "publisher": null,
- "license": null,
+ "publisher": "U.S. Census Bureau",
+ "license": "U.S. Government work",
  "urls": [
   "https://www2.census.gov/programs-surveys/gov-finances/tables/2021/21slsstab1%20Revised.xlsx",
   "https://www2.census.gov/programs-surveys/gov-finances/tables/2022/22slsstab1.xlsx"
  ],
  "locator": "Table 1, State and local amounts, direct general expenditure lines",
  "retrieved_at": "2026-12-23",
+ "retrieved_time": null,
  "released": "See source",
  "coverage": "50 states and DC. 2022 is a census of governments; 2021 is a sample survey.",
  "raw_checksums": {

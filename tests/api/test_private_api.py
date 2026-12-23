@@ -198,3 +198,12 @@ def test_rate_limit_buckets_cannot_be_chosen_by_the_visitor():
     assert request_budget(req("127.0.0.1"))[0].startswith("render:")
     assert request_budget(req("127.0.0.1", "198.51.100.7"))[0] == "all:198.51.100.7"
     assert request_budget(req("203.0.113.9"))[0] == "all:203.0.113.9"
+
+
+def test_production_refuses_the_default_secret_and_an_insecure_cookie():
+    from atlas_api.main import check_production
+    from sector_core.settings import Settings
+    for bad in ({"cookie_secure": True}, {"session_secret": "a-long-random-value"}):
+        with pytest.raises(RuntimeError):
+            check_production(Settings(environment="production", **bad))
+    check_production(Settings(environment="production", session_secret="a-long-random-value", cookie_secure=True))

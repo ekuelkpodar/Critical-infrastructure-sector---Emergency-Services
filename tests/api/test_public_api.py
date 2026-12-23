@@ -246,3 +246,36 @@ def test_tabletop_scores_documentation_not_speed(client):
     assert client.post(f"{V}/tabletop/{ex}/score", json={"rows": full}).json()["percent"] == 100
     partial = client.post(f"{V}/tabletop/{ex}/score", json={"rows": [full[0] | {"evidence": ""}]}).json()
     assert "evidence" in partial["rows"][0]["missing"] and partial["percent"] < 100 and partial["stored"] is False
+
+
+def test_metrics_name_their_datasets_and_the_atlas_offers_no_place_below_a_state(client):
+    metrics = client.get("/api/v1/metrics").json()["metrics"]
+    known = {d["slug"] for d in client.get("/api/v1/data/registry").json()["datasets"]}
+    loaded = [m for m in metrics if m.get("datasets")]
+    assert loaded and all(set(m["datasets"]) <= known for m in loaded)
+    regions = client.get("/api/v1/atlas/options").json()["regions"]
+    assert len(regions) == 56 and {"District of Columbia", "Puerto Rico"} <= {r["name"] for r in regions}
+    assert "US" not in {r["code"] for r in regions}
+    assert {r["level"] for r in regions} <= {"state", "territory"}
+
+
+def test_a_partial_year_never_supplies_coverage_or_growth(client):
+    s = client.get("/api/v1/series", params={"metric": "ems-activation-records", "entity": "discipline:emergency-medical-services"}).json()
+    partial = [p for p in s["points"] if p["partial"]]
+    assert partial and "54 states and territories" in s["coverage"]
+    assert all(p["period"] not in str(s["growth"]) for p in partial)
+
+
+def test_stored_text_fits_the_declared_columns(client):
+    """SQLite ignores text lengths and PostgreSQL enforces them. Check here so both databases accept the same seeds."""
+    from sqlalchemy import String, func, select
+
+    from sector_core import models as m
+    from sector_core.db import session_scope
+    too_long = []
+    with session_scope() as s:
+        for t in m.Base.metadata.sorted_tables:
+            for c in t.columns:
+                if isinstance(c.type, String) and c.type.length and (s.scalar(select(func.max(func.length(c)))) or 0) > c.type.length:
+                    too_long.append(f"{t.name}.{c.name}")
+    assert too_long == []

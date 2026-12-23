@@ -213,7 +213,7 @@ class DatasetVersion(PublishMixin, Base):
     checksum: Mapped[str | None] = mapped_column(String(80))
     snapshot_path: Mapped[str | None] = mapped_column(String(400))
     row_count: Mapped[int | None] = mapped_column(Integer)
-    release_date: Mapped[str | None] = mapped_column(String(20))      # when the publisher released it (not the data year)
+    release_date: Mapped[str | None] = mapped_column(String(80))      # when the publisher released it (not the data year)
     transformation_version: Mapped[str | None] = mapped_column(String(40))
     manifest: Mapped[dict] = mapped_column(JSON, default=dict)        # publisher, URLs, locator, licence, checksums, coverage
     quality_report: Mapped[dict] = mapped_column(JSON, default=dict)

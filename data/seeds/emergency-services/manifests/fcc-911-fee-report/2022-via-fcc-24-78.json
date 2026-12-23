@@ -1,13 +1,14 @@
 {
  "dataset": "fcc-911-fee-report",
  "edition": "2022-via-fcc-24-78",
- "publisher": null,
- "license": null,
+ "publisher": "Federal Communications Commission",
+ "license": "U.S. Government work",
  "urls": [
   "https://docs.fcc.gov/public/attachments/FCC-24-78A1_Rcd.pdf"
  ],
  "locator": "Paragraph 8, footnotes 15, 113 and 572",
  "retrieved_at": "2026-12-23",
+ "retrieved_time": null,
  "released": "2024-07",
  "coverage": "Calendar year 2022, national totals of state filings.",
  "raw_checksums": {

@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
 
 const BASE = "/sectors/emergency-services";
 const PASSWORD = "e2e-only-password-123";
@@ -63,6 +64,8 @@ test("the mutual aid ledger leaves 17 kits on hand and never counts a repeated n
   await page.getByRole("slider").press("End");
   await expect(counter(page, "Delivered")).toContainText("90");
   await expect(counter(page, "On hand")).toContainText("17");
+  for (const [label, share] of [["Delivered", "90%"], ["Accepted", "87%"], ["Issued", "70%"]])
+    await expect(page.locator("dl > div, li, tr, div").filter({ hasText: new RegExp(`^${label}, as a share of requested${share}$`) }).first()).toBeVisible();
   await page.getByRole("button", { name: "Duplicate delivery notice" }).click();
   await expect(page.getByText("0 of 11", { exact: true })).toBeVisible();
   await page.getByRole("slider").press("End");
@@ -198,4 +201,35 @@ test("a collection of public pages can be shared and read without an account", a
   const anon = await (await browser.newContext()).newPage();
   await anon.goto(`${BASE}/collections/${token}`);
   await expect(anon.getByRole("heading", { level: 1 })).toHaveText("Reading list");
+});
+
+test("a home figure opens its evidence, shows the edition and returns focus", async ({ page }) => {
+  await page.goto(BASE);
+  const open = page.getByRole("button", { name: /^Evidence for/ }).first();
+  await open.click();
+  const drawer = page.getByRole("dialog");
+  await expect(drawer.getByText("Edition", { exact: true })).toBeVisible();
+  await expect(drawer.getByText("Checksum", { exact: true })).toBeVisible();
+  await expect(drawer.getByRole("table")).toBeVisible();
+  const axe = await new AxeBuilder({ page }).include("dialog[open]").analyze();
+  expect(axe.violations.map((v) => v.id)).toEqual([]);
+  const href = await drawer.getByRole("link", { name: "Download these rows (CSV)" }).getAttribute("href");
+  expect(await (await page.request.get(href!)).text()).toContain("source");
+  await page.keyboard.press("Escape");
+  await expect(drawer).toBeHidden();
+  await expect(open).toBeFocused();
+});
+
+test("two profiles stand side by side and a brief prints its question and source", async ({ page }) => {
+  await page.goto(`${BASE}/comparison?a=service:911-call-taking&b=service:emergency-dispatch-coordination`);
+  await expect(page.getByRole("table").first().getByRole("columnheader")).toHaveCount(3);
+  await page.goto(`${BASE}/overview`);
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await page.goto(`${BASE}/reports`);
+  await page.getByLabel("Question this brief answers").fill("How many people work in this sector?");
+  await page.emulateMedia({ media: "print" });
+  const brief = page.getByRole("region", { name: "Brief preview" });
+  await expect(brief.getByText("How many people work in this sector?")).toBeVisible();
+  await expect(brief.getByText(/911/).first()).toBeVisible();
+  expect(page.url()).not.toContain("How");
 });

@@ -79,7 +79,7 @@ export function Assessment() {
 
   return (
     <div className="space-y-5">
-      <Callout tone="caution" title="Before you start">{t.disclaimer} Do not enter agency identifiers, staffing numbers, system details or names.</Callout>
+      <Callout tone="caution" title="Before you start">{t.disclaimer}</Callout>
       <Card className="no-print"><CardTitle sub="Two invented organizations show what a finished profile looks like.">See an example first</CardTitle><div className="flex flex-wrap gap-2">{DEMOS.map(([k, l]) => <Button key={k} aria-pressed={demo === k} onClick={() => openDemo(k)}>{l}</Button>)}{demo && <Button variant="primary" onClick={closeDemo}>Back to my answers</Button>}</div></Card>
       {demo && <Callout tone="synthetic" title="Fictional example">These answers belong to an invented organization. Your own answers are untouched, and changes here are not saved.</Callout>}
       <div className="grid gap-5 xl:grid-cols-[minmax(0,1fr)_minmax(0,460px)]">

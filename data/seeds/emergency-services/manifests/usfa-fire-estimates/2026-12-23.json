@@ -1,13 +1,14 @@
 {
  "dataset": "usfa-fire-estimates",
  "edition": "2026-12-23",
- "publisher": null,
- "license": null,
+ "publisher": "U.S. Fire Administration",
+ "license": "U.S. Government work",
  "urls": [
   "https://www.usfa.fema.gov/statistics/"
  ],
  "locator": "National estimates table, dollar-loss table, and incidentTypeData table",
  "retrieved_at": "2026-12-23",
+ "retrieved_time": null,
  "released": "Jul. 6, 2026",
  "coverage": "United States, data years shown in the table.",
  "raw_checksums": {

@@ -1,14 +1,15 @@
 {
  "dataset": "census-public-employment",
  "edition": "2022-2023",
- "publisher": null,
- "license": null,
+ "publisher": "U.S. Census Bureau",
+ "license": "U.S. Government work",
  "urls": [
   "https://www2.census.gov/programs-surveys/apes/datasets/2022/2022_state_and_local.xlsx",
   "https://www2.census.gov/programs-surveys/apes/datasets/2023/2023_state_and_local.xlsx"
  ],
  "locator": "State and local government, by state and by function",
  "retrieved_at": "2026-12-23",
+ "retrieved_time": null,
  "released": "2023 table: May 2024 (preliminary)",
  "coverage": "50 states and DC. 2022 is a census of governments; 2023 is a sample survey.",
  "raw_checksums": {

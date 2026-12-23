@@ -19,9 +19,11 @@ import time
 from collections import Counter
 from datetime import date
 from pathlib import Path
+from types import SimpleNamespace
 from typing import Any
 
 import httpx
+import yaml
 from pydantic import BaseModel, Field, field_validator
 from sqlalchemy import select
 from sqlalchemy.orm import Session
@@ -78,6 +80,7 @@ class Snapshot(BaseModel):
     adapter: str
     version_label: str
     retrieved_at: date
+    retrieved_time: str | None = None     # UTC time of a live run; absent for editions made before it was recorded
     source_urls: list[str] = Field(default_factory=list)
     raw_checksums: dict[str, str] = Field(default_factory=dict)
     notes: list[str] = Field(default_factory=list)
@@ -105,8 +108,14 @@ class Snapshot(BaseModel):
         """A small, readable record of where an edition came from, committed beside it."""
         p = self.manifest_path()
         p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(json.dumps(self.manifest(), indent=1) + "\n")
+        p.write_text(json.dumps(self.manifest(self.registered_source()), indent=1) + "\n")
         return p
+
+    def registered_source(self) -> Any:
+        """Publisher and terms from the source registry, so the committed manifest stands on its own."""
+        reg = yaml.safe_load((get_settings().seeds_dir / "sources.yaml").read_text())
+        slug = next((d["source"] for d in reg["datasets"] if d["slug"] == self.dataset), None)
+        return next((SimpleNamespace(publisher=x.get("publisher"), license=x.get("license")) for x in reg["sources"] if x["slug"] == slug), None)
 
     def content_checksum(self) -> str:
         body = json.dumps([r.model_dump(mode="json", exclude_none=True) for r in self.records] or self.extra, sort_keys=True, separators=(",", ":"))
@@ -114,7 +123,7 @@ class Snapshot(BaseModel):
 
     def manifest(self, source: Any = None) -> dict[str, Any]:
         return {"dataset": self.dataset, "edition": self.version_label, "publisher": getattr(source, "publisher", None), "license": getattr(source, "license", None),
-                "urls": self.source_urls, "locator": self.locator, "retrieved_at": self.retrieved_at.isoformat(), "released": self.release_date, "coverage": self.coverage,
+                "urls": self.source_urls, "locator": self.locator, "retrieved_at": self.retrieved_at.isoformat(), "retrieved_time": self.retrieved_time, "released": self.release_date, "coverage": self.coverage,
                 "raw_checksums": self.raw_checksums, "content_checksum": self.content_checksum(), "transformation_version": self.transformation_version,
                 "record_count": len(self.records) or len(self.extra.get("works") or []), "quality_notes": self.notes, "adapter": self.adapter}
 

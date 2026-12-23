@@ -2,7 +2,7 @@
 import { Card, CardTitle, Callout, cx } from "@atlas/ui";
 import { BranchComparison, Counters, JourneyFrame, JourneyTerms, Outcome, useJourney } from "@/components/Journey";
 
-const LABELS: Record<string, string> = { requested: "Requested", committed: "Committed", shipped: "Shipped", delivered: "Delivered", accepted: "Accepted", pending_review: "Awaiting review", issued: "Issued", returned: "Returned", on_hand: "On hand", undelivered: "Not delivered", delivery_fulfillment_percent: "Delivered, as a share of requested", acceptance_percent: "Accepted, as a share of delivered", issuance_percent: "Issued, as a share of accepted" };
+const LABELS: Record<string, string> = { requested: "Requested", committed: "Committed", shipped: "Shipped", delivered: "Delivered", accepted: "Accepted", pending_review: "Awaiting review", issued: "Issued", returned: "Returned", on_hand: "On hand", undelivered: "Not delivered", delivery_fulfillment_percent: "Delivered, as a share of requested", acceptance_percent: "Accepted, as a share of requested", issuance_percent: "Issued, as a share of requested" };
 const TYPE: Record<string, string> = { request: "Request", commitment: "Commitment", shipment: "Shipment", delivery: "Receipt", acceptance: "Acceptance", review_hold: "Held for review", review_release: "Released from review", issue: "Issue", return: "Return", cancellation: "Cancellation" };
 const VIEW: Record<string, Record<string, string>> = {
   request: { resident: "You hear that kits have been asked for. None are here yet.", analyst: "A request is a stated need. Do not count it as supply." },
@@ -39,7 +39,7 @@ export function RequestJourney() {
           <Card><CardTitle sub="Recovery kits. Each bar is a separate record of the same flow, so the bars are never added.">From request to issue</CardTitle>
             <dl className="space-y-2.5">{FLOW.map((k, i) => <div key={k} className="grid grid-cols-[90px_minmax(0,1fr)_40px] items-center gap-2 text-sm"><dt>{LABELS[k]}</dt><dd aria-hidden className="h-5 rounded bg-surface-2"><div className="h-5 rounded-r" style={{ width: `${(100 * st[k]) / max}%`, background: `var(--series-${i + 1})` }} /></dd><dd className="num text-right font-medium">{st[k]}</dd></div>)}</dl>
             <p className="mt-3 text-sm">{st.accepted} accepted − {st.issued} issued{st.returned ? ` − ${st.returned} returned` : ""} = <strong className="num">{st.on_hand} on hand</strong></p></Card>
-          <Card><CardTitle sub="Each share has its own base. A share is undefined until its base is above zero.">Three ratios</CardTitle>
+          <Card><CardTitle sub="All three use the 100 kits requested as the base. A share is undefined until something is requested.">Three ratios</CardTitle>
             <dl className="space-y-3 text-sm">{["delivery_fulfillment_percent", "acceptance_percent", "issuance_percent"].map((k) => <div key={k} className="flex items-baseline justify-between gap-3 border-b border-line pb-2"><dt>{LABELS[k]}</dt><dd className="num text-lg font-semibold">{st[k] === null ? <span className="text-sm font-normal text-muted">Not defined yet</span> : `${st[k]}%`}</dd></div>)}</dl>
             <p className="mt-3 text-sm text-muted">{st.balances ? "The ledger balances: every kit is accounted for." : "The ledger does not balance. Look for a missing or duplicate record."}</p></Card>
         </div>

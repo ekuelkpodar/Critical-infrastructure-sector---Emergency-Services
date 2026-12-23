@@ -13,7 +13,7 @@ export interface Provenance {
   metric: MetricInfo;
   source: SourceRef;
   dataset: { slug: string; name: string; methodology: string | null; limitations: string | null; coverage: string | null; update_frequency: string | null };
-  version: { id: number; label: string; retrieved_at: string; released?: string | null; last_verified: string | null; locator?: string | null };
+  version: { id: number; label: string; retrieved_at: string; released?: string | null; last_verified: string | null; locator?: string | null; source_url?: string | null; checksum?: string | null; transformation_version?: string | null; row_count?: number | null; review_state?: string | null };
 }
 
 /** One statistical observation with complete provenance. `value: null` means missing, never zero. */

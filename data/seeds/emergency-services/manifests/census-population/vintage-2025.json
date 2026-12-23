@@ -1,13 +1,14 @@
 {
  "dataset": "census-population",
  "edition": "vintage-2025",
- "publisher": null,
- "license": null,
+ "publisher": "U.S. Census Bureau",
+ "license": "U.S. Government work",
  "urls": [
   "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv"
  ],
  "locator": "POPESTIMATE columns",
  "retrieved_at": "2026-12-23",
+ "retrieved_time": null,
  "released": "Vintage 2025",
  "coverage": "United States, states, DC and Puerto Rico.",
  "raw_checksums": {
